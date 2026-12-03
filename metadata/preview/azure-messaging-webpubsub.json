@@ -1,0 +1,34 @@
+{
+  "Name": "azure-messaging-webpubsub",
+  "Version": "1.7.0-alpha.20261203.1",
+  "DevVersion": "1.7.0-alpha.20261203.1",
+  "DirectoryPath": "sdk/webpubsub/azure-messaging-webpubsub",
+  "ServiceDirectory": "webpubsub",
+  "ReadMePath": "sdk/webpubsub/azure-messaging-webpubsub/README.md",
+  "ChangeLogPath": "sdk/webpubsub/azure-messaging-webpubsub/CHANGELOG.md",
+  "Group": "com.azure",
+  "SdkType": "client",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-messaging-webpubsub",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "name": "azure-messaging-webpubsub",
+    "triggeringPaths": [
+      "/sdk/webpubsub/ci.yml"
+    ],
+    "releaseInBatch": "${{ parameters.release_azuremessagingwebpubsub }}",
+    "safeName": "azuremessagingwebpubsub",
+    "groupId": "com.azure"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "88bf297c698e742605cd4d9e8ac3c819c662d0a048f66438f548d9ae4f185ad0",
+  "Namespaces": [
+    "com.azure.messaging.webpubsub",
+    "com.azure.messaging.webpubsub.models"
+  ]
+}
