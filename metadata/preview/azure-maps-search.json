@@ -1,7 +1,7 @@
 {
   "Name": "azure-maps-search",
-  "Version": "2.0.0-beta.2",
-  "DevVersion": null,
+  "Version": "2.0.0-alpha.20261202.1",
+  "DevVersion": "2.0.0-alpha.20261202.1",
   "DirectoryPath": "sdk/maps/azure-maps-search",
   "ServiceDirectory": "maps/azure-maps-search",
   "ReadMePath": "sdk/maps/azure-maps-search/README.md",
@@ -10,17 +10,25 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-maps-search",
-  "ReleaseStatus": "2024-12-27",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "groupId": "com.azure",
     "name": "azure-maps-search",
-    "safeName": "azuremapssearch"
+    "triggeringPaths": [
+      "/sdk/maps/azure-maps-search/ci.yml"
+    ],
+    "safeName": "azuremapssearch",
+    "groupId": "com.azure"
   },
-  "CIMatrixConfigs": [],
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "a40f7016a8ac05cc2effc67f2f6435b045c7cfe4e04907863d2a9ab430e83f9d",
   "Namespaces": [
     "com.azure.maps.search",
     "com.azure.maps.search.models"
-  ]
+  ],
+  "CIMatrixConfigs": []
 }
