@@ -1,0 +1,33 @@
+{
+  "Name": "azure-eventhubs",
+  "Version": "3.4.0-alpha.20261203.1",
+  "DevVersion": "3.4.0-alpha.20261203.1",
+  "DirectoryPath": "sdk/eventhubs/microsoft-azure-eventhubs",
+  "ServiceDirectory": "eventhubs",
+  "ReadMePath": "sdk/eventhubs/microsoft-azure-eventhubs/README.md",
+  "ChangeLogPath": "",
+  "Group": "com.microsoft.azure",
+  "SdkType": "client",
+  "IsNewSdk": false,
+  "ArtifactName": "azure-eventhubs",
+  "ReleaseStatus": null,
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "name": "azure-eventhubs",
+    "triggeringPaths": [
+      "/sdk/eventhubs/ci.data.yml"
+    ],
+    "groupId": "com.microsoft.azure",
+    "safeName": "azureeventhubs"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "ee2423fce8a49ba1e4a28801440073f6dd13468bac197710e775c05f07f294b7",
+  "Namespaces": [
+    "com.microsoft.azure.eventhubs",
+    "com.microsoft.azure.eventhubs.impl"
+  ]
+}
