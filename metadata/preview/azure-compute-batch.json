@@ -1,7 +1,7 @@
 {
   "Name": "azure-compute-batch",
-  "Version": "1.0.0-beta.6",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261204.1",
+  "DevVersion": "1.0.0-alpha.20261204.1",
   "DirectoryPath": "sdk/batch/azure-compute-batch",
   "ServiceDirectory": "batch",
   "ReadMePath": "sdk/batch/azure-compute-batch/README.md",
@@ -10,22 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-compute-batch",
-  "ReleaseStatus": "2026-03-04",
+  "ReleaseStatus": "2026-08-17",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-compute-batch",
     "safeName": "azurecomputebatch",
-    "groupId": "com.azure",
-    "releaseInBatch": "${{ parameters.release_azurecomputebatch }}",
+    "name": "azure-compute-batch",
     "triggeringPaths": [
       "/sdk/batch/ci.yml"
-    ]
+    ],
+    "releaseInBatch": "${{ parameters.release_azurecomputebatch }}",
+    "groupId": "com.azure"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/batch/data-plane/Batch",
+  "ApiHash": "940aa89c9c0ab5469cb8e8d57adbb9452e62d4dae3d74ab5641e84645965a1a4",
   "Namespaces": [
     "com.azure.compute.batch",
     "com.azure.compute.batch.models"
