@@ -1,7 +1,7 @@
 {
   "Name": "azure-ai-contentsafety",
-  "Version": "1.1.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.2.0-alpha.20261203.1",
+  "DevVersion": "1.2.0-alpha.20261203.1",
   "DirectoryPath": "sdk/contentsafety/azure-ai-contentsafety",
   "ServiceDirectory": "contentsafety",
   "ReadMePath": "sdk/contentsafety/azure-ai-contentsafety/README.md",
@@ -10,22 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-ai-contentsafety",
-  "ReleaseStatus": "2026-09-14",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "groupId": "com.azure",
+    "name": "azure-ai-contentsafety",
     "triggeringPaths": [
       "/sdk/contentsafety/ci.yml"
     ],
     "releaseInBatch": "${{ parameters.release_azureaicontentsafety }}",
     "safeName": "azureaicontentsafety",
-    "name": "azure-ai-contentsafety"
+    "groupId": "com.azure"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/cognitiveservices/ContentSafety",
+  "ApiHash": "8b16562e33a8117b42e8ca767260845697b7a15b00f5a1a67083a64411f550d4",
   "Namespaces": [
     "com.azure.ai.contentsafety",
     "com.azure.ai.contentsafety.models"
