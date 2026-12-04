@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-automanage",
-  "Version": "1.0.0-beta.2",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261204.1",
+  "DevVersion": "1.1.0-alpha.20261204.1",
   "DirectoryPath": "sdk/automanage/azure-resourcemanager-automanage",
   "ServiceDirectory": "automanage",
   "ReadMePath": "sdk/automanage/azure-resourcemanager-automanage/README.md",
@@ -10,9 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-automanage",
-  "ReleaseStatus": "2024-10-10",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "triggeringPaths": [
+      "/sdk/automanage/ci.yml"
+    ],
+    "name": "azure-resourcemanager-automanage",
+    "safeName": "azureresourcemanagerautomanage",
+    "groupId": "com.azure.resourcemanager"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "ff33ac4446795ff3dada4323c9b085bb0db1151b381c2e314c92de7b645c1ff0",
   "Namespaces": [
     "com.azure.resourcemanager.automanage",
     "com.azure.resourcemanager.automanage.fluent",
