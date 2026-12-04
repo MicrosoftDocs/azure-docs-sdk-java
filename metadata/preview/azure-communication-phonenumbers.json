@@ -1,7 +1,7 @@
 {
   "Name": "azure-communication-phonenumbers",
-  "Version": "1.4.0-beta.2",
-  "DevVersion": null,
+  "Version": "1.6.0-alpha.20261204.1",
+  "DevVersion": "1.6.0-alpha.20261204.1",
   "DirectoryPath": "sdk/communication/azure-communication-phonenumbers",
   "ServiceDirectory": "communication/azure-communication-phonenumbers",
   "ReadMePath": "sdk/communication/azure-communication-phonenumbers/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-communication-phonenumbers",
-  "ReleaseStatus": "2025-08-01",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
@@ -24,6 +24,8 @@
   "CIParameters": {
     "CIMatrixConfigs": []
   },
+  "SpecProjectPath": null,
+  "ApiHash": "006fd51486d04e8eccf0623a01a4935ba41fe186a6317d205aff596beb3c2e1a",
   "Namespaces": [
     "com.azure.communication.phonenumbers",
     "com.azure.communication.phonenumbers.models",
