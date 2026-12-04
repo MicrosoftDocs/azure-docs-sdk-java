@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-storagepool",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261204.1",
+  "DevVersion": "1.1.0-alpha.20261204.1",
   "DirectoryPath": "sdk/storagepool/azure-resourcemanager-storagepool",
   "ServiceDirectory": "storagepool",
   "ReadMePath": "sdk/storagepool/azure-resourcemanager-storagepool/README.md",
@@ -10,14 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-storagepool",
-  "ReleaseStatus": "2024-10-17",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
     "name": "azure-resourcemanager-storagepool",
-    "groupId": "com.azure.resourcemanager",
-    "safeName": "azureresourcemanagerstoragepool"
+    "safeName": "azureresourcemanagerstoragepool",
+    "triggeringPaths": [
+      "/sdk/storagepool/ci.yml"
+    ],
+    "groupId": "com.azure.resourcemanager"
   },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "82b625cd633c20606081e54bd5cf0e07bc3283a32dd8b65763d55d6f1713e28c",
   "Namespaces": [
     "com.azure.resourcemanager.storagepool",
     "com.azure.resourcemanager.storagepool.fluent",
