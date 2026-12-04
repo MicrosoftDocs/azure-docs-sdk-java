@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-servicebus",
-  "Version": "2.55.0-beta.1",
-  "DevVersion": null,
+  "Version": "2.55.0-alpha.20261203.1",
+  "DevVersion": "2.55.0-alpha.20261203.1",
   "DirectoryPath": "sdk/servicebus/azure-resourcemanager-servicebus",
   "ServiceDirectory": "servicebus/azure-resourcemanager-servicebus",
   "ReadMePath": "sdk/servicebus/azure-resourcemanager-servicebus/README.md",
@@ -10,22 +10,23 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-servicebus",
-  "ReleaseStatus": "2026-11-06",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
     "groupId": "com.azure.resourcemanager",
     "name": "azure-resourcemanager-servicebus",
-    "safeName": "azureresourcemanagerservicebus",
-    "releaseInBatch": "${{ parameters.release_azureresourcemanagerservicebus }}",
     "triggeringPaths": [
       "/sdk/servicebus/azure-resourcemanager-servicebus/ci.yml"
-    ]
+    ],
+    "releaseInBatch": "${{ parameters.release_azureresourcemanagerservicebus }}",
+    "safeName": "azureresourcemanagerservicebus"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/servicebus/resource-manager/Microsoft.ServiceBus/ServiceBus",
+  "ApiHash": "64354072a3e21636d0fc9726dc1a127dedc87a950db2b089307507e4ecb988c3",
   "Namespaces": [
     "com.azure.resourcemanager.servicebus",
     "com.azure.resourcemanager.servicebus.fluent",
