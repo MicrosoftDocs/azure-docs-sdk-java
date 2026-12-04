@@ -1,7 +1,7 @@
 {
   "Name": "azure-security-keyvault-certificates",
-  "Version": "4.10.0-beta.1",
-  "DevVersion": null,
+  "Version": "4.12.0-alpha.20261204.1",
+  "DevVersion": "4.12.0-alpha.20261204.1",
   "DirectoryPath": "sdk/keyvault/azure-security-keyvault-certificates",
   "ServiceDirectory": "keyvault",
   "ReadMePath": "sdk/keyvault/azure-security-keyvault-certificates/README.md",
@@ -10,25 +10,26 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-security-keyvault-certificates",
-  "ReleaseStatus": "2026-06-04",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-security-keyvault-perf",
     "com.azure:perf-test-core"
   ],
   "ArtifactDetails": {
+    "releaseInBatch": "${{ parameters.release_azuresecuritykeyvaultcertificates }}",
+    "safeName": "azuresecuritykeyvaultcertificates",
+    "groupId": "com.azure",
     "triggeringPaths": [
       "/sdk/keyvault/ci.yml"
     ],
-    "releaseInBatch": "${{ parameters.release_azuresecuritykeyvaultcertificates }}",
-    "groupId": "com.azure",
-    "name": "azure-security-keyvault-certificates",
-    "safeName": "azuresecuritykeyvaultcertificates"
+    "name": "azure-security-keyvault-certificates"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/keyvault/data-plane/Certificates",
+  "ApiHash": "1eba9bb70deea3c3201076c27936c99ccbed0d7b654fe61c6cf4b5a8c7ff36e3",
   "Namespaces": [
     "com.azure.security.keyvault.certificates",
     "com.azure.security.keyvault.certificates.models"
