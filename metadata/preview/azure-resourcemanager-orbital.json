@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-orbital",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261203.1",
+  "DevVersion": "1.1.0-alpha.20261203.1",
   "DirectoryPath": "sdk/orbital/azure-resourcemanager-orbital",
   "ServiceDirectory": "orbital",
   "ReadMePath": "sdk/orbital/azure-resourcemanager-orbital/README.md",
@@ -10,19 +10,27 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-orbital",
-  "ReleaseStatus": "2024-10-31",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-resourcemanager-orbital",
+    "safeName": "azureresourcemanagerorbital",
+    "triggeringPaths": [
+      "/sdk/orbital/ci.yml"
+    ],
     "groupId": "com.azure.resourcemanager",
-    "safeName": "azureresourcemanagerorbital"
+    "name": "azure-resourcemanager-orbital"
   },
-  "CIMatrixConfigs": [],
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "b3c558706625c68f7b805d81723a8454d1ff3faa317cdf2cce59d3e2f56113fd",
   "Namespaces": [
     "com.azure.resourcemanager.orbital",
     "com.azure.resourcemanager.orbital.fluent",
     "com.azure.resourcemanager.orbital.fluent.models",
     "com.azure.resourcemanager.orbital.models"
-  ]
+  ],
+  "CIMatrixConfigs": []
 }
