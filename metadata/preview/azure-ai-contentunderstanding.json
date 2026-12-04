@@ -1,7 +1,7 @@
 {
   "Name": "azure-ai-contentunderstanding",
-  "Version": "1.1.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261204.1",
+  "DevVersion": "1.1.0-alpha.20261204.1",
   "DirectoryPath": "sdk/contentunderstanding/azure-ai-contentunderstanding",
   "ServiceDirectory": "contentunderstanding",
   "ReadMePath": "sdk/contentunderstanding/azure-ai-contentunderstanding/README.md",
@@ -10,22 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-ai-contentunderstanding",
-  "ReleaseStatus": "2026-08-18",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "safeName": "azureaicontentunderstanding",
-    "name": "azure-ai-contentunderstanding",
     "releaseInBatch": "${{ parameters.release_azureaicontentunderstanding }}",
+    "safeName": "azureaicontentunderstanding",
     "groupId": "com.azure",
     "triggeringPaths": [
       "/sdk/contentunderstanding/ci.yml"
-    ]
+    ],
+    "name": "azure-ai-contentunderstanding"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/ai/ContentUnderstanding",
+  "ApiHash": "a8fec16cd763a30989a6f9f9099f7cb474d7cc8978d7d5bab708c0cadce08cee",
   "Namespaces": [
     "com.azure.ai.contentunderstanding",
     "com.azure.ai.contentunderstanding.models"
