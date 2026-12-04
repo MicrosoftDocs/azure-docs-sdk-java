@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-oep",
-  "Version": "1.0.0-beta.2",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261203.1",
+  "DevVersion": "1.0.0-alpha.20261203.1",
   "DirectoryPath": "sdk/oep/azure-resourcemanager-oep",
   "ServiceDirectory": "oep",
   "ReadMePath": "sdk/oep/azure-resourcemanager-oep/README.md",
@@ -10,9 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-oep",
-  "ReleaseStatus": "2024-10-09",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "groupId": "com.azure.resourcemanager",
+    "safeName": "azureresourcemanageroep",
+    "triggeringPaths": [
+      "/sdk/oep/ci.yml"
+    ],
+    "name": "azure-resourcemanager-oep"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "4a56d019856ac7debe765d4cecca4f592821fe29a8e89af8a9f90318f7402d5c",
   "Namespaces": [
     "com.azure.resourcemanager.oep",
     "com.azure.resourcemanager.oep.fluent",
