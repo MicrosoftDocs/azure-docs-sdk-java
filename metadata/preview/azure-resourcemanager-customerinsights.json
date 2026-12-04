@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-customerinsights",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261203.1",
+  "DevVersion": "1.0.0-alpha.20261203.1",
   "DirectoryPath": "sdk/customerinsights/azure-resourcemanager-customerinsights",
   "ServiceDirectory": "customerinsights",
   "ReadMePath": "sdk/customerinsights/azure-resourcemanager-customerinsights/README.md",
@@ -10,14 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-customerinsights",
-  "ReleaseStatus": "2024-10-17",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
     "name": "azure-resourcemanager-customerinsights",
     "groupId": "com.azure.resourcemanager",
+    "triggeringPaths": [
+      "/sdk/customerinsights/ci.yml"
+    ],
     "safeName": "azureresourcemanagercustomerinsights"
   },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "cf674cbbf787f6c106755992dc4eab678f615e40b3452c6cf9578a6250d86616",
   "Namespaces": [
     "com.azure.resourcemanager.customerinsights",
     "com.azure.resourcemanager.customerinsights.fluent",
