@@ -1,7 +1,7 @@
 {
   "Name": "azure-core-http-jdk-httpclient",
-  "Version": "1.0.0-beta.19",
-  "DevVersion": null,
+  "Version": "1.4.0-alpha.20261204.1",
+  "DevVersion": "1.4.0-alpha.20261204.1",
   "DirectoryPath": "sdk/core/azure-core-http-jdk-httpclient",
   "ServiceDirectory": "core",
   "ReadMePath": "sdk/core/azure-core-http-jdk-httpclient/README.md",
@@ -10,17 +10,51 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-core-http-jdk-httpclient",
-  "ReleaseStatus": "2024-11-14",
+  "ReleaseStatus": "2026-12-02",
   "IncludedForValidation": false,
-  "AdditionalValidationPackages": null,
+  "AdditionalValidationPackages": [
+    "com.azure:azure-core-tracing-opentelemetry-samples",
+    "com.azure:azure-core-perf",
+    "com.azure:perf-test-core"
+  ],
   "ArtifactDetails": {
     "name": "azure-core-http-jdk-httpclient",
     "groupId": "com.azure",
     "safeName": "azurecorehttpjdkhttpclient",
+    "triggeringPaths": [
+      "/sdk/core/ci.yml"
+    ],
     "releaseInBatch": "${{ parameters.release_azurecorehttpjdkhttpclient }}"
   },
-  "CIMatrixConfigs": [],
+  "CIParameters": {
+    "CIMatrixConfigs": [
+      {
+        "Name": "Java_ci_test_base",
+        "Selection": "sparse",
+        "Path": "eng/pipelines/templates/stages/platform-matrix.json",
+        "GenerateVMJobs": true,
+        "NonSparseParameters": "Agent"
+      },
+      {
+        "Name": "version_overrides_tests",
+        "Selection": "all",
+        "Path": "sdk/core/version-overrides-matrix.json",
+        "GenerateVMJobs": true,
+        "PRBatching": false
+      },
+      {
+        "Name": "version_overrides_vertx_tests",
+        "Selection": "all",
+        "Path": "sdk/core/version-overrides-vertx-matrix.json",
+        "GenerateVMJobs": true,
+        "PRBatching": false
+      }
+    ]
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "f93c9a50a7b92ba63dba3b16ddd05b510c943cb20f9f994095e4df4f5f1a6290",
   "Namespaces": [
     "com.azure.core.http.jdk.httpclient"
-  ]
+  ],
+  "CIMatrixConfigs": []
 }

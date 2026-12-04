@@ -1,0 +1,59 @@
+{
+  "Name": "azure-core-http-netty",
+  "Version": "1.18.0-alpha.20261204.1",
+  "DevVersion": "1.18.0-alpha.20261204.1",
+  "DirectoryPath": "sdk/core/azure-core-http-netty",
+  "ServiceDirectory": "core",
+  "ReadMePath": "sdk/core/azure-core-http-netty/README.md",
+  "ChangeLogPath": "sdk/core/azure-core-http-netty/CHANGELOG.md",
+  "Group": "com.azure",
+  "SdkType": "client",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-core-http-netty",
+  "ReleaseStatus": "2026-12-02",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": [
+    "com.azure:azure-core-tracing-opentelemetry-samples",
+    "com.azure:azure-core-perf",
+    "com.azure:perf-test-core"
+  ],
+  "ArtifactDetails": {
+    "name": "azure-core-http-netty",
+    "groupId": "com.azure",
+    "safeName": "azurecorehttpnetty",
+    "triggeringPaths": [
+      "/sdk/core/ci.yml"
+    ],
+    "releaseInBatch": "${{ parameters.release_azurecorehttpnetty }}"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": [
+      {
+        "Name": "Java_ci_test_base",
+        "Selection": "sparse",
+        "Path": "eng/pipelines/templates/stages/platform-matrix.json",
+        "GenerateVMJobs": true,
+        "NonSparseParameters": "Agent"
+      },
+      {
+        "Name": "version_overrides_tests",
+        "Selection": "all",
+        "Path": "sdk/core/version-overrides-matrix.json",
+        "GenerateVMJobs": true,
+        "PRBatching": false
+      },
+      {
+        "Name": "version_overrides_vertx_tests",
+        "Selection": "all",
+        "Path": "sdk/core/version-overrides-vertx-matrix.json",
+        "GenerateVMJobs": true,
+        "PRBatching": false
+      }
+    ]
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "70a1290193256e5995d854889e7a727995195ebd9a13d9e09dad8bddcccf9352",
+  "Namespaces": [
+    "com.azure.core.http.netty"
+  ]
+}
