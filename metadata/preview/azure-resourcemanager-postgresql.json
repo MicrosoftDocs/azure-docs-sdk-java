@@ -1,0 +1,35 @@
+{
+  "Name": "azure-resourcemanager-postgresql",
+  "Version": "1.2.0-alpha.20261204.1",
+  "DevVersion": "1.2.0-alpha.20261204.1",
+  "DirectoryPath": "sdk/postgresql/azure-resourcemanager-postgresql",
+  "ServiceDirectory": "postgresql",
+  "ReadMePath": "sdk/postgresql/azure-resourcemanager-postgresql/README.md",
+  "ChangeLogPath": "sdk/postgresql/azure-resourcemanager-postgresql/CHANGELOG.md",
+  "Group": "com.azure.resourcemanager",
+  "SdkType": "mgmt",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-resourcemanager-postgresql",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "safeName": "azureresourcemanagerpostgresql",
+    "triggeringPaths": [
+      "/sdk/postgresql/ci.yml"
+    ],
+    "groupId": "com.azure.resourcemanager",
+    "name": "azure-resourcemanager-postgresql"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "35b8702a79679f4c1189e7dd7827aaa2bbaf798f71c5ecc9441b01f8eb72f0e3",
+  "Namespaces": [
+    "com.azure.resourcemanager.postgresql",
+    "com.azure.resourcemanager.postgresql.fluent",
+    "com.azure.resourcemanager.postgresql.fluent.models",
+    "com.azure.resourcemanager.postgresql.models"
+  ]
+}
