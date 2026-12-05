@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-deviceprovisioningservices",
-  "Version": "1.2.0-beta.2",
-  "DevVersion": null,
+  "Version": "1.4.0-alpha.20261204.1",
+  "DevVersion": "1.4.0-alpha.20261204.1",
   "DirectoryPath": "sdk/deviceprovisioningservices/azure-resourcemanager-deviceprovisioningservices",
   "ServiceDirectory": "deviceprovisioningservices",
   "ReadMePath": "sdk/deviceprovisioningservices/azure-resourcemanager-deviceprovisioningservices/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-deviceprovisioningservices",
-  "ReleaseStatus": "2026-08-11",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
@@ -25,6 +25,7 @@
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/deviceprovisioningservices/resource-manager/Microsoft.Devices/DeviceProvisioningServices",
+  "ApiHash": "759652200d278a2f9c8fe9169ce7e2c12247fb0e68a0b786e8eaec569b1b7dca",
   "Namespaces": [
     "com.azure.resourcemanager.deviceprovisioningservices",
     "com.azure.resourcemanager.deviceprovisioningservices.fluent",
