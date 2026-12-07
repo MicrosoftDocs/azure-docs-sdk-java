@@ -1,7 +1,7 @@
 {
   "Name": "azure-ai-vision-imageanalysis",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.2.0-alpha.20261207.1",
+  "DevVersion": "1.2.0-alpha.20261207.1",
   "DirectoryPath": "sdk/vision/azure-ai-vision-imageanalysis",
   "ServiceDirectory": "vision",
   "ReadMePath": "sdk/vision/azure-ai-vision-imageanalysis/README.md",
@@ -10,8 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-ai-vision-imageanalysis",
-  "ReleaseStatus": "2024-09-06",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "name": "azure-ai-vision-imageanalysis",
+    "groupId": "com.azure",
+    "safeName": "azureaivisionimageanalysis",
+    "releaseInBatch": "${{ parameters.release_azureaivisionimageanalysis }}",
+    "triggeringPaths": [
+      "/sdk/vision/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/ai/ImageAnalysis",
+  "ApiHash": "aab1b840313fb97c5d8cffbc69fbb8729bb351c6b020fe198bdb53d53854cbf2",
   "Namespaces": [
     "com.azure.ai.vision.imageanalysis",
     "com.azure.ai.vision.imageanalysis.models"
