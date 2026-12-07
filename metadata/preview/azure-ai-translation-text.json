@@ -1,7 +1,7 @@
 {
   "Name": "azure-ai-translation-text",
-  "Version": "2.0.0-beta.1",
-  "DevVersion": null,
+  "Version": "2.2.0-alpha.20261207.1",
+  "DevVersion": "2.2.0-alpha.20261207.1",
   "DirectoryPath": "sdk/translation/azure-ai-translation-text",
   "ServiceDirectory": "translation",
   "ReadMePath": "sdk/translation/azure-ai-translation-text/README.md",
@@ -10,22 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-ai-translation-text",
-  "ReleaseStatus": "2026-01-08",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
+    "name": "azure-ai-translation-text",
     "releaseInBatch": "${{ parameters.release_azureaitranslationtext }}",
-    "safeName": "azureaitranslationtext",
     "triggeringPaths": [
       "/sdk/translation/ci.yml"
     ],
     "groupId": "com.azure",
-    "name": "azure-ai-translation-text"
+    "safeName": "azureaitranslationtext"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/translation/data-plane/TextTranslation",
+  "ApiHash": "4483b9c130c5e329a656fc9ee01c7ac2512a1a1a27c3601fdf1bdcf8a766e4ef",
   "Namespaces": [
     "com.azure.ai.translation.text",
     "com.azure.ai.translation.text.models"
