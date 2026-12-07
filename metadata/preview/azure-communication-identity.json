@@ -1,0 +1,33 @@
+{
+  "Name": "azure-communication-identity",
+  "Version": "1.8.0-alpha.20261207.1",
+  "DevVersion": "1.8.0-alpha.20261207.1",
+  "DirectoryPath": "sdk/communication/azure-communication-identity",
+  "ServiceDirectory": "communication/azure-communication-identity",
+  "ReadMePath": "sdk/communication/azure-communication-identity/README.md",
+  "ChangeLogPath": "sdk/communication/azure-communication-identity/CHANGELOG.md",
+  "Group": "com.azure",
+  "SdkType": "client",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-communication-identity",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "safeName": "azurecommunicationidentity",
+    "triggeringPaths": [
+      "/sdk/communication/azure-communication-identity/ci.yml"
+    ],
+    "groupId": "com.azure",
+    "name": "azure-communication-identity"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "7e9e640093d5f33f3cddb2712ff452aaf78f8fa53ad514992a5f56a0db99f69c",
+  "Namespaces": [
+    "com.azure.communication.identity",
+    "com.azure.communication.identity.models"
+  ]
+}
