@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-applicationinsights",
-  "Version": "1.2.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.2.0-alpha.20261207.1",
+  "DevVersion": "1.2.0-alpha.20261207.1",
   "DirectoryPath": "sdk/applicationinsights/azure-resourcemanager-applicationinsights",
   "ServiceDirectory": "applicationinsights",
   "ReadMePath": "sdk/applicationinsights/azure-resourcemanager-applicationinsights/README.md",
@@ -10,17 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-applicationinsights",
-  "ReleaseStatus": "2025-02-18",
+  "ReleaseStatus": "2026-10-08",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "safeName": "azureresourcemanagerapplicationinsights",
     "name": "azure-resourcemanager-applicationinsights",
-    "groupId": "com.azure.resourcemanager"
+    "triggeringPaths": [
+      "/sdk/applicationinsights/ci.yml"
+    ],
+    "groupId": "com.azure.resourcemanager",
+    "safeName": "azureresourcemanagerapplicationinsights"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
+  "SpecProjectPath": "specification/applicationinsights/resource-manager/Microsoft.Insights/ApplicationInsights",
+  "ApiHash": "0120618746c7419c1285efdb888d88c7fa0a5d375d24ca63aa9c210b68af4e6b",
   "Namespaces": [
     "com.azure.resourcemanager.applicationinsights",
     "com.azure.resourcemanager.applicationinsights.fluent",
