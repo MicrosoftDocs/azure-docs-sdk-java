@@ -1,7 +1,7 @@
 {
   "Name": "azure-developer-loadtesting",
-  "Version": "1.2.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.2.0-alpha.20261207.1",
+  "DevVersion": "1.2.0-alpha.20261207.1",
   "DirectoryPath": "sdk/loadtesting/azure-developer-loadtesting",
   "ServiceDirectory": "loadtesting",
   "ReadMePath": "sdk/loadtesting/azure-developer-loadtesting/README.md",
@@ -10,22 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-developer-loadtesting",
-  "ReleaseStatus": "2026-03-06",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
+    "groupId": "com.azure",
+    "releaseInBatch": "${{ parameters.release_azuredeveloperloadtesting }}",
     "triggeringPaths": [
       "/sdk/loadtesting/ci.yml"
     ],
-    "releaseInBatch": "${{ parameters.release_azuredeveloperloadtesting }}",
-    "name": "azure-developer-loadtesting",
-    "groupId": "com.azure",
-    "safeName": "azuredeveloperloadtesting"
+    "safeName": "azuredeveloperloadtesting",
+    "name": "azure-developer-loadtesting"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/loadtestservice/data-plane/loadtesting",
+  "ApiHash": "81cf5a39f6fb7bd41618de758d0c3523350c8f9868e190e2e214f60b63ef245d",
   "Namespaces": [
     "com.azure.developer.loadtesting",
     "com.azure.developer.loadtesting.models"
