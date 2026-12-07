@@ -1,7 +1,7 @@
 {
   "Name": "azure-ai-projects",
-  "Version": "2.1.0-beta.1",
-  "DevVersion": null,
+  "Version": "2.11.0-alpha.20261207.1",
+  "DevVersion": "2.11.0-alpha.20261207.1",
   "DirectoryPath": "sdk/ai/azure-ai-projects",
   "ServiceDirectory": "ai",
   "ReadMePath": "sdk/ai/azure-ai-projects/README.md",
@@ -10,22 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-ai-projects",
-  "ReleaseStatus": "2026-05-12",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
     "name": "azure-ai-projects",
-    "releaseInBatch": "${{ parameters.release_azureaiprojects }}",
-    "safeName": "azureaiprojects",
+    "groupId": "com.azure",
     "triggeringPaths": [
       "/sdk/ai/ci.yml"
     ],
-    "groupId": "com.azure"
+    "releaseInBatch": "${{ parameters.release_azureaiprojects }}",
+    "safeName": "azureaiprojects"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
-  "SpecProjectPath": null,
+  "SpecProjectPath": "specification/ai-foundry/data-plane/Foundry/src/sdk-java-azure-ai-projects",
+  "ApiHash": "3ddebcca07bf82f448b2bb77684f80915b4f0da1132c65fb6437e2cb4d4096e3",
   "Namespaces": [
     "com.azure.ai.projects",
     "com.azure.ai.projects.models"
