@@ -1,7 +1,7 @@
 {
   "Name": "azure-messaging-eventgrid-namespaces",
-  "Version": "1.0.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.3.0-alpha.20261207.1",
+  "DevVersion": "1.3.0-alpha.20261207.1",
   "DirectoryPath": "sdk/eventgrid/azure-messaging-eventgrid-namespaces",
   "ServiceDirectory": "eventgrid",
   "ReadMePath": "sdk/eventgrid/azure-messaging-eventgrid-namespaces/README.md",
@@ -10,7 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-messaging-eventgrid-namespaces",
-  "ReleaseStatus": "2024-04-18",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "safeName": "azuremessagingeventgridnamespaces",
+    "triggeringPaths": [
+      "/sdk/eventgrid/ci.yml"
+    ],
+    "releaseInBatch": "${{ parameters.release_azuremessagingeventgridnamespaces }}",
+    "name": "azure-messaging-eventgrid-namespaces",
+    "groupId": "com.azure"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/eventgrid/Azure.Messaging.EventGrid",
+  "ApiHash": "b02d95973ccb88f8a2335cf5e483a0db63951f422e193c3444ce5e5673e291f5",
   "Namespaces": [
     "com.azure.messaging.eventgrid.namespaces",
     "com.azure.messaging.eventgrid.namespaces.models"
