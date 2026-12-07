@@ -1,7 +1,7 @@
 {
   "Name": "azure-core-amqp",
-  "Version": "2.13.0-beta.1",
-  "DevVersion": null,
+  "Version": "2.14.0-alpha.20261207.1",
+  "DevVersion": "2.14.0-alpha.20261207.1",
   "DirectoryPath": "sdk/core/azure-core-amqp",
   "ServiceDirectory": "core",
   "ReadMePath": "sdk/core/azure-core-amqp/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-core-amqp",
-  "ReleaseStatus": "2026-08-27",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-core-tracing-opentelemetry-samples",
@@ -18,40 +18,41 @@
     "com.azure:perf-test-core"
   ],
   "ArtifactDetails": {
-    "groupId": "com.azure",
-    "safeName": "azurecoreamqp",
     "triggeringPaths": [
       "/sdk/core/ci.yml"
     ],
+    "safeName": "azurecoreamqp",
     "name": "azure-core-amqp",
+    "groupId": "com.azure",
     "releaseInBatch": "${{ parameters.release_azurecoreamqp }}"
   },
   "CIParameters": {
     "CIMatrixConfigs": [
       {
+        "Selection": "sparse",
+        "Path": "eng/pipelines/templates/stages/platform-matrix.json",
         "Name": "Java_ci_test_base",
         "GenerateVMJobs": true,
-        "Path": "eng/pipelines/templates/stages/platform-matrix.json",
-        "NonSparseParameters": "Agent",
-        "Selection": "sparse"
+        "NonSparseParameters": "Agent"
       },
       {
-        "Name": "version_overrides_tests",
-        "PRBatching": false,
-        "GenerateVMJobs": true,
+        "Selection": "all",
         "Path": "sdk/core/version-overrides-matrix.json",
-        "Selection": "all"
+        "Name": "version_overrides_tests",
+        "GenerateVMJobs": true,
+        "PRBatching": false
       },
       {
-        "Name": "version_overrides_vertx_tests",
-        "PRBatching": false,
-        "GenerateVMJobs": true,
+        "Selection": "all",
         "Path": "sdk/core/version-overrides-vertx-matrix.json",
-        "Selection": "all"
+        "Name": "version_overrides_vertx_tests",
+        "GenerateVMJobs": true,
+        "PRBatching": false
       }
     ]
   },
   "SpecProjectPath": null,
+  "ApiHash": "d232ce26b54df512b9ce579c7509c64a6edf7aece059583942e72aa813e20e9f",
   "Namespaces": [
     "com.azure.core.amqp",
     "com.azure.core.amqp.client.traits",
