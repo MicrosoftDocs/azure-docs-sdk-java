@@ -1,0 +1,35 @@
+{
+  "Name": "azure-resourcemanager-azureadexternalidentities",
+  "Version": "1.0.0-alpha.20261207.1",
+  "DevVersion": "1.0.0-alpha.20261207.1",
+  "DirectoryPath": "sdk/azureadexternalidentities/azure-resourcemanager-azureadexternalidentities",
+  "ServiceDirectory": "azureadexternalidentities",
+  "ReadMePath": "sdk/azureadexternalidentities/azure-resourcemanager-azureadexternalidentities/README.md",
+  "ChangeLogPath": "sdk/azureadexternalidentities/azure-resourcemanager-azureadexternalidentities/CHANGELOG.md",
+  "Group": "com.azure.resourcemanager",
+  "SdkType": "mgmt",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-resourcemanager-azureadexternalidentities",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "groupId": "com.azure.resourcemanager",
+    "safeName": "azureresourcemanagerazureadexternalidentities",
+    "triggeringPaths": [
+      "/sdk/azureadexternalidentities/ci.yml"
+    ],
+    "name": "azure-resourcemanager-azureadexternalidentities"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "b16b95b0d0c8b6e7377a234f81ab08c39066c22b6f2984db2621b1b1b0eb79e7",
+  "Namespaces": [
+    "com.azure.resourcemanager.azureadexternalidentities",
+    "com.azure.resourcemanager.azureadexternalidentities.fluent",
+    "com.azure.resourcemanager.azureadexternalidentities.fluent.models",
+    "com.azure.resourcemanager.azureadexternalidentities.models"
+  ]
+}
