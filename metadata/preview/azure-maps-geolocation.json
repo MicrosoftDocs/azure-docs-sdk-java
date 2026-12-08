@@ -1,7 +1,7 @@
 {
   "Name": "azure-maps-geolocation",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261208.1",
+  "DevVersion": "1.0.0-alpha.20261208.1",
   "DirectoryPath": "sdk/maps/azure-maps-geolocation",
   "ServiceDirectory": "maps/azure-maps-geolocation",
   "ReadMePath": "sdk/maps/azure-maps-geolocation/README.md",
@@ -10,17 +10,25 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-maps-geolocation",
-  "ReleaseStatus": "2024-12-27",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
     "safeName": "azuremapsgeolocation",
     "name": "azure-maps-geolocation",
+    "triggeringPaths": [
+      "/sdk/maps/azure-maps-geolocation/ci.yml"
+    ],
     "groupId": "com.azure"
   },
-  "CIMatrixConfigs": [],
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "404eee34dec281b237f0410e9974d2dc6d1de1f8835dd10ab6374319060dba71",
   "Namespaces": [
     "com.azure.maps.geolocation",
     "com.azure.maps.geolocation.models"
-  ]
+  ],
+  "CIMatrixConfigs": []
 }
