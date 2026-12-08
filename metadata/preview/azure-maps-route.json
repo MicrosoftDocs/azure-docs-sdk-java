@@ -1,7 +1,7 @@
 {
   "Name": "azure-maps-route",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261207.1",
+  "DevVersion": "1.0.0-alpha.20261207.1",
   "DirectoryPath": "sdk/maps/azure-maps-route",
   "ServiceDirectory": "maps/azure-maps-route",
   "ReadMePath": "sdk/maps/azure-maps-route/README.md",
@@ -10,17 +10,25 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-maps-route",
-  "ReleaseStatus": "2024-12-27",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
+    "triggeringPaths": [
+      "/sdk/maps/azure-maps-route/ci.yml"
+    ],
     "safeName": "azuremapsroute",
-    "name": "azure-maps-route",
-    "groupId": "com.azure"
+    "groupId": "com.azure",
+    "name": "azure-maps-route"
   },
-  "CIMatrixConfigs": [],
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "29b8df2fb676b813cb0ce5eac0667f176ecf346d0998e9018f59b00fa3bb207f",
   "Namespaces": [
     "com.azure.maps.route",
     "com.azure.maps.route.models"
-  ]
+  ],
+  "CIMatrixConfigs": []
 }
