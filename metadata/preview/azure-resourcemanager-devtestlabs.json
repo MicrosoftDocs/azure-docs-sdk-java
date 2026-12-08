@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-devtestlabs",
-  "Version": "1.0.0-beta.2",
-  "DevVersion": null,
+  "Version": "1.3.0-alpha.20261207.1",
+  "DevVersion": "1.3.0-alpha.20261207.1",
   "DirectoryPath": "sdk/devtestlabs/azure-resourcemanager-devtestlabs",
   "ServiceDirectory": "devtestlabs",
   "ReadMePath": "sdk/devtestlabs/azure-resourcemanager-devtestlabs/README.md",
@@ -10,7 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-devtestlabs",
-  "ReleaseStatus": "2023-01-17",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "groupId": "com.azure.resourcemanager",
+    "name": "azure-resourcemanager-devtestlabs",
+    "triggeringPaths": [
+      "/sdk/devtestlabs/ci.yml"
+    ],
+    "safeName": "azureresourcemanagerdevtestlabs"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/devtestlabs/resource-manager/Microsoft.DevTestLab/DevTestLabs",
+  "ApiHash": "7096f6447c1ff1d42e938fc90e14597e13961013f1915c31b1738c64a2b7344d",
   "Namespaces": [
     "com.azure.resourcemanager.devtestlabs",
     "com.azure.resourcemanager.devtestlabs.fluent",
