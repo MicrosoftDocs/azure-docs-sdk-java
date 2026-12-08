@@ -1,0 +1,37 @@
+{
+  "Name": "azure-batch",
+  "Version": "11.3.0-alpha.20261208.1",
+  "DevVersion": "11.3.0-alpha.20261208.1",
+  "DirectoryPath": "sdk/batch/microsoft-azure-batch",
+  "ServiceDirectory": "batch",
+  "ReadMePath": "sdk/batch/microsoft-azure-batch/README.md",
+  "ChangeLogPath": "sdk/batch/microsoft-azure-batch/CHANGELOG.md",
+  "Group": "com.microsoft.azure",
+  "SdkType": "client",
+  "IsNewSdk": false,
+  "ArtifactName": "azure-batch",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "groupId": "com.microsoft.azure",
+    "name": "azure-batch",
+    "triggeringPaths": [
+      "/sdk/batch/ci.data.yml"
+    ],
+    "safeName": "azurebatch"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "e04594776bbbf419aacb916d79186a81a96bb828aa3a04f9d70c4a480b506734",
+  "Namespaces": [
+    "com.microsoft.azure.batch",
+    "com.microsoft.azure.batch.auth",
+    "com.microsoft.azure.batch.interceptor",
+    "com.microsoft.azure.batch.protocol",
+    "com.microsoft.azure.batch.protocol.implementation",
+    "com.microsoft.azure.batch.protocol.models"
+  ]
+}
