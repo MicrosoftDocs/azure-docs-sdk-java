@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-vmwarecloudsimple",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261207.1",
+  "DevVersion": "1.0.0-alpha.20261207.1",
   "DirectoryPath": "sdk/vmwarecloudsimple/azure-resourcemanager-vmwarecloudsimple",
   "ServiceDirectory": "vmwarecloudsimple",
   "ReadMePath": "sdk/vmwarecloudsimple/azure-resourcemanager-vmwarecloudsimple/README.md",
@@ -10,14 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-vmwarecloudsimple",
-  "ReleaseStatus": "2024-10-17",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
     "name": "azure-resourcemanager-vmwarecloudsimple",
+    "triggeringPaths": [
+      "/sdk/vmwarecloudsimple/ci.yml"
+    ],
     "groupId": "com.azure.resourcemanager",
     "safeName": "azureresourcemanagervmwarecloudsimple"
   },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "897c75986d63587f487773331069df2f466d996f101f1b8a271b0efb7c3c6d30",
   "Namespaces": [
     "com.azure.resourcemanager.vmwarecloudsimple",
     "com.azure.resourcemanager.vmwarecloudsimple.fluent",
