@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-databoxedge",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261208.1",
+  "DevVersion": "1.1.0-alpha.20261208.1",
   "DirectoryPath": "sdk/databoxedge/azure-resourcemanager-databoxedge",
   "ServiceDirectory": "databoxedge",
   "ReadMePath": "sdk/databoxedge/azure-resourcemanager-databoxedge/README.md",
@@ -10,14 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-databoxedge",
-  "ReleaseStatus": "2024-10-17",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-resourcemanager-databoxedge",
     "groupId": "com.azure.resourcemanager",
+    "name": "azure-resourcemanager-databoxedge",
+    "triggeringPaths": [
+      "/sdk/databoxedge/ci.yml"
+    ],
     "safeName": "azureresourcemanagerdataboxedge"
   },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "c03772a79252bfe48e1070ce353101d21855996ce9b2131c0b85f239c187c154",
   "Namespaces": [
     "com.azure.resourcemanager.databoxedge",
     "com.azure.resourcemanager.databoxedge.fluent",
