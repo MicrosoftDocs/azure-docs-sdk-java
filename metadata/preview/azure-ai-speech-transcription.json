@@ -1,7 +1,7 @@
 {
   "Name": "azure-ai-speech-transcription",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261209.1",
+  "DevVersion": "1.1.0-alpha.20261209.1",
   "DirectoryPath": "sdk/transcription/azure-ai-speech-transcription",
   "ServiceDirectory": "transcription",
   "ReadMePath": "sdk/transcription/azure-ai-speech-transcription/README.md",
@@ -10,22 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-ai-speech-transcription",
-  "ReleaseStatus": "2026-04-22",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "safeName": "azureaispeechtranscription",
+    "name": "azure-ai-speech-transcription",
     "groupId": "com.azure",
     "releaseInBatch": "${{ parameters.release_azureaispeechtranscription }}",
     "triggeringPaths": [
       "/sdk/transcription/ci.yml"
     ],
-    "name": "azure-ai-speech-transcription"
+    "safeName": "azureaispeechtranscription"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/cognitiveservices/Speech.Transcription",
+  "ApiHash": "1ef2ac01c9f9de25081ce4afa0b22b062aa8b165b5e8016ee90e4ca37e4f79f8",
   "Namespaces": [
     "com.azure.ai.speech.transcription",
     "com.azure.ai.speech.transcription.models"
