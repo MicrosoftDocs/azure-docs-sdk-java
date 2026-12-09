@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-datafactory",
-  "Version": "1.3.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.3.0-alpha.20261209.1",
+  "DevVersion": "1.3.0-alpha.20261209.1",
   "DirectoryPath": "sdk/datafactory/azure-resourcemanager-datafactory",
   "ServiceDirectory": "datafactory",
   "ReadMePath": "sdk/datafactory/azure-resourcemanager-datafactory/README.md",
@@ -10,21 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-datafactory",
-  "ReleaseStatus": "2026-03-23",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "safeName": "azureresourcemanagerdatafactory",
-    "groupId": "com.azure.resourcemanager",
     "triggeringPaths": [
       "/sdk/datafactory/ci.yml"
     ],
-    "name": "azure-resourcemanager-datafactory"
+    "groupId": "com.azure.resourcemanager",
+    "name": "azure-resourcemanager-datafactory",
+    "safeName": "azureresourcemanagerdatafactory"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/datafactory/resource-manager/Microsoft.DataFactory/DataFactory",
+  "ApiHash": "1af35f55c6f1b01fb4528fa8c5956acac689edae36eba6aa4d4fc272fbe10f94",
   "Namespaces": [
     "com.azure.resourcemanager.datafactory",
     "com.azure.resourcemanager.datafactory.fluent",
