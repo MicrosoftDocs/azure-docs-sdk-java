@@ -1,7 +1,7 @@
 {
   "Name": "azure-data-schemaregistry-jsonschema",
-  "Version": "1.0.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.2.0-alpha.20261209.1",
+  "DevVersion": "1.2.0-alpha.20261209.1",
   "DirectoryPath": "sdk/schemaregistry/azure-data-schemaregistry-jsonschema",
   "ServiceDirectory": "schemaregistry",
   "ReadMePath": "sdk/schemaregistry/azure-data-schemaregistry-jsonschema/README.md",
@@ -10,7 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-data-schemaregistry-jsonschema",
-  "ReleaseStatus": "2023-09-19",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "safeName": "azuredataschemaregistryjsonschema",
+    "name": "azure-data-schemaregistry-jsonschema",
+    "releaseInBatch": "${{ parameters.release_azuredataschemaregistryjsonschema }}",
+    "groupId": "com.azure",
+    "triggeringPaths": [
+      "/sdk/schemaregistry/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "6a8cbc71321fc41c151e0483f849d4a749bccb8def4d9c864943f15e403ab259",
   "Namespaces": [
     "com.azure.data.schemaregistry.jsonschema"
   ]
