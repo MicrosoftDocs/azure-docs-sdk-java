@@ -1,0 +1,42 @@
+{
+  "Name": "azure-ai-formrecognizer",
+  "Version": "4.2.0-alpha.20261208.1",
+  "DevVersion": "4.2.0-alpha.20261208.1",
+  "DirectoryPath": "sdk/formrecognizer/azure-ai-formrecognizer",
+  "ServiceDirectory": "formrecognizer",
+  "ReadMePath": "sdk/formrecognizer/azure-ai-formrecognizer/README.md",
+  "ChangeLogPath": "sdk/formrecognizer/azure-ai-formrecognizer/CHANGELOG.md",
+  "Group": "com.azure",
+  "SdkType": "client",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-ai-formrecognizer",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": [
+    "com.azure:azure-ai-formrecognizer-perf",
+    "com.azure:perf-test-core"
+  ],
+  "ArtifactDetails": {
+    "groupId": "com.azure",
+    "name": "azure-ai-formrecognizer",
+    "triggeringPaths": [
+      "/sdk/formrecognizer/ci.yml"
+    ],
+    "safeName": "azureaiformrecognizer"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "26468ae7160f79f7ee7caef4bdcc3b010b74e090ae5913349be1d36862033d8b",
+  "Namespaces": [
+    "com.azure.ai.formrecognizer",
+    "com.azure.ai.formrecognizer.documentanalysis",
+    "com.azure.ai.formrecognizer.documentanalysis.administration",
+    "com.azure.ai.formrecognizer.documentanalysis.administration.models",
+    "com.azure.ai.formrecognizer.documentanalysis.models",
+    "com.azure.ai.formrecognizer.models",
+    "com.azure.ai.formrecognizer.training",
+    "com.azure.ai.formrecognizer.training.models"
+  ]
+}
