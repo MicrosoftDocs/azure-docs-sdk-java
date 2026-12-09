@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-resourcehealth",
-  "Version": "1.1.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261209.1",
+  "DevVersion": "1.1.0-alpha.20261209.1",
   "DirectoryPath": "sdk/resourcehealth/azure-resourcemanager-resourcehealth",
   "ServiceDirectory": "resourcehealth",
   "ReadMePath": "sdk/resourcehealth/azure-resourcemanager-resourcehealth/README.md",
@@ -10,19 +10,27 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-resourcehealth",
-  "ReleaseStatus": "2024-12-06",
+  "ReleaseStatus": "2026-12-04",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-resourcemanager-resourcehealth",
+    "safeName": "azureresourcemanagerresourcehealth",
     "groupId": "com.azure.resourcemanager",
-    "safeName": "azureresourcemanagerresourcehealth"
+    "name": "azure-resourcemanager-resourcehealth",
+    "triggeringPaths": [
+      "/sdk/resourcehealth/ci.yml"
+    ]
   },
-  "CIMatrixConfigs": [],
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/resourcehealth/resource-manager/Microsoft.ResourceHealth/ResourceHealth",
+  "ApiHash": "b7f67e49c5e2cca810467a52bb88b68b26f97d46b2f77333a0d9acd89422f03e",
   "Namespaces": [
     "com.azure.resourcemanager.resourcehealth",
     "com.azure.resourcemanager.resourcehealth.fluent",
     "com.azure.resourcemanager.resourcehealth.fluent.models",
     "com.azure.resourcemanager.resourcehealth.models"
-  ]
+  ],
+  "CIMatrixConfigs": []
 }
