@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-healthcareapis",
-  "Version": "1.0.0-beta.2",
-  "DevVersion": null,
+  "Version": "1.3.0-alpha.20261208.1",
+  "DevVersion": "1.3.0-alpha.20261208.1",
   "DirectoryPath": "sdk/healthcareapis/azure-resourcemanager-healthcareapis",
   "ServiceDirectory": "healthcareapis",
   "ReadMePath": "sdk/healthcareapis/azure-resourcemanager-healthcareapis/README.md",
@@ -10,7 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-healthcareapis",
-  "ReleaseStatus": "2022-04-11",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "safeName": "azureresourcemanagerhealthcareapis",
+    "name": "azure-resourcemanager-healthcareapis",
+    "groupId": "com.azure.resourcemanager",
+    "triggeringPaths": [
+      "/sdk/healthcareapis/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "b2201c53da68263b97ec3ff3a18461ab3d6551d2c65349763d0f5e282bb2ee94",
   "Namespaces": [
     "com.azure.resourcemanager.healthcareapis",
     "com.azure.resourcemanager.healthcareapis.fluent",
