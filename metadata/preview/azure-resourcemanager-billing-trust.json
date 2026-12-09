@@ -1,31 +1,31 @@
 {
   "Name": "azure-resourcemanager-billing-trust",
-  "Version": "1.0.0-beta.1",
-  "DevVersion": null,
-  "DirectoryPath": "sdk/billingtrust/azure-resourcemanager-billing-trust",
-  "ServiceDirectory": "billingtrust",
-  "ReadMePath": "sdk/billingtrust/azure-resourcemanager-billing-trust/README.md",
-  "ChangeLogPath": "sdk/billingtrust/azure-resourcemanager-billing-trust/CHANGELOG.md",
+  "Version": "1.0.0-alpha.20261208.1",
+  "DevVersion": "1.0.0-alpha.20261208.1",
+  "DirectoryPath": "sdk/billing/azure-resourcemanager-billing-trust",
+  "ServiceDirectory": "billing",
+  "ReadMePath": "sdk/billing/azure-resourcemanager-billing-trust/README.md",
+  "ChangeLogPath": "sdk/billing/azure-resourcemanager-billing-trust/CHANGELOG.md",
   "Group": "com.azure.resourcemanager",
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-billing-trust",
-  "ReleaseStatus": "2026-07-01",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
     "name": "azure-resourcemanager-billing-trust",
-    "releaseInBatch": "${{ parameters.release_azureresourcemanagerbillingtrust }}",
     "groupId": "com.azure.resourcemanager",
-    "safeName": "azureresourcemanagerbillingtrust",
     "triggeringPaths": [
-      "/sdk/billingtrust/ci.yml"
-    ]
+      "/sdk/billing/ci.yml"
+    ],
+    "safeName": "azureresourcemanagerbillingtrust"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/billingtrust/resource-manager/Microsoft.BillingTrust/BillingTrust",
+  "ApiHash": "1a64cb71e48f415e3f2a0a82c6bd404ecd5d7c77a0c6a475781154c209e2a116",
   "Namespaces": [
     "com.azure.resourcemanager.billing.trust",
     "com.azure.resourcemanager.billing.trust.fluent",
