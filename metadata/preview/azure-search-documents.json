@@ -1,7 +1,7 @@
 {
   "Name": "azure-search-documents",
-  "Version": "12.3.0-beta.1",
-  "DevVersion": null,
+  "Version": "12.3.0-alpha.20261208.1",
+  "DevVersion": "12.3.0-alpha.20261208.1",
   "DirectoryPath": "sdk/search/azure-search-documents",
   "ServiceDirectory": "search",
   "ReadMePath": "sdk/search/azure-search-documents/README.md",
@@ -10,25 +10,26 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-search-documents",
-  "ReleaseStatus": "2026-11-14",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-search-perf",
     "com.azure:perf-test-core"
   ],
   "ArtifactDetails": {
+    "groupId": "com.azure",
+    "releaseInBatch": "${{ parameters.release_azuresearchdocuments }}",
     "triggeringPaths": [
       "/sdk/search/ci.yml"
     ],
-    "name": "azure-search-documents",
     "safeName": "azuresearch",
-    "releaseInBatch": "${{ parameters.release_azuresearchdocuments }}",
-    "groupId": "com.azure"
+    "name": "azure-search-documents"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/search/data-plane/Search",
+  "ApiHash": "4a3b733a2e6cf9a01bce35ce5e8bc497590e8d47f15d95db71b2cd354c91617f",
   "Namespaces": [
     "com.azure.search.documents",
     "com.azure.search.documents.indexes",
