@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-kusto",
-  "Version": "1.0.0-beta.6",
-  "DevVersion": null,
+  "Version": "1.3.0-alpha.20261208.1",
+  "DevVersion": "1.3.0-alpha.20261208.1",
   "DirectoryPath": "sdk/kusto/azure-resourcemanager-kusto",
   "ServiceDirectory": "kusto",
   "ReadMePath": "sdk/kusto/azure-resourcemanager-kusto/README.md",
@@ -10,7 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-kusto",
-  "ReleaseStatus": "2023-02-21",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "name": "azure-resourcemanager-kusto",
+    "groupId": "com.azure.resourcemanager",
+    "safeName": "azureresourcemanagerkusto",
+    "triggeringPaths": [
+      "/sdk/kusto/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "8eae7133a3c0a6ba9fa57d070fd168ace3da1bb44c554d26caa6dae0c9f48884",
   "Namespaces": [
     "com.azure.resourcemanager.kusto",
     "com.azure.resourcemanager.kusto.fluent",
