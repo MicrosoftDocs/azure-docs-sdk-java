@@ -1,0 +1,33 @@
+{
+  "Name": "azure-communication-jobrouter",
+  "Version": "2.0.0-alpha.20261208.1",
+  "DevVersion": "2.0.0-alpha.20261208.1",
+  "DirectoryPath": "sdk/communication/azure-communication-jobrouter",
+  "ServiceDirectory": "communication/azure-communication-jobrouter",
+  "ReadMePath": "sdk/communication/azure-communication-jobrouter/README.md",
+  "ChangeLogPath": "sdk/communication/azure-communication-jobrouter/CHANGELOG.md",
+  "Group": "com.azure",
+  "SdkType": "client",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-communication-jobrouter",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "triggeringPaths": [
+      "/sdk/communication/azure-communication-jobrouter/ci.yml"
+    ],
+    "groupId": "com.azure",
+    "name": "azure-communication-jobrouter",
+    "safeName": "azurecommunicationjobrouterclient"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/communication/Communication.JobRouter",
+  "ApiHash": "d4e980d6e29fcd4bf2872d5605d52d9507cc63de579d4fcdd0b7592682712282",
+  "Namespaces": [
+    "com.azure.communication.jobrouter",
+    "com.azure.communication.jobrouter.models"
+  ]
+}
