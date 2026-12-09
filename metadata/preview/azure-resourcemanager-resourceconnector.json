@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-resourceconnector",
-  "Version": "1.2.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.2.0-alpha.20261209.1",
+  "DevVersion": "1.2.0-alpha.20261209.1",
   "DirectoryPath": "sdk/resourceconnector/azure-resourcemanager-resourceconnector",
   "ServiceDirectory": "resourceconnector",
   "ReadMePath": "sdk/resourceconnector/azure-resourcemanager-resourceconnector/README.md",
@@ -10,21 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-resourceconnector",
-  "ReleaseStatus": "2026-01-09",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
     "name": "azure-resourcemanager-resourceconnector",
-    "groupId": "com.azure.resourcemanager",
-    "safeName": "azureresourcemanagerresourceconnector",
     "triggeringPaths": [
       "/sdk/resourceconnector/ci.yml"
-    ]
+    ],
+    "safeName": "azureresourcemanagerresourceconnector",
+    "groupId": "com.azure.resourcemanager"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/resourceconnector/resource-manager/Microsoft.ResourceConnector/ResourceConnector",
+  "ApiHash": "18e37f4cdb9755eadccc84f0320a5a977c7dd54a6d8cfc8e9b893775cdd01e5d",
   "Namespaces": [
     "com.azure.resourcemanager.resourceconnector",
     "com.azure.resourcemanager.resourceconnector.fluent",
