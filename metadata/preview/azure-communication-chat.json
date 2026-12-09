@@ -1,0 +1,33 @@
+{
+  "Name": "azure-communication-chat",
+  "Version": "1.8.0-alpha.20261209.1",
+  "DevVersion": "1.8.0-alpha.20261209.1",
+  "DirectoryPath": "sdk/communication/azure-communication-chat",
+  "ServiceDirectory": "communication/azure-communication-chat",
+  "ReadMePath": "sdk/communication/azure-communication-chat/README.md",
+  "ChangeLogPath": "sdk/communication/azure-communication-chat/CHANGELOG.md",
+  "Group": "com.azure",
+  "SdkType": "client",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-communication-chat",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "name": "azure-communication-chat",
+    "triggeringPaths": [
+      "/sdk/communication/azure-communication-chat/ci.yml"
+    ],
+    "groupId": "com.azure",
+    "safeName": "azurecommunicationchatclient"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "6c2c2e2a7fa6381015e6e1ecb20d2267421eba6faa731f86aeeea6822f8d897e",
+  "Namespaces": [
+    "com.azure.communication.chat",
+    "com.azure.communication.chat.models"
+  ]
+}
