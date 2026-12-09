@@ -1,0 +1,35 @@
+{
+  "Name": "azure-resourcemanager-machinelearning",
+  "Version": "2.1.0-alpha.20261209.1",
+  "DevVersion": "2.1.0-alpha.20261209.1",
+  "DirectoryPath": "sdk/machinelearning/azure-resourcemanager-machinelearning",
+  "ServiceDirectory": "machinelearning",
+  "ReadMePath": "sdk/machinelearning/azure-resourcemanager-machinelearning/README.md",
+  "ChangeLogPath": "sdk/machinelearning/azure-resourcemanager-machinelearning/CHANGELOG.md",
+  "Group": "com.azure.resourcemanager",
+  "SdkType": "mgmt",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-resourcemanager-machinelearning",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "groupId": "com.azure.resourcemanager",
+    "name": "azure-resourcemanager-machinelearning",
+    "safeName": "azureresourcemanagermachinelearning",
+    "triggeringPaths": [
+      "/sdk/machinelearning/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/machinelearningservices/MachineLearningServices.Management",
+  "ApiHash": "75dbf9305f0f895bbd8f413d649ee79ddfcdaaca365887b08df976447b742596",
+  "Namespaces": [
+    "com.azure.resourcemanager.machinelearning",
+    "com.azure.resourcemanager.machinelearning.fluent",
+    "com.azure.resourcemanager.machinelearning.fluent.models",
+    "com.azure.resourcemanager.machinelearning.models"
+  ]
+}
