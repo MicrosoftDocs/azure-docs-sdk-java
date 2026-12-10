@@ -1,0 +1,34 @@
+{
+  "Name": "azure-digitaltwins-core",
+  "Version": "1.7.0-alpha.20261209.1",
+  "DevVersion": "1.7.0-alpha.20261209.1",
+  "DirectoryPath": "sdk/digitaltwins/azure-digitaltwins-core",
+  "ServiceDirectory": "digitaltwins",
+  "ReadMePath": "sdk/digitaltwins/azure-digitaltwins-core/README.md",
+  "ChangeLogPath": "sdk/digitaltwins/azure-digitaltwins-core/CHANGELOG.md",
+  "Group": "com.azure",
+  "SdkType": "client",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-digitaltwins-core",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "groupId": "com.azure",
+    "releaseInBatch": "${{ parameters.release_azuredigitaltwinscore }}",
+    "safeName": "azuredigitaltwinscore",
+    "name": "azure-digitaltwins-core",
+    "triggeringPaths": [
+      "/sdk/digitaltwins/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "07d3ec54f8e2608eba1c78703216fff7ed9f6a70c0719f92c274bd5262902de7",
+  "Namespaces": [
+    "com.azure.digitaltwins.core",
+    "com.azure.digitaltwins.core.models"
+  ]
+}
