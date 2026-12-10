@@ -1,7 +1,7 @@
 {
   "Name": "azure-messaging-eventgrid-systemevents",
-  "Version": "1.1.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261210.1",
+  "DevVersion": "1.1.0-alpha.20261210.1",
   "DirectoryPath": "sdk/eventgrid/azure-messaging-eventgrid-systemevents",
   "ServiceDirectory": "eventgrid",
   "ReadMePath": "sdk/eventgrid/azure-messaging-eventgrid-systemevents/README.md",
@@ -10,22 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-messaging-eventgrid-systemevents",
-  "ReleaseStatus": "2026-06-25",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "releaseInBatch": "${{ parameters.release_azuremessagingeventgridsystemevents }}",
     "triggeringPaths": [
       "/sdk/eventgrid/ci.yml"
     ],
+    "releaseInBatch": "${{ parameters.release_azuremessagingeventgridsystemevents }}",
+    "groupId": "com.azure",
     "name": "azure-messaging-eventgrid-systemevents",
-    "safeName": "azuremessagingeventgridsystemevents",
-    "groupId": "com.azure"
+    "safeName": "azuremessagingeventgridsystemevents"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/eventgrid/data-plane/EventGridSystemEvents",
+  "ApiHash": "11f37f09dd24c886fb1c2c18ebe251636cafd6c70c629efcf07687880330255b",
   "Namespaces": [
     "com.azure.messaging.eventgrid.systemevents",
     "com.azure.messaging.eventgrid.systemevents.models"
