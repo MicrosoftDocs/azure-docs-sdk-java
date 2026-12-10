@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-logic",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261210.1",
+  "DevVersion": "1.1.0-alpha.20261210.1",
   "DirectoryPath": "sdk/logic/azure-resourcemanager-logic",
   "ServiceDirectory": "logic",
   "ReadMePath": "sdk/logic/azure-resourcemanager-logic/README.md",
@@ -10,14 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-logic",
-  "ReleaseStatus": "2024-10-17",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-resourcemanager-logic",
+    "triggeringPaths": [
+      "/sdk/logic/ci.yml"
+    ],
     "groupId": "com.azure.resourcemanager",
-    "safeName": "azureresourcemanagerlogic"
+    "safeName": "azureresourcemanagerlogic",
+    "name": "azure-resourcemanager-logic"
   },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "0573f7c9900c4a7250a2ca8cc36d2e3ca83a8c3b61bfeefce64d9a5d36ee3bcb",
   "Namespaces": [
     "com.azure.resourcemanager.logic",
     "com.azure.resourcemanager.logic.fluent",
