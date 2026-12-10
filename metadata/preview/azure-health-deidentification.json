@@ -1,7 +1,7 @@
 {
   "Name": "azure-health-deidentification",
-  "Version": "1.1.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261209.1",
+  "DevVersion": "1.1.0-alpha.20261209.1",
   "DirectoryPath": "sdk/healthdataaiservices/azure-health-deidentification",
   "ServiceDirectory": "healthdataaiservices",
   "ReadMePath": "sdk/healthdataaiservices/azure-health-deidentification/README.md",
@@ -10,21 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-health-deidentification",
-  "ReleaseStatus": "2025-10-03",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "safeName": "azureaihealthdataaiservices",
     "triggeringPaths": [
       "/sdk/healthdataaiservices/ci.yml"
     ],
+    "safeName": "azureaihealthdataaiservices",
     "name": "azure-health-deidentification",
-    "releaseInBatch": "${{ parameters.release_azureaihealthdataaiservices }}",
-    "groupId": "com.azure"
+    "groupId": "com.azure",
+    "releaseInBatch": "${{ parameters.release_azureaihealthdataaiservices }}"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
+  "SpecProjectPath": "specification/healthdataaiservices/HealthDataAIServices.DeidServices",
+  "ApiHash": "0635977bdf0326cdc615bbc7107c2939e26cc253f2322056c721015e6aa72fca",
   "Namespaces": [
     "com.azure.health.deidentification",
     "com.azure.health.deidentification.models"
