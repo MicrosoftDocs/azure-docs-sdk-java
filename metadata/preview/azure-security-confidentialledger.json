@@ -1,7 +1,7 @@
 {
   "Name": "azure-security-confidentialledger",
-  "Version": "2.0.2-beta.1",
-  "DevVersion": null,
+  "Version": "2.0.2-alpha.20261210.1",
+  "DevVersion": "2.0.2-alpha.20261210.1",
   "DirectoryPath": "sdk/confidentialledger/azure-security-confidentialledger",
   "ServiceDirectory": "confidentialledger",
   "ReadMePath": "sdk/confidentialledger/azure-security-confidentialledger/README.md",
@@ -10,22 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-security-confidentialledger",
-  "ReleaseStatus": "2026-08-17",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "safeName": "azuresecurityconfidentialledger",
     "name": "azure-security-confidentialledger",
     "releaseInBatch": "${{ parameters.release_azuresecurityconfidentialledger }}",
+    "safeName": "azuresecurityconfidentialledger",
+    "groupId": "com.azure",
     "triggeringPaths": [
       "/sdk/confidentialledger/ci.yml"
-    ],
-    "groupId": "com.azure"
+    ]
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/confidentialledger/data-plane/ConfidentialLedger",
+  "ApiHash": "bb5a176304f1850d1024c3379ad0d902beb44e4a51f558177df1c69056e1eacf",
   "Namespaces": [
     "com.azure.security.confidentialledger",
     "com.azure.security.confidentialledger.certificate",
