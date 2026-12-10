@@ -1,7 +1,7 @@
 {
   "Name": "azure-analytics-synapse-artifacts",
-  "Version": "1.0.0-beta.17",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261210.1",
+  "DevVersion": "1.0.0-alpha.20261210.1",
   "DirectoryPath": "sdk/synapse/azure-analytics-synapse-artifacts",
   "ServiceDirectory": "synapse",
   "ReadMePath": "sdk/synapse/azure-analytics-synapse-artifacts/README.md",
@@ -10,21 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-analytics-synapse-artifacts",
-  "ReleaseStatus": "2025-09-30",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
+    "name": "azure-analytics-synapse-artifacts",
     "triggeringPaths": [
       "/sdk/synapse/ci.yml"
     ],
-    "groupId": "com.azure",
     "releaseInBatch": "${{ parameters.release_azureanalyticssynapseartifacts }}",
-    "safeName": "azureanalyticssynapseartifacts",
-    "name": "azure-analytics-synapse-artifacts"
+    "groupId": "com.azure",
+    "safeName": "azureanalyticssynapseartifacts"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
+  "SpecProjectPath": null,
+  "ApiHash": "147a2bee308f435e8400bfd1ce8e3e8ff75478cbb76759d739f787060f723e25",
   "Namespaces": [
     "com.azure.analytics.synapse.artifacts",
     "com.azure.analytics.synapse.artifacts.models"
