@@ -1,0 +1,35 @@
+{
+  "Name": "azure-resourcemanager-workloads",
+  "Version": "1.2.0-alpha.20261210.1",
+  "DevVersion": "1.2.0-alpha.20261210.1",
+  "DirectoryPath": "sdk/workloads/azure-resourcemanager-workloads",
+  "ServiceDirectory": "workloads",
+  "ReadMePath": "sdk/workloads/azure-resourcemanager-workloads/README.md",
+  "ChangeLogPath": "sdk/workloads/azure-resourcemanager-workloads/CHANGELOG.md",
+  "Group": "com.azure.resourcemanager",
+  "SdkType": "mgmt",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-resourcemanager-workloads",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "name": "azure-resourcemanager-workloads",
+    "safeName": "azureresourcemanagerworkloads",
+    "triggeringPaths": [
+      "/sdk/workloads/ci.yml"
+    ],
+    "groupId": "com.azure.resourcemanager"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "e52631dfaeaa28dfd5ab9bda613140faba28557569c817f2dce69a24836c1e4a",
+  "Namespaces": [
+    "com.azure.resourcemanager.workloads",
+    "com.azure.resourcemanager.workloads.fluent",
+    "com.azure.resourcemanager.workloads.fluent.models",
+    "com.azure.resourcemanager.workloads.models"
+  ]
+}
