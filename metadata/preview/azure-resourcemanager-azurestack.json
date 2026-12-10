@@ -1,0 +1,35 @@
+{
+  "Name": "azure-resourcemanager-azurestack",
+  "Version": "1.1.0-alpha.20261210.1",
+  "DevVersion": "1.1.0-alpha.20261210.1",
+  "DirectoryPath": "sdk/azurestack/azure-resourcemanager-azurestack",
+  "ServiceDirectory": "azurestack",
+  "ReadMePath": "sdk/azurestack/azure-resourcemanager-azurestack/README.md",
+  "ChangeLogPath": "sdk/azurestack/azure-resourcemanager-azurestack/CHANGELOG.md",
+  "Group": "com.azure.resourcemanager",
+  "SdkType": "mgmt",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-resourcemanager-azurestack",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "name": "azure-resourcemanager-azurestack",
+    "triggeringPaths": [
+      "/sdk/azurestack/ci.yml"
+    ],
+    "groupId": "com.azure.resourcemanager",
+    "safeName": "azureresourcemanagerazurestack"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "85cad81d67db063d4fa3ca3d32d3d5b8aadf653494780a2b1cebb0a051bb108e",
+  "Namespaces": [
+    "com.azure.resourcemanager.azurestack",
+    "com.azure.resourcemanager.azurestack.fluent",
+    "com.azure.resourcemanager.azurestack.fluent.models",
+    "com.azure.resourcemanager.azurestack.models"
+  ]
+}
