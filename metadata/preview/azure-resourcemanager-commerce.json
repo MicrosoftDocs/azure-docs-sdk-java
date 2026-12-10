@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-commerce",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261209.1",
+  "DevVersion": "1.0.0-alpha.20261209.1",
   "DirectoryPath": "sdk/commerce/azure-resourcemanager-commerce",
   "ServiceDirectory": "commerce",
   "ReadMePath": "sdk/commerce/azure-resourcemanager-commerce/README.md",
@@ -10,21 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-commerce",
-  "ReleaseStatus": "2026-03-04",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
     "triggeringPaths": [
       "/sdk/commerce/ci.yml"
     ],
-    "groupId": "com.azure.resourcemanager",
+    "safeName": "azureresourcemanagercommerce",
     "name": "azure-resourcemanager-commerce",
-    "safeName": "azureresourcemanagercommerce"
+    "groupId": "com.azure.resourcemanager"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/commerce/resource-manager/Microsoft.Commerce/Commerce",
+  "ApiHash": "371062e7fa57c578bb7c5b8d0aed2a8df90e199e43e9ba53355aeec63183a066",
   "Namespaces": [
     "com.azure.resourcemanager.commerce",
     "com.azure.resourcemanager.commerce.fluent",
