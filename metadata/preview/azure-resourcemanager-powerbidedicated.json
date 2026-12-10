@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-powerbidedicated",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.2.0-alpha.20261210.1",
+  "DevVersion": "1.2.0-alpha.20261210.1",
   "DirectoryPath": "sdk/powerbidedicated/azure-resourcemanager-powerbidedicated",
   "ServiceDirectory": "powerbidedicated",
   "ReadMePath": "sdk/powerbidedicated/azure-resourcemanager-powerbidedicated/README.md",
@@ -10,14 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-powerbidedicated",
-  "ReleaseStatus": "2024-10-17",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-resourcemanager-powerbidedicated",
     "groupId": "com.azure.resourcemanager",
-    "safeName": "azureresourcemanagerpowerbidedicated"
+    "safeName": "azureresourcemanagerpowerbidedicated",
+    "name": "azure-resourcemanager-powerbidedicated",
+    "triggeringPaths": [
+      "/sdk/powerbidedicated/ci.yml"
+    ]
   },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/powerbidedicated/resource-manager/Microsoft.PowerBIdedicated/PowerBIDedicated",
+  "ApiHash": "80c2b8a67cfcdae2296b0bf4421875cac5e7c1cbd670ed86a5298cc0cc0dc458",
   "Namespaces": [
     "com.azure.resourcemanager.powerbidedicated",
     "com.azure.resourcemanager.powerbidedicated.fluent",
