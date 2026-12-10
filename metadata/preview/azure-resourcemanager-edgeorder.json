@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-edgeorder",
-  "Version": "1.0.0-beta.2",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261209.1",
+  "DevVersion": "1.1.0-alpha.20261209.1",
   "DirectoryPath": "sdk/edgeorder/azure-resourcemanager-edgeorder",
   "ServiceDirectory": "edgeorder",
   "ReadMePath": "sdk/edgeorder/azure-resourcemanager-edgeorder/README.md",
@@ -10,9 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-edgeorder",
-  "ReleaseStatus": "2024-10-06",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "name": "azure-resourcemanager-edgeorder",
+    "triggeringPaths": [
+      "/sdk/edgeorder/ci.yml"
+    ],
+    "safeName": "azureresourcemanageredgeorder",
+    "groupId": "com.azure.resourcemanager"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "9005e6d49a39902783524fe143d5d7b55d50c92ed9758961ec6f73d55286790e",
   "Namespaces": [
     "com.azure.resourcemanager.edgeorder",
     "com.azure.resourcemanager.edgeorder.fluent",
