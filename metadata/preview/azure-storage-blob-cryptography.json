@@ -1,7 +1,7 @@
 {
   "Name": "azure-storage-blob-cryptography",
-  "Version": "12.37.0-beta.1",
-  "DevVersion": null,
+  "Version": "12.37.0-alpha.20261210.2",
+  "DevVersion": "12.37.0-alpha.20261210.2",
   "DirectoryPath": "sdk/storage/azure-storage-blob-cryptography",
   "ServiceDirectory": "storage",
   "ReadMePath": "sdk/storage/azure-storage-blob-cryptography/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-storage-blob-cryptography",
-  "ReleaseStatus": "2026-11-05",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-storage-perf",
@@ -18,25 +18,26 @@
   ],
   "ArtifactDetails": {
     "groupId": "com.azure",
-    "safeName": "azurestorageblobcryptography",
     "triggeringPaths": [
       "/sdk/storage/ci.yml"
     ],
     "name": "azure-storage-blob-cryptography",
+    "safeName": "azurestorageblobcryptography",
     "releaseInBatch": "${{ parameters.release_azurestorageblobcryptography }}"
   },
   "CIParameters": {
     "CIMatrixConfigs": [
       {
-        "Path": "sdk/storage/platform-matrix-ci.json",
-        "Name": "Storage_ci",
-        "NonSparseParameters": "Agent",
         "Selection": "sparse",
-        "GenerateVMJobs": true
+        "Path": "sdk/storage/platform-matrix-ci.json",
+        "GenerateVMJobs": true,
+        "Name": "Storage_ci",
+        "NonSparseParameters": "Agent"
       }
     ]
   },
   "SpecProjectPath": null,
+  "ApiHash": "1a0866929030caac3eef49d1ccc6f3b4404747f79ccc15f6fa8dbce63c794796",
   "Namespaces": [
     "com.azure.storage.blob.specialized.cryptography"
   ],

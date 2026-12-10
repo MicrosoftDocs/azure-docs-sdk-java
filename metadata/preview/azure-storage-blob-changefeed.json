@@ -1,7 +1,7 @@
 {
   "Name": "azure-storage-blob-changefeed",
-  "Version": "12.0.0-beta.41",
-  "DevVersion": null,
+  "Version": "12.0.0-alpha.20261210.2",
+  "DevVersion": "12.0.0-alpha.20261210.2",
   "DirectoryPath": "sdk/storage/azure-storage-blob-changefeed",
   "ServiceDirectory": "storage",
   "ReadMePath": "sdk/storage/azure-storage-blob-changefeed/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-storage-blob-changefeed",
-  "ReleaseStatus": "2026-11-05",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-storage-perf",
@@ -18,25 +18,26 @@
   ],
   "ArtifactDetails": {
     "groupId": "com.azure",
-    "safeName": "azurestorageblobchangefeed",
     "triggeringPaths": [
       "/sdk/storage/ci.yml"
     ],
     "name": "azure-storage-blob-changefeed",
+    "safeName": "azurestorageblobchangefeed",
     "releaseInBatch": "${{ parameters.release_azurestorageblobchangefeed }}"
   },
   "CIParameters": {
     "CIMatrixConfigs": [
       {
-        "Path": "sdk/storage/platform-matrix-ci.json",
-        "Name": "Storage_ci",
-        "NonSparseParameters": "Agent",
         "Selection": "sparse",
-        "GenerateVMJobs": true
+        "Path": "sdk/storage/platform-matrix-ci.json",
+        "GenerateVMJobs": true,
+        "Name": "Storage_ci",
+        "NonSparseParameters": "Agent"
       }
     ]
   },
   "SpecProjectPath": null,
+  "ApiHash": "c4e5ed0cc5852760682875d2e5782ad273235d7bc3fa160669a5411ff2e9c9f5",
   "Namespaces": [
     "com.azure.storage.blob.changefeed",
     "com.azure.storage.blob.changefeed.models"
