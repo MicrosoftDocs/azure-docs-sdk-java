@@ -1,0 +1,65 @@
+{
+  "Name": "azure-core-management",
+  "Version": "1.21.0-alpha.20261210.4",
+  "DevVersion": "1.21.0-alpha.20261210.4",
+  "DirectoryPath": "sdk/core/azure-core-management",
+  "ServiceDirectory": "core",
+  "ReadMePath": "sdk/core/azure-core-management/README.md",
+  "ChangeLogPath": "sdk/core/azure-core-management/CHANGELOG.md",
+  "Group": "com.azure",
+  "SdkType": "client",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-core-management",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": [
+    "com.azure:azure-core-tracing-opentelemetry-samples",
+    "com.azure:azure-core-perf",
+    "com.azure:perf-test-core"
+  ],
+  "ArtifactDetails": {
+    "name": "azure-core-management",
+    "safeName": "azurecoremanagement",
+    "triggeringPaths": [
+      "/sdk/core/ci.yml"
+    ],
+    "groupId": "com.azure",
+    "releaseInBatch": "${{ parameters.release_azurecoremanagement }}"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": [
+      {
+        "Path": "eng/pipelines/templates/stages/platform-matrix.json",
+        "Selection": "sparse",
+        "GenerateVMJobs": true,
+        "Name": "Java_ci_test_base",
+        "NonSparseParameters": "Agent"
+      },
+      {
+        "Path": "sdk/core/version-overrides-matrix.json",
+        "Selection": "all",
+        "GenerateVMJobs": true,
+        "Name": "version_overrides_tests",
+        "PRBatching": false
+      },
+      {
+        "Path": "sdk/core/version-overrides-vertx-matrix.json",
+        "Selection": "all",
+        "GenerateVMJobs": true,
+        "Name": "version_overrides_vertx_tests",
+        "PRBatching": false
+      }
+    ]
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "249791011575da2fa2f4e5ef9d9f2984b107eca249fe11c67da438702fd1f50f",
+  "Namespaces": [
+    "com.azure.core.management",
+    "com.azure.core.management.exception",
+    "com.azure.core.management.http.policy",
+    "com.azure.core.management.polling",
+    "com.azure.core.management.profile",
+    "com.azure.core.management.provider",
+    "com.azure.core.management.serializer"
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "Name": "azure-core-metrics-opentelemetry",
-  "Version": "1.0.0-beta.41",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261210.4",
+  "DevVersion": "1.0.0-alpha.20261210.4",
   "DirectoryPath": "sdk/core/azure-core-metrics-opentelemetry",
   "ServiceDirectory": "core",
   "ReadMePath": "sdk/core/azure-core-metrics-opentelemetry/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-core-metrics-opentelemetry",
-  "ReleaseStatus": "2026-10-27",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-core-tracing-opentelemetry-samples",
@@ -18,40 +18,41 @@
     "com.azure:perf-test-core"
   ],
   "ArtifactDetails": {
-    "safeName": "azurecoremetricsopentelemetry",
-    "groupId": "com.azure",
     "name": "azure-core-metrics-opentelemetry",
-    "releaseInBatch": "${{ parameters.release_azurecoremetricsopentelemetry }}",
+    "safeName": "azurecoremetricsopentelemetry",
     "triggeringPaths": [
       "/sdk/core/ci.yml"
-    ]
+    ],
+    "groupId": "com.azure",
+    "releaseInBatch": "${{ parameters.release_azurecoremetricsopentelemetry }}"
   },
   "CIParameters": {
     "CIMatrixConfigs": [
       {
-        "Name": "Java_ci_test_base",
-        "GenerateVMJobs": true,
         "Path": "eng/pipelines/templates/stages/platform-matrix.json",
         "Selection": "sparse",
+        "GenerateVMJobs": true,
+        "Name": "Java_ci_test_base",
         "NonSparseParameters": "Agent"
       },
       {
-        "Name": "version_overrides_tests",
-        "GenerateVMJobs": true,
         "Path": "sdk/core/version-overrides-matrix.json",
         "Selection": "all",
+        "GenerateVMJobs": true,
+        "Name": "version_overrides_tests",
         "PRBatching": false
       },
       {
-        "Name": "version_overrides_vertx_tests",
-        "GenerateVMJobs": true,
         "Path": "sdk/core/version-overrides-vertx-matrix.json",
         "Selection": "all",
+        "GenerateVMJobs": true,
+        "Name": "version_overrides_vertx_tests",
         "PRBatching": false
       }
     ]
   },
   "SpecProjectPath": null,
+  "ApiHash": "77d19da15e89fe5ac35d3b676c152bbc700d6cd9a0b66f0ba2a25b83b4e282fe",
   "Namespaces": [
     "com.azure.core.metrics.opentelemetry"
   ],

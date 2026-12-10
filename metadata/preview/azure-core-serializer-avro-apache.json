@@ -1,7 +1,7 @@
 {
   "Name": "azure-core-serializer-avro-apache",
-  "Version": "1.0.0-beta.69",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261210.4",
+  "DevVersion": "1.0.0-alpha.20261210.4",
   "DirectoryPath": "sdk/core/azure-core-serializer-avro-apache",
   "ServiceDirectory": "core",
   "ReadMePath": "sdk/core/azure-core-serializer-avro-apache/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-core-serializer-avro-apache",
-  "ReleaseStatus": "2026-10-27",
+  "ReleaseStatus": "2026-12-02",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-core-tracing-opentelemetry-samples",
@@ -18,40 +18,41 @@
     "com.azure:perf-test-core"
   ],
   "ArtifactDetails": {
-    "safeName": "azurecoreserializeravroapache",
-    "groupId": "com.azure",
     "name": "azure-core-serializer-avro-apache",
-    "releaseInBatch": "${{ parameters.release_azurecoreserializeravroapache }}",
+    "safeName": "azurecoreserializeravroapache",
     "triggeringPaths": [
       "/sdk/core/ci.yml"
-    ]
+    ],
+    "groupId": "com.azure",
+    "releaseInBatch": "${{ parameters.release_azurecoreserializeravroapache }}"
   },
   "CIParameters": {
     "CIMatrixConfigs": [
       {
-        "Name": "Java_ci_test_base",
-        "GenerateVMJobs": true,
         "Path": "eng/pipelines/templates/stages/platform-matrix.json",
         "Selection": "sparse",
+        "GenerateVMJobs": true,
+        "Name": "Java_ci_test_base",
         "NonSparseParameters": "Agent"
       },
       {
-        "Name": "version_overrides_tests",
-        "GenerateVMJobs": true,
         "Path": "sdk/core/version-overrides-matrix.json",
         "Selection": "all",
+        "GenerateVMJobs": true,
+        "Name": "version_overrides_tests",
         "PRBatching": false
       },
       {
-        "Name": "version_overrides_vertx_tests",
-        "GenerateVMJobs": true,
         "Path": "sdk/core/version-overrides-vertx-matrix.json",
         "Selection": "all",
+        "GenerateVMJobs": true,
+        "Name": "version_overrides_vertx_tests",
         "PRBatching": false
       }
     ]
   },
   "SpecProjectPath": null,
+  "ApiHash": "1d03bf45c017c704070f2d0d24da2cf9ddabfbb622dab7be4904113a09042e00",
   "Namespaces": [
     "com.azure.core.serializer.avro.apache"
   ],
