@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-signalr",
-  "Version": "1.0.0-beta.9",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261209.1",
+  "DevVersion": "1.1.0-alpha.20261209.1",
   "DirectoryPath": "sdk/signalr/azure-resourcemanager-signalr",
   "ServiceDirectory": "signalr",
   "ReadMePath": "sdk/signalr/azure-resourcemanager-signalr/README.md",
@@ -10,19 +10,27 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-signalr",
-  "ReleaseStatus": "2024-10-31",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-resourcemanager-signalr",
+    "safeName": "azureresourcemanagersignalr",
+    "triggeringPaths": [
+      "/sdk/signalr/ci.yml"
+    ],
     "groupId": "com.azure.resourcemanager",
-    "safeName": "azureresourcemanagersignalr"
+    "name": "azure-resourcemanager-signalr"
   },
-  "CIMatrixConfigs": [],
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "7f72cca06683d23bcaf8618e321193244e3a895e22264e2a035f154503f8a4d7",
   "Namespaces": [
     "com.azure.resourcemanager.signalr",
     "com.azure.resourcemanager.signalr.fluent",
     "com.azure.resourcemanager.signalr.fluent.models",
     "com.azure.resourcemanager.signalr.models"
-  ]
+  ],
+  "CIMatrixConfigs": []
 }
