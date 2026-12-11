@@ -1,0 +1,36 @@
+{
+  "Name": "azure-resourcemanager-storage",
+  "Version": "2.61.0-alpha.20261211.1",
+  "DevVersion": "2.61.0-alpha.20261211.1",
+  "DirectoryPath": "sdk/storage/azure-resourcemanager-storage",
+  "ServiceDirectory": "storage/azure-resourcemanager-storage",
+  "ReadMePath": "sdk/storage/azure-resourcemanager-storage/README.md",
+  "ChangeLogPath": "sdk/storage/azure-resourcemanager-storage/CHANGELOG.md",
+  "Group": "com.azure.resourcemanager",
+  "SdkType": "mgmt",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-resourcemanager-storage",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "triggeringPaths": [
+      "/sdk/storage/azure-resourcemanager-storage/ci.yml"
+    ],
+    "safeName": "azureresourcemanagerstorage",
+    "groupId": "com.azure.resourcemanager",
+    "name": "azure-resourcemanager-storage",
+    "releaseInBatch": "${{ parameters.release_azureresourcemanagerstorage }}"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/storage/resource-manager/Microsoft.Storage/Storage",
+  "ApiHash": "b3e87690dc02495b2910f77643c88d8052785f5fbf680eb7dd6cc19263b58002",
+  "Namespaces": [
+    "com.azure.resourcemanager.storage",
+    "com.azure.resourcemanager.storage.fluent",
+    "com.azure.resourcemanager.storage.fluent.models",
+    "com.azure.resourcemanager.storage.models"
+  ]
+}
