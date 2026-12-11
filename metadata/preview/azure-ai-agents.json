@@ -1,7 +1,7 @@
 {
   "Name": "azure-ai-agents",
-  "Version": "2.1.0-beta.1",
-  "DevVersion": null,
+  "Version": "2.12.0-alpha.20261211.5",
+  "DevVersion": "2.12.0-alpha.20261211.5",
   "DirectoryPath": "sdk/ai/azure-ai-agents",
   "ServiceDirectory": "ai",
   "ReadMePath": "sdk/ai/azure-ai-agents/README.md",
@@ -10,24 +10,26 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-ai-agents",
-  "ReleaseStatus": "2026-05-12",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-ai-agents",
     "releaseInBatch": "${{ parameters.release_azureaiagents }}",
-    "safeName": "azureaiagents",
+    "name": "azure-ai-agents",
     "triggeringPaths": [
       "/sdk/ai/ci.yml"
     ],
-    "groupId": "com.azure"
+    "groupId": "com.azure",
+    "safeName": "azureaiagents"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
-  "SpecProjectPath": null,
+  "SpecProjectPath": "specification/ai-foundry/data-plane/Foundry/src/sdk-java-azure-ai-agents",
+  "ApiHash": "8e6d8a680647dbb60a1ce8ec30aead346face630d3cb4a5858324e9d658c53ec",
   "Namespaces": [
     "com.azure.ai.agents",
-    "com.azure.ai.agents.models"
+    "com.azure.ai.agents.models",
+    "com.azure.ai.agents.util"
   ]
 }

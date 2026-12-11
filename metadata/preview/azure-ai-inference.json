@@ -1,7 +1,7 @@
 {
   "Name": "azure-ai-inference",
-  "Version": "1.0.0-beta.5",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261211.5",
+  "DevVersion": "1.0.0-alpha.20261211.5",
   "DirectoryPath": "sdk/ai/azure-ai-inference",
   "ServiceDirectory": "ai",
   "ReadMePath": "sdk/ai/azure-ai-inference/README.md",
@@ -10,21 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-ai-inference",
-  "ReleaseStatus": "2025-05-15",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "groupId": "com.azure",
-    "safeName": "azureaiinference",
     "releaseInBatch": "${{ parameters.release_azureaiinference }}",
+    "name": "azure-ai-inference",
     "triggeringPaths": [
       "/sdk/ai/ci.yml"
     ],
-    "name": "azure-ai-inference"
+    "groupId": "com.azure",
+    "safeName": "azureaiinference"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
+  "SpecProjectPath": null,
+  "ApiHash": "178856cf8625a2a7809e89865c0f725b86a396bd665ba6fb5fa297901de3615a",
   "Namespaces": [
     "com.azure.ai.inference",
     "com.azure.ai.inference.models"

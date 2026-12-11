@@ -1,7 +1,7 @@
 {
   "Name": "azure-ai-agents-persistent",
-  "Version": "1.0.0-beta.2",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261211.5",
+  "DevVersion": "1.0.0-alpha.20261211.5",
   "DirectoryPath": "sdk/ai/azure-ai-agents-persistent",
   "ServiceDirectory": "ai",
   "ReadMePath": "sdk/ai/azure-ai-agents-persistent/README.md",
@@ -10,21 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-ai-agents-persistent",
-  "ReleaseStatus": "2025-06-17",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
+    "releaseInBatch": "${{ parameters.release_azureaiagentspersistent }}",
+    "name": "azure-ai-agents-persistent",
     "triggeringPaths": [
       "/sdk/ai/ci.yml"
     ],
-    "safeName": "azureaiagentspersistent",
     "groupId": "com.azure",
-    "releaseInBatch": "${{ parameters.release_azureaiagentspersistent }}",
-    "name": "azure-ai-agents-persistent"
+    "safeName": "azureaiagentspersistent"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
+  "SpecProjectPath": null,
+  "ApiHash": "04af2f5bee1d115614445b89a91c3c189d2f08110a72f89f897c1a727f476efd",
   "Namespaces": [
     "com.azure.ai.agents.persistent",
     "com.azure.ai.agents.persistent.models"
