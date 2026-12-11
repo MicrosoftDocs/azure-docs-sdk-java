@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-hardwaresecuritymodules",
-  "Version": "1.2.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.2.0-alpha.20261211.1",
+  "DevVersion": "1.2.0-alpha.20261211.1",
   "DirectoryPath": "sdk/hardwaresecuritymodules/azure-resourcemanager-hardwaresecuritymodules",
   "ServiceDirectory": "hardwaresecuritymodules",
   "ReadMePath": "sdk/hardwaresecuritymodules/azure-resourcemanager-hardwaresecuritymodules/README.md",
@@ -10,13 +10,13 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-hardwaresecuritymodules",
-  "ReleaseStatus": "2026-08-04",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
     "groupId": "com.azure.resourcemanager",
-    "safeName": "azureresourcemanagerhardwaresecuritymodules",
     "name": "azure-resourcemanager-hardwaresecuritymodules",
+    "safeName": "azureresourcemanagerhardwaresecuritymodules",
     "triggeringPaths": [
       "/sdk/hardwaresecuritymodules/ci.yml"
     ]
@@ -25,6 +25,7 @@
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/hardwaresecuritymodules/resource-manager/Microsoft.HardwareSecurityModules/HardwareSecurityModules",
+  "ApiHash": "c3e7dd995f0ffe7072daf1218c2e61fff506c8b166258451e46c181dc1d8217d",
   "Namespaces": [
     "com.azure.resourcemanager.hardwaresecuritymodules",
     "com.azure.resourcemanager.hardwaresecuritymodules.fluent",
