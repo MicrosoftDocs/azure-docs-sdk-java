@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-security",
-  "Version": "1.1.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261211.1",
+  "DevVersion": "1.1.0-alpha.20261211.1",
   "DirectoryPath": "sdk/security/azure-resourcemanager-security",
   "ServiceDirectory": "security",
   "ReadMePath": "sdk/security/azure-resourcemanager-security/README.md",
@@ -10,13 +10,13 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-security",
-  "ReleaseStatus": "2026-05-10",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "groupId": "com.azure.resourcemanager",
     "safeName": "azureresourcemanagersecurity",
     "name": "azure-resourcemanager-security",
+    "groupId": "com.azure.resourcemanager",
     "triggeringPaths": [
       "/sdk/security/ci.yml"
     ]
@@ -25,6 +25,7 @@
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/security/resource-manager/Microsoft.Security/Security",
+  "ApiHash": "db70424637f2509f6eac74b3da0799668e443094a683325590946b061eaddddd",
   "Namespaces": [
     "com.azure.resourcemanager.security",
     "com.azure.resourcemanager.security.fluent",
