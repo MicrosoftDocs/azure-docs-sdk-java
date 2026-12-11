@@ -1,0 +1,33 @@
+{
+  "Name": "azure-communication-sms",
+  "Version": "1.3.0-alpha.20261211.1",
+  "DevVersion": "1.3.0-alpha.20261211.1",
+  "DirectoryPath": "sdk/communication/azure-communication-sms",
+  "ServiceDirectory": "communication/azure-communication-sms",
+  "ReadMePath": "sdk/communication/azure-communication-sms/README.md",
+  "ChangeLogPath": "sdk/communication/azure-communication-sms/CHANGELOG.md",
+  "Group": "com.azure",
+  "SdkType": "client",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-communication-sms",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "groupId": "com.azure",
+    "triggeringPaths": [
+      "/sdk/communication/azure-communication-sms/ci.yml"
+    ],
+    "name": "azure-communication-sms",
+    "safeName": "azurecommunicationsms"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "dadb98f0ba8ddca5623e45a49ea557cc051804fa7b840aee37419f9ec7d6e211",
+  "Namespaces": [
+    "com.azure.communication.sms",
+    "com.azure.communication.sms.models"
+  ]
+}
