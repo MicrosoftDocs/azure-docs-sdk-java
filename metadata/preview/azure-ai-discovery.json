@@ -1,7 +1,7 @@
 {
   "Name": "azure-ai-discovery",
-  "Version": "1.0.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261211.1",
+  "DevVersion": "1.0.0-alpha.20261211.1",
   "DirectoryPath": "sdk/discovery/azure-ai-discovery",
   "ServiceDirectory": "discovery",
   "ReadMePath": "sdk/discovery/azure-ai-discovery/README.md",
@@ -10,22 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-ai-discovery",
-  "ReleaseStatus": "2026-08-10",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
+    "releaseInBatch": "${{ parameters.release_azureaidiscovery }}",
     "safeName": "azureaidiscovery",
     "triggeringPaths": [
       "/sdk/discovery/ci.yml"
     ],
     "groupId": "com.azure",
-    "name": "azure-ai-discovery",
-    "releaseInBatch": "${{ parameters.release_azureaidiscovery }}"
+    "name": "azure-ai-discovery"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/discovery/Discovery.Combined",
+  "ApiHash": "7bf94929d619072b3826a021be9d71563792b0c5d360fd06896af0b811853bea",
   "Namespaces": [
     "com.azure.ai.discovery",
     "com.azure.ai.discovery.models"
