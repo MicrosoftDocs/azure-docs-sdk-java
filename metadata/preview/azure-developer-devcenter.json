@@ -1,7 +1,7 @@
 {
   "Name": "azure-developer-devcenter",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.2.0-alpha.20261210.1",
+  "DevVersion": "1.2.0-alpha.20261210.1",
   "DirectoryPath": "sdk/devcenter/azure-developer-devcenter",
   "ServiceDirectory": "devcenter",
   "ReadMePath": "sdk/devcenter/azure-developer-devcenter/README.md",
@@ -10,8 +10,25 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-developer-devcenter",
-  "ReleaseStatus": "2023-11-09",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "releaseInBatch": "${{ parameters.release_azuredeveloperdevcenter }}",
+    "safeName": "azuredeveloperdevcenter",
+    "groupId": "com.azure",
+    "name": "azure-developer-devcenter",
+    "triggeringPaths": [
+      "/sdk/devcenter/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/devcenter/DevCenter",
+  "ApiHash": "5625022264ad62afe9d54924c64c75ce9dc298fadb788fd9f35fc135b2034513",
   "Namespaces": [
-    "com.azure.developer.devcenter"
+    "com.azure.developer.devcenter",
+    "com.azure.developer.devcenter.models"
   ]
 }
