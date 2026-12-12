@@ -56,16 +56,6 @@ methods:
   returns:
     description: "An instance of SkillInlineContent if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
     type: "<xref href=\"com.azure.ai.projects.models.SkillInlineContent?alt=com.azure.ai.projects.models.SkillInlineContent&text=SkillInlineContent\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.ai.projects.models.SkillInlineContent.getAllowedTools()"
-  fullName: "com.azure.ai.projects.models.SkillInlineContent.getAllowedTools()"
-  name: "getAllowedTools()"
-  nameWithType: "SkillInlineContent.getAllowedTools()"
-  summary: "Get the allowed<wbr>Tools property: List of pre-approved tools the skill may use."
-  syntax: "public List<String> getAllowedTools()"
-  desc: "Get the allowedTools property: List of pre-approved tools the skill may use. Experimental."
-  returns:
-    description: "the allowedTools value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
 - uid: "com.azure.ai.projects.models.SkillInlineContent.getCompatibility()"
   fullName: "com.azure.ai.projects.models.SkillInlineContent.getCompatibility()"
   name: "getCompatibility()"
@@ -116,20 +106,6 @@ methods:
   returns:
     description: "the metadata value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Map.html\">Map</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>,<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
-- uid: "com.azure.ai.projects.models.SkillInlineContent.setAllowedTools(java.util.List<java.lang.String>)"
-  fullName: "com.azure.ai.projects.models.SkillInlineContent.setAllowedTools(List<String> allowedTools)"
-  name: "setAllowedTools(List<String> allowedTools)"
-  nameWithType: "SkillInlineContent.setAllowedTools(List<String> allowedTools)"
-  summary: "Set the allowed<wbr>Tools property: List of pre-approved tools the skill may use."
-  parameters:
-  - description: "the allowedTools value to set."
-    name: "allowedTools"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
-  syntax: "public SkillInlineContent setAllowedTools(List<String> allowedTools)"
-  desc: "Set the allowedTools property: List of pre-approved tools the skill may use. Experimental."
-  returns:
-    description: "the SkillInlineContent object itself."
-    type: "<xref href=\"com.azure.ai.projects.models.SkillInlineContent?alt=com.azure.ai.projects.models.SkillInlineContent&text=SkillInlineContent\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.projects.models.SkillInlineContent.setCompatibility(java.lang.String)"
   fullName: "com.azure.ai.projects.models.SkillInlineContent.setCompatibility(String compatibility)"
   name: "setCompatibility(String compatibility)"
@@ -190,4 +166,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.projects.models.SkillInlineContent?alt=com.azure.ai.projects.models.SkillInlineContent&text=SkillInlineContent\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.ai.projects.models"
-artifact: com.azure:azure-ai-projects:2.10.0
+artifact: com.azure:azure-ai-projects:2.11.0

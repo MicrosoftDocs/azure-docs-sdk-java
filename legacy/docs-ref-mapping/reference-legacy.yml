@@ -41,6 +41,19 @@
         - com.azure.resourcemanager.arizeaiobservabilityeval.fluent
         - com.azure.resourcemanager.arizeaiobservabilityeval.fluent.models
         - com.azure.resourcemanager.arizeaiobservabilityeval.models
+  - name: Astro
+    href: ~/docs-ref-services/legacy/astro.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Astro (deprecated)
+        href: ~/docs-ref-services/legacy/resourcemanager-astro-readme.md
+        children:
+        - com.azure.resourcemanager.astro
+        - com.azure.resourcemanager.astro.fluent
+        - com.azure.resourcemanager.astro.fluent.models
+        - com.azure.resourcemanager.astro.models
   - name: Auto Suggest
     href: ~/docs-ref-services/legacy/auto-suggest.md
     landingPageType: Service

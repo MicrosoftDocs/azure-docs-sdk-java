@@ -254,4 +254,4 @@ type: "class"
 desc: "The Live voice agent definition. Its configuration (model, instructions, audio, and delegation) drives a managed speech-to-speech experience using a Foundry GPT Live deployment. Establish Live voice sessions through \\`GET /agents/\\{agent\\_name\\}/endpoint/protocols/voice/live/sessions\\`. Every create or update produces a new immutable version."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

@@ -3,7 +3,7 @@ uid: "com.azure.ai.agents.models.AgentReference"
 fullName: "com.azure.ai.agents.models.AgentReference"
 name: "AgentReference"
 nameWithType: "AgentReference"
-summary: "The Agent<wbr>Reference model."
+summary: "Identifies an agent by name and, optionally, a specific version."
 inheritances:
 - "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
 inheritedClassMethods:
@@ -67,9 +67,9 @@ methods:
   fullName: "com.azure.ai.agents.models.AgentReference.getType()"
   name: "getType()"
   nameWithType: "AgentReference.getType()"
-  summary: "Get the type property: The type property."
+  summary: "Get the type property: Identifies this object as an agent reference."
   syntax: "public String getType()"
-  desc: "Get the type property: The type property."
+  desc: "Get the type property: Identifies this object as an agent reference."
   returns:
     description: "the type value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -110,9 +110,9 @@ methods:
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
-desc: "The AgentReference model."
+desc: "Identifies an agent by name and, optionally, a specific version."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.agents.models.AgentReference?alt=com.azure.ai.agents.models.AgentReference&text=AgentReference\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

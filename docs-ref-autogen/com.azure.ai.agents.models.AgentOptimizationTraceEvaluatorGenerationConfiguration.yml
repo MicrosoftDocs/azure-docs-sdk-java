@@ -122,4 +122,4 @@ type: "class"
 desc: "Generates an evaluator from the job's trace evidence or a separate evaluator-only trace selection."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

@@ -83,4 +83,4 @@ type: "class"
 desc: "The source used to resolve a request header value for an MCP server."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

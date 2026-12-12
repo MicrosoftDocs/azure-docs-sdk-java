@@ -10,4 +10,4 @@ interfaces:
 desc: "Package containing the classes for ContainerInstance. ContainerInstance."
 metadata: {}
 package: "com.azure.resourcemanager.containerinstance"
-artifact: com.azure.resourcemanager:azure-resourcemanager-containerinstance:2.55.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-containerinstance:2.56.0

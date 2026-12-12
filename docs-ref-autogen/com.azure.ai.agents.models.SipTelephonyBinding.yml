@@ -153,4 +153,4 @@ type: "class"
 desc: "Inbound binding using a same-project SipInbound connection for authentication/network restrictions. Creation does not prove regional runtime readiness."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

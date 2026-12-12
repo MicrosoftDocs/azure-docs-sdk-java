@@ -112,4 +112,4 @@ type: "class"
 desc: "Uses one earliest dispatch time for all recipients. Past times are allowed; preparation must still succeed."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

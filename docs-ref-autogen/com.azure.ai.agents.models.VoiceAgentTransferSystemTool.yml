@@ -164,4 +164,4 @@ type: "class"
 desc: "Requests a transfer to an explicitly configured logical target."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

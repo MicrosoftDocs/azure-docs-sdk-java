@@ -22,4 +22,4 @@ classes:
 desc: "Package containing the inner data models for ContainerInstance. ContainerInstance."
 metadata: {}
 package: "com.azure.resourcemanager.containerinstance.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-containerinstance:2.55.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-containerinstance:2.56.0

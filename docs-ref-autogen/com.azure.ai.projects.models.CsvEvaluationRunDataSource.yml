@@ -97,4 +97,4 @@ type: "class"
 desc: "A CSV data source for evaluation runs. See \\[evaluation datasets\\](https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/evaluation-datasets)."
 metadata: {}
 package: "com.azure.ai.projects.models"
-artifact: com.azure:azure-ai-projects:2.10.0
+artifact: com.azure:azure-ai-projects:2.11.0

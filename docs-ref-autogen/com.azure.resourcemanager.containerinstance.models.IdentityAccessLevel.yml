@@ -107,4 +107,4 @@ type: "class"
 desc: "The access level of an identity."
 metadata: {}
 package: "com.azure.resourcemanager.containerinstance.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-containerinstance:2.55.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-containerinstance:2.56.0

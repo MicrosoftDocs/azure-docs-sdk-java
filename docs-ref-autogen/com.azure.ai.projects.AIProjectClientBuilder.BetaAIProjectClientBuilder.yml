@@ -162,28 +162,8 @@ methods:
   returns:
     description: "an instance of BetaSchedulesClient."
     type: "<xref href=\"com.azure.ai.projects.BetaSchedulesClient?alt=com.azure.ai.projects.BetaSchedulesClient&text=BetaSchedulesClient\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.ai.projects.AIProjectClientBuilder.BetaAIProjectClientBuilder.buildBetaSkillsAsyncClient()"
-  fullName: "com.azure.ai.projects.AIProjectClientBuilder.BetaAIProjectClientBuilder.buildBetaSkillsAsyncClient()"
-  name: "buildBetaSkillsAsyncClient()"
-  nameWithType: "AIProjectClientBuilder.BetaAIProjectClientBuilder.buildBetaSkillsAsyncClient()"
-  summary: "Builds an asynchronous beta Skills client for preview skill operations."
-  syntax: "public BetaSkillsAsyncClient buildBetaSkillsAsyncClient()"
-  desc: "Builds an asynchronous beta Skills client for preview skill operations.\n\nThe client is created using the endpoint, credential, pipeline, policies, and other configuration set on the enclosing <xref uid=\"com.azure.ai.projects.AIProjectClientBuilder\" data-throw-if-not-resolved=\"false\" data-raw-source=\"AIProjectClientBuilder\"></xref>. Requests made by the client automatically include the `Foundry-Features` header required for skills preview operations, so <xref uid=\"com.azure.ai.projects.AIProjectClientBuilder.allowPreview(boolean)\" data-throw-if-not-resolved=\"false\" data-raw-source=\"AIProjectClientBuilder#allowPreview(boolean)\"></xref> does not need to be enabled."
-  returns:
-    description: "an instance of BetaSkillsAsyncClient."
-    type: "<xref href=\"com.azure.ai.projects.BetaSkillsAsyncClient?alt=com.azure.ai.projects.BetaSkillsAsyncClient&text=BetaSkillsAsyncClient\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.ai.projects.AIProjectClientBuilder.BetaAIProjectClientBuilder.buildBetaSkillsClient()"
-  fullName: "com.azure.ai.projects.AIProjectClientBuilder.BetaAIProjectClientBuilder.buildBetaSkillsClient()"
-  name: "buildBetaSkillsClient()"
-  nameWithType: "AIProjectClientBuilder.BetaAIProjectClientBuilder.buildBetaSkillsClient()"
-  summary: "Builds a synchronous beta Skills client for preview skill operations."
-  syntax: "public BetaSkillsClient buildBetaSkillsClient()"
-  desc: "Builds a synchronous beta Skills client for preview skill operations.\n\nThe client is created using the endpoint, credential, pipeline, policies, and other configuration set on the enclosing <xref uid=\"com.azure.ai.projects.AIProjectClientBuilder\" data-throw-if-not-resolved=\"false\" data-raw-source=\"AIProjectClientBuilder\"></xref>. Requests made by the client automatically include the `Foundry-Features` header required for skills preview operations, so <xref uid=\"com.azure.ai.projects.AIProjectClientBuilder.allowPreview(boolean)\" data-throw-if-not-resolved=\"false\" data-raw-source=\"AIProjectClientBuilder#allowPreview(boolean)\"></xref> does not need to be enabled."
-  returns:
-    description: "an instance of BetaSkillsClient."
-    type: "<xref href=\"com.azure.ai.projects.BetaSkillsClient?alt=com.azure.ai.projects.BetaSkillsClient&text=BetaSkillsClient\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "A sub-builder for creating beta AI Projects service clients.\n\nInstances are created by calling <xref uid=\"com.azure.ai.projects.AIProjectClientBuilder.beta()\" data-throw-if-not-resolved=\"false\" data-raw-source=\"AIProjectClientBuilder#beta()\"></xref>. Build methods on this class use the enclosing <xref uid=\"com.azure.ai.projects.AIProjectClientBuilder\" data-throw-if-not-resolved=\"false\" data-raw-source=\"AIProjectClientBuilder\"></xref>'s configuration and automatically add the `Foundry-Features` header required by the beta service area they target."
 metadata: {}
 package: "com.azure.ai.projects"
-artifact: com.azure:azure-ai-projects:2.10.0
+artifact: com.azure:azure-ai-projects:2.11.0

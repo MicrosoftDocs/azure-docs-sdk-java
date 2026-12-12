@@ -71,7 +71,7 @@ methods:
   nameWithType: "AgentFilterTraceSource.getAgentName()"
   summary: "Get the agent<wbr>Name property: The name of the agent to filter traces by."
   syntax: "public String getAgentName()"
-  desc: "Get the agentName property: The name of the agent to filter traces by."
+  desc: "Get the agentName property: The name of the agent to filter traces by. When omitted and the evaluation's \\`testing\\_criteria\\` references a rubric evaluator generated from an agent source (\\`generation\\_agent\\_source\\`), the service automatically infers \\`agent\\_name\\` from that rubric evaluator."
   returns:
     description: "the agentName value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -160,7 +160,7 @@ methods:
     name: "agentName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public AgentFilterTraceSource setAgentName(String agentName)"
-  desc: "Set the agentName property: The name of the agent to filter traces by."
+  desc: "Set the agentName property: The name of the agent to filter traces by. When omitted and the evaluation's \\`testing\\_criteria\\` references a rubric evaluator generated from an agent source (\\`generation\\_agent\\_source\\`), the service automatically infers \\`agent\\_name\\` from that rubric evaluator."
   returns:
     description: "the AgentFilterTraceSource object itself."
     type: "<xref href=\"com.azure.ai.projects.models.AgentFilterTraceSource?alt=com.azure.ai.projects.models.AgentFilterTraceSource&text=AgentFilterTraceSource\" data-throw-if-not-resolved=\"False\" />"
@@ -251,4 +251,4 @@ type: "class"
 desc: "A trace source that selects traces by agent reference with time-based filtering."
 metadata: {}
 package: "com.azure.ai.projects.models"
-artifact: com.azure:azure-ai-projects:2.10.0
+artifact: com.azure:azure-ai-projects:2.11.0

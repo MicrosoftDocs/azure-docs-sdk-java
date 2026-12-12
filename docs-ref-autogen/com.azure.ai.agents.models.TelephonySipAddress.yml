@@ -99,4 +99,4 @@ type: "class"
 desc: "SIP/SIPS transfer address, subject to provider validation. SIP outbound sources and recipients use phone\\_number, not SIP URIs."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

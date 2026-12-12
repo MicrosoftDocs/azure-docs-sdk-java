@@ -53,9 +53,9 @@ methods:
   fullName: "com.azure.ai.agents.models.VoiceAgentVoiceConfiguration.getCustomLexiconUrl()"
   name: "getCustomLexiconUrl()"
   nameWithType: "VoiceAgentVoiceConfiguration.getCustomLexiconUrl()"
-  summary: "Get the custom<wbr>Lexicon<wbr>Url property: The URL of a custom pronunciation lexicon."
+  summary: "Get the custom<wbr>Lexicon<wbr>Url property: The URL of a custom pronunciation lexicon (PLS)."
   syntax: "public String getCustomLexiconUrl()"
-  desc: "Get the customLexiconUrl property: The URL of a custom pronunciation lexicon. Applies to \\`azure-standard\\`, \\`azure-custom\\`, \\`azure-personal\\`, and \\`avatar-voice-sync\\`."
+  desc: "Get the customLexiconUrl property: The URL of a custom pronunciation lexicon (PLS). Use an HTTPS URL or a base64 data URL, for example \\`data:application/pls+xml;base64,<base64-encoded PLS>\\`. Applies to \\`azure-standard\\`, \\`azure-custom\\`, \\`azure-personal\\`, and \\`avatar-voice-sync\\`."
   returns:
     description: "the customLexiconUrl value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -183,13 +183,13 @@ methods:
   fullName: "com.azure.ai.agents.models.VoiceAgentVoiceConfiguration.setCustomLexiconUrl(String customLexiconUrl)"
   name: "setCustomLexiconUrl(String customLexiconUrl)"
   nameWithType: "VoiceAgentVoiceConfiguration.setCustomLexiconUrl(String customLexiconUrl)"
-  summary: "Set the custom<wbr>Lexicon<wbr>Url property: The URL of a custom pronunciation lexicon."
+  summary: "Set the custom<wbr>Lexicon<wbr>Url property: The URL of a custom pronunciation lexicon (PLS)."
   parameters:
   - description: "the customLexiconUrl value to set."
     name: "customLexiconUrl"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public VoiceAgentVoiceConfiguration setCustomLexiconUrl(String customLexiconUrl)"
-  desc: "Set the customLexiconUrl property: The URL of a custom pronunciation lexicon. Applies to \\`azure-standard\\`, \\`azure-custom\\`, \\`azure-personal\\`, and \\`avatar-voice-sync\\`."
+  desc: "Set the customLexiconUrl property: The URL of a custom pronunciation lexicon (PLS). Use an HTTPS URL or a base64 data URL, for example \\`data:application/pls+xml;base64,<base64-encoded PLS>\\`. Applies to \\`azure-standard\\`, \\`azure-custom\\`, \\`azure-personal\\`, and \\`avatar-voice-sync\\`."
   returns:
     description: "the VoiceAgentVoiceConfiguration object itself."
     type: "<xref href=\"com.azure.ai.agents.models.VoiceAgentVoiceConfiguration?alt=com.azure.ai.agents.models.VoiceAgentVoiceConfiguration&text=VoiceAgentVoiceConfiguration\" data-throw-if-not-resolved=\"False\" />"
@@ -379,4 +379,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.agents.models.VoiceAgentVoiceConfiguration?alt=com.azure.ai.agents.models.VoiceAgentVoiceConfiguration&text=VoiceAgentVoiceConfiguration\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

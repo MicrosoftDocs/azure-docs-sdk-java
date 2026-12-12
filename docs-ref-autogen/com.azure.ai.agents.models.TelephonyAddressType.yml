@@ -107,4 +107,4 @@ type: "class"
 desc: "Extensible endpoint address kinds. Address type describes the endpoint independently of the provider."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

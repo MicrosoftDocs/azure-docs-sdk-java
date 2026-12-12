@@ -107,4 +107,4 @@ type: "class"
 desc: "Per-invocation transfer routing. Unsupported strategies are rejected before provider execution; schema membership does not imply support by every provider."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

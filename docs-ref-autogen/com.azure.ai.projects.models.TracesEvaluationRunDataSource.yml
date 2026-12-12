@@ -275,4 +275,4 @@ type: "class"
 desc: "A data source for evaluation runs over agent traces stored in Application Insights. See \\[create an evaluation dataset from traces\\](https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/traces-to-dataset?tabs=python)."
 metadata: {}
 package: "com.azure.ai.projects.models"
-artifact: com.azure:azure-ai-projects:2.10.0
+artifact: com.azure:azure-ai-projects:2.11.0

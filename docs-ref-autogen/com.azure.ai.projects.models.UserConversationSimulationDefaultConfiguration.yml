@@ -99,6 +99,16 @@ methods:
   returns:
     description: "the outputConversationDatasetName value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.ai.projects.models.UserConversationSimulationDefaultConfiguration.getSimulatorType()"
+  fullName: "com.azure.ai.projects.models.UserConversationSimulationDefaultConfiguration.getSimulatorType()"
+  name: "getSimulatorType()"
+  nameWithType: "UserConversationSimulationDefaultConfiguration.getSimulatorType()"
+  summary: "Get the simulator<wbr>Type property: Simulator strategy used to drive the simulated user turns (\\`default\\` or \\`adversarial\\`)."
+  syntax: "public UserConversationSimulationSimulatorType getSimulatorType()"
+  desc: "Get the simulatorType property: Simulator strategy used to drive the simulated user turns (\\`default\\` or \\`adversarial\\`). When set on a test case's \\`simulation\\_configuration\\`, overrides the run-level \\`default\\_simulation\\_configuration.simulator\\_type\\`."
+  returns:
+    description: "the simulatorType value."
+    type: "<xref href=\"com.azure.ai.agents.models.UserConversationSimulationSimulatorType?alt=com.azure.ai.agents.models.UserConversationSimulationSimulatorType&text=UserConversationSimulationSimulatorType\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.projects.models.UserConversationSimulationDefaultConfiguration.getUserBehavior()"
   fullName: "com.azure.ai.projects.models.UserConversationSimulationDefaultConfiguration.getUserBehavior()"
   name: "getUserBehavior()"
@@ -203,6 +213,20 @@ methods:
   returns:
     description: "the UserConversationSimulationDefaultConfiguration object itself."
     type: "<xref href=\"com.azure.ai.projects.models.UserConversationSimulationDefaultConfiguration?alt=com.azure.ai.projects.models.UserConversationSimulationDefaultConfiguration&text=UserConversationSimulationDefaultConfiguration\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.ai.projects.models.UserConversationSimulationDefaultConfiguration.setSimulatorType(com.azure.ai.agents.models.UserConversationSimulationSimulatorType)"
+  fullName: "com.azure.ai.projects.models.UserConversationSimulationDefaultConfiguration.setSimulatorType(UserConversationSimulationSimulatorType simulatorType)"
+  name: "setSimulatorType(UserConversationSimulationSimulatorType simulatorType)"
+  nameWithType: "UserConversationSimulationDefaultConfiguration.setSimulatorType(UserConversationSimulationSimulatorType simulatorType)"
+  summary: "Set the simulator<wbr>Type property: Simulator strategy used to drive the simulated user turns (\\`default\\` or \\`adversarial\\`)."
+  parameters:
+  - description: "the simulatorType value to set."
+    name: "simulatorType"
+    type: "<xref href=\"com.azure.ai.agents.models.UserConversationSimulationSimulatorType?alt=com.azure.ai.agents.models.UserConversationSimulationSimulatorType&text=UserConversationSimulationSimulatorType\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public UserConversationSimulationDefaultConfiguration setSimulatorType(UserConversationSimulationSimulatorType simulatorType)"
+  desc: "Set the simulatorType property: Simulator strategy used to drive the simulated user turns (\\`default\\` or \\`adversarial\\`). When set on a test case's \\`simulation\\_configuration\\`, overrides the run-level \\`default\\_simulation\\_configuration.simulator\\_type\\`."
+  returns:
+    description: "the UserConversationSimulationDefaultConfiguration object itself."
+    type: "<xref href=\"com.azure.ai.projects.models.UserConversationSimulationDefaultConfiguration?alt=com.azure.ai.projects.models.UserConversationSimulationDefaultConfiguration&text=UserConversationSimulationDefaultConfiguration\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.projects.models.UserConversationSimulationDefaultConfiguration.setUserBehavior(com.azure.ai.agents.models.UserConversationSimulationUserBehaviorConfiguration)"
   fullName: "com.azure.ai.projects.models.UserConversationSimulationDefaultConfiguration.setUserBehavior(UserConversationSimulationUserBehaviorConfiguration userBehavior)"
   name: "setUserBehavior(UserConversationSimulationUserBehaviorConfiguration userBehavior)"
@@ -235,4 +259,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.projects.models.UserConversationSimulationDefaultConfiguration?alt=com.azure.ai.projects.models.UserConversationSimulationDefaultConfiguration&text=UserConversationSimulationDefaultConfiguration\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.ai.projects.models"
-artifact: com.azure:azure-ai-projects:2.10.0
+artifact: com.azure:azure-ai-projects:2.11.0

@@ -38,6 +38,18 @@ constructors:
   desc: "Creates a new instance of AgentEndpointAuthorizationSchemeType value."
   hasDeprecatedTag: true
 fields:
+- uid: "com.azure.ai.agents.models.AgentEndpointAuthorizationSchemeType.ACCESS_BOUNDARY"
+  fullName: "com.azure.ai.agents.models.AgentEndpointAuthorizationSchemeType.ACCESS_BOUNDARY"
+  name: "ACCESS_BOUNDARY"
+  nameWithType: "AgentEndpointAuthorizationSchemeType.ACCESS_BOUNDARY"
+  summary: "Use the Autopilot's instance read policy to authorize inbound Activity Protocol messages."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.ai.agents.models.AgentEndpointAuthorizationSchemeType?alt=com.azure.ai.agents.models.AgentEndpointAuthorizationSchemeType&text=AgentEndpointAuthorizationSchemeType\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final AgentEndpointAuthorizationSchemeType ACCESS_BOUNDARY"
+  desc: "Use the Autopilot's instance read policy to authorize inbound Activity Protocol messages."
 - uid: "com.azure.ai.agents.models.AgentEndpointAuthorizationSchemeType.BOT_SERVICE"
   fullName: "com.azure.ai.agents.models.AgentEndpointAuthorizationSchemeType.BOT_SERVICE"
   name: "BOT_SERVICE"
@@ -119,4 +131,4 @@ type: "class"
 desc: "Defines values for AgentEndpointAuthorizationSchemeType."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

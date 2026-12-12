@@ -275,4 +275,4 @@ type: "class"
 desc: "Collection lifecycle and value-free telephony-operation outcomes. Additional outcomes may be introduced over time."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

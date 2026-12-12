@@ -151,6 +151,10 @@
     name: AISearchIndexResource
     no-loc:
     - AISearchIndexResource
+  - uid: com.azure.ai.agents.models.AccessBoundaryAuthorizationScheme
+    name: AccessBoundaryAuthorizationScheme
+    no-loc:
+    - AccessBoundaryAuthorizationScheme
   - uid: com.azure.ai.agents.models.ActivityProtocolAccessBoundary
     name: ActivityProtocolAccessBoundary
     no-loc:
@@ -783,6 +787,10 @@
     name: ComputerUsePreviewTool
     no-loc:
     - ComputerUsePreviewTool
+  - uid: com.azure.ai.agents.models.ConnectionCredentialRule
+    name: ConnectionCredentialRule
+    no-loc:
+    - ConnectionCredentialRule
   - uid: com.azure.ai.agents.models.ContainerAutoParameter
     name: ContainerAutoParameter
     no-loc:
@@ -839,6 +847,38 @@
     name: CreateAgentVersionOptions
     no-loc:
     - CreateAgentVersionOptions
+  - uid: com.azure.ai.agents.models.CredentialDestination
+    name: CredentialDestination
+    no-loc:
+    - CredentialDestination
+  - uid: com.azure.ai.agents.models.CredentialHeader
+    name: CredentialHeader
+    no-loc:
+    - CredentialHeader
+  - uid: com.azure.ai.agents.models.CredentialHeaderType
+    name: CredentialHeaderType
+    no-loc:
+    - CredentialHeaderType
+  - uid: com.azure.ai.agents.models.CredentialMatch
+    name: CredentialMatch
+    no-loc:
+    - CredentialMatch
+  - uid: com.azure.ai.agents.models.CredentialRule
+    name: CredentialRule
+    no-loc:
+    - CredentialRule
+  - uid: com.azure.ai.agents.models.CredentialRuleIdentity
+    name: CredentialRuleIdentity
+    no-loc:
+    - CredentialRuleIdentity
+  - uid: com.azure.ai.agents.models.CredentialRuleMode
+    name: CredentialRuleMode
+    no-loc:
+    - CredentialRuleMode
+  - uid: com.azure.ai.agents.models.CredentialRuleType
+    name: CredentialRuleType
+    no-loc:
+    - CredentialRuleType
   - uid: com.azure.ai.agents.models.CustomGrammarFormatParameter
     name: CustomGrammarFormatParameter
     no-loc:
@@ -867,10 +907,22 @@
     name: DigitalWorkerType
     no-loc:
     - DigitalWorkerType
+  - uid: com.azure.ai.agents.models.EgressPolicy
+    name: EgressPolicy
+    no-loc:
+    - EgressPolicy
   - uid: com.azure.ai.agents.models.EntraAuthorizationScheme
     name: EntraAuthorizationScheme
     no-loc:
     - EntraAuthorizationScheme
+  - uid: com.azure.ai.agents.models.EntraCredentialRule
+    name: EntraCredentialRule
+    no-loc:
+    - EntraCredentialRule
+  - uid: com.azure.ai.agents.models.EntraWildcardCredentialRule
+    name: EntraWildcardCredentialRule
+    no-loc:
+    - EntraWildcardCredentialRule
   - uid: com.azure.ai.agents.models.EvaluationAzureStandardVoiceModelConfiguration
     name: EvaluationAzureStandardVoiceModelConfiguration
     no-loc:
@@ -1391,6 +1443,14 @@
     name: RawRealtimeServerEvent
     no-loc:
     - RawRealtimeServerEvent
+  - uid: com.azure.ai.agents.models.ReadAccessPolicy
+    name: ReadAccessPolicy
+    no-loc:
+    - ReadAccessPolicy
+  - uid: com.azure.ai.agents.models.ReadAccessResponder
+    name: ReadAccessResponder
+    no-loc:
+    - ReadAccessResponder
   - uid: com.azure.ai.agents.models.RealtimeClientEvent
     name: RealtimeClientEvent
     no-loc:
@@ -2271,6 +2331,10 @@
     name: UserConversationSimulationInterruptionConfiguration
     no-loc:
     - UserConversationSimulationInterruptionConfiguration
+  - uid: com.azure.ai.agents.models.UserConversationSimulationSimulatorType
+    name: UserConversationSimulationSimulatorType
+    no-loc:
+    - UserConversationSimulationSimulatorType
   - uid: com.azure.ai.agents.models.UserConversationSimulationTestCase
     name: UserConversationSimulationTestCase
     no-loc:
@@ -4943,14 +5007,6 @@
     name: BetaSchedulesClient
     no-loc:
     - BetaSchedulesClient
-  - uid: com.azure.ai.projects.BetaSkillsAsyncClient
-    name: BetaSkillsAsyncClient
-    no-loc:
-    - BetaSkillsAsyncClient
-  - uid: com.azure.ai.projects.BetaSkillsClient
-    name: BetaSkillsClient
-    no-loc:
-    - BetaSkillsClient
   - uid: com.azure.ai.projects.ConnectionsAsyncClient
     name: ConnectionsAsyncClient
     no-loc:
@@ -5003,6 +5059,14 @@
     name: IndexesClient
     no-loc:
     - IndexesClient
+  - uid: com.azure.ai.projects.SkillsAsyncClient
+    name: SkillsAsyncClient
+    no-loc:
+    - SkillsAsyncClient
+  - uid: com.azure.ai.projects.SkillsClient
+    name: SkillsClient
+    no-loc:
+    - SkillsClient
   no-loc:
   - com.azure.ai.projects
 - uid: com.azure.ai.projects.models

@@ -93,9 +93,9 @@ methods:
   fullName: "com.azure.resourcemanager.containerinstance.models.Volume.secret()"
   name: "secret()"
   nameWithType: "Volume.secret()"
-  summary: "Get the secret property: The secret volume."
+  summary: "Get the secret property: Defines files for a secret volume."
   syntax: "public Map<String,String> secret()"
-  desc: "Get the secret property: The secret volume."
+  desc: "Get the secret property: Defines files for a secret volume. Dictionary keys are file names and values are Base64-encoded secret data used as file contents. The values are sensitive, and the service does not return the contents of this property in GET responses."
   returns:
     description: "the secret value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Map.html\">Map</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>,<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
@@ -103,9 +103,9 @@ methods:
   fullName: "com.azure.resourcemanager.containerinstance.models.Volume.secretReference()"
   name: "secretReference()"
   nameWithType: "Volume.secretReference()"
-  summary: "Get the secret<wbr>Reference property: The secret reference volume."
+  summary: "Get the secret<wbr>Reference property: Defines files for a secret reference volume."
   syntax: "public Map<String,String> secretReference()"
-  desc: "Get the secretReference property: The secret reference volume."
+  desc: "Get the secretReference property: Defines files for a secret reference volume. Dictionary keys are file names and values identify entries in the container group's secretReferences collection. This property contains reference names rather than secret values."
   returns:
     description: "the secretReference value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Map.html\">Map</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>,<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
@@ -188,13 +188,13 @@ methods:
   fullName: "com.azure.resourcemanager.containerinstance.models.Volume.withSecret(Map<String,String> secret)"
   name: "withSecret(Map<String,String> secret)"
   nameWithType: "Volume.withSecret(Map<String,String> secret)"
-  summary: "Set the secret property: The secret volume."
+  summary: "Set the secret property: Defines files for a secret volume."
   parameters:
   - description: "the secret value to set."
     name: "secret"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Map.html\">Map</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>,<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
   syntax: "public Volume withSecret(Map<String,String> secret)"
-  desc: "Set the secret property: The secret volume."
+  desc: "Set the secret property: Defines files for a secret volume. Dictionary keys are file names and values are Base64-encoded secret data used as file contents. The values are sensitive, and the service does not return the contents of this property in GET responses."
   returns:
     description: "the Volume object itself."
     type: "<xref href=\"com.azure.resourcemanager.containerinstance.models.Volume?alt=com.azure.resourcemanager.containerinstance.models.Volume&text=Volume\" data-throw-if-not-resolved=\"False\" />"
@@ -202,13 +202,13 @@ methods:
   fullName: "com.azure.resourcemanager.containerinstance.models.Volume.withSecretReference(Map<String,String> secretReference)"
   name: "withSecretReference(Map<String,String> secretReference)"
   nameWithType: "Volume.withSecretReference(Map<String,String> secretReference)"
-  summary: "Set the secret<wbr>Reference property: The secret reference volume."
+  summary: "Set the secret<wbr>Reference property: Defines files for a secret reference volume."
   parameters:
   - description: "the secretReference value to set."
     name: "secretReference"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Map.html\">Map</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>,<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
   syntax: "public Volume withSecretReference(Map<String,String> secretReference)"
-  desc: "Set the secretReference property: The secret reference volume."
+  desc: "Set the secretReference property: Defines files for a secret reference volume. Dictionary keys are file names and values identify entries in the container group's secretReferences collection. This property contains reference names rather than secret values."
   returns:
     description: "the Volume object itself."
     type: "<xref href=\"com.azure.resourcemanager.containerinstance.models.Volume?alt=com.azure.resourcemanager.containerinstance.models.Volume&text=Volume\" data-throw-if-not-resolved=\"False\" />"
@@ -218,4 +218,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.containerinstance.models.Volume?alt=com.azure.resourcemanager.containerinstance.models.Volume&text=Volume\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.containerinstance.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-containerinstance:2.55.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-containerinstance:2.56.0

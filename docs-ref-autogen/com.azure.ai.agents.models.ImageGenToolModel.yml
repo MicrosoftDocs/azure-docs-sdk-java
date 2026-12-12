@@ -38,6 +38,18 @@ constructors:
   desc: "Creates a new instance of ImageGenToolModel value."
   hasDeprecatedTag: true
 fields:
+- uid: "com.azure.ai.agents.models.ImageGenToolModel.CHATGPT_IMAGE_LATEST"
+  fullName: "com.azure.ai.agents.models.ImageGenToolModel.CHATGPT_IMAGE_LATEST"
+  name: "CHATGPT_IMAGE_LATEST"
+  nameWithType: "ImageGenToolModel.CHATGPT_IMAGE_LATEST"
+  summary: "Static value chatgpt-image-latest for Image<wbr>Gen<wbr>Tool<wbr>Model."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.ai.agents.models.ImageGenToolModel?alt=com.azure.ai.agents.models.ImageGenToolModel&text=ImageGenToolModel\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final ImageGenToolModel CHATGPT_IMAGE_LATEST"
+  desc: "Static value chatgpt-image-latest for ImageGenToolModel."
 - uid: "com.azure.ai.agents.models.ImageGenToolModel.GPT_IMAGE_1"
   fullName: "com.azure.ai.agents.models.ImageGenToolModel.GPT_IMAGE_1"
   name: "GPT_IMAGE_1"
@@ -146,6 +158,30 @@ fields:
     type: "<xref href=\"com.azure.ai.agents.models.ImageGenToolModel?alt=com.azure.ai.agents.models.ImageGenToolModel&text=ImageGenToolModel\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ImageGenToolModel GPT_IMAGE_2_5_SUNBURST_2026_09_08"
   desc: "Static value gpt-image-2.5-sunburst-2026-09-08 for ImageGenToolModel."
+- uid: "com.azure.ai.agents.models.ImageGenToolModel.GPT_IMAGE_2_6_FLARE"
+  fullName: "com.azure.ai.agents.models.ImageGenToolModel.GPT_IMAGE_2_6_FLARE"
+  name: "GPT_IMAGE_2_6_FLARE"
+  nameWithType: "ImageGenToolModel.GPT_IMAGE_2_6_FLARE"
+  summary: "Static value gpt-image-2.6-flare for Image<wbr>Gen<wbr>Tool<wbr>Model."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.ai.agents.models.ImageGenToolModel?alt=com.azure.ai.agents.models.ImageGenToolModel&text=ImageGenToolModel\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final ImageGenToolModel GPT_IMAGE_2_6_FLARE"
+  desc: "Static value gpt-image-2.6-flare for ImageGenToolModel."
+- uid: "com.azure.ai.agents.models.ImageGenToolModel.GPT_IMAGE_2_6_SUNBURST"
+  fullName: "com.azure.ai.agents.models.ImageGenToolModel.GPT_IMAGE_2_6_SUNBURST"
+  name: "GPT_IMAGE_2_6_SUNBURST"
+  nameWithType: "ImageGenToolModel.GPT_IMAGE_2_6_SUNBURST"
+  summary: "Static value gpt-image-2.6-sunburst for Image<wbr>Gen<wbr>Tool<wbr>Model."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.ai.agents.models.ImageGenToolModel?alt=com.azure.ai.agents.models.ImageGenToolModel&text=ImageGenToolModel\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final ImageGenToolModel GPT_IMAGE_2_6_SUNBURST"
+  desc: "Static value gpt-image-2.6-sunburst for ImageGenToolModel."
 methods:
 - uid: "com.azure.ai.agents.models.ImageGenToolModel.fromString(java.lang.String)"
   fullName: "com.azure.ai.agents.models.ImageGenToolModel.fromString(String name)"
@@ -179,4 +215,4 @@ type: "class"
 desc: "Defines values for ImageGenToolModel."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

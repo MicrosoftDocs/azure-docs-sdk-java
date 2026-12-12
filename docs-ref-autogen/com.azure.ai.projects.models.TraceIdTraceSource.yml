@@ -97,4 +97,4 @@ type: "class"
 desc: "A trace source that selects traces by explicit trace IDs."
 metadata: {}
 package: "com.azure.ai.projects.models"
-artifact: com.azure:azure-ai-projects:2.10.0
+artifact: com.azure:azure-ai-projects:2.11.0

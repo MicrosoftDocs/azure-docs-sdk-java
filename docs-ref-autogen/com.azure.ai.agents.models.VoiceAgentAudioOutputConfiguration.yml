@@ -104,13 +104,13 @@ methods:
   fullName: "com.azure.ai.agents.models.VoiceAgentAudioOutputConfiguration.setCustomLexiconUrl(String customLexiconUrl)"
   name: "setCustomLexiconUrl(String customLexiconUrl)"
   nameWithType: "VoiceAgentAudioOutputConfiguration.setCustomLexiconUrl(String customLexiconUrl)"
-  summary: "Set the custom<wbr>Lexicon<wbr>Url property: The URL of a custom pronunciation lexicon."
+  summary: "Set the custom<wbr>Lexicon<wbr>Url property: The URL of a custom pronunciation lexicon (PLS)."
   overridden: "com.azure.ai.agents.models.VoiceAgentVoiceConfiguration.setCustomLexiconUrl(java.lang.String)"
   parameters:
   - name: "customLexiconUrl"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public VoiceAgentAudioOutputConfiguration setCustomLexiconUrl(String customLexiconUrl)"
-  desc: "Set the customLexiconUrl property: The URL of a custom pronunciation lexicon. Applies to \\`azure-standard\\`, \\`azure-custom\\`, \\`azure-personal\\`, and \\`avatar-voice-sync\\`."
+  desc: "Set the customLexiconUrl property: The URL of a custom pronunciation lexicon (PLS). Use an HTTPS URL or a base64 data URL, for example \\`data:application/pls+xml;base64,<base64-encoded PLS>\\`. Applies to \\`azure-standard\\`, \\`azure-custom\\`, \\`azure-personal\\`, and \\`avatar-voice-sync\\`."
   returns:
     type: "<xref href=\"com.azure.ai.agents.models.VoiceAgentAudioOutputConfiguration?alt=com.azure.ai.agents.models.VoiceAgentAudioOutputConfiguration&text=VoiceAgentAudioOutputConfiguration\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.agents.models.VoiceAgentAudioOutputConfiguration.setCustomTextNormalizationUrl(java.lang.String)"
@@ -314,4 +314,4 @@ type: "class"
 desc: "Output audio configuration for a voice agent. Extends the voice configuration with the session-level \\`format\\` and \\`output\\_audio\\_timestamp\\_types\\` settings, which apply to every voice type."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

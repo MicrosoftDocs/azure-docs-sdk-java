@@ -94,6 +94,16 @@ methods:
   returns:
     description: "the cpu value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.ai.agents.models.HostedAgentDefinition.getEgressPolicy()"
+  fullName: "com.azure.ai.agents.models.HostedAgentDefinition.getEgressPolicy()"
+  name: "getEgressPolicy()"
+  nameWithType: "HostedAgentDefinition.getEgressPolicy()"
+  summary: "Get the egress<wbr>Policy property: Egress settings for this agent version."
+  syntax: "public EgressPolicy getEgressPolicy()"
+  desc: "Get the egressPolicy property: Egress settings for this agent version. \\`credential\\_rules\\` say which credential Foundry may deliver and where egress may use it. Requires \\`Foundry-Features: EgressCredentialRules=V1Preview\\`."
+  returns:
+    description: "the egressPolicy value."
+    type: "<xref href=\"com.azure.ai.agents.models.EgressPolicy?alt=com.azure.ai.agents.models.EgressPolicy&text=EgressPolicy\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.agents.models.HostedAgentDefinition.getEnvironmentVariables()"
   fullName: "com.azure.ai.agents.models.HostedAgentDefinition.getEnvironmentVariables()"
   name: "getEnvironmentVariables()"
@@ -190,6 +200,20 @@ methods:
     type: "<xref href=\"com.azure.ai.agents.models.ContainerConfiguration?alt=com.azure.ai.agents.models.ContainerConfiguration&text=ContainerConfiguration\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public HostedAgentDefinition setContainerConfiguration(ContainerConfiguration containerConfiguration)"
   desc: "Set the containerConfiguration property: Container-based deployment configuration. Provide this for image-based deployments. Mutually exclusive with code\\_configuration — the service validates that exactly one is set."
+  returns:
+    description: "the HostedAgentDefinition object itself."
+    type: "<xref href=\"com.azure.ai.agents.models.HostedAgentDefinition?alt=com.azure.ai.agents.models.HostedAgentDefinition&text=HostedAgentDefinition\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.ai.agents.models.HostedAgentDefinition.setEgressPolicy(com.azure.ai.agents.models.EgressPolicy)"
+  fullName: "com.azure.ai.agents.models.HostedAgentDefinition.setEgressPolicy(EgressPolicy egressPolicy)"
+  name: "setEgressPolicy(EgressPolicy egressPolicy)"
+  nameWithType: "HostedAgentDefinition.setEgressPolicy(EgressPolicy egressPolicy)"
+  summary: "Set the egress<wbr>Policy property: Egress settings for this agent version."
+  parameters:
+  - description: "the egressPolicy value to set."
+    name: "egressPolicy"
+    type: "<xref href=\"com.azure.ai.agents.models.EgressPolicy?alt=com.azure.ai.agents.models.EgressPolicy&text=EgressPolicy\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public HostedAgentDefinition setEgressPolicy(EgressPolicy egressPolicy)"
+  desc: "Set the egressPolicy property: Egress settings for this agent version. \\`credential\\_rules\\` say which credential Foundry may deliver and where egress may use it. Requires \\`Foundry-Features: EgressCredentialRules=V1Preview\\`."
   returns:
     description: "the HostedAgentDefinition object itself."
     type: "<xref href=\"com.azure.ai.agents.models.HostedAgentDefinition?alt=com.azure.ai.agents.models.HostedAgentDefinition&text=HostedAgentDefinition\" data-throw-if-not-resolved=\"False\" />"
@@ -293,4 +317,4 @@ type: "class"
 desc: "The hosted agent definition."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

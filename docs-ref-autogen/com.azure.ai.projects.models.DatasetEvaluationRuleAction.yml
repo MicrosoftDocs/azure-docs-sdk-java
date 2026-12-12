@@ -134,4 +134,4 @@ type: "class"
 desc: "Configures a scheduled evaluation of dataset inputs."
 metadata: {}
 package: "com.azure.ai.projects.models"
-artifact: com.azure:azure-ai-projects:2.10.0
+artifact: com.azure:azure-ai-projects:2.11.0

@@ -145,4 +145,4 @@ type: "class"
 desc: "The completed intent arguments for a system tool, not provider success or a request for a customer function result."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

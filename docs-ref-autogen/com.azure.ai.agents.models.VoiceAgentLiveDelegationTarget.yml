@@ -107,4 +107,4 @@ type: "class"
 desc: "Delegation owner. Foundry agent targets use native client delegation upstream."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

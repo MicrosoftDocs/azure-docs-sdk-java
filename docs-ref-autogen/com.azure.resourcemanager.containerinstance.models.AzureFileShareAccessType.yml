@@ -92,4 +92,4 @@ methods:
 desc: "Specifies how Container Groups can access the Azure file share i.e. all CG will share same Azure file share or going to have exclusive file share."
 metadata: {}
 package: "com.azure.resourcemanager.containerinstance.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-containerinstance:2.55.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-containerinstance:2.56.0

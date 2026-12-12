@@ -110,4 +110,4 @@ type: "class"
 desc: "Health computed during evaluator generation and retained as a historical snapshot. GET does not recompute these values after later edits."
 metadata: {}
 package: "com.azure.ai.projects.models"
-artifact: com.azure:azure-ai-projects:2.10.0
+artifact: com.azure:azure-ai-projects:2.11.0

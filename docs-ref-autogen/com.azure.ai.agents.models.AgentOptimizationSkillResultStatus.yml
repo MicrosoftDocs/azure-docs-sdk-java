@@ -143,4 +143,4 @@ type: "class"
 desc: "Publication or validation outcome for one skill, independent of whole-job status."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

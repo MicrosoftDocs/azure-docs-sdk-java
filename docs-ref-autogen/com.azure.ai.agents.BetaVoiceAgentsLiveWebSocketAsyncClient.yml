@@ -57,4 +57,4 @@ type: "class"
 desc: "An asynchronous client for opening native GPT Live sessions with persisted Foundry Live voice agents. Create instances with <xref uid=\"com.azure.ai.agents.AgentsClientBuilder.beta()\" data-throw-if-not-resolved=\"false\" data-raw-source=\"AgentsClientBuilder#beta()\"></xref>."
 metadata: {}
 package: "com.azure.ai.agents"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

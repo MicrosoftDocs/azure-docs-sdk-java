@@ -1,0 +1,86 @@
+### YamlMime:JavaType
+uid: "com.azure.ai.agents.models.ReadAccessResponder"
+fullName: "com.azure.ai.agents.models.ReadAccessResponder"
+name: "ReadAccessResponder"
+nameWithType: "ReadAccessResponder"
+summary: "A category of senders allowed to prompt an Autopilot."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"com.azure.core.util.ExpandableStringEnum?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "<xref href=\"com.azure.core.util.ExpandableStringEnum?alt=com.azure.core.util.ExpandableStringEnum&text=ExpandableStringEnum\" data-throw-if-not-resolved=\"False\" />"
+  methodsRef:
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>fromString(java.lang.String,java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>fromString&text=<T>fromString\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>values(java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>values&text=<T>values\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.equals(java.lang.Object)?alt=com.azure.core.util.ExpandableStringEnum.equals&text=equals\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.getValue()?alt=com.azure.core.util.ExpandableStringEnum.getValue&text=getValue\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.hashCode()?alt=com.azure.core.util.ExpandableStringEnum.hashCode&text=hashCode\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.toString()?alt=com.azure.core.util.ExpandableStringEnum.toString&text=toString\" data-throw-if-not-resolved=\"False\" />"
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **ReadAccessResponder**</br> extends <xref href=\"com.azure.core.util.ExpandableStringEnum?alt=com.azure.core.util.ExpandableStringEnum&text=ExpandableStringEnum\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.agents.models.ReadAccessResponder?alt=com.azure.ai.agents.models.ReadAccessResponder&text=ReadAccessResponder\" data-throw-if-not-resolved=\"False\" />&gt;"
+constructors:
+- uid: "com.azure.ai.agents.models.ReadAccessResponder.ReadAccessResponder()"
+  fullName: "com.azure.ai.agents.models.ReadAccessResponder.ReadAccessResponder()"
+  name: "ReadAccessResponder()"
+  nameWithType: "ReadAccessResponder.ReadAccessResponder()"
+  summary: "Creates a new instance of Read<wbr>Access<wbr>Responder value."
+  deprecatedTag: "Use the <xref uid=\"com.azure.ai.agents.models.ReadAccessResponder.fromString(java.lang.String)\" data-throw-if-not-resolved=\"false\" data-raw-source=\"#fromString(String)\"></xref> factory method."
+  syntax: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Deprecated.html\">@Deprecated</a></br>public ReadAccessResponder()"
+  desc: "Creates a new instance of ReadAccessResponder value."
+  hasDeprecatedTag: true
+fields:
+- uid: "com.azure.ai.agents.models.ReadAccessResponder.ALLOWLISTED"
+  fullName: "com.azure.ai.agents.models.ReadAccessResponder.ALLOWLISTED"
+  name: "ALLOWLISTED"
+  nameWithType: "ReadAccessResponder.ALLOWLISTED"
+  summary: "Uses the instance's existing interaction allowlist, including implicit manager access."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.ai.agents.models.ReadAccessResponder?alt=com.azure.ai.agents.models.ReadAccessResponder&text=ReadAccessResponder\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final ReadAccessResponder ALLOWLISTED"
+  desc: "Uses the instance's existing interaction allowlist, including implicit manager access."
+methods:
+- uid: "com.azure.ai.agents.models.ReadAccessResponder.fromString(java.lang.String)"
+  fullName: "com.azure.ai.agents.models.ReadAccessResponder.fromString(String name)"
+  name: "fromString(String name)"
+  nameWithType: "ReadAccessResponder.fromString(String name)"
+  summary: "Creates or finds a Read<wbr>Access<wbr>Responder from its string representation."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "a name to look for."
+    name: "name"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public static ReadAccessResponder fromString(String name)"
+  desc: "Creates or finds a ReadAccessResponder from its string representation."
+  returns:
+    description: "the corresponding ReadAccessResponder."
+    type: "<xref href=\"com.azure.ai.agents.models.ReadAccessResponder?alt=com.azure.ai.agents.models.ReadAccessResponder&text=ReadAccessResponder\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.ai.agents.models.ReadAccessResponder.values()"
+  fullName: "com.azure.ai.agents.models.ReadAccessResponder.values()"
+  name: "values()"
+  nameWithType: "ReadAccessResponder.values()"
+  summary: "Gets known Read<wbr>Access<wbr>Responder values."
+  modifiers:
+  - "static"
+  syntax: "public static Collection<ReadAccessResponder> values()"
+  desc: "Gets known ReadAccessResponder values."
+  returns:
+    description: "known ReadAccessResponder values."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html\">Collection</a>&lt;<xref href=\"com.azure.ai.agents.models.ReadAccessResponder?alt=com.azure.ai.agents.models.ReadAccessResponder&text=ReadAccessResponder\" data-throw-if-not-resolved=\"False\" />&gt;"
+type: "class"
+desc: "A category of senders allowed to prompt an Autopilot. Additional values may be returned in future responses."
+metadata: {}
+package: "com.azure.ai.agents.models"
+artifact: com.azure:azure-ai-agents:2.11.0

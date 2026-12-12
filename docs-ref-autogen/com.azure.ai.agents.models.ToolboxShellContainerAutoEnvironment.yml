@@ -91,7 +91,7 @@ methods:
   nameWithType: "ToolboxShellContainerAutoEnvironment.getSkills()"
   summary: "Get the skills property: An optional list of skills referenced by id or inline data."
   syntax: "public List<ContainerSkill> getSkills()"
-  desc: "Get the skills property: An optional list of skills referenced by id or inline data."
+  desc: "Get the skills property: An optional list of skills referenced by id or inline data. Across all inline skills in this list, decoded ZIP data must total at most 50 MiB and Base64 text must total at most 70,254,592 characters, including line breaks. Skill references do not count toward these limits."
   returns:
     description: "the skills value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.ai.agents.models.ContainerSkill?alt=com.azure.ai.agents.models.ContainerSkill&text=ContainerSkill\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -158,7 +158,7 @@ methods:
     name: "skills"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.ai.agents.models.ContainerSkill?alt=com.azure.ai.agents.models.ContainerSkill&text=ContainerSkill\" data-throw-if-not-resolved=\"False\" />&gt;"
   syntax: "public ToolboxShellContainerAutoEnvironment setSkills(List<ContainerSkill> skills)"
-  desc: "Set the skills property: An optional list of skills referenced by id or inline data."
+  desc: "Set the skills property: An optional list of skills referenced by id or inline data. Across all inline skills in this list, decoded ZIP data must total at most 50 MiB and Base64 text must total at most 70,254,592 characters, including line breaks. Skill references do not count toward these limits."
   returns:
     description: "the ToolboxShellContainerAutoEnvironment object itself."
     type: "<xref href=\"com.azure.ai.agents.models.ToolboxShellContainerAutoEnvironment?alt=com.azure.ai.agents.models.ToolboxShellContainerAutoEnvironment&text=ToolboxShellContainerAutoEnvironment\" data-throw-if-not-resolved=\"False\" />"
@@ -179,4 +179,4 @@ type: "class"
 desc: "An automatically provisioned container environment for a shell tool stored in a toolbox."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

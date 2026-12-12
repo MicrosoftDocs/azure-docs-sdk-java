@@ -61,6 +61,16 @@ methods:
   returns:
     description: "the cacheWriteTokens value."
     type: "<xref href=\"long?alt=long&text=long\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.ai.agents.models.ResponseUsageInputTokensDetails.getCacheWriteTokensDetails()"
+  fullName: "com.azure.ai.agents.models.ResponseUsageInputTokensDetails.getCacheWriteTokensDetails()"
+  name: "getCacheWriteTokensDetails()"
+  nameWithType: "ResponseUsageInputTokensDetails.getCacheWriteTokensDetails()"
+  summary: "Get the cache<wbr>Write<wbr>Tokens<wbr>Details property: The number of input tokens written to the cache, broken down by retention period."
+  syntax: "public ResponseUsage.InputTokensDetails.CacheWriteTokensDetails getCacheWriteTokensDetails()"
+  desc: "Get the cacheWriteTokensDetails property: The number of input tokens written to the cache, broken down by retention period."
+  returns:
+    description: "the cacheWriteTokensDetails value."
+    type: "<xref href=\"com.openai.models.responses.ResponseUsage.InputTokensDetails.CacheWriteTokensDetails?alt=com.openai.models.responses.ResponseUsage.InputTokensDetails.CacheWriteTokensDetails&text=CacheWriteTokensDetails\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.agents.models.ResponseUsageInputTokensDetails.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.ai.agents.models.ResponseUsageInputTokensDetails.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -79,4 +89,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.agents.models.ResponseUsageInputTokensDetails?alt=com.azure.ai.agents.models.ResponseUsageInputTokensDetails&text=ResponseUsageInputTokensDetails\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0

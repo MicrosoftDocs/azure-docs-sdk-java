@@ -107,4 +107,4 @@ type: "class"
 desc: "Parameters for generating target completions for simulated conversations. See \\[simulate conversations\\](https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/cloud-evaluation-simulate-conversations?tabs=python)."
 metadata: {}
 package: "com.azure.ai.projects.models"
-artifact: com.azure:azure-ai-projects:2.10.0
+artifact: com.azure:azure-ai-projects:2.11.0

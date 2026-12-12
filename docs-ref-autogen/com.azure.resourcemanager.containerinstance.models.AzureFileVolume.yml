@@ -111,15 +111,15 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.containerinstance.models.AzureFileVolume.userAssignedIdentityClientId()"
-  fullName: "com.azure.resourcemanager.containerinstance.models.AzureFileVolume.userAssignedIdentityClientId()"
-  name: "userAssignedIdentityClientId()"
-  nameWithType: "AzureFileVolume.userAssignedIdentityClientId()"
-  summary: "Get the user<wbr>Assigned<wbr>Identity<wbr>Client<wbr>Id property: The client id of the user-assigned managed identity that has access to the Azure File share."
-  syntax: "public String userAssignedIdentityClientId()"
-  desc: "Get the userAssignedIdentityClientId property: The client id of the user-assigned managed identity that has access to the Azure File share."
+- uid: "com.azure.resourcemanager.containerinstance.models.AzureFileVolume.userManagedIdentityClientId()"
+  fullName: "com.azure.resourcemanager.containerinstance.models.AzureFileVolume.userManagedIdentityClientId()"
+  name: "userManagedIdentityClientId()"
+  nameWithType: "AzureFileVolume.userManagedIdentityClientId()"
+  summary: "Get the user<wbr>Managed<wbr>Identity<wbr>Client<wbr>Id property: The client id of the user-assigned managed identity that has access to the Azure File share."
+  syntax: "public String userManagedIdentityClientId()"
+  desc: "Get the userManagedIdentityClientId property: The client id of the user-assigned managed identity that has access to the Azure File share."
   returns:
-    description: "the userAssignedIdentityClientId value."
+    description: "the userManagedIdentityClientId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.containerinstance.models.AzureFileVolume.validate()"
   fullName: "com.azure.resourcemanager.containerinstance.models.AzureFileVolume.validate()"
@@ -198,17 +198,17 @@ methods:
   returns:
     description: "the AzureFileVolume object itself."
     type: "<xref href=\"com.azure.resourcemanager.containerinstance.models.AzureFileVolume?alt=com.azure.resourcemanager.containerinstance.models.AzureFileVolume&text=AzureFileVolume\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.containerinstance.models.AzureFileVolume.withUserAssignedIdentityClientId(java.lang.String)"
-  fullName: "com.azure.resourcemanager.containerinstance.models.AzureFileVolume.withUserAssignedIdentityClientId(String userAssignedIdentityClientId)"
-  name: "withUserAssignedIdentityClientId(String userAssignedIdentityClientId)"
-  nameWithType: "AzureFileVolume.withUserAssignedIdentityClientId(String userAssignedIdentityClientId)"
-  summary: "Set the user<wbr>Assigned<wbr>Identity<wbr>Client<wbr>Id property: The client id of the user-assigned managed identity that has access to the Azure File share."
+- uid: "com.azure.resourcemanager.containerinstance.models.AzureFileVolume.withUserManagedIdentityClientId(java.lang.String)"
+  fullName: "com.azure.resourcemanager.containerinstance.models.AzureFileVolume.withUserManagedIdentityClientId(String userManagedIdentityClientId)"
+  name: "withUserManagedIdentityClientId(String userManagedIdentityClientId)"
+  nameWithType: "AzureFileVolume.withUserManagedIdentityClientId(String userManagedIdentityClientId)"
+  summary: "Set the user<wbr>Managed<wbr>Identity<wbr>Client<wbr>Id property: The client id of the user-assigned managed identity that has access to the Azure File share."
   parameters:
-  - description: "the userAssignedIdentityClientId value to set."
-    name: "userAssignedIdentityClientId"
+  - description: "the userManagedIdentityClientId value to set."
+    name: "userManagedIdentityClientId"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  syntax: "public AzureFileVolume withUserAssignedIdentityClientId(String userAssignedIdentityClientId)"
-  desc: "Set the userAssignedIdentityClientId property: The client id of the user-assigned managed identity that has access to the Azure File share."
+  syntax: "public AzureFileVolume withUserManagedIdentityClientId(String userManagedIdentityClientId)"
+  desc: "Set the userManagedIdentityClientId property: The client id of the user-assigned managed identity that has access to the Azure File share."
   returns:
     description: "the AzureFileVolume object itself."
     type: "<xref href=\"com.azure.resourcemanager.containerinstance.models.AzureFileVolume?alt=com.azure.resourcemanager.containerinstance.models.AzureFileVolume&text=AzureFileVolume\" data-throw-if-not-resolved=\"False\" />"
@@ -218,4 +218,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.containerinstance.models.AzureFileVolume?alt=com.azure.resourcemanager.containerinstance.models.AzureFileVolume&text=AzureFileVolume\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.containerinstance.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-containerinstance:2.55.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-containerinstance:2.56.0

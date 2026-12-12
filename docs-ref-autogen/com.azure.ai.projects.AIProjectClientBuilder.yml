@@ -62,7 +62,7 @@ methods:
   nameWithType: "AIProjectClientBuilder.beta()"
   summary: "Returns the sub-builder used to create beta clients for preview-only service areas."
   syntax: "public AIProjectClientBuilder.BetaAIProjectClientBuilder beta()"
-  desc: "Returns the sub-builder used to create beta clients for preview-only service areas.\n\nThe returned builder uses the configuration set on this builder, including endpoint, credential, HTTP pipeline, policies, retry settings, logging options, client options, and service version. Use this method when you want to build a client whose type is prefixed with `Beta`, such as <xref uid=\"com.azure.ai.projects.BetaModelsClient\" data-throw-if-not-resolved=\"false\" data-raw-source=\"BetaModelsClient\"></xref>, <xref uid=\"com.azure.ai.projects.BetaRedTeamsClient\" data-throw-if-not-resolved=\"false\" data-raw-source=\"BetaRedTeamsClient\"></xref>, <xref uid=\"com.azure.ai.projects.BetaSkillsClient\" data-throw-if-not-resolved=\"false\" data-raw-source=\"BetaSkillsClient\"></xref>, or their async counterparts.\n\nClients created by this sub-builder automatically opt in to the preview service area they target by adding the required `Foundry-Features` header. Calling <xref uid=\"com.azure.ai.projects.AIProjectClientBuilder.allowPreview(boolean)\" data-throw-if-not-resolved=\"false\" data-raw-source=\"#allowPreview(boolean)\"></xref> is not required for these clients; that setting only controls supported preview behavior on non-beta clients."
+  desc: "Returns the sub-builder used to create beta clients for preview-only service areas.\n\nThe returned builder uses the configuration set on this builder, including endpoint, credential, HTTP pipeline, policies, retry settings, logging options, client options, and service version. Use this method when you want to build a client whose type is prefixed with `Beta`, such as <xref uid=\"com.azure.ai.projects.BetaModelsClient\" data-throw-if-not-resolved=\"false\" data-raw-source=\"BetaModelsClient\"></xref>, <xref uid=\"com.azure.ai.projects.BetaRedTeamsClient\" data-throw-if-not-resolved=\"false\" data-raw-source=\"BetaRedTeamsClient\"></xref> or their async counterparts.\n\nClients created by this sub-builder automatically opt in to the preview service area they target by adding the required `Foundry-Features` header. Calling <xref uid=\"com.azure.ai.projects.AIProjectClientBuilder.allowPreview(boolean)\" data-throw-if-not-resolved=\"false\" data-raw-source=\"#allowPreview(boolean)\"></xref> is not required for these clients; that setting only controls supported preview behavior on non-beta clients."
   returns:
     description: "a builder for creating beta AI Projects service clients."
     type: "<xref href=\"com.azure.ai.projects.AIProjectClientBuilder.BetaAIProjectClientBuilder?alt=com.azure.ai.projects.AIProjectClientBuilder.BetaAIProjectClientBuilder&text=BetaAIProjectClientBuilder\" data-throw-if-not-resolved=\"False\" />"
@@ -254,6 +254,26 @@ methods:
   returns:
     description: "an instance of OpenAIClient"
     type: "<xref href=\"com.openai.client.OpenAIClient?alt=com.openai.client.OpenAIClient&text=OpenAIClient\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.ai.projects.AIProjectClientBuilder.buildSkillsAsyncClient()"
+  fullName: "com.azure.ai.projects.AIProjectClientBuilder.buildSkillsAsyncClient()"
+  name: "buildSkillsAsyncClient()"
+  nameWithType: "AIProjectClientBuilder.buildSkillsAsyncClient()"
+  summary: "Builds an instance of Skills<wbr>Async<wbr>Client class."
+  syntax: "public SkillsAsyncClient buildSkillsAsyncClient()"
+  desc: "Builds an instance of SkillsAsyncClient class."
+  returns:
+    description: "an instance of SkillsAsyncClient."
+    type: "<xref href=\"com.azure.ai.projects.SkillsAsyncClient?alt=com.azure.ai.projects.SkillsAsyncClient&text=SkillsAsyncClient\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.ai.projects.AIProjectClientBuilder.buildSkillsClient()"
+  fullName: "com.azure.ai.projects.AIProjectClientBuilder.buildSkillsClient()"
+  name: "buildSkillsClient()"
+  nameWithType: "AIProjectClientBuilder.buildSkillsClient()"
+  summary: "Builds an instance of Skills<wbr>Client class."
+  syntax: "public SkillsClient buildSkillsClient()"
+  desc: "Builds an instance of SkillsClient class."
+  returns:
+    description: "an instance of SkillsClient."
+    type: "<xref href=\"com.azure.ai.projects.SkillsClient?alt=com.azure.ai.projects.SkillsClient&text=SkillsClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.projects.AIProjectClientBuilder.clientOptions(com.azure.core.util.ClientOptions)"
   fullName: "com.azure.ai.projects.AIProjectClientBuilder.clientOptions(ClientOptions clientOptions)"
   name: "clientOptions(ClientOptions clientOptions)"
@@ -387,4 +407,4 @@ implements:
 - "<xref href=\"com.azure.core.client.traits.TokenCredentialTrait?alt=com.azure.core.client.traits.TokenCredentialTrait&text=TokenCredentialTrait\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.projects.AIProjectClientBuilder?alt=com.azure.ai.projects.AIProjectClientBuilder&text=AIProjectClientBuilder\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.ai.projects"
-artifact: com.azure:azure-ai-projects:2.10.0
+artifact: com.azure:azure-ai-projects:2.11.0

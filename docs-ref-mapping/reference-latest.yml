@@ -917,10 +917,6 @@
         - com.azure.resourcemanager.dataprotection.fluent
         - com.azure.resourcemanager.dataprotection.fluent.models
         - com.azure.resourcemanager.dataprotection.models
-        - com.azure.resourcemanager.dataprotection
-        - com.azure.resourcemanager.dataprotection.fluent
-        - com.azure.resourcemanager.dataprotection.fluent.models
-        - com.azure.resourcemanager.dataprotection.models
   - name: Database Migration Service
     href: ~/docs-ref-services/latest/database-migration-service.md
     landingPageType: Service
@@ -2126,10 +2122,6 @@
         - com.azure.resourcemanager.netapp.fluent
         - com.azure.resourcemanager.netapp.fluent.models
         - com.azure.resourcemanager.netapp.models
-        - com.azure.resourcemanager.netapp
-        - com.azure.resourcemanager.netapp.fluent
-        - com.azure.resourcemanager.netapp.fluent.models
-        - com.azure.resourcemanager.netapp.models
   - name: Network
     href: ~/docs-ref-services/latest/network.md
     landingPageType: Service
@@ -2243,6 +2235,10 @@
       - name: Resource Management - Palo Alto Networks - Next Generation Firewall
         href: ~/docs-ref-services/latest/resourcemanager-paloaltonetworks-ngfw-readme.md
         children:
+        - com.azure.resourcemanager.paloaltonetworks.ngfw
+        - com.azure.resourcemanager.paloaltonetworks.ngfw.fluent
+        - com.azure.resourcemanager.paloaltonetworks.ngfw.fluent.models
+        - com.azure.resourcemanager.paloaltonetworks.ngfw.models
         - com.azure.resourcemanager.paloaltonetworks.ngfw
         - com.azure.resourcemanager.paloaltonetworks.ngfw.fluent
         - com.azure.resourcemanager.paloaltonetworks.ngfw.fluent.models
@@ -2619,10 +2615,6 @@
       - name: Resource Management - Resource Health
         href: ~/docs-ref-services/latest/resourcemanager-resourcehealth-readme.md
         children:
-        - com.azure.resourcemanager.resourcehealth
-        - com.azure.resourcemanager.resourcehealth.fluent
-        - com.azure.resourcemanager.resourcehealth.fluent.models
-        - com.azure.resourcemanager.resourcehealth.models
         - com.azure.resourcemanager.resourcehealth
         - com.azure.resourcemanager.resourcehealth.fluent
         - com.azure.resourcemanager.resourcehealth.fluent.models

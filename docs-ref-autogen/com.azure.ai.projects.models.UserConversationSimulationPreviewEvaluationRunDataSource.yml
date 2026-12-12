@@ -171,4 +171,4 @@ type: "class"
 desc: "Preview form of \\`azure\\_ai\\_user\\_conversation\\_simulation\\`. Returned only for rules backed by existing preview schedules; rejected on create and update."
 metadata: {}
 package: "com.azure.ai.projects.models"
-artifact: com.azure:azure-ai-projects:2.10.0
+artifact: com.azure:azure-ai-projects:2.11.0

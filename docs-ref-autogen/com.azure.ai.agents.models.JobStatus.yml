@@ -97,7 +97,7 @@ fields:
   field:
     type: "<xref href=\"com.azure.ai.agents.models.JobStatus?alt=com.azure.ai.agents.models.JobStatus&text=JobStatus\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final JobStatus SKIPPED"
-  desc: "Job was skipped."
+  desc: "Job was skipped. This is terminal, but does not indicate that the requested work was performed."
 - uid: "com.azure.ai.agents.models.JobStatus.SUCCEEDED"
   fullName: "com.azure.ai.agents.models.JobStatus.SUCCEEDED"
   name: "SUCCEEDED"
@@ -143,4 +143,4 @@ type: "class"
 desc: "Extensible status values shared by Foundry jobs."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.10.0
+artifact: com.azure:azure-ai-agents:2.11.0
