@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-relay",
-  "Version": "1.2.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.2.0-alpha.20261211.1",
+  "DevVersion": "1.2.0-alpha.20261211.1",
   "DirectoryPath": "sdk/relay/azure-resourcemanager-relay",
   "ServiceDirectory": "relay",
   "ReadMePath": "sdk/relay/azure-resourcemanager-relay/README.md",
@@ -10,21 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-relay",
-  "ReleaseStatus": "2026-10-26",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
+    "groupId": "com.azure.resourcemanager",
     "safeName": "azureresourcemanagerrelay",
+    "name": "azure-resourcemanager-relay",
     "triggeringPaths": [
       "/sdk/relay/ci.yml"
-    ],
-    "groupId": "com.azure.resourcemanager",
-    "name": "azure-resourcemanager-relay"
+    ]
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/relay/resource-manager/Microsoft.Relay/Relay",
+  "ApiHash": "0cbfe5678b823d621fbdfd3c9ce6fa46006926cfe0bb144f5b71f0f41053d6f4",
   "Namespaces": [
     "com.azure.resourcemanager.relay",
     "com.azure.resourcemanager.relay.fluent",
