@@ -1,10 +1,10 @@
 ---
 title: Azure Attestation SDK for Java
 description: Reference for Azure Attestation SDK for Java
-ms.date: 12/10/2026
+ms.date: 12/12/2026
 ms.topic: reference
 ms.devlang: java
-ms.service: azure-resource-manager
+ms.service: attestation
 ---
 # Azure Attestation SDK for Java - preview
 ## Packages - preview
