@@ -1,0 +1,34 @@
+{
+  "Name": "azure-identity-extensions",
+  "Version": "1.4.0-alpha.20261211.1",
+  "DevVersion": "1.4.0-alpha.20261211.1",
+  "DirectoryPath": "sdk/identity/azure-identity-extensions",
+  "ServiceDirectory": "identity/azure-identity-extensions",
+  "ReadMePath": "sdk/identity/azure-identity-extensions/README.md",
+  "ChangeLogPath": "sdk/identity/azure-identity-extensions/CHANGELOG.md",
+  "Group": "com.azure",
+  "SdkType": "client",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-identity-extensions",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "name": "azure-identity-extensions",
+    "releaseInBatch": "${{ parameters.release_azureidentityextensions }}",
+    "groupId": "com.azure",
+    "safeName": "azureidentityextensions",
+    "triggeringPaths": [
+      "/sdk/identity/azure-identity-extensions/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "b722700fbd815d03e66dc8d51a9123533907f2d6508b440f5320f41c3744a455",
+  "Namespaces": [
+    "com.azure.identity.extensions.jdbc.mysql",
+    "com.azure.identity.extensions.jdbc.postgresql"
+  ]
+}
