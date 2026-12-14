@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-operationsmanagement",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261214.1",
+  "DevVersion": "1.0.0-alpha.20261214.1",
   "DirectoryPath": "sdk/operationsmanagement/azure-resourcemanager-operationsmanagement",
   "ServiceDirectory": "operationsmanagement",
   "ReadMePath": "sdk/operationsmanagement/azure-resourcemanager-operationsmanagement/README.md",
@@ -10,14 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-operationsmanagement",
-  "ReleaseStatus": "2024-10-17",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
     "name": "azure-resourcemanager-operationsmanagement",
     "groupId": "com.azure.resourcemanager",
+    "triggeringPaths": [
+      "/sdk/operationsmanagement/ci.yml"
+    ],
     "safeName": "azureresourcemanageroperationsmanagement"
   },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "152e9221114d7f5945ef2bffa3340b83b7ed6b2fbdac176e64821f7e18f705b4",
   "Namespaces": [
     "com.azure.resourcemanager.operationsmanagement",
     "com.azure.resourcemanager.operationsmanagement.fluent",
