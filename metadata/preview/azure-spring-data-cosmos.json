@@ -1,7 +1,7 @@
 {
   "Name": "azure-spring-data-cosmos",
-  "Version": "7.0.0-beta.1",
-  "DevVersion": null,
+  "Version": "7.6.0-alpha.20261213.1",
+  "DevVersion": "7.6.0-alpha.20261213.1",
   "DirectoryPath": "sdk/spring/azure-spring-data-cosmos",
   "ServiceDirectory": "spring",
   "ReadMePath": "sdk/spring/azure-spring-data-cosmos/README.md",
@@ -10,22 +10,23 @@
   "SdkType": "spring",
   "IsNewSdk": true,
   "ArtifactName": "azure-spring-data-cosmos",
-  "ReleaseStatus": "2025-12-23",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
+    "groupId": "com.azure",
     "name": "azure-spring-data-cosmos",
-    "releaseInBatch": "${{ parameters.release_azurespringdatacosmos }}",
     "triggeringPaths": [
       "/sdk/spring/ci.yml"
     ],
-    "safeName": "azurespringdatacosmos",
-    "groupId": "com.azure"
+    "releaseInBatch": "${{ parameters.release_azurespringdatacosmos }}",
+    "safeName": "azurespringdatacosmos"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": null,
+  "ApiHash": "8c4b7b84039c836236082ed9306dc1225049b208935b2bce71ef9d4f92461625",
   "Namespaces": [
     "com.azure.spring.data.cosmos",
     "com.azure.spring.data.cosmos.common",
