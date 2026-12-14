@@ -1,7 +1,7 @@
 {
   "Name": "azure-storage-file-share",
-  "Version": "12.34.0-beta.1",
-  "DevVersion": null,
+  "Version": "12.34.0-alpha.20261214.1",
+  "DevVersion": "12.34.0-alpha.20261214.1",
   "DirectoryPath": "sdk/storage/azure-storage-file-share",
   "ServiceDirectory": "storage",
   "ReadMePath": "sdk/storage/azure-storage-file-share/README.md",
@@ -10,33 +10,34 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-storage-file-share",
-  "ReleaseStatus": "2026-11-05",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-storage-perf",
     "com.azure:perf-test-core"
   ],
   "ArtifactDetails": {
+    "releaseInBatch": "${{ parameters.release_azurestoragefileshare }}",
     "groupId": "com.azure",
-    "safeName": "azurestoragefileshare",
     "triggeringPaths": [
       "/sdk/storage/ci.yml"
     ],
     "name": "azure-storage-file-share",
-    "releaseInBatch": "${{ parameters.release_azurestoragefileshare }}"
+    "safeName": "azurestoragefileshare"
   },
   "CIParameters": {
     "CIMatrixConfigs": [
       {
         "Path": "sdk/storage/platform-matrix-ci.json",
         "Name": "Storage_ci",
-        "NonSparseParameters": "Agent",
         "Selection": "sparse",
-        "GenerateVMJobs": true
+        "GenerateVMJobs": true,
+        "NonSparseParameters": "Agent"
       }
     ]
   },
   "SpecProjectPath": null,
+  "ApiHash": "a5c3ae17e69d101e28962f01e4e921765a0b79d2c7bbc67d287edb395efa6b50",
   "Namespaces": [
     "com.azure.storage.file.share",
     "com.azure.storage.file.share.models",
