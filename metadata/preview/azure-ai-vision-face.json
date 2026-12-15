@@ -1,7 +1,7 @@
 {
   "Name": "azure-ai-vision-face",
-  "Version": "1.0.0-beta.2",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261215.1",
+  "DevVersion": "1.0.0-alpha.20261215.1",
   "DirectoryPath": "sdk/face/azure-ai-vision-face",
   "ServiceDirectory": "face",
   "ReadMePath": "sdk/face/azure-ai-vision-face/README.md",
@@ -10,15 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-ai-vision-face",
-  "ReleaseStatus": "2024-10-23",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
     "name": "azure-ai-vision-face",
+    "releaseInBatch": "${{ parameters.release_azureaivisionface }}",
     "groupId": "com.azure",
     "safeName": "azureaivisionface",
-    "releaseInBatch": "${{ parameters.release_azureaivisionface }}"
+    "triggeringPaths": [
+      "/sdk/face/ci.yml"
+    ]
   },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/ai/Face",
+  "ApiHash": "366944a69adf6aca6a16673a75168ececc438ebcce16724cbcfe6ee2fb650278",
   "Namespaces": [
     "com.azure.ai.vision.face",
     "com.azure.ai.vision.face.administration",
