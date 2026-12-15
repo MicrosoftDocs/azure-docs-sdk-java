@@ -95,4 +95,4 @@ type: "class"
 desc: "Update Settings. Enabled - Resource should inherit configurations from parent. Disabled - Resource should not inherit configurations from parent."
 metadata: {}
 package: "com.azure.resourcemanager.security.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-security:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-security:1.1.0-alpha.20261214.1

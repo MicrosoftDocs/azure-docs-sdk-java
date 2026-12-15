@@ -42,38 +42,38 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.TriggerType.EVENT"
   name: "EVENT"
   nameWithType: "TriggerType.EVENT"
-  summary: "Static value Event for Trigger<wbr>Type."
+  summary: "Event."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.TriggerType?alt=com.azure.resourcemanager.appcontainers.models.TriggerType&text=TriggerType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final TriggerType EVENT"
-  desc: "Static value Event for TriggerType."
+  desc: "Event."
 - uid: "com.azure.resourcemanager.appcontainers.models.TriggerType.MANUAL"
   fullName: "com.azure.resourcemanager.appcontainers.models.TriggerType.MANUAL"
   name: "MANUAL"
   nameWithType: "TriggerType.MANUAL"
-  summary: "Static value Manual for Trigger<wbr>Type."
+  summary: "Manual."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.TriggerType?alt=com.azure.resourcemanager.appcontainers.models.TriggerType&text=TriggerType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final TriggerType MANUAL"
-  desc: "Static value Manual for TriggerType."
+  desc: "Manual."
 - uid: "com.azure.resourcemanager.appcontainers.models.TriggerType.SCHEDULE"
   fullName: "com.azure.resourcemanager.appcontainers.models.TriggerType.SCHEDULE"
   name: "SCHEDULE"
   nameWithType: "TriggerType.SCHEDULE"
-  summary: "Static value Schedule for Trigger<wbr>Type."
+  summary: "Schedule."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.TriggerType?alt=com.azure.resourcemanager.appcontainers.models.TriggerType&text=TriggerType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final TriggerType SCHEDULE"
-  desc: "Static value Schedule for TriggerType."
+  desc: "Schedule."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.TriggerType.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.TriggerType.fromString(String name)"
@@ -107,4 +107,4 @@ type: "class"
 desc: "Trigger type of the job."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

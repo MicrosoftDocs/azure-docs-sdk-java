@@ -34,9 +34,9 @@ methods:
   fullName: "com.azure.resourcemanager.notificationhubs.models.Sku.capacity()"
   name: "capacity()"
   nameWithType: "Sku.capacity()"
-  summary: "Get the capacity property: Gets or sets the capacity of the resource."
+  summary: "Get the capacity property: The capacity of the resource."
   syntax: "public Integer capacity()"
-  desc: "Get the capacity property: Gets or sets the capacity of the resource."
+  desc: "Get the capacity property: The capacity of the resource."
   returns:
     description: "the capacity value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
@@ -44,9 +44,9 @@ methods:
   fullName: "com.azure.resourcemanager.notificationhubs.models.Sku.family()"
   name: "family()"
   nameWithType: "Sku.family()"
-  summary: "Get the family property: Gets or sets the Sku Family."
+  summary: "Get the family property: The Sku Family."
   syntax: "public String family()"
-  desc: "Get the family property: Gets or sets the Sku Family."
+  desc: "Get the family property: The Sku Family."
   returns:
     description: "the family value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -73,9 +73,9 @@ methods:
   fullName: "com.azure.resourcemanager.notificationhubs.models.Sku.name()"
   name: "name()"
   nameWithType: "Sku.name()"
-  summary: "Get the name property: Namespace SKU name."
+  summary: "Get the name property: Name of the notification hub sku."
   syntax: "public SkuName name()"
-  desc: "Get the name property: Namespace SKU name."
+  desc: "Get the name property: Name of the notification hub sku."
   returns:
     description: "the name value."
     type: "<xref href=\"com.azure.resourcemanager.notificationhubs.models.SkuName?alt=com.azure.resourcemanager.notificationhubs.models.SkuName&text=SkuName\" data-throw-if-not-resolved=\"False\" />"
@@ -83,9 +83,9 @@ methods:
   fullName: "com.azure.resourcemanager.notificationhubs.models.Sku.size()"
   name: "size()"
   nameWithType: "Sku.size()"
-  summary: "Get the size property: Gets or sets the Sku size."
+  summary: "Get the size property: The Sku size."
   syntax: "public String size()"
-  desc: "Get the size property: Gets or sets the Sku size."
+  desc: "Get the size property: The Sku size."
   returns:
     description: "the size value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -93,9 +93,9 @@ methods:
   fullName: "com.azure.resourcemanager.notificationhubs.models.Sku.tier()"
   name: "tier()"
   nameWithType: "Sku.tier()"
-  summary: "Get the tier property: Gets or sets the tier of particular sku."
+  summary: "Get the tier property: The tier of particular sku."
   syntax: "public String tier()"
-  desc: "Get the tier property: Gets or sets the tier of particular sku."
+  desc: "Get the tier property: The tier of particular sku."
   returns:
     description: "the tier value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -122,13 +122,13 @@ methods:
   fullName: "com.azure.resourcemanager.notificationhubs.models.Sku.withCapacity(Integer capacity)"
   name: "withCapacity(Integer capacity)"
   nameWithType: "Sku.withCapacity(Integer capacity)"
-  summary: "Set the capacity property: Gets or sets the capacity of the resource."
+  summary: "Set the capacity property: The capacity of the resource."
   parameters:
   - description: "the capacity value to set."
     name: "capacity"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
   syntax: "public Sku withCapacity(Integer capacity)"
-  desc: "Set the capacity property: Gets or sets the capacity of the resource."
+  desc: "Set the capacity property: The capacity of the resource."
   returns:
     description: "the Sku object itself."
     type: "<xref href=\"com.azure.resourcemanager.notificationhubs.models.Sku?alt=com.azure.resourcemanager.notificationhubs.models.Sku&text=Sku\" data-throw-if-not-resolved=\"False\" />"
@@ -136,13 +136,13 @@ methods:
   fullName: "com.azure.resourcemanager.notificationhubs.models.Sku.withFamily(String family)"
   name: "withFamily(String family)"
   nameWithType: "Sku.withFamily(String family)"
-  summary: "Set the family property: Gets or sets the Sku Family."
+  summary: "Set the family property: The Sku Family."
   parameters:
   - description: "the family value to set."
     name: "family"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public Sku withFamily(String family)"
-  desc: "Set the family property: Gets or sets the Sku Family."
+  desc: "Set the family property: The Sku Family."
   returns:
     description: "the Sku object itself."
     type: "<xref href=\"com.azure.resourcemanager.notificationhubs.models.Sku?alt=com.azure.resourcemanager.notificationhubs.models.Sku&text=Sku\" data-throw-if-not-resolved=\"False\" />"
@@ -150,13 +150,13 @@ methods:
   fullName: "com.azure.resourcemanager.notificationhubs.models.Sku.withName(SkuName name)"
   name: "withName(SkuName name)"
   nameWithType: "Sku.withName(SkuName name)"
-  summary: "Set the name property: Namespace SKU name."
+  summary: "Set the name property: Name of the notification hub sku."
   parameters:
   - description: "the name value to set."
     name: "name"
     type: "<xref href=\"com.azure.resourcemanager.notificationhubs.models.SkuName?alt=com.azure.resourcemanager.notificationhubs.models.SkuName&text=SkuName\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public Sku withName(SkuName name)"
-  desc: "Set the name property: Namespace SKU name."
+  desc: "Set the name property: Name of the notification hub sku."
   returns:
     description: "the Sku object itself."
     type: "<xref href=\"com.azure.resourcemanager.notificationhubs.models.Sku?alt=com.azure.resourcemanager.notificationhubs.models.Sku&text=Sku\" data-throw-if-not-resolved=\"False\" />"
@@ -164,13 +164,13 @@ methods:
   fullName: "com.azure.resourcemanager.notificationhubs.models.Sku.withSize(String size)"
   name: "withSize(String size)"
   nameWithType: "Sku.withSize(String size)"
-  summary: "Set the size property: Gets or sets the Sku size."
+  summary: "Set the size property: The Sku size."
   parameters:
   - description: "the size value to set."
     name: "size"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public Sku withSize(String size)"
-  desc: "Set the size property: Gets or sets the Sku size."
+  desc: "Set the size property: The Sku size."
   returns:
     description: "the Sku object itself."
     type: "<xref href=\"com.azure.resourcemanager.notificationhubs.models.Sku?alt=com.azure.resourcemanager.notificationhubs.models.Sku&text=Sku\" data-throw-if-not-resolved=\"False\" />"
@@ -178,13 +178,13 @@ methods:
   fullName: "com.azure.resourcemanager.notificationhubs.models.Sku.withTier(String tier)"
   name: "withTier(String tier)"
   nameWithType: "Sku.withTier(String tier)"
-  summary: "Set the tier property: Gets or sets the tier of particular sku."
+  summary: "Set the tier property: The tier of particular sku."
   parameters:
   - description: "the tier value to set."
     name: "tier"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public Sku withTier(String tier)"
-  desc: "Set the tier property: Gets or sets the tier of particular sku."
+  desc: "Set the tier property: The tier of particular sku."
   returns:
     description: "the Sku object itself."
     type: "<xref href=\"com.azure.resourcemanager.notificationhubs.models.Sku?alt=com.azure.resourcemanager.notificationhubs.models.Sku&text=Sku\" data-throw-if-not-resolved=\"False\" />"
@@ -194,4 +194,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.notificationhubs.models.Sku?alt=com.azure.resourcemanager.notificationhubs.models.Sku&text=Sku\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.notificationhubs.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-notificationhubs:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-notificationhubs:1.1.0-alpha.20261214.1

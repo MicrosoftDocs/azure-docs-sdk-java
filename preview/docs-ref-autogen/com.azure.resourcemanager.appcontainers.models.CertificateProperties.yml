@@ -40,16 +40,6 @@ methods:
   returns:
     description: "the certificateKeyVaultProperties value."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.CertificateKeyVaultProperties?alt=com.azure.resourcemanager.appcontainers.models.CertificateKeyVaultProperties&text=CertificateKeyVaultProperties\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.CertificateProperties.certificateType()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.CertificateProperties.certificateType()"
-  name: "certificateType()"
-  nameWithType: "CertificateProperties.certificateType()"
-  summary: "Get the certificate<wbr>Type property: The type of the certificate."
-  syntax: "public CertificateType certificateType()"
-  desc: "Get the certificateType property: The type of the certificate. Allowed values are \\`ServerSSLCertificate\\` and \\`ImagePullTrustedCA\\`."
-  returns:
-    description: "the certificateType value."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.CertificateType?alt=com.azure.resourcemanager.appcontainers.models.CertificateType&text=CertificateType\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.appcontainers.models.CertificateProperties.deploymentErrors()"
   fullName: "com.azure.resourcemanager.appcontainers.models.CertificateProperties.deploymentErrors()"
   name: "deploymentErrors()"
@@ -191,13 +181,6 @@ methods:
   returns:
     description: "the valid value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
-- uid: "com.azure.resourcemanager.appcontainers.models.CertificateProperties.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.CertificateProperties.validate()"
-  name: "validate()"
-  nameWithType: "CertificateProperties.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.appcontainers.models.CertificateProperties.value()"
   fullName: "com.azure.resourcemanager.appcontainers.models.CertificateProperties.value()"
   name: "value()"
@@ -219,20 +202,6 @@ methods:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.CertificateKeyVaultProperties?alt=com.azure.resourcemanager.appcontainers.models.CertificateKeyVaultProperties&text=CertificateKeyVaultProperties\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public CertificateProperties withCertificateKeyVaultProperties(CertificateKeyVaultProperties certificateKeyVaultProperties)"
   desc: "Set the certificateKeyVaultProperties property: Properties for a certificate stored in a Key Vault."
-  returns:
-    description: "the CertificateProperties object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.CertificateProperties?alt=com.azure.resourcemanager.appcontainers.models.CertificateProperties&text=CertificateProperties\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.CertificateProperties.withCertificateType(com.azure.resourcemanager.appcontainers.models.CertificateType)"
-  fullName: "com.azure.resourcemanager.appcontainers.models.CertificateProperties.withCertificateType(CertificateType certificateType)"
-  name: "withCertificateType(CertificateType certificateType)"
-  nameWithType: "CertificateProperties.withCertificateType(CertificateType certificateType)"
-  summary: "Set the certificate<wbr>Type property: The type of the certificate."
-  parameters:
-  - description: "the certificateType value to set."
-    name: "certificateType"
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.CertificateType?alt=com.azure.resourcemanager.appcontainers.models.CertificateType&text=CertificateType\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public CertificateProperties withCertificateType(CertificateType certificateType)"
-  desc: "Set the certificateType property: The type of the certificate. Allowed values are \\`ServerSSLCertificate\\` and \\`ImagePullTrustedCA\\`."
   returns:
     description: "the CertificateProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.CertificateProperties?alt=com.azure.resourcemanager.appcontainers.models.CertificateProperties&text=CertificateProperties\" data-throw-if-not-resolved=\"False\" />"
@@ -270,4 +239,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.CertificateProperties?alt=com.azure.resourcemanager.appcontainers.models.CertificateProperties&text=CertificateProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

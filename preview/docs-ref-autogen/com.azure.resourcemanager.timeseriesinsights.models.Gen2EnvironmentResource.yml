@@ -295,4 +295,4 @@ type: "class"
 desc: "An environment is a set of time-series data available for query, and is the top level Azure Time Series Insights resource. Gen2 environments do not have set data retention limits."
 metadata: {}
 package: "com.azure.resourcemanager.timeseriesinsights.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-timeseriesinsights:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-timeseriesinsights:1.1.0-alpha.20261214.1

@@ -26,7 +26,7 @@ methods:
   syntax: "public abstract SyncPoller<PollResult<FrontDoorInner>,FrontDoorInner> beginCreateOrUpdate(String resourceGroupName, String frontDoorName, FrontDoorInner frontDoorParameters)"
   desc: "Creates a new Front Door with a Front Door name under the specified subscription and resource group."
   returns:
-    description: "the <xref uid=\"com.azure.core.util.polling.SyncPoller\" data-throw-if-not-resolved=\"false\" data-raw-source=\"SyncPoller\"></xref> for polling of front Door represents a collection of backend endpoints to route\n     traffic to along with rules that specify how traffic is sent there."
+    description: "the <xref uid=\"com.azure.core.util.polling.SyncPoller\" data-throw-if-not-resolved=\"false\" data-raw-source=\"SyncPoller\"></xref> for polling of front Door represents a collection of backend endpoints to route\n traffic to along with rules that specify how traffic is sent there."
     type: "<xref href=\"com.azure.core.util.polling.SyncPoller?alt=com.azure.core.util.polling.SyncPoller&text=SyncPoller\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.core.management.polling.PollResult?alt=com.azure.core.management.polling.PollResult&text=PollResult\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.frontdoor.fluent.models.FrontDoorInner?alt=com.azure.resourcemanager.frontdoor.fluent.models.FrontDoorInner&text=FrontDoorInner\" data-throw-if-not-resolved=\"False\" />&gt;,<xref href=\"com.azure.resourcemanager.frontdoor.fluent.models.FrontDoorInner?alt=com.azure.resourcemanager.frontdoor.fluent.models.FrontDoorInner&text=FrontDoorInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.frontdoor.fluent.FrontDoorsClient.beginCreateOrUpdate(java.lang.String,java.lang.String,com.azure.resourcemanager.frontdoor.fluent.models.FrontDoorInner,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.frontdoor.fluent.FrontDoorsClient.beginCreateOrUpdate(String resourceGroupName, String frontDoorName, FrontDoorInner frontDoorParameters, Context context)"
@@ -51,7 +51,7 @@ methods:
   syntax: "public abstract SyncPoller<PollResult<FrontDoorInner>,FrontDoorInner> beginCreateOrUpdate(String resourceGroupName, String frontDoorName, FrontDoorInner frontDoorParameters, Context context)"
   desc: "Creates a new Front Door with a Front Door name under the specified subscription and resource group."
   returns:
-    description: "the <xref uid=\"com.azure.core.util.polling.SyncPoller\" data-throw-if-not-resolved=\"false\" data-raw-source=\"SyncPoller\"></xref> for polling of front Door represents a collection of backend endpoints to route\n     traffic to along with rules that specify how traffic is sent there."
+    description: "the <xref uid=\"com.azure.core.util.polling.SyncPoller\" data-throw-if-not-resolved=\"false\" data-raw-source=\"SyncPoller\"></xref> for polling of front Door represents a collection of backend endpoints to route\n traffic to along with rules that specify how traffic is sent there."
     type: "<xref href=\"com.azure.core.util.polling.SyncPoller?alt=com.azure.core.util.polling.SyncPoller&text=SyncPoller\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.core.management.polling.PollResult?alt=com.azure.core.management.polling.PollResult&text=PollResult\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.frontdoor.fluent.models.FrontDoorInner?alt=com.azure.resourcemanager.frontdoor.fluent.models.FrontDoorInner&text=FrontDoorInner\" data-throw-if-not-resolved=\"False\" />&gt;,<xref href=\"com.azure.resourcemanager.frontdoor.fluent.models.FrontDoorInner?alt=com.azure.resourcemanager.frontdoor.fluent.models.FrontDoorInner&text=FrontDoorInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.frontdoor.fluent.FrontDoorsClient.beginDelete(java.lang.String,java.lang.String)"
   fullName: "com.azure.resourcemanager.frontdoor.fluent.FrontDoorsClient.beginDelete(String resourceGroupName, String frontDoorName)"
@@ -114,7 +114,7 @@ methods:
   syntax: "public abstract FrontDoorInner createOrUpdate(String resourceGroupName, String frontDoorName, FrontDoorInner frontDoorParameters)"
   desc: "Creates a new Front Door with a Front Door name under the specified subscription and resource group."
   returns:
-    description: "front Door represents a collection of backend endpoints to route traffic to along with rules that specify\n     how traffic is sent there."
+    description: "front Door represents a collection of backend endpoints to route traffic to along with rules that specify\n how traffic is sent there."
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.fluent.models.FrontDoorInner?alt=com.azure.resourcemanager.frontdoor.fluent.models.FrontDoorInner&text=FrontDoorInner\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.frontdoor.fluent.FrontDoorsClient.createOrUpdate(java.lang.String,java.lang.String,com.azure.resourcemanager.frontdoor.fluent.models.FrontDoorInner,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.frontdoor.fluent.FrontDoorsClient.createOrUpdate(String resourceGroupName, String frontDoorName, FrontDoorInner frontDoorParameters, Context context)"
@@ -139,7 +139,7 @@ methods:
   syntax: "public abstract FrontDoorInner createOrUpdate(String resourceGroupName, String frontDoorName, FrontDoorInner frontDoorParameters, Context context)"
   desc: "Creates a new Front Door with a Front Door name under the specified subscription and resource group."
   returns:
-    description: "front Door represents a collection of backend endpoints to route traffic to along with rules that specify\n     how traffic is sent there."
+    description: "front Door represents a collection of backend endpoints to route traffic to along with rules that specify\n how traffic is sent there."
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.fluent.models.FrontDoorInner?alt=com.azure.resourcemanager.frontdoor.fluent.models.FrontDoorInner&text=FrontDoorInner\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.frontdoor.fluent.FrontDoorsClient.delete(java.lang.String,java.lang.String)"
   fullName: "com.azure.resourcemanager.frontdoor.fluent.FrontDoorsClient.delete(String resourceGroupName, String frontDoorName)"
@@ -215,7 +215,7 @@ methods:
   syntax: "public abstract Response<FrontDoorInner> getByResourceGroupWithResponse(String resourceGroupName, String frontDoorName, Context context)"
   desc: "Gets a Front Door with the specified Front Door name under the specified subscription and resource group."
   returns:
-    description: "a Front Door with the specified Front Door name under the specified subscription and resource group along\n     with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
+    description: "a Front Door with the specified Front Door name under the specified subscription and resource group along\n with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.frontdoor.fluent.models.FrontDoorInner?alt=com.azure.resourcemanager.frontdoor.fluent.models.FrontDoorInner&text=FrontDoorInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.frontdoor.fluent.FrontDoorsClient.list()"
   fullName: "com.azure.resourcemanager.frontdoor.fluent.FrontDoorsClient.list()"
@@ -331,4 +331,4 @@ type: "interface"
 desc: "An instance of this class provides access to all the operations defined in FrontDoorsClient."
 metadata: {}
 package: "com.azure.resourcemanager.frontdoor.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.2.0-alpha.20261214.1

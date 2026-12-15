@@ -1,0 +1,94 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityRequest"
+fullName: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityRequest"
+name: "CheckMigrationEligibilityRequest"
+nameWithType: "CheckMigrationEligibilityRequest"
+summary: "Request body for checking whether a managed environment can migrate to a target mode."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **CheckMigrationEligibilityRequest**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityRequest?alt=com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityRequest&text=CheckMigrationEligibilityRequest\" data-throw-if-not-resolved=\"False\" />&gt;"
+constructors:
+- uid: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityRequest.CheckMigrationEligibilityRequest()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityRequest.CheckMigrationEligibilityRequest()"
+  name: "CheckMigrationEligibilityRequest()"
+  nameWithType: "CheckMigrationEligibilityRequest.CheckMigrationEligibilityRequest()"
+  summary: "Creates an instance of Check<wbr>Migration<wbr>Eligibility<wbr>Request class."
+  syntax: "public CheckMigrationEligibilityRequest()"
+  desc: "Creates an instance of CheckMigrationEligibilityRequest class."
+methods:
+- uid: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityRequest.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityRequest.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "CheckMigrationEligibilityRequest.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Check<wbr>Migration<wbr>Eligibility<wbr>Request from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static CheckMigrationEligibilityRequest fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If the deserialized JSON object was missing any required properties."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of CheckMigrationEligibilityRequest from the JsonReader."
+  returns:
+    description: "An instance of CheckMigrationEligibilityRequest if the JsonReader was pointing to an instance of it, or\n null if it was pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityRequest?alt=com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityRequest&text=CheckMigrationEligibilityRequest\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityRequest.targetMode()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityRequest.targetMode()"
+  name: "targetMode()"
+  nameWithType: "CheckMigrationEligibilityRequest.targetMode()"
+  summary: "Get the target<wbr>Mode property: The target environment mode to check migration eligibility against."
+  syntax: "public String targetMode()"
+  desc: "Get the targetMode property: The target environment mode to check migration eligibility against."
+  returns:
+    description: "the targetMode value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityRequest.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityRequest.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "CheckMigrationEligibilityRequest.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityRequest.withTargetMode(java.lang.String)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityRequest.withTargetMode(String targetMode)"
+  name: "withTargetMode(String targetMode)"
+  nameWithType: "CheckMigrationEligibilityRequest.withTargetMode(String targetMode)"
+  summary: "Set the target<wbr>Mode property: The target environment mode to check migration eligibility against."
+  parameters:
+  - description: "the targetMode value to set."
+    name: "targetMode"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public CheckMigrationEligibilityRequest withTargetMode(String targetMode)"
+  desc: "Set the targetMode property: The target environment mode to check migration eligibility against."
+  returns:
+    description: "the CheckMigrationEligibilityRequest object itself."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityRequest?alt=com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityRequest&text=CheckMigrationEligibilityRequest\" data-throw-if-not-resolved=\"False\" />"
+type: "class"
+desc: "Request body for checking whether a managed environment can migrate to a target mode."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityRequest?alt=com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityRequest&text=CheckMigrationEligibilityRequest\" data-throw-if-not-resolved=\"False\" />&gt;"
+metadata: {}
+package: "com.azure.resourcemanager.appcontainers.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

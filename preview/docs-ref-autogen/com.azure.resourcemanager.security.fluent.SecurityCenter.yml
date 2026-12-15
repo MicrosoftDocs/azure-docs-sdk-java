@@ -930,6 +930,18 @@ methods:
   returns:
     description: "the TopologiesClient object."
     type: "<xref href=\"com.azure.resourcemanager.security.fluent.TopologiesClient?alt=com.azure.resourcemanager.security.fluent.TopologiesClient&text=TopologiesClient\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.security.fluent.SecurityCenter.getTopologyResources()"
+  fullName: "com.azure.resourcemanager.security.fluent.SecurityCenter.getTopologyResources()"
+  name: "getTopologyResources()"
+  nameWithType: "SecurityCenter.getTopologyResources()"
+  summary: "Gets the Topology<wbr>Resources<wbr>Client object to access its operations."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract TopologyResourcesClient getTopologyResources()"
+  desc: "Gets the TopologyResourcesClient object to access its operations."
+  returns:
+    description: "the TopologyResourcesClient object."
+    type: "<xref href=\"com.azure.resourcemanager.security.fluent.TopologyResourcesClient?alt=com.azure.resourcemanager.security.fluent.TopologyResourcesClient&text=TopologyResourcesClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.security.fluent.SecurityCenter.getWorkspaceSettings()"
   fullName: "com.azure.resourcemanager.security.fluent.SecurityCenter.getWorkspaceSettings()"
   name: "getWorkspaceSettings()"
@@ -946,4 +958,4 @@ type: "interface"
 desc: "The interface for SecurityCenter class."
 metadata: {}
 package: "com.azure.resourcemanager.security.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-security:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-security:1.1.0-alpha.20261214.1

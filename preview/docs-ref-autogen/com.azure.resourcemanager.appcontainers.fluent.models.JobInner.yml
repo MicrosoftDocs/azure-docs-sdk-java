@@ -75,16 +75,6 @@ methods:
   returns:
     description: "the eventStreamEndpoint value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.JobInner.extendedLocation()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.JobInner.extendedLocation()"
-  name: "extendedLocation()"
-  nameWithType: "JobInner.extendedLocation()"
-  summary: "Get the extended<wbr>Location property: The complex type of the extended location."
-  syntax: "public ExtendedLocation extendedLocation()"
-  desc: "Get the extendedLocation property: The complex type of the extended location."
-  returns:
-    description: "the extendedLocation value."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ExtendedLocation?alt=com.azure.resourcemanager.appcontainers.models.ExtendedLocation&text=ExtendedLocation\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.JobInner.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.JobInner.fromJson(JsonReader jsonReader)"
   name: "fromJson(JsonReader jsonReader)"
@@ -119,9 +109,9 @@ methods:
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.JobInner.identity()"
   name: "identity()"
   nameWithType: "JobInner.identity()"
-  summary: "Get the identity property: Managed identities needed by a container app job to interact with other Azure services to not maintain any secrets or credentials in code."
+  summary: "Get the identity property: The managed service identities assigned to this resource."
   syntax: "public ManagedServiceIdentity identity()"
-  desc: "Get the identity property: Managed identities needed by a container app job to interact with other Azure services to not maintain any secrets or credentials in code."
+  desc: "Get the identity property: The managed service identities assigned to this resource."
   returns:
     description: "the identity value."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ManagedServiceIdentity?alt=com.azure.resourcemanager.appcontainers.models.ManagedServiceIdentity&text=ManagedServiceIdentity\" data-throw-if-not-resolved=\"False\" />"
@@ -210,13 +200,6 @@ methods:
   returns:
     description: "the type value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.JobInner.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.JobInner.validate()"
-  name: "validate()"
-  nameWithType: "JobInner.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.JobInner.withConfiguration(com.azure.resourcemanager.appcontainers.models.JobConfiguration)"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.JobInner.withConfiguration(JobConfiguration configuration)"
   name: "withConfiguration(JobConfiguration configuration)"
@@ -245,31 +228,17 @@ methods:
   returns:
     description: "the JobInner object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.JobInner?alt=com.azure.resourcemanager.appcontainers.fluent.models.JobInner&text=JobInner\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.JobInner.withExtendedLocation(com.azure.resourcemanager.appcontainers.models.ExtendedLocation)"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.JobInner.withExtendedLocation(ExtendedLocation extendedLocation)"
-  name: "withExtendedLocation(ExtendedLocation extendedLocation)"
-  nameWithType: "JobInner.withExtendedLocation(ExtendedLocation extendedLocation)"
-  summary: "Set the extended<wbr>Location property: The complex type of the extended location."
-  parameters:
-  - description: "the extendedLocation value to set."
-    name: "extendedLocation"
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ExtendedLocation?alt=com.azure.resourcemanager.appcontainers.models.ExtendedLocation&text=ExtendedLocation\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public JobInner withExtendedLocation(ExtendedLocation extendedLocation)"
-  desc: "Set the extendedLocation property: The complex type of the extended location."
-  returns:
-    description: "the JobInner object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.JobInner?alt=com.azure.resourcemanager.appcontainers.fluent.models.JobInner&text=JobInner\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.JobInner.withIdentity(com.azure.resourcemanager.appcontainers.models.ManagedServiceIdentity)"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.JobInner.withIdentity(ManagedServiceIdentity identity)"
   name: "withIdentity(ManagedServiceIdentity identity)"
   nameWithType: "JobInner.withIdentity(ManagedServiceIdentity identity)"
-  summary: "Set the identity property: Managed identities needed by a container app job to interact with other Azure services to not maintain any secrets or credentials in code."
+  summary: "Set the identity property: The managed service identities assigned to this resource."
   parameters:
   - description: "the identity value to set."
     name: "identity"
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ManagedServiceIdentity?alt=com.azure.resourcemanager.appcontainers.models.ManagedServiceIdentity&text=ManagedServiceIdentity\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public JobInner withIdentity(ManagedServiceIdentity identity)"
-  desc: "Set the identity property: Managed identities needed by a container app job to interact with other Azure services to not maintain any secrets or credentials in code."
+  desc: "Set the identity property: The managed service identities assigned to this resource."
   returns:
     description: "the JobInner object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.JobInner?alt=com.azure.resourcemanager.appcontainers.fluent.models.JobInner&text=JobInner\" data-throw-if-not-resolved=\"False\" />"
@@ -337,4 +306,4 @@ type: "class"
 desc: "Container App Job."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

@@ -254,18 +254,6 @@ fields:
     type: "<xref href=\"com.azure.ai.voicelive.models.ClientEventType?alt=com.azure.ai.voicelive.models.ClientEventType&text=ClientEventType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ClientEventType RESPONSE_CREATE"
   desc: "Static value response.create for ClientEventType."
-- uid: "com.azure.ai.voicelive.models.ClientEventType.RTC_CALL_SDP_CREATE"
-  fullName: "com.azure.ai.voicelive.models.ClientEventType.RTC_CALL_SDP_CREATE"
-  name: "RTC_CALL_SDP_CREATE"
-  nameWithType: "ClientEventType.RTC_CALL_SDP_CREATE"
-  summary: "Sent by the client to initiate a WebRTC session with an SDP offer."
-  modifiers:
-  - "static"
-  - "final"
-  field:
-    type: "<xref href=\"com.azure.ai.voicelive.models.ClientEventType?alt=com.azure.ai.voicelive.models.ClientEventType&text=ClientEventType\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public static final ClientEventType RTC_CALL_SDP_CREATE"
-  desc: "Sent by the client to initiate a WebRTC session with an SDP offer."
 - uid: "com.azure.ai.voicelive.models.ClientEventType.SESSION_AVATAR_CONNECT"
   fullName: "com.azure.ai.voicelive.models.ClientEventType.SESSION_AVATAR_CONNECT"
   name: "SESSION_AVATAR_CONNECT"
@@ -323,4 +311,4 @@ type: "class"
 desc: "Client event types used in VoiceLive protocol."
 metadata: {}
 package: "com.azure.ai.voicelive.models"
-artifact: com.azure:azure-ai-voicelive:1.1.0-beta.1
+artifact: com.azure:azure-ai-voicelive:1.2.0-alpha.20261214.1

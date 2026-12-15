@@ -6,7 +6,9 @@ summary: "Package containing the inner data models for Online<wbr>Experimentatio
 classes:
 - "com.azure.resourcemanager.onlineexperimentation.fluent.models.OnlineExperimentationWorkspaceInner"
 - "com.azure.resourcemanager.onlineexperimentation.fluent.models.OperationInner"
+- "com.azure.resourcemanager.onlineexperimentation.fluent.models.PrivateEndpointConnectionInner"
+- "com.azure.resourcemanager.onlineexperimentation.fluent.models.PrivateLinkResourceInner"
 desc: "Package containing the inner data models for OnlineExperimentation. Microsoft.OnlineExperimentation Resource Provider management API."
 metadata: {}
 package: "com.azure.resourcemanager.onlineexperimentation.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-onlineexperimentation:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-onlineexperimentation:1.0.0-alpha.20261214.1

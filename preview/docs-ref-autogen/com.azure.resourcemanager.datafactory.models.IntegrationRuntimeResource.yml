@@ -330,7 +330,7 @@ methods:
   syntax: "public abstract IntegrationRuntimeStatusResponse start()"
   desc: "Starts a ManagedReserved type integration runtime."
   returns:
-    description: "the response."
+    description: "integration runtime status response."
     type: "<xref href=\"com.azure.resourcemanager.datafactory.models.IntegrationRuntimeStatusResponse?alt=com.azure.resourcemanager.datafactory.models.IntegrationRuntimeStatusResponse&text=IntegrationRuntimeStatusResponse\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.datafactory.models.IntegrationRuntimeResource.start(com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.datafactory.models.IntegrationRuntimeResource.start(Context context)"
@@ -346,7 +346,7 @@ methods:
   syntax: "public abstract IntegrationRuntimeStatusResponse start(Context context)"
   desc: "Starts a ManagedReserved type integration runtime."
   returns:
-    description: "the response."
+    description: "integration runtime status response."
     type: "<xref href=\"com.azure.resourcemanager.datafactory.models.IntegrationRuntimeStatusResponse?alt=com.azure.resourcemanager.datafactory.models.IntegrationRuntimeStatusResponse&text=IntegrationRuntimeStatusResponse\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.datafactory.models.IntegrationRuntimeResource.stop()"
   fullName: "com.azure.resourcemanager.datafactory.models.IntegrationRuntimeResource.stop()"
@@ -460,4 +460,4 @@ type: "interface"
 desc: "An immutable client-side representation of IntegrationRuntimeResource."
 metadata: {}
 package: "com.azure.resourcemanager.datafactory.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datafactory:1.3.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-datafactory:1.3.0-alpha.20261214.1

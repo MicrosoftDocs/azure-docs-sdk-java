@@ -42,18 +42,6 @@ methods:
   returns:
     description: "the eventStreamEndpoint value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.appcontainers.models.Job.extendedLocation()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.Job.extendedLocation()"
-  name: "extendedLocation()"
-  nameWithType: "Job.extendedLocation()"
-  summary: "Gets the extended<wbr>Location property: The complex type of the extended location."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract ExtendedLocation extendedLocation()"
-  desc: "Gets the extendedLocation property: The complex type of the extended location."
-  returns:
-    description: "the extendedLocation value."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ExtendedLocation?alt=com.azure.resourcemanager.appcontainers.models.ExtendedLocation&text=ExtendedLocation\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.appcontainers.models.Job.id()"
   fullName: "com.azure.resourcemanager.appcontainers.models.Job.id()"
   name: "id()"
@@ -70,11 +58,11 @@ methods:
   fullName: "com.azure.resourcemanager.appcontainers.models.Job.identity()"
   name: "identity()"
   nameWithType: "Job.identity()"
-  summary: "Gets the identity property: Managed identities needed by a container app job to interact with other Azure services to not maintain any secrets or credentials in code."
+  summary: "Gets the identity property: The managed service identities assigned to this resource."
   modifiers:
   - "abstract"
   syntax: "public abstract ManagedServiceIdentity identity()"
-  desc: "Gets the identity property: Managed identities needed by a container app job to interact with other Azure services to not maintain any secrets or credentials in code."
+  desc: "Gets the identity property: The managed service identities assigned to this resource."
   returns:
     description: "the identity value."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ManagedServiceIdentity?alt=com.azure.resourcemanager.appcontainers.models.ManagedServiceIdentity&text=ManagedServiceIdentity\" data-throw-if-not-resolved=\"False\" />"
@@ -234,11 +222,11 @@ methods:
   fullName: "com.azure.resourcemanager.appcontainers.models.Job.resume()"
   name: "resume()"
   nameWithType: "Job.resume()"
-  summary: "Resumes a suspended job."
+  summary: "Resumes a suspended job Resumes execution for a suspended Container Apps job."
   modifiers:
   - "abstract"
   syntax: "public abstract Job resume()"
-  desc: "Resumes a suspended job."
+  desc: "Resumes a suspended job Resumes execution for a suspended Container Apps job."
   returns:
     description: "container App Job."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Job?alt=com.azure.resourcemanager.appcontainers.models.Job&text=Job\" data-throw-if-not-resolved=\"False\" />"
@@ -246,7 +234,7 @@ methods:
   fullName: "com.azure.resourcemanager.appcontainers.models.Job.resume(Context context)"
   name: "resume(Context context)"
   nameWithType: "Job.resume(Context context)"
-  summary: "Resumes a suspended job."
+  summary: "Resumes a suspended job Resumes execution for a suspended Container Apps job."
   modifiers:
   - "abstract"
   parameters:
@@ -254,7 +242,7 @@ methods:
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract Job resume(Context context)"
-  desc: "Resumes a suspended job."
+  desc: "Resumes a suspended job Resumes execution for a suspended Container Apps job."
   returns:
     description: "container App Job."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Job?alt=com.azure.resourcemanager.appcontainers.models.Job&text=Job\" data-throw-if-not-resolved=\"False\" />"
@@ -333,11 +321,11 @@ methods:
   fullName: "com.azure.resourcemanager.appcontainers.models.Job.suspend()"
   name: "suspend()"
   nameWithType: "Job.suspend()"
-  summary: "Suspends a job."
+  summary: "Suspends a job Suspends execution for a running Container Apps job."
   modifiers:
   - "abstract"
   syntax: "public abstract Job suspend()"
-  desc: "Suspends a job."
+  desc: "Suspends a job Suspends execution for a running Container Apps job."
   returns:
     description: "container App Job."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Job?alt=com.azure.resourcemanager.appcontainers.models.Job&text=Job\" data-throw-if-not-resolved=\"False\" />"
@@ -345,7 +333,7 @@ methods:
   fullName: "com.azure.resourcemanager.appcontainers.models.Job.suspend(Context context)"
   name: "suspend(Context context)"
   nameWithType: "Job.suspend(Context context)"
-  summary: "Suspends a job."
+  summary: "Suspends a job Suspends execution for a running Container Apps job."
   modifiers:
   - "abstract"
   parameters:
@@ -353,7 +341,7 @@ methods:
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract Job suspend(Context context)"
-  desc: "Suspends a job."
+  desc: "Suspends a job Suspends execution for a running Container Apps job."
   returns:
     description: "container App Job."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Job?alt=com.azure.resourcemanager.appcontainers.models.Job&text=Job\" data-throw-if-not-resolved=\"False\" />"
@@ -433,4 +421,4 @@ type: "interface"
 desc: "An immutable client-side representation of Job."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

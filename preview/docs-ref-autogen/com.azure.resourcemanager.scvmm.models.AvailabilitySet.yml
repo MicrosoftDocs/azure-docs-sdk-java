@@ -6,18 +6,6 @@ nameWithType: "AvailabilitySet"
 summary: "An immutable client-side representation of Availability<wbr>Set."
 syntax: "public interface **AvailabilitySet**"
 methods:
-- uid: "com.azure.resourcemanager.scvmm.models.AvailabilitySet.availabilitySetName()"
-  fullName: "com.azure.resourcemanager.scvmm.models.AvailabilitySet.availabilitySetName()"
-  name: "availabilitySetName()"
-  nameWithType: "AvailabilitySet.availabilitySetName()"
-  summary: "Gets the availability<wbr>Set<wbr>Name property: Name of the availability set."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract String availabilitySetName()"
-  desc: "Gets the availabilitySetName property: Name of the availability set."
-  returns:
-    description: "the availabilitySetName value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.scvmm.models.AvailabilitySet.extendedLocation()"
   fullName: "com.azure.resourcemanager.scvmm.models.AvailabilitySet.extendedLocation()"
   name: "extendedLocation()"
@@ -78,18 +66,18 @@ methods:
   returns:
     description: "the name value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.scvmm.models.AvailabilitySet.provisioningState()"
-  fullName: "com.azure.resourcemanager.scvmm.models.AvailabilitySet.provisioningState()"
-  name: "provisioningState()"
-  nameWithType: "AvailabilitySet.provisioningState()"
-  summary: "Gets the provisioning<wbr>State property: Gets or sets the provisioning state."
+- uid: "com.azure.resourcemanager.scvmm.models.AvailabilitySet.properties()"
+  fullName: "com.azure.resourcemanager.scvmm.models.AvailabilitySet.properties()"
+  name: "properties()"
+  nameWithType: "AvailabilitySet.properties()"
+  summary: "Gets the properties property: The resource-specific properties for this resource."
   modifiers:
   - "abstract"
-  syntax: "public abstract String provisioningState()"
-  desc: "Gets the provisioningState property: Gets or sets the provisioning state."
+  syntax: "public abstract AvailabilitySetProperties properties()"
+  desc: "Gets the properties property: The resource-specific properties for this resource."
   returns:
-    description: "the provisioningState value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+    description: "the properties value."
+    type: "<xref href=\"com.azure.resourcemanager.scvmm.models.AvailabilitySetProperties?alt=com.azure.resourcemanager.scvmm.models.AvailabilitySetProperties&text=AvailabilitySetProperties\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.scvmm.models.AvailabilitySet.refresh()"
   fullName: "com.azure.resourcemanager.scvmm.models.AvailabilitySet.refresh()"
   name: "refresh()"
@@ -142,15 +130,27 @@ methods:
   returns:
     description: "the name of the resource region."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.scvmm.models.AvailabilitySet.resourceGroupName()"
+  fullName: "com.azure.resourcemanager.scvmm.models.AvailabilitySet.resourceGroupName()"
+  name: "resourceGroupName()"
+  nameWithType: "AvailabilitySet.resourceGroupName()"
+  summary: "Gets the name of the resource group."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String resourceGroupName()"
+  desc: "Gets the name of the resource group."
+  returns:
+    description: "the name of the resource group."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.scvmm.models.AvailabilitySet.systemData()"
   fullName: "com.azure.resourcemanager.scvmm.models.AvailabilitySet.systemData()"
   name: "systemData()"
   nameWithType: "AvailabilitySet.systemData()"
-  summary: "Gets the system<wbr>Data property: The system data."
+  summary: "Gets the system<wbr>Data property: Azure Resource Manager metadata containing created<wbr>By and modified<wbr>By information."
   modifiers:
   - "abstract"
   syntax: "public abstract SystemData systemData()"
-  desc: "Gets the systemData property: The system data."
+  desc: "Gets the systemData property: Azure Resource Manager metadata containing createdBy and modifiedBy information."
   returns:
     description: "the systemData value."
     type: "<xref href=\"com.azure.core.management.SystemData?alt=com.azure.core.management.SystemData&text=SystemData\" data-throw-if-not-resolved=\"False\" />"
@@ -190,20 +190,8 @@ methods:
   returns:
     description: "the stage of resource update."
     type: "<xref href=\"com.azure.resourcemanager.scvmm.models.AvailabilitySet.Update?alt=com.azure.resourcemanager.scvmm.models.AvailabilitySet.Update&text=Update\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.scvmm.models.AvailabilitySet.vmmServerId()"
-  fullName: "com.azure.resourcemanager.scvmm.models.AvailabilitySet.vmmServerId()"
-  name: "vmmServerId()"
-  nameWithType: "AvailabilitySet.vmmServerId()"
-  summary: "Gets the vmm<wbr>Server<wbr>Id property: ARM Id of the vmm<wbr>Server resource in which this resource resides."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract String vmmServerId()"
-  desc: "Gets the vmmServerId property: ARM Id of the vmmServer resource in which this resource resides."
-  returns:
-    description: "the vmmServerId value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 type: "interface"
 desc: "An immutable client-side representation of AvailabilitySet."
 metadata: {}
 package: "com.azure.resourcemanager.scvmm.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-scvmm:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-scvmm:1.1.0-alpha.20261214.1

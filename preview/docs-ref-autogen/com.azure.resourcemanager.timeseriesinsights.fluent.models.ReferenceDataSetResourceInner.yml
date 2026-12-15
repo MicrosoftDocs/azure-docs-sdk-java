@@ -211,4 +211,4 @@ type: "class"
 desc: "A reference data set provides metadata about the events in an environment. Metadata in the reference data set will be joined with events as they are read from event sources. The metadata that makes up the reference data set is uploaded or modified through the Time Series Insights data plane APIs."
 metadata: {}
 package: "com.azure.resourcemanager.timeseriesinsights.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-timeseriesinsights:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-timeseriesinsights:1.1.0-alpha.20261214.1

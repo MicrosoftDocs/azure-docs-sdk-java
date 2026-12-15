@@ -1,0 +1,48 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.appcontainers.fluent.AvailableEnvironmentModesClient"
+fullName: "com.azure.resourcemanager.appcontainers.fluent.AvailableEnvironmentModesClient"
+name: "AvailableEnvironmentModesClient"
+nameWithType: "AvailableEnvironmentModesClient"
+summary: "An instance of this class provides access to all the operations defined in Available<wbr>Environment<wbr>Modes<wbr>Client."
+syntax: "public interface **AvailableEnvironmentModesClient**"
+methods:
+- uid: "com.azure.resourcemanager.appcontainers.fluent.AvailableEnvironmentModesClient.list(java.lang.String)"
+  fullName: "com.azure.resourcemanager.appcontainers.fluent.AvailableEnvironmentModesClient.list(String location)"
+  name: "list(String location)"
+  nameWithType: "AvailableEnvironmentModesClient.list(String location)"
+  summary: "Get available environment modes by location."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the Azure region."
+    name: "location"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public abstract PagedIterable<AvailableEnvironmentModeInner> list(String location)"
+  desc: "Get available environment modes by location. Gets the environment modes available to a subscription in a location."
+  returns:
+    description: "available environment modes by location.\n \n Gets the environment modes available to a subscription in a location as paginated response with\n <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.AvailableEnvironmentModeInner?alt=com.azure.resourcemanager.appcontainers.fluent.models.AvailableEnvironmentModeInner&text=AvailableEnvironmentModeInner\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.azure.resourcemanager.appcontainers.fluent.AvailableEnvironmentModesClient.list(java.lang.String,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.appcontainers.fluent.AvailableEnvironmentModesClient.list(String location, Context context)"
+  name: "list(String location, Context context)"
+  nameWithType: "AvailableEnvironmentModesClient.list(String location, Context context)"
+  summary: "Get available environment modes by location."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the Azure region."
+    name: "location"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The context to associate with this operation."
+    name: "context"
+    type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract PagedIterable<AvailableEnvironmentModeInner> list(String location, Context context)"
+  desc: "Get available environment modes by location. Gets the environment modes available to a subscription in a location."
+  returns:
+    description: "available environment modes by location.\n \n Gets the environment modes available to a subscription in a location as paginated response with\n <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.AvailableEnvironmentModeInner?alt=com.azure.resourcemanager.appcontainers.fluent.models.AvailableEnvironmentModeInner&text=AvailableEnvironmentModeInner\" data-throw-if-not-resolved=\"False\" />&gt;"
+type: "interface"
+desc: "An instance of this class provides access to all the operations defined in AvailableEnvironmentModesClient."
+metadata: {}
+package: "com.azure.resourcemanager.appcontainers.fluent"
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

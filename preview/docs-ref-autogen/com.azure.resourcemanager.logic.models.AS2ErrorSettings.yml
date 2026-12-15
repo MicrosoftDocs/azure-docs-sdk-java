@@ -122,4 +122,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.logic.models.AS2ErrorSettings?alt=com.azure.resourcemanager.logic.models.AS2ErrorSettings&text=AS2ErrorSettings\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.logic.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-logic:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-logic:1.1.0-alpha.20261214.1

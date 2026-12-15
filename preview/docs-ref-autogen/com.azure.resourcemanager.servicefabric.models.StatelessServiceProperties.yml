@@ -117,6 +117,17 @@ methods:
   returns:
     description: "the minInstancePercentage value."
     type: "<xref href=\"byte?alt=byte&text=byte\" data-throw-if-not-resolved=\"False\" />[]"
+- uid: "com.azure.resourcemanager.servicefabric.models.StatelessServiceProperties.provisioningState()"
+  fullName: "com.azure.resourcemanager.servicefabric.models.StatelessServiceProperties.provisioningState()"
+  name: "provisioningState()"
+  nameWithType: "StatelessServiceProperties.provisioningState()"
+  summary: "Get the provisioning<wbr>State property: The current deployment or provisioning state, which only appears in the response."
+  overridden: "com.azure.resourcemanager.servicefabric.models.ServiceResourceProperties.provisioningState()"
+  syntax: "public String provisioningState()"
+  desc: "Get the provisioningState property: The current deployment or provisioning state, which only appears in the response."
+  returns:
+    description: "the provisioningState value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.servicefabric.models.StatelessServiceProperties.serviceKind()"
   fullName: "com.azure.resourcemanager.servicefabric.models.StatelessServiceProperties.serviceKind()"
   name: "serviceKind()"
@@ -318,4 +329,4 @@ type: "class"
 desc: "The properties of a stateless service resource."
 metadata: {}
 package: "com.azure.resourcemanager.servicefabric.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-servicefabric:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-servicefabric:1.1.0-alpha.20261214.1

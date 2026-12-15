@@ -1,0 +1,91 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.storage.models.ManagementPolicy"
+fullName: "com.azure.resourcemanager.storage.models.ManagementPolicy"
+name: "ManagementPolicy"
+nameWithType: "ManagementPolicy"
+summary: "Type representing Management<wbr>Policy."
+syntax: "public interface **ManagementPolicy**</br> extends <xref href=\"com.azure.resourcemanager.resources.fluentcore.model.HasInnerModel?alt=com.azure.resourcemanager.resources.fluentcore.model.HasInnerModel&text=HasInnerModel\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.storage.fluent.models.ManagementPolicyInner?alt=com.azure.resourcemanager.storage.fluent.models.ManagementPolicyInner&text=ManagementPolicyInner\" data-throw-if-not-resolved=\"False\" />&gt;, <xref href=\"com.azure.resourcemanager.resources.fluentcore.model.Indexable?alt=com.azure.resourcemanager.resources.fluentcore.model.Indexable&text=Indexable\" data-throw-if-not-resolved=\"False\" />, <xref href=\"com.azure.resourcemanager.resources.fluentcore.model.Refreshable?alt=com.azure.resourcemanager.resources.fluentcore.model.Refreshable&text=Refreshable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.storage.models.ManagementPolicy?alt=com.azure.resourcemanager.storage.models.ManagementPolicy&text=ManagementPolicy\" data-throw-if-not-resolved=\"False\" />&gt;, <xref href=\"com.azure.resourcemanager.resources.fluentcore.model.Updatable?alt=com.azure.resourcemanager.resources.fluentcore.model.Updatable&text=Updatable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.storage.models.ManagementPolicy.Update?alt=com.azure.resourcemanager.storage.models.ManagementPolicy.Update&text=Update\" data-throw-if-not-resolved=\"False\" />&gt;, <xref href=\"com.azure.resourcemanager.resources.fluentcore.arm.models.HasManager?alt=com.azure.resourcemanager.resources.fluentcore.arm.models.HasManager&text=HasManager\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.storage.StorageManager?alt=com.azure.resourcemanager.storage.StorageManager&text=StorageManager\" data-throw-if-not-resolved=\"False\" />&gt;"
+methods:
+- uid: "com.azure.resourcemanager.storage.models.ManagementPolicy.id()"
+  fullName: "com.azure.resourcemanager.storage.models.ManagementPolicy.id()"
+  name: "id()"
+  nameWithType: "ManagementPolicy.id()"
+  summary: "Gets resource ID."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String id()"
+  desc: "Gets resource ID."
+  returns:
+    description: "the id value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.storage.models.ManagementPolicy.lastModifiedTime()"
+  fullName: "com.azure.resourcemanager.storage.models.ManagementPolicy.lastModifiedTime()"
+  name: "lastModifiedTime()"
+  nameWithType: "ManagementPolicy.lastModifiedTime()"
+  summary: "Gets the last modified time."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract OffsetDateTime lastModifiedTime()"
+  desc: "Gets the last modified time."
+  returns:
+    description: "the lastModifiedTime value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/time/OffsetDateTime.html\">OffsetDateTime</a>"
+- uid: "com.azure.resourcemanager.storage.models.ManagementPolicy.name()"
+  fullName: "com.azure.resourcemanager.storage.models.ManagementPolicy.name()"
+  name: "name()"
+  nameWithType: "ManagementPolicy.name()"
+  summary: "Gets resource name."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String name()"
+  desc: "Gets resource name."
+  returns:
+    description: "the name value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.storage.models.ManagementPolicy.policy()"
+  fullName: "com.azure.resourcemanager.storage.models.ManagementPolicy.policy()"
+  name: "policy()"
+  nameWithType: "ManagementPolicy.policy()"
+  summary: "Gets the management policy schema."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract ManagementPolicySchema policy()"
+  desc: "Gets the management policy schema."
+  returns:
+    description: "the policy value."
+    type: "<xref href=\"com.azure.resourcemanager.storage.models.ManagementPolicySchema?alt=com.azure.resourcemanager.storage.models.ManagementPolicySchema&text=ManagementPolicySchema\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.storage.models.ManagementPolicy.rules()"
+  fullName: "com.azure.resourcemanager.storage.models.ManagementPolicy.rules()"
+  name: "rules()"
+  nameWithType: "ManagementPolicy.rules()"
+  summary: "Gets the list of rules for this policy."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract List<PolicyRule> rules()"
+  desc: "Gets the list of rules for this policy."
+  returns:
+    description: "the list of rules for this policy"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.storage.models.PolicyRule?alt=com.azure.resourcemanager.storage.models.PolicyRule&text=PolicyRule\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.azure.resourcemanager.storage.models.ManagementPolicy.type()"
+  fullName: "com.azure.resourcemanager.storage.models.ManagementPolicy.type()"
+  name: "type()"
+  nameWithType: "ManagementPolicy.type()"
+  summary: "Gets the type."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String type()"
+  desc: "Gets the type."
+  returns:
+    description: "the type value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+type: "interface"
+desc: "Type representing ManagementPolicy."
+implements:
+- "<xref href=\"com.azure.resourcemanager.resources.fluentcore.arm.models.HasManager?alt=com.azure.resourcemanager.resources.fluentcore.arm.models.HasManager&text=HasManager\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.storage.StorageManager?alt=com.azure.resourcemanager.storage.StorageManager&text=StorageManager\" data-throw-if-not-resolved=\"False\" />&gt;"
+- "<xref href=\"com.azure.resourcemanager.resources.fluentcore.model.HasInnerModel?alt=com.azure.resourcemanager.resources.fluentcore.model.HasInnerModel&text=HasInnerModel\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.storage.fluent.models.ManagementPolicyInner?alt=com.azure.resourcemanager.storage.fluent.models.ManagementPolicyInner&text=ManagementPolicyInner\" data-throw-if-not-resolved=\"False\" />&gt;"
+- "<xref href=\"com.azure.resourcemanager.resources.fluentcore.model.Indexable?alt=com.azure.resourcemanager.resources.fluentcore.model.Indexable&text=Indexable\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"com.azure.resourcemanager.resources.fluentcore.model.Refreshable?alt=com.azure.resourcemanager.resources.fluentcore.model.Refreshable&text=Refreshable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.storage.models.ManagementPolicy?alt=com.azure.resourcemanager.storage.models.ManagementPolicy&text=ManagementPolicy\" data-throw-if-not-resolved=\"False\" />&gt;"
+- "<xref href=\"com.azure.resourcemanager.resources.fluentcore.model.Updatable?alt=com.azure.resourcemanager.resources.fluentcore.model.Updatable&text=Updatable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.storage.models.ManagementPolicy.Update?alt=com.azure.resourcemanager.storage.models.ManagementPolicy.Update&text=Update\" data-throw-if-not-resolved=\"False\" />&gt;"
+metadata: {}
+package: "com.azure.resourcemanager.storage.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-storage:2.61.0-alpha.20261214.1

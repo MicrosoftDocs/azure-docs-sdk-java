@@ -20,13 +20,15 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **WorkspaceFeatures**"
+syntax: "public final class **WorkspaceFeatures**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures?alt=com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures&text=WorkspaceFeatures\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
 - uid: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.WorkspaceFeatures()"
   fullName: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.WorkspaceFeatures()"
   name: "WorkspaceFeatures()"
   nameWithType: "WorkspaceFeatures.WorkspaceFeatures()"
+  summary: "Creates an instance of Workspace<wbr>Features class."
   syntax: "public WorkspaceFeatures()"
+  desc: "Creates an instance of WorkspaceFeatures class."
 methods:
 - uid: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.additionalProperties()"
   fullName: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.additionalProperties()"
@@ -38,6 +40,16 @@ methods:
   returns:
     description: "the additionalProperties value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Map.html\">Map</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>,<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>&gt;"
+- uid: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.associations()"
+  fullName: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.associations()"
+  name: "associations()"
+  nameWithType: "WorkspaceFeatures.associations()"
+  summary: "Get the associations property: List of associations for the workspace."
+  syntax: "public List<String> associations()"
+  desc: "Get the associations property: List of associations for the workspace. Indicates if the workspace is associated with any of the following experiences: MDC, Sentinel, SentinelGraph, etc."
+  returns:
+    description: "the associations value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
 - uid: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.clusterResourceId()"
   fullName: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.clusterResourceId()"
   name: "clusterResourceId()"
@@ -48,6 +60,16 @@ methods:
   returns:
     description: "the clusterResourceId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.dataAuthorizationMode()"
+  fullName: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.dataAuthorizationMode()"
+  name: "dataAuthorizationMode()"
+  nameWithType: "WorkspaceFeatures.dataAuthorizationMode()"
+  summary: "Get the data<wbr>Authorization<wbr>Mode property: Enable Data authorization mode for the workspace."
+  syntax: "public Boolean dataAuthorizationMode()"
+  desc: "Get the dataAuthorizationMode property: Enable Data authorization mode for the workspace."
+  returns:
+    description: "the dataAuthorizationMode value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
 - uid: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.disableLocalAuth()"
   fullName: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.disableLocalAuth()"
   name: "disableLocalAuth()"
@@ -78,6 +100,25 @@ methods:
   returns:
     description: "the enableLogAccessUsingOnlyResourcePermissions value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
+- uid: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "WorkspaceFeatures.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Workspace<wbr>Features from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static WorkspaceFeatures fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the WorkspaceFeatures."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of WorkspaceFeatures from the JsonReader."
+  returns:
+    description: "An instance of WorkspaceFeatures if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures?alt=com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures&text=WorkspaceFeatures\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.immediatePurgeDataOn30Days()"
   fullName: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.immediatePurgeDataOn30Days()"
   name: "immediatePurgeDataOn30Days()"
@@ -88,13 +129,28 @@ methods:
   returns:
     description: "the immediatePurgeDataOn30Days value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
-- uid: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.validate()"
-  fullName: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.validate()"
-  name: "validate()"
-  nameWithType: "WorkspaceFeatures.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
+- uid: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "WorkspaceFeatures.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.unifiedSentinelBillingOnly()"
+  fullName: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.unifiedSentinelBillingOnly()"
+  name: "unifiedSentinelBillingOnly()"
+  nameWithType: "WorkspaceFeatures.unifiedSentinelBillingOnly()"
+  summary: "Get the unified<wbr>Sentinel<wbr>Billing<wbr>Only property: An indication if the specify workspace is limited to sentinel's unified billing model only."
+  syntax: "public Boolean unifiedSentinelBillingOnly()"
+  desc: "Get the unifiedSentinelBillingOnly property: An indication if the specify workspace is limited to sentinel's unified billing model only."
+  returns:
+    description: "the unifiedSentinelBillingOnly value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
 - uid: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.withAdditionalProperties(java.util.Map<java.lang.String,java.lang.Object>)"
   fullName: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.withAdditionalProperties(Map<String,Object> additionalProperties)"
   name: "withAdditionalProperties(Map<String,Object> additionalProperties)"
@@ -120,6 +176,20 @@ methods:
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public WorkspaceFeatures withClusterResourceId(String clusterResourceId)"
   desc: "Set the clusterResourceId property: Dedicated LA cluster resourceId that is linked to the workspaces."
+  returns:
+    description: "the WorkspaceFeatures object itself."
+    type: "<xref href=\"com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures?alt=com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures&text=WorkspaceFeatures\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.withDataAuthorizationMode(java.lang.Boolean)"
+  fullName: "com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures.withDataAuthorizationMode(Boolean dataAuthorizationMode)"
+  name: "withDataAuthorizationMode(Boolean dataAuthorizationMode)"
+  nameWithType: "WorkspaceFeatures.withDataAuthorizationMode(Boolean dataAuthorizationMode)"
+  summary: "Set the data<wbr>Authorization<wbr>Mode property: Enable Data authorization mode for the workspace."
+  parameters:
+  - description: "the dataAuthorizationMode value to set."
+    name: "dataAuthorizationMode"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
+  syntax: "public WorkspaceFeatures withDataAuthorizationMode(Boolean dataAuthorizationMode)"
+  desc: "Set the dataAuthorizationMode property: Enable Data authorization mode for the workspace."
   returns:
     description: "the WorkspaceFeatures object itself."
     type: "<xref href=\"com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures?alt=com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures&text=WorkspaceFeatures\" data-throw-if-not-resolved=\"False\" />"
@@ -181,6 +251,8 @@ methods:
     type: "<xref href=\"com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures?alt=com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures&text=WorkspaceFeatures\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Workspace features."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures?alt=com.azure.resourcemanager.loganalytics.models.WorkspaceFeatures&text=WorkspaceFeatures\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.loganalytics.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-loganalytics:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-loganalytics:2.4.0-alpha.20261214.1

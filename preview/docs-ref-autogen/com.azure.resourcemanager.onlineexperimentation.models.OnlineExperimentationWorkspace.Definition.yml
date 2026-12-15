@@ -14,4 +14,4 @@ implements:
 - "<xref href=\"com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspace.DefinitionStages.WithResourceGroup?alt=com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspace.DefinitionStages.WithResourceGroup&text=WithResourceGroup\" data-throw-if-not-resolved=\"False\" />"
 metadata: {}
 package: "com.azure.resourcemanager.onlineexperimentation.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-onlineexperimentation:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-onlineexperimentation:1.0.0-alpha.20261214.1

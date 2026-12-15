@@ -42,38 +42,38 @@ fields:
   fullName: "com.azure.resourcemanager.resourcehealth.models.SeverityValues.ERROR"
   name: "ERROR"
   nameWithType: "SeverityValues.ERROR"
-  summary: "Static value Error for Severity<wbr>Values."
+  summary: "Error."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.SeverityValues?alt=com.azure.resourcemanager.resourcehealth.models.SeverityValues&text=SeverityValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final SeverityValues ERROR"
-  desc: "Static value Error for SeverityValues."
+  desc: "Error."
 - uid: "com.azure.resourcemanager.resourcehealth.models.SeverityValues.INFORMATION"
   fullName: "com.azure.resourcemanager.resourcehealth.models.SeverityValues.INFORMATION"
   name: "INFORMATION"
   nameWithType: "SeverityValues.INFORMATION"
-  summary: "Static value Information for Severity<wbr>Values."
+  summary: "Information."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.SeverityValues?alt=com.azure.resourcemanager.resourcehealth.models.SeverityValues&text=SeverityValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final SeverityValues INFORMATION"
-  desc: "Static value Information for SeverityValues."
+  desc: "Information."
 - uid: "com.azure.resourcemanager.resourcehealth.models.SeverityValues.WARNING"
   fullName: "com.azure.resourcemanager.resourcehealth.models.SeverityValues.WARNING"
   name: "WARNING"
   nameWithType: "SeverityValues.WARNING"
-  summary: "Static value Warning for Severity<wbr>Values."
+  summary: "Warning."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.SeverityValues?alt=com.azure.resourcemanager.resourcehealth.models.SeverityValues&text=SeverityValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final SeverityValues WARNING"
-  desc: "Static value Warning for SeverityValues."
+  desc: "Warning."
 methods:
 - uid: "com.azure.resourcemanager.resourcehealth.models.SeverityValues.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.resourcehealth.models.SeverityValues.fromString(String name)"
@@ -107,4 +107,4 @@ type: "class"
 desc: "The severity level of this active event."
 metadata: {}
 package: "com.azure.resourcemanager.resourcehealth.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.2.0-alpha.20261214.1

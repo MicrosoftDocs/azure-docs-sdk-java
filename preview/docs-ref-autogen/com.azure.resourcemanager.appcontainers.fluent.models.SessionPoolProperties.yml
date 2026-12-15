@@ -36,7 +36,7 @@ methods:
   nameWithType: "SessionPoolProperties.containerType()"
   summary: "Get the container<wbr>Type property: The container type of the sessions."
   syntax: "public ContainerType containerType()"
-  desc: "Get the containerType property: The container type of the sessions."
+  desc: "Get the containerType property: The container type of the sessions. You can use your own container to build the session pool, or you can use a predefined container to run workload with specific language."
   returns:
     description: "the containerType value."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerType?alt=com.azure.resourcemanager.appcontainers.models.ContainerType&text=ContainerType\" data-throw-if-not-resolved=\"False\" />"
@@ -181,13 +181,6 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.SessionPoolProperties.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.SessionPoolProperties.validate()"
-  name: "validate()"
-  nameWithType: "SessionPoolProperties.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.SessionPoolProperties.withContainerType(com.azure.resourcemanager.appcontainers.models.ContainerType)"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.SessionPoolProperties.withContainerType(ContainerType containerType)"
   name: "withContainerType(ContainerType containerType)"
@@ -198,7 +191,7 @@ methods:
     name: "containerType"
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerType?alt=com.azure.resourcemanager.appcontainers.models.ContainerType&text=ContainerType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public SessionPoolProperties withContainerType(ContainerType containerType)"
-  desc: "Set the containerType property: The container type of the sessions."
+  desc: "Set the containerType property: The container type of the sessions. You can use your own container to build the session pool, or you can use a predefined container to run workload with specific language."
   returns:
     description: "the SessionPoolProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.SessionPoolProperties?alt=com.azure.resourcemanager.appcontainers.fluent.models.SessionPoolProperties&text=SessionPoolProperties\" data-throw-if-not-resolved=\"False\" />"
@@ -320,4 +313,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.SessionPoolProperties?alt=com.azure.resourcemanager.appcontainers.fluent.models.SessionPoolProperties&text=SessionPoolProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

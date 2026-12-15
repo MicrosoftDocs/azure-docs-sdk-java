@@ -38,66 +38,42 @@ constructors:
   desc: "Creates a new instance of JavaComponentType value."
   hasDeprecatedTag: true
 fields:
-- uid: "com.azure.resourcemanager.appcontainers.models.JavaComponentType.NACOS"
-  fullName: "com.azure.resourcemanager.appcontainers.models.JavaComponentType.NACOS"
-  name: "NACOS"
-  nameWithType: "JavaComponentType.NACOS"
-  summary: "Static value Nacos for Java<wbr>Component<wbr>Type."
-  modifiers:
-  - "static"
-  - "final"
-  field:
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.JavaComponentType?alt=com.azure.resourcemanager.appcontainers.models.JavaComponentType&text=JavaComponentType\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public static final JavaComponentType NACOS"
-  desc: "Static value Nacos for JavaComponentType."
 - uid: "com.azure.resourcemanager.appcontainers.models.JavaComponentType.SPRING_BOOT_ADMIN"
   fullName: "com.azure.resourcemanager.appcontainers.models.JavaComponentType.SPRING_BOOT_ADMIN"
   name: "SPRING_BOOT_ADMIN"
   nameWithType: "JavaComponentType.SPRING_BOOT_ADMIN"
-  summary: "Static value Spring<wbr>Boot<wbr>Admin for Java<wbr>Component<wbr>Type."
+  summary: "Spring<wbr>Boot<wbr>Admin."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.JavaComponentType?alt=com.azure.resourcemanager.appcontainers.models.JavaComponentType&text=JavaComponentType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final JavaComponentType SPRING_BOOT_ADMIN"
-  desc: "Static value SpringBootAdmin for JavaComponentType."
+  desc: "SpringBootAdmin."
 - uid: "com.azure.resourcemanager.appcontainers.models.JavaComponentType.SPRING_CLOUD_CONFIG"
   fullName: "com.azure.resourcemanager.appcontainers.models.JavaComponentType.SPRING_CLOUD_CONFIG"
   name: "SPRING_CLOUD_CONFIG"
   nameWithType: "JavaComponentType.SPRING_CLOUD_CONFIG"
-  summary: "Static value Spring<wbr>Cloud<wbr>Config for Java<wbr>Component<wbr>Type."
+  summary: "Spring<wbr>Cloud<wbr>Config."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.JavaComponentType?alt=com.azure.resourcemanager.appcontainers.models.JavaComponentType&text=JavaComponentType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final JavaComponentType SPRING_CLOUD_CONFIG"
-  desc: "Static value SpringCloudConfig for JavaComponentType."
+  desc: "SpringCloudConfig."
 - uid: "com.azure.resourcemanager.appcontainers.models.JavaComponentType.SPRING_CLOUD_EUREKA"
   fullName: "com.azure.resourcemanager.appcontainers.models.JavaComponentType.SPRING_CLOUD_EUREKA"
   name: "SPRING_CLOUD_EUREKA"
   nameWithType: "JavaComponentType.SPRING_CLOUD_EUREKA"
-  summary: "Static value Spring<wbr>Cloud<wbr>Eureka for Java<wbr>Component<wbr>Type."
+  summary: "Spring<wbr>Cloud<wbr>Eureka."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.JavaComponentType?alt=com.azure.resourcemanager.appcontainers.models.JavaComponentType&text=JavaComponentType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final JavaComponentType SPRING_CLOUD_EUREKA"
-  desc: "Static value SpringCloudEureka for JavaComponentType."
-- uid: "com.azure.resourcemanager.appcontainers.models.JavaComponentType.SPRING_CLOUD_GATEWAY"
-  fullName: "com.azure.resourcemanager.appcontainers.models.JavaComponentType.SPRING_CLOUD_GATEWAY"
-  name: "SPRING_CLOUD_GATEWAY"
-  nameWithType: "JavaComponentType.SPRING_CLOUD_GATEWAY"
-  summary: "Static value Spring<wbr>Cloud<wbr>Gateway for Java<wbr>Component<wbr>Type."
-  modifiers:
-  - "static"
-  - "final"
-  field:
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.JavaComponentType?alt=com.azure.resourcemanager.appcontainers.models.JavaComponentType&text=JavaComponentType\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public static final JavaComponentType SPRING_CLOUD_GATEWAY"
-  desc: "Static value SpringCloudGateway for JavaComponentType."
+  desc: "SpringCloudEureka."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.JavaComponentType.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.JavaComponentType.fromString(String name)"
@@ -131,4 +107,4 @@ type: "class"
 desc: "Type of the Java Component."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

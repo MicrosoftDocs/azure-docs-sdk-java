@@ -216,4 +216,4 @@ type: "class"
 desc: "The key resource."
 metadata: {}
 package: "com.azure.resourcemanager.keyvault.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-keyvault:2.58.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-keyvault:2.58.0-alpha.20261214.1

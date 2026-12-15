@@ -3,7 +3,7 @@ uid: "com.azure.resourcemanager.appcontainers.models.HttpRoute"
 fullName: "com.azure.resourcemanager.appcontainers.models.HttpRoute"
 name: "HttpRoute"
 nameWithType: "HttpRoute"
-summary: "Http Routes configuration, including paths to match on and whether or not rewrites are to be done."
+summary: "Http Routes, including paths to match on and whether or not rewrites are to be done."
 inheritances:
 - "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
 inheritedClassMethods:
@@ -81,13 +81,6 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.HttpRoute.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.HttpRoute.validate()"
-  name: "validate()"
-  nameWithType: "HttpRoute.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.appcontainers.models.HttpRoute.withAction(com.azure.resourcemanager.appcontainers.models.HttpRouteAction)"
   fullName: "com.azure.resourcemanager.appcontainers.models.HttpRoute.withAction(HttpRouteAction action)"
   name: "withAction(HttpRouteAction action)"
@@ -117,9 +110,9 @@ methods:
     description: "the HttpRoute object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.HttpRoute?alt=com.azure.resourcemanager.appcontainers.models.HttpRoute&text=HttpRoute\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
-desc: "Http Routes configuration, including paths to match on and whether or not rewrites are to be done."
+desc: "Http Routes, including paths to match on and whether or not rewrites are to be done."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.HttpRoute?alt=com.azure.resourcemanager.appcontainers.models.HttpRoute&text=HttpRoute\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

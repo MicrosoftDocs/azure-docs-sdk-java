@@ -196,4 +196,4 @@ type: "class"
 desc: "Entry point to MicrosoftDatadogManager."
 metadata: {}
 package: "com.azure.resourcemanager.datadog"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datadog:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-datadog:1.2.0-alpha.20261214.1

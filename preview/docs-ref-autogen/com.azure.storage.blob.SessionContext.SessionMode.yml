@@ -74,4 +74,4 @@ methods:
 desc: "Defines whether clients use session-based authentication for eligible requests."
 metadata: {}
 package: "com.azure.storage.blob"
-artifact: com.azure:azure-storage-blob:12.38.0-beta.1
+artifact: com.azure:azure-storage-blob:12.38.0-alpha.20261214.1

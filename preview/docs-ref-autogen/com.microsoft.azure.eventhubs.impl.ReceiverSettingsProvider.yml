@@ -1,0 +1,41 @@
+### YamlMime:JavaType
+uid: "com.microsoft.azure.eventhubs.impl.ReceiverSettingsProvider"
+fullName: "com.microsoft.azure.eventhubs.impl.ReceiverSettingsProvider"
+name: "ReceiverSettingsProvider"
+nameWithType: "ReceiverSettingsProvider"
+syntax: "public interface **ReceiverSettingsProvider**"
+methods:
+- uid: "com.microsoft.azure.eventhubs.impl.ReceiverSettingsProvider.getDesiredCapabilities()"
+  fullName: "com.microsoft.azure.eventhubs.impl.ReceiverSettingsProvider.getDesiredCapabilities()"
+  name: "getDesiredCapabilities()"
+  nameWithType: "ReceiverSettingsProvider.getDesiredCapabilities()"
+  modifiers:
+  - "abstract"
+  syntax: "public abstract Symbol[] getDesiredCapabilities()"
+  returns:
+    type: "<xref href=\"org.apache.qpid.proton.amqp.Symbol?alt=org.apache.qpid.proton.amqp.Symbol&text=Symbol\" data-throw-if-not-resolved=\"False\" />[]"
+- uid: "com.microsoft.azure.eventhubs.impl.ReceiverSettingsProvider.getFilter(org.apache.qpid.proton.message.Message)"
+  fullName: "com.microsoft.azure.eventhubs.impl.ReceiverSettingsProvider.getFilter(Message lastReceivedMessage)"
+  name: "getFilter(Message lastReceivedMessage)"
+  nameWithType: "ReceiverSettingsProvider.getFilter(Message lastReceivedMessage)"
+  modifiers:
+  - "abstract"
+  parameters:
+  - name: "lastReceivedMessage"
+    type: "<xref href=\"org.apache.qpid.proton.message.Message?alt=org.apache.qpid.proton.message.Message&text=Message\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract Map<Symbol,UnknownDescribedType> getFilter(Message lastReceivedMessage)"
+  returns:
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Map.html\">Map</a>&lt;<xref href=\"org.apache.qpid.proton.amqp.Symbol?alt=org.apache.qpid.proton.amqp.Symbol&text=Symbol\" data-throw-if-not-resolved=\"False\" />,<xref href=\"org.apache.qpid.proton.amqp.UnknownDescribedType?alt=org.apache.qpid.proton.amqp.UnknownDescribedType&text=UnknownDescribedType\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.microsoft.azure.eventhubs.impl.ReceiverSettingsProvider.getProperties()"
+  fullName: "com.microsoft.azure.eventhubs.impl.ReceiverSettingsProvider.getProperties()"
+  name: "getProperties()"
+  nameWithType: "ReceiverSettingsProvider.getProperties()"
+  modifiers:
+  - "abstract"
+  syntax: "public abstract Map<Symbol,Object> getProperties()"
+  returns:
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Map.html\">Map</a>&lt;<xref href=\"org.apache.qpid.proton.amqp.Symbol?alt=org.apache.qpid.proton.amqp.Symbol&text=Symbol\" data-throw-if-not-resolved=\"False\" />,<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>&gt;"
+type: "interface"
+metadata: {}
+package: "com.microsoft.azure.eventhubs.impl"
+artifact: com.microsoft.azure:azure-eventhubs:3.4.0-alpha.20261214.1

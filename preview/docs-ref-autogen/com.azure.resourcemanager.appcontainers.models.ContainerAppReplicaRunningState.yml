@@ -42,38 +42,38 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.ContainerAppReplicaRunningState.NOT_RUNNING"
   name: "NOT_RUNNING"
   nameWithType: "ContainerAppReplicaRunningState.NOT_RUNNING"
-  summary: "Static value Not<wbr>Running for Container<wbr>App<wbr>Replica<wbr>Running<wbr>State."
+  summary: "Not<wbr>Running."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerAppReplicaRunningState?alt=com.azure.resourcemanager.appcontainers.models.ContainerAppReplicaRunningState&text=ContainerAppReplicaRunningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ContainerAppReplicaRunningState NOT_RUNNING"
-  desc: "Static value NotRunning for ContainerAppReplicaRunningState."
+  desc: "NotRunning."
 - uid: "com.azure.resourcemanager.appcontainers.models.ContainerAppReplicaRunningState.RUNNING"
   fullName: "com.azure.resourcemanager.appcontainers.models.ContainerAppReplicaRunningState.RUNNING"
   name: "RUNNING"
   nameWithType: "ContainerAppReplicaRunningState.RUNNING"
-  summary: "Static value Running for Container<wbr>App<wbr>Replica<wbr>Running<wbr>State."
+  summary: "Running."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerAppReplicaRunningState?alt=com.azure.resourcemanager.appcontainers.models.ContainerAppReplicaRunningState&text=ContainerAppReplicaRunningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ContainerAppReplicaRunningState RUNNING"
-  desc: "Static value Running for ContainerAppReplicaRunningState."
+  desc: "Running."
 - uid: "com.azure.resourcemanager.appcontainers.models.ContainerAppReplicaRunningState.UNKNOWN"
   fullName: "com.azure.resourcemanager.appcontainers.models.ContainerAppReplicaRunningState.UNKNOWN"
   name: "UNKNOWN"
   nameWithType: "ContainerAppReplicaRunningState.UNKNOWN"
-  summary: "Static value Unknown for Container<wbr>App<wbr>Replica<wbr>Running<wbr>State."
+  summary: "Unknown."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerAppReplicaRunningState?alt=com.azure.resourcemanager.appcontainers.models.ContainerAppReplicaRunningState&text=ContainerAppReplicaRunningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ContainerAppReplicaRunningState UNKNOWN"
-  desc: "Static value Unknown for ContainerAppReplicaRunningState."
+  desc: "Unknown."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.ContainerAppReplicaRunningState.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.ContainerAppReplicaRunningState.fromString(String name)"
@@ -107,4 +107,4 @@ type: "class"
 desc: "Current running state of the replica."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

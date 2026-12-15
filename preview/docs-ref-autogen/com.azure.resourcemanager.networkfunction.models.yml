@@ -4,8 +4,6 @@ fullName: "com.azure.resourcemanager.networkfunction.models"
 name: "com.azure.resourcemanager.networkfunction.models"
 summary: "Package containing the data models for Azure<wbr>Traffic<wbr>Collector<wbr>Management<wbr>Client."
 classes:
-- "com.azure.resourcemanager.networkfunction.models.AzureTrafficCollectorListResult"
-- "com.azure.resourcemanager.networkfunction.models.CollectorPolicyListResult"
 - "com.azure.resourcemanager.networkfunction.models.DestinationType"
 - "com.azure.resourcemanager.networkfunction.models.EmissionPoliciesPropertiesFormat"
 - "com.azure.resourcemanager.networkfunction.models.EmissionPolicyDestination"
@@ -14,7 +12,6 @@ classes:
 - "com.azure.resourcemanager.networkfunction.models.IngestionSourcesPropertiesFormat"
 - "com.azure.resourcemanager.networkfunction.models.IngestionType"
 - "com.azure.resourcemanager.networkfunction.models.OperationDisplay"
-- "com.azure.resourcemanager.networkfunction.models.OperationListResult"
 - "com.azure.resourcemanager.networkfunction.models.ProvisioningState"
 - "com.azure.resourcemanager.networkfunction.models.ResourceReference"
 - "com.azure.resourcemanager.networkfunction.models.SourceType"
@@ -54,4 +51,4 @@ interfaces:
 desc: "Package containing the data models for AzureTrafficCollectorManagementClient. Azure Traffic Collector service."
 metadata: {}
 package: "com.azure.resourcemanager.networkfunction.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-networkfunction:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-networkfunction:1.1.0-alpha.20261214.1

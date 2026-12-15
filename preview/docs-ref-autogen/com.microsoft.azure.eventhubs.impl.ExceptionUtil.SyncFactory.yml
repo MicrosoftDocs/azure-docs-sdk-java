@@ -1,0 +1,26 @@
+### YamlMime:JavaType
+uid: "com.microsoft.azure.eventhubs.impl.ExceptionUtil.SyncFactory"
+fullName: "com.microsoft.azure.eventhubs.impl.ExceptionUtil.SyncFactory<T>"
+name: "ExceptionUtil.SyncFactory<T>"
+nameWithType: "ExceptionUtil.SyncFactory<T>"
+syntax: "public static interface **ExceptionUtil.SyncFactory<T>**"
+methods:
+- uid: "com.microsoft.azure.eventhubs.impl.ExceptionUtil.SyncFactory.execute()"
+  fullName: "com.microsoft.azure.eventhubs.impl.ExceptionUtil.SyncFactory<T>.execute()"
+  name: "execute()"
+  nameWithType: "ExceptionUtil.SyncFactory<T>.execute()"
+  modifiers:
+  - "abstract"
+  syntax: "public abstract T execute()"
+  exceptions:
+  - type: "<xref href=\"com.microsoft.azure.eventhubs.EventHubException?alt=com.microsoft.azure.eventhubs.EventHubException&text=EventHubException\" data-throw-if-not-resolved=\"False\" />"
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/ExecutionException.html\">ExecutionException</a>"
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/InterruptedException.html\">InterruptedException</a>"
+  returns:
+    type: "<xref href=\"T?alt=T&text=T\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+typeParameters:
+- name: "T"
+metadata: {}
+package: "com.microsoft.azure.eventhubs.impl"
+artifact: com.microsoft.azure:azure-eventhubs:3.4.0-alpha.20261214.1

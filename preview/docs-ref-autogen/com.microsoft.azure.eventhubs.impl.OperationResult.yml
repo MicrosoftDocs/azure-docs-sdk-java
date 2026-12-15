@@ -1,0 +1,34 @@
+### YamlMime:JavaType
+uid: "com.microsoft.azure.eventhubs.impl.OperationResult"
+fullName: "com.microsoft.azure.eventhubs.impl.OperationResult<T,E>"
+name: "OperationResult<T,E>"
+nameWithType: "OperationResult<T,E>"
+syntax: "public interface **OperationResult<T,E>**"
+methods:
+- uid: "com.microsoft.azure.eventhubs.impl.OperationResult.onComplete(T)"
+  fullName: "com.microsoft.azure.eventhubs.impl.OperationResult<T,E>.onComplete(T result)"
+  name: "onComplete(T result)"
+  nameWithType: "OperationResult<T,E>.onComplete(T result)"
+  modifiers:
+  - "abstract"
+  parameters:
+  - name: "result"
+    type: "<xref href=\"T?alt=T&text=T\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract void onComplete(T result)"
+- uid: "com.microsoft.azure.eventhubs.impl.OperationResult.onError(E)"
+  fullName: "com.microsoft.azure.eventhubs.impl.OperationResult<T,E>.onError(E error)"
+  name: "onError(E error)"
+  nameWithType: "OperationResult<T,E>.onError(E error)"
+  modifiers:
+  - "abstract"
+  parameters:
+  - name: "error"
+    type: "<xref href=\"E?alt=E&text=E\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract void onError(E error)"
+type: "interface"
+typeParameters:
+- name: "T"
+- name: "E"
+metadata: {}
+package: "com.microsoft.azure.eventhubs.impl"
+artifact: com.microsoft.azure:azure-eventhubs:3.4.0-alpha.20261214.1

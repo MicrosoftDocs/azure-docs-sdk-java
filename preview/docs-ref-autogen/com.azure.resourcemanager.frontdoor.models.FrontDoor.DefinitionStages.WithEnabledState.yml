@@ -14,7 +14,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Operational status of the Front Door load balancer. Permitted values are 'Enabled' or\n     'Disabled'."
+  - description: "Operational status of the Front Door load balancer. Permitted values are 'Enabled' or\n 'Disabled'."
     name: "enabledState"
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.FrontDoorEnabledState?alt=com.azure.resourcemanager.frontdoor.models.FrontDoorEnabledState&text=FrontDoorEnabledState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract FrontDoor.DefinitionStages.WithCreate withEnabledState(FrontDoorEnabledState enabledState)"
@@ -26,4 +26,4 @@ type: "interface"
 desc: "The stage of the FrontDoor definition allowing to specify enabledState."
 metadata: {}
 package: "com.azure.resourcemanager.frontdoor.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.2.0-alpha.20261214.1

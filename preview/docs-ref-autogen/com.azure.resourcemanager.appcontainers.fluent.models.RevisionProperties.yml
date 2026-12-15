@@ -21,14 +21,6 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **RevisionProperties**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.RevisionProperties?alt=com.azure.resourcemanager.appcontainers.fluent.models.RevisionProperties&text=RevisionProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
-constructors:
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.RevisionProperties.RevisionProperties()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.RevisionProperties.RevisionProperties()"
-  name: "RevisionProperties()"
-  nameWithType: "RevisionProperties.RevisionProperties()"
-  summary: "Creates an instance of Revision<wbr>Properties class."
-  syntax: "public RevisionProperties()"
-  desc: "Creates an instance of RevisionProperties class."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.RevisionProperties.active()"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.RevisionProperties.active()"
@@ -89,16 +81,6 @@ methods:
   returns:
     description: "the healthState value."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.RevisionHealthState?alt=com.azure.resourcemanager.appcontainers.models.RevisionHealthState&text=RevisionHealthState\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.RevisionProperties.labels()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.RevisionProperties.labels()"
-  name: "labels()"
-  nameWithType: "RevisionProperties.labels()"
-  summary: "Get the labels property: List of labels assigned to this revision."
-  syntax: "public List<String> labels()"
-  desc: "Get the labels property: List of labels assigned to this revision."
-  returns:
-    description: "the labels value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.RevisionProperties.lastActiveTime()"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.RevisionProperties.lastActiveTime()"
   name: "lastActiveTime()"
@@ -181,17 +163,10 @@ methods:
   returns:
     description: "the trafficWeight value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.RevisionProperties.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.RevisionProperties.validate()"
-  name: "validate()"
-  nameWithType: "RevisionProperties.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 type: "class"
 desc: "Revision resource specific properties."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.RevisionProperties?alt=com.azure.resourcemanager.appcontainers.fluent.models.RevisionProperties&text=RevisionProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

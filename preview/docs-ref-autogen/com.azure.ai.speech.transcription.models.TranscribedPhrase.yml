@@ -85,12 +85,12 @@ methods:
   fullName: "com.azure.ai.speech.transcription.models.TranscribedPhrase.getOffset()"
   name: "getOffset()"
   nameWithType: "TranscribedPhrase.getOffset()"
-  summary: "Get the offset property: The start offset of the phrase in milliseconds."
-  syntax: "public int getOffset()"
-  desc: "Get the offset property: The start offset of the phrase in milliseconds."
+  summary: "Get the offset property: The start offset of the phrase."
+  syntax: "public Duration getOffset()"
+  desc: "Get the offset property: The start offset of the phrase."
   returns:
-    description: "the offset value."
-    type: "<xref href=\"int?alt=int&text=int\" data-throw-if-not-resolved=\"False\" />"
+    description: "the offset value as Duration."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/time/Duration.html\">Duration</a>"
 - uid: "com.azure.ai.speech.transcription.models.TranscribedPhrase.getSpeaker()"
   fullName: "com.azure.ai.speech.transcription.models.TranscribedPhrase.getSpeaker()"
   name: "getSpeaker()"
@@ -139,4 +139,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.speech.transcription.models.TranscribedPhrase?alt=com.azure.ai.speech.transcription.models.TranscribedPhrase&text=TranscribedPhrase\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.ai.speech.transcription.models"
-artifact: com.azure:azure-ai-speech-transcription:1.0.0-beta.3
+artifact: com.azure:azure-ai-speech-transcription:1.1.0-alpha.20261214.1

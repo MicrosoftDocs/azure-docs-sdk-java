@@ -107,4 +107,4 @@ type: "class"
 desc: "Model for API authentication for GitHub. For this authentication first we need to approve the Router app (Microsoft Security DevOps) to access the GitHub account, Then we only need the InstallationId to get the access token from https://api.github.com/app/installations/\\{installId\\}/access\\_tokens."
 metadata: {}
 package: "com.azure.resourcemanager.securityinsights.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-securityinsights:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-securityinsights:1.1.0-alpha.20261214.1

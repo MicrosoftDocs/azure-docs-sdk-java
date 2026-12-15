@@ -189,6 +189,11 @@
     href: ~/docs-ref-services/preview/attestation.md
     landingPageType: Service
     items:
+    - name: Attestation
+      href: ~/docs-ref-services/preview/security-attestation-readme.md
+      children:
+      - com.azure.security.attestation
+      - com.azure.security.attestation.models
     - name: Management
       items:
       - name: Resource Management - Attestation
@@ -257,6 +262,19 @@
         - com.azure.resourcemanager.datatransfer.fluent
         - com.azure.resourcemanager.datatransfer.fluent.models
         - com.azure.resourcemanager.datatransfer.models
+  - name: Azure Stack
+    href: ~/docs-ref-services/preview/azure-stack.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Azure Stack
+        href: ~/docs-ref-services/preview/resourcemanager-azurestack-readme.md
+        children:
+        - com.azure.resourcemanager.azurestack
+        - com.azure.resourcemanager.azurestack.fluent
+        - com.azure.resourcemanager.azurestack.fluent.models
+        - com.azure.resourcemanager.azurestack.models
   - name: Azure Stack HCI
     href: ~/docs-ref-services/preview/azure-stack-hci.md
     landingPageType: Service
@@ -313,6 +331,15 @@
     href: ~/docs-ref-services/preview/batch.md
     landingPageType: Service
     items:
+    - name: Batch
+      href: ~/docs-ref-services/preview/batch-readme.md
+      children:
+      - com.microsoft.azure.batch
+      - com.microsoft.azure.batch.auth
+      - com.microsoft.azure.batch.interceptor
+      - com.microsoft.azure.batch.protocol
+      - com.microsoft.azure.batch.protocol.implementation
+      - com.microsoft.azure.batch.protocol.models
     - name: Compute Batch
       href: ~/docs-ref-services/preview/compute-batch-readme.md
       children:
@@ -465,6 +492,12 @@
       children:
       - com.azure.ai.projects
       - com.azure.ai.projects.models
+    - name: Text Analytics
+      href: ~/docs-ref-services/preview/ai-textanalytics-readme.md
+      children:
+      - com.azure.ai.textanalytics
+      - com.azure.ai.textanalytics.models
+      - com.azure.ai.textanalytics.util
     - name: Document Translation
       href: ~/docs-ref-services/preview/ai-translation-document-readme.md
       children:
@@ -547,6 +580,11 @@
       - com.azure.communication.callautomation
       - com.azure.communication.callautomation.models
       - com.azure.communication.callautomation.models.events
+    - name: Communication Chat
+      href: ~/docs-ref-services/preview/communication-chat-readme.md
+      children:
+      - com.azure.communication.chat
+      - com.azure.communication.chat.models
     - name: Communication Common
       href: ~/docs-ref-services/preview/communication-common-readme.md
       children:
@@ -557,6 +595,11 @@
       children:
       - com.azure.communication.email
       - com.azure.communication.email.models
+    - name: Communication Identity
+      href: ~/docs-ref-services/preview/communication-identity-readme.md
+      children:
+      - com.azure.communication.identity
+      - com.azure.communication.identity.models
     - name: Communication Messages
       href: ~/docs-ref-services/preview/communication-messages-readme.md
       children:
@@ -575,6 +618,11 @@
       children:
       - com.azure.communication.rooms
       - com.azure.communication.rooms.models
+    - name: Communication Sms
+      href: ~/docs-ref-services/preview/communication-sms-readme.md
+      children:
+      - com.azure.communication.sms
+      - com.azure.communication.sms.models
     - name: Management
       items:
       - name: Resource Management - Communication
@@ -1227,6 +1275,19 @@
         - com.azure.resourcemanager.deploymentmanager.fluent
         - com.azure.resourcemanager.deploymentmanager.fluent.models
         - com.azure.resourcemanager.deploymentmanager.models
+  - name: Desktop Virtualization
+    href: ~/docs-ref-services/preview/desktop-virtualization.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Desktop Virtualization
+        href: ~/docs-ref-services/preview/resourcemanager-desktopvirtualization-readme.md
+        children:
+        - com.azure.resourcemanager.desktopvirtualization
+        - com.azure.resourcemanager.desktopvirtualization.fluent
+        - com.azure.resourcemanager.desktopvirtualization.fluent.models
+        - com.azure.resourcemanager.desktopvirtualization.models
   - name: Dev Center
     href: ~/docs-ref-services/preview/dev-center.md
     landingPageType: Service
@@ -1498,7 +1559,6 @@
       href: ~/docs-ref-services/preview/messaging-eventgrid-readme.md
       children:
       - com.azure.messaging.eventgrid
-      - com.azure.messaging.eventgrid.models
       - com.azure.messaging.eventgrid.systemevents
     - name: Event Grid Namespaces
       href: ~/docs-ref-services/preview/messaging-eventgrid-namespaces-readme.md
@@ -1529,6 +1589,11 @@
     href: ~/docs-ref-services/preview/event-hubs.md
     landingPageType: Service
     items:
+    - name: Event Hubs (deprecated)
+      href: ~/docs-ref-services/preview/eventhubs-readme.md
+      children:
+      - com.microsoft.azure.eventhubs
+      - com.microsoft.azure.eventhubs.impl
     - name: Event Hubs
       href: ~/docs-ref-services/preview/messaging-eventhubs-readme.md
       children:
@@ -1849,6 +1914,10 @@
     href: ~/docs-ref-services/preview/iot.md
     landingPageType: Service
     items:
+    - name: Device Update
+      href: ~/docs-ref-services/preview/iot-deviceupdate-readme.md
+      children:
+      - com.azure.iot.deviceupdate
     - name: Models Repository
       href: ~/docs-ref-services/preview/iot-modelsrepository-readme.md
       children:
@@ -2190,6 +2259,19 @@
         - com.azure.resourcemanager.logic.fluent
         - com.azure.resourcemanager.logic.fluent.models
         - com.azure.resourcemanager.logic.models
+  - name: Machine Learning
+    href: ~/docs-ref-services/preview/machine-learning.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Machine Learning
+        href: ~/docs-ref-services/preview/resourcemanager-machinelearning-readme.md
+        children:
+        - com.azure.resourcemanager.machinelearning
+        - com.azure.resourcemanager.machinelearning.fluent
+        - com.azure.resourcemanager.machinelearning.fluent.models
+        - com.azure.resourcemanager.machinelearning.models
   - name: Maintenance
     href: ~/docs-ref-services/preview/maintenance.md
     landingPageType: Service
@@ -2298,6 +2380,15 @@
       children:
       - com.azure.maps.weather
       - com.azure.maps.weather.models
+    - name: Management
+      items:
+      - name: Resource Management - Maps
+        href: ~/docs-ref-services/preview/resourcemanager-maps-readme.md
+        children:
+        - com.azure.resourcemanager.maps
+        - com.azure.resourcemanager.maps.fluent
+        - com.azure.resourcemanager.maps.fluent.models
+        - com.azure.resourcemanager.maps.models
   - name: MariaDB
     href: ~/docs-ref-services/preview/mariadb.md
     landingPageType: Service
@@ -2331,12 +2422,12 @@
     - name: Management
       items:
       - name: Resource Management - Media Services (deprecated)
+        href: ~/docs-ref-services/preview/resourcemanager-mediaservices-readme.md
         children:
         - com.azure.resourcemanager.mediaservices
         - com.azure.resourcemanager.mediaservices.fluent
         - com.azure.resourcemanager.mediaservices.fluent.models
         - com.azure.resourcemanager.mediaservices.models
-        landingPageType: Service
   - name: Migration
     href: ~/docs-ref-services/preview/migration.md
     landingPageType: Service
@@ -3515,6 +3606,13 @@
       - com.azure.storage.queue.sas
     - name: Management
       items:
+      - name: Resource Management - Storage
+        href: ~/docs-ref-services/preview/resourcemanager-storage-readme.md
+        children:
+        - com.azure.resourcemanager.storage
+        - com.azure.resourcemanager.storage.fluent
+        - com.azure.resourcemanager.storage.fluent.models
+        - com.azure.resourcemanager.storage.models
       - name: Resource Management - Storage Actions
         href: ~/docs-ref-services/preview/resourcemanager-storageactions-readme.md
         children:
@@ -3748,6 +3846,11 @@
     href: ~/docs-ref-services/preview/web-pubsub.md
     landingPageType: Service
     items:
+    - name: Web PubSub
+      href: ~/docs-ref-services/preview/messaging-webpubsub-readme.md
+      children:
+      - com.azure.messaging.webpubsub
+      - com.azure.messaging.webpubsub.models
     - name: Web PubSub Chat
       href: ~/docs-ref-services/preview/messaging-webpubsub-chat-readme.md
       children:
@@ -3786,6 +3889,13 @@
     items:
     - name: Management
       items:
+      - name: Resource Management - Workloads
+        href: ~/docs-ref-services/preview/resourcemanager-workloads-readme.md
+        children:
+        - com.azure.resourcemanager.workloads
+        - com.azure.resourcemanager.workloads.fluent
+        - com.azure.resourcemanager.workloads.fluent.models
+        - com.azure.resourcemanager.workloads.models
       - name: Resource Management - Workloads SAP Virtual Instance
         href: ~/docs-ref-services/preview/resourcemanager-workloadssapvirtualinstance-readme.md
         children:

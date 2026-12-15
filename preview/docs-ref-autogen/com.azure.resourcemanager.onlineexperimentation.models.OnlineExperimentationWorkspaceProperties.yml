@@ -99,6 +99,16 @@ methods:
   returns:
     description: "the logsExporterStorageAccountResourceId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties.privateEndpointConnections()"
+  fullName: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties.privateEndpointConnections()"
+  name: "privateEndpointConnections()"
+  nameWithType: "OnlineExperimentationWorkspaceProperties.privateEndpointConnections()"
+  summary: "Get the private<wbr>Endpoint<wbr>Connections property: The private endpoint connections associated with the online experimentation workspace resource."
+  syntax: "public List<PrivateEndpointConnectionInner> privateEndpointConnections()"
+  desc: "Get the privateEndpointConnections property: The private endpoint connections associated with the online experimentation workspace resource."
+  returns:
+    description: "the privateEndpointConnections value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.onlineexperimentation.fluent.models.PrivateEndpointConnectionInner?alt=com.azure.resourcemanager.onlineexperimentation.fluent.models.PrivateEndpointConnectionInner&text=PrivateEndpointConnectionInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties.provisioningState()"
   fullName: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties.provisioningState()"
   name: "provisioningState()"
@@ -109,6 +119,16 @@ methods:
   returns:
     description: "the provisioningState value."
     type: "<xref href=\"com.azure.resourcemanager.onlineexperimentation.models.ResourceProvisioningState?alt=com.azure.resourcemanager.onlineexperimentation.models.ResourceProvisioningState&text=ResourceProvisioningState\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties.publicNetworkAccess()"
+  fullName: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties.publicNetworkAccess()"
+  name: "publicNetworkAccess()"
+  nameWithType: "OnlineExperimentationWorkspaceProperties.publicNetworkAccess()"
+  summary: "Get the public<wbr>Network<wbr>Access property: Public Network Access Control for the online experimentation resource."
+  syntax: "public PublicNetworkAccessType publicNetworkAccess()"
+  desc: "Get the publicNetworkAccess property: Public Network Access Control for the online experimentation resource. Defaults to Enabled if not set. - Enabled: The resource can be accessed from the public internet. - Disabled: The resource can only be accessed from a private endpoint."
+  returns:
+    description: "the publicNetworkAccess value."
+    type: "<xref href=\"com.azure.resourcemanager.onlineexperimentation.models.PublicNetworkAccessType?alt=com.azure.resourcemanager.onlineexperimentation.models.PublicNetworkAccessType&text=PublicNetworkAccessType\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -121,13 +141,6 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties.validate()"
-  fullName: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties.validate()"
-  name: "validate()"
-  nameWithType: "OnlineExperimentationWorkspaceProperties.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties.withAppConfigurationResourceId(java.lang.String)"
   fullName: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties.withAppConfigurationResourceId(String appConfigurationResourceId)"
   name: "withAppConfigurationResourceId(String appConfigurationResourceId)"
@@ -184,6 +197,20 @@ methods:
   returns:
     description: "the OnlineExperimentationWorkspaceProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties?alt=com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties&text=OnlineExperimentationWorkspaceProperties\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties.withPublicNetworkAccess(com.azure.resourcemanager.onlineexperimentation.models.PublicNetworkAccessType)"
+  fullName: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties.withPublicNetworkAccess(PublicNetworkAccessType publicNetworkAccess)"
+  name: "withPublicNetworkAccess(PublicNetworkAccessType publicNetworkAccess)"
+  nameWithType: "OnlineExperimentationWorkspaceProperties.withPublicNetworkAccess(PublicNetworkAccessType publicNetworkAccess)"
+  summary: "Set the public<wbr>Network<wbr>Access property: Public Network Access Control for the online experimentation resource."
+  parameters:
+  - description: "the publicNetworkAccess value to set."
+    name: "publicNetworkAccess"
+    type: "<xref href=\"com.azure.resourcemanager.onlineexperimentation.models.PublicNetworkAccessType?alt=com.azure.resourcemanager.onlineexperimentation.models.PublicNetworkAccessType&text=PublicNetworkAccessType\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public OnlineExperimentationWorkspaceProperties withPublicNetworkAccess(PublicNetworkAccessType publicNetworkAccess)"
+  desc: "Set the publicNetworkAccess property: Public Network Access Control for the online experimentation resource. Defaults to Enabled if not set. - Enabled: The resource can be accessed from the public internet. - Disabled: The resource can only be accessed from a private endpoint."
+  returns:
+    description: "the OnlineExperimentationWorkspaceProperties object itself."
+    type: "<xref href=\"com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties?alt=com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties&text=OnlineExperimentationWorkspaceProperties\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties.workspaceId()"
   fullName: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties.workspaceId()"
   name: "workspaceId()"
@@ -200,4 +227,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties?alt=com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceProperties&text=OnlineExperimentationWorkspaceProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.onlineexperimentation.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-onlineexperimentation:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-onlineexperimentation:1.0.0-alpha.20261214.1

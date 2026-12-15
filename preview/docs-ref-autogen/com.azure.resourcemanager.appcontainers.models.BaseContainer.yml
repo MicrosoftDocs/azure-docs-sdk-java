@@ -89,16 +89,6 @@ methods:
   returns:
     description: "the image value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.appcontainers.models.BaseContainer.imageType()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.BaseContainer.imageType()"
-  name: "imageType()"
-  nameWithType: "BaseContainer.imageType()"
-  summary: "Get the image<wbr>Type property: The type of the image."
-  syntax: "public ImageType imageType()"
-  desc: "Get the imageType property: The type of the image. Set to CloudBuild to let the system manages the image, where user will not be able to update image through image field. Set to ContainerImage for user provided image."
-  returns:
-    description: "the imageType value."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ImageType?alt=com.azure.resourcemanager.appcontainers.models.ImageType&text=ImageType\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.appcontainers.models.BaseContainer.name()"
   fullName: "com.azure.resourcemanager.appcontainers.models.BaseContainer.name()"
   name: "name()"
@@ -131,13 +121,6 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.BaseContainer.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.BaseContainer.validate()"
-  name: "validate()"
-  nameWithType: "BaseContainer.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.appcontainers.models.BaseContainer.volumeMounts()"
   fullName: "com.azure.resourcemanager.appcontainers.models.BaseContainer.volumeMounts()"
   name: "volumeMounts()"
@@ -204,20 +187,6 @@ methods:
   returns:
     description: "the BaseContainer object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.BaseContainer?alt=com.azure.resourcemanager.appcontainers.models.BaseContainer&text=BaseContainer\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.BaseContainer.withImageType(com.azure.resourcemanager.appcontainers.models.ImageType)"
-  fullName: "com.azure.resourcemanager.appcontainers.models.BaseContainer.withImageType(ImageType imageType)"
-  name: "withImageType(ImageType imageType)"
-  nameWithType: "BaseContainer.withImageType(ImageType imageType)"
-  summary: "Set the image<wbr>Type property: The type of the image."
-  parameters:
-  - description: "the imageType value to set."
-    name: "imageType"
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ImageType?alt=com.azure.resourcemanager.appcontainers.models.ImageType&text=ImageType\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public BaseContainer withImageType(ImageType imageType)"
-  desc: "Set the imageType property: The type of the image. Set to CloudBuild to let the system manages the image, where user will not be able to update image through image field. Set to ContainerImage for user provided image."
-  returns:
-    description: "the BaseContainer object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.BaseContainer?alt=com.azure.resourcemanager.appcontainers.models.BaseContainer&text=BaseContainer\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.appcontainers.models.BaseContainer.withName(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.BaseContainer.withName(String name)"
   name: "withName(String name)"
@@ -266,4 +235,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.BaseContainer?alt=com.azure.resourcemanager.appcontainers.models.BaseContainer&text=BaseContainer\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

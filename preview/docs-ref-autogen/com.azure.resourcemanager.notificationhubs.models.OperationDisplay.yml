@@ -30,16 +30,6 @@ constructors:
   syntax: "public OperationDisplay()"
   desc: "Creates an instance of OperationDisplay class."
 methods:
-- uid: "com.azure.resourcemanager.notificationhubs.models.OperationDisplay.description()"
-  fullName: "com.azure.resourcemanager.notificationhubs.models.OperationDisplay.description()"
-  name: "description()"
-  nameWithType: "OperationDisplay.description()"
-  summary: "Get the description property: Human-friendly operation description."
-  syntax: "public String description()"
-  desc: "Get the description property: Human-friendly operation description."
-  returns:
-    description: "the description value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.notificationhubs.models.OperationDisplay.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.notificationhubs.models.OperationDisplay.fromJson(JsonReader jsonReader)"
   name: "fromJson(JsonReader jsonReader)"
@@ -63,9 +53,9 @@ methods:
   fullName: "com.azure.resourcemanager.notificationhubs.models.OperationDisplay.operation()"
   name: "operation()"
   nameWithType: "OperationDisplay.operation()"
-  summary: "Get the operation property: Gets operation type: Read, write, delete, etc."
+  summary: "Get the operation property: Operation type: Read, write, delete, etc."
   syntax: "public String operation()"
-  desc: "Get the operation property: Gets operation type: Read, write, delete, etc."
+  desc: "Get the operation property: Operation type: Read, write, delete, etc."
   returns:
     description: "the operation value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -73,9 +63,9 @@ methods:
   fullName: "com.azure.resourcemanager.notificationhubs.models.OperationDisplay.provider()"
   name: "provider()"
   nameWithType: "OperationDisplay.provider()"
-  summary: "Get the provider property: Gets service provider: Microsoft.<wbr>Notification<wbr>Hubs."
+  summary: "Get the provider property: Service provider: Microsoft.<wbr>Notification<wbr>Hubs."
   syntax: "public String provider()"
-  desc: "Get the provider property: Gets service provider: Microsoft.NotificationHubs."
+  desc: "Get the provider property: Service provider: Microsoft.NotificationHubs."
   returns:
     description: "the provider value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -83,9 +73,9 @@ methods:
   fullName: "com.azure.resourcemanager.notificationhubs.models.OperationDisplay.resource()"
   name: "resource()"
   nameWithType: "OperationDisplay.resource()"
-  summary: "Get the resource property: Gets resource on which the operation is performed: Invoice, etc."
+  summary: "Get the resource property: Resource on which the operation is performed: Invoice, etc."
   syntax: "public String resource()"
-  desc: "Get the resource property: Gets resource on which the operation is performed: Invoice, etc."
+  desc: "Get the resource property: Resource on which the operation is performed: Invoice, etc."
   returns:
     description: "the resource value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -114,4 +104,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.notificationhubs.models.OperationDisplay?alt=com.azure.resourcemanager.notificationhubs.models.OperationDisplay&text=OperationDisplay\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.notificationhubs.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-notificationhubs:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-notificationhubs:1.1.0-alpha.20261214.1

@@ -42,62 +42,62 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.JavaComponentProvisioningState.CANCELED"
   name: "CANCELED"
   nameWithType: "JavaComponentProvisioningState.CANCELED"
-  summary: "Static value Canceled for Java<wbr>Component<wbr>Provisioning<wbr>State."
+  summary: "Canceled."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.JavaComponentProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.JavaComponentProvisioningState&text=JavaComponentProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final JavaComponentProvisioningState CANCELED"
-  desc: "Static value Canceled for JavaComponentProvisioningState."
+  desc: "Canceled."
 - uid: "com.azure.resourcemanager.appcontainers.models.JavaComponentProvisioningState.DELETING"
   fullName: "com.azure.resourcemanager.appcontainers.models.JavaComponentProvisioningState.DELETING"
   name: "DELETING"
   nameWithType: "JavaComponentProvisioningState.DELETING"
-  summary: "Static value Deleting for Java<wbr>Component<wbr>Provisioning<wbr>State."
+  summary: "Deleting."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.JavaComponentProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.JavaComponentProvisioningState&text=JavaComponentProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final JavaComponentProvisioningState DELETING"
-  desc: "Static value Deleting for JavaComponentProvisioningState."
+  desc: "Deleting."
 - uid: "com.azure.resourcemanager.appcontainers.models.JavaComponentProvisioningState.FAILED"
   fullName: "com.azure.resourcemanager.appcontainers.models.JavaComponentProvisioningState.FAILED"
   name: "FAILED"
   nameWithType: "JavaComponentProvisioningState.FAILED"
-  summary: "Static value Failed for Java<wbr>Component<wbr>Provisioning<wbr>State."
+  summary: "Failed."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.JavaComponentProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.JavaComponentProvisioningState&text=JavaComponentProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final JavaComponentProvisioningState FAILED"
-  desc: "Static value Failed for JavaComponentProvisioningState."
+  desc: "Failed."
 - uid: "com.azure.resourcemanager.appcontainers.models.JavaComponentProvisioningState.IN_PROGRESS"
   fullName: "com.azure.resourcemanager.appcontainers.models.JavaComponentProvisioningState.IN_PROGRESS"
   name: "IN_PROGRESS"
   nameWithType: "JavaComponentProvisioningState.IN_PROGRESS"
-  summary: "Static value In<wbr>Progress for Java<wbr>Component<wbr>Provisioning<wbr>State."
+  summary: "In<wbr>Progress."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.JavaComponentProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.JavaComponentProvisioningState&text=JavaComponentProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final JavaComponentProvisioningState IN_PROGRESS"
-  desc: "Static value InProgress for JavaComponentProvisioningState."
+  desc: "InProgress."
 - uid: "com.azure.resourcemanager.appcontainers.models.JavaComponentProvisioningState.SUCCEEDED"
   fullName: "com.azure.resourcemanager.appcontainers.models.JavaComponentProvisioningState.SUCCEEDED"
   name: "SUCCEEDED"
   nameWithType: "JavaComponentProvisioningState.SUCCEEDED"
-  summary: "Static value Succeeded for Java<wbr>Component<wbr>Provisioning<wbr>State."
+  summary: "Succeeded."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.JavaComponentProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.JavaComponentProvisioningState&text=JavaComponentProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final JavaComponentProvisioningState SUCCEEDED"
-  desc: "Static value Succeeded for JavaComponentProvisioningState."
+  desc: "Succeeded."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.JavaComponentProvisioningState.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.JavaComponentProvisioningState.fromString(String name)"
@@ -131,4 +131,4 @@ type: "class"
 desc: "Provisioning state of the Java Component."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

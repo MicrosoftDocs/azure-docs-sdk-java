@@ -151,4 +151,4 @@ type: "class"
 desc: "A budget that measures consumption and optionally alerts or blocks requests within its owning Foundry project. Reading, deleting, and enforcing stored identity selections requires Microsoft.CognitiveServices/CostControlsByIdentity registration."
 metadata: {}
 package: "com.azure.resourcemanager.cognitiveservices.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-cognitiveservices:1.6.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-cognitiveservices:1.6.0-alpha.20261214.1

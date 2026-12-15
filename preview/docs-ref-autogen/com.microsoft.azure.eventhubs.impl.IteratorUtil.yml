@@ -1,0 +1,65 @@
+### YamlMime:JavaType
+uid: "com.microsoft.azure.eventhubs.impl.IteratorUtil"
+fullName: "com.microsoft.azure.eventhubs.impl.IteratorUtil"
+name: "IteratorUtil"
+nameWithType: "IteratorUtil"
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **IteratorUtil**"
+methods:
+- uid: "com.microsoft.azure.eventhubs.impl.IteratorUtil.<T>getFirst(java.lang.Iterable<T>)"
+  fullName: "com.microsoft.azure.eventhubs.impl.IteratorUtil.getFirst(Iterable<T> iterable)"
+  name: "getFirst(Iterable<T> iterable)"
+  nameWithType: "IteratorUtil.getFirst(Iterable<T> iterable)"
+  modifiers:
+  - "static"
+  parameters:
+  - name: "iterable"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Iterable.html\">Iterable</a>&lt;<xref href=\"T?alt=T&text=T\" data-throw-if-not-resolved=\"False\" />&gt;"
+  syntax: "public static T <T>getFirst(Iterable<T> iterable)"
+  returns:
+    type: "<xref href=\"T?alt=T&text=T\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.microsoft.azure.eventhubs.impl.IteratorUtil.<T>getLast(java.util.Iterator<T>)"
+  fullName: "com.microsoft.azure.eventhubs.impl.IteratorUtil.getLast(Iterator<T> iterator)"
+  name: "getLast(Iterator<T> iterator)"
+  nameWithType: "IteratorUtil.getLast(Iterator<T> iterator)"
+  modifiers:
+  - "static"
+  parameters:
+  - name: "iterator"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Iterator.html\">Iterator</a>&lt;<xref href=\"T?alt=T&text=T\" data-throw-if-not-resolved=\"False\" />&gt;"
+  syntax: "public static T <T>getLast(Iterator<T> iterator)"
+  returns:
+    type: "<xref href=\"T?alt=T&text=T\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.microsoft.azure.eventhubs.impl.IteratorUtil.<T>sizeEquals(java.lang.Iterable<T>,int)"
+  fullName: "com.microsoft.azure.eventhubs.impl.IteratorUtil.sizeEquals(Iterable<T> iterable, int expectedSize)"
+  name: "sizeEquals(Iterable<T> iterable, int expectedSize)"
+  nameWithType: "IteratorUtil.sizeEquals(Iterable<T> iterable, int expectedSize)"
+  modifiers:
+  - "static"
+  parameters:
+  - name: "iterable"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Iterable.html\">Iterable</a>&lt;<xref href=\"T?alt=T&text=T\" data-throw-if-not-resolved=\"False\" />&gt;"
+  - name: "expectedSize"
+    type: "<xref href=\"int?alt=int&text=int\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static boolean <T>sizeEquals(Iterable<T> iterable, int expectedSize)"
+  returns:
+    type: "<xref href=\"boolean?alt=boolean&text=boolean\" data-throw-if-not-resolved=\"False\" />"
+type: "class"
+metadata: {}
+package: "com.microsoft.azure.eventhubs.impl"
+artifact: com.microsoft.azure:azure-eventhubs:3.4.0-alpha.20261214.1

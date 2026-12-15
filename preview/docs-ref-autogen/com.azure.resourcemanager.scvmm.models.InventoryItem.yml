@@ -30,18 +30,6 @@ methods:
   returns:
     description: "the inner object."
     type: "<xref href=\"com.azure.resourcemanager.scvmm.fluent.models.InventoryItemInner?alt=com.azure.resourcemanager.scvmm.fluent.models.InventoryItemInner&text=InventoryItemInner\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.scvmm.models.InventoryItem.inventoryItemName()"
-  fullName: "com.azure.resourcemanager.scvmm.models.InventoryItem.inventoryItemName()"
-  name: "inventoryItemName()"
-  nameWithType: "InventoryItem.inventoryItemName()"
-  summary: "Gets the inventory<wbr>Item<wbr>Name property: Gets the Managed Object name in VMM for the inventory item."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract String inventoryItemName()"
-  desc: "Gets the inventoryItemName property: Gets the Managed Object name in VMM for the inventory item."
-  returns:
-    description: "the inventoryItemName value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.scvmm.models.InventoryItem.kind()"
   fullName: "com.azure.resourcemanager.scvmm.models.InventoryItem.kind()"
   name: "kind()"
@@ -53,18 +41,6 @@ methods:
   desc: "Gets the kind property: Metadata used by portal/tooling/etc to render different UX experiences for resources of the same type; e.g. ApiApps are a kind of Microsoft.Web/sites type. If supported, the resource provider must validate and persist this value."
   returns:
     description: "the kind value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.scvmm.models.InventoryItem.managedResourceId()"
-  fullName: "com.azure.resourcemanager.scvmm.models.InventoryItem.managedResourceId()"
-  name: "managedResourceId()"
-  nameWithType: "InventoryItem.managedResourceId()"
-  summary: "Gets the managed<wbr>Resource<wbr>Id property: Gets the tracked resource id corresponding to the inventory resource."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract String managedResourceId()"
-  desc: "Gets the managedResourceId property: Gets the tracked resource id corresponding to the inventory resource."
-  returns:
-    description: "the managedResourceId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.scvmm.models.InventoryItem.name()"
   fullName: "com.azure.resourcemanager.scvmm.models.InventoryItem.name()"
@@ -78,18 +54,18 @@ methods:
   returns:
     description: "the name value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.scvmm.models.InventoryItem.provisioningState()"
-  fullName: "com.azure.resourcemanager.scvmm.models.InventoryItem.provisioningState()"
-  name: "provisioningState()"
-  nameWithType: "InventoryItem.provisioningState()"
-  summary: "Gets the provisioning<wbr>State property: Gets the provisioning state."
+- uid: "com.azure.resourcemanager.scvmm.models.InventoryItem.properties()"
+  fullName: "com.azure.resourcemanager.scvmm.models.InventoryItem.properties()"
+  name: "properties()"
+  nameWithType: "InventoryItem.properties()"
+  summary: "Gets the properties property: The resource-specific properties for this resource."
   modifiers:
   - "abstract"
-  syntax: "public abstract String provisioningState()"
-  desc: "Gets the provisioningState property: Gets the provisioning state."
+  syntax: "public abstract InventoryItemProperties properties()"
+  desc: "Gets the properties property: The resource-specific properties for this resource."
   returns:
-    description: "the provisioningState value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+    description: "the properties value."
+    type: "<xref href=\"com.azure.resourcemanager.scvmm.models.InventoryItemProperties?alt=com.azure.resourcemanager.scvmm.models.InventoryItemProperties&text=InventoryItemProperties\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.scvmm.models.InventoryItem.refresh()"
   fullName: "com.azure.resourcemanager.scvmm.models.InventoryItem.refresh()"
   name: "refresh()"
@@ -122,11 +98,11 @@ methods:
   fullName: "com.azure.resourcemanager.scvmm.models.InventoryItem.systemData()"
   name: "systemData()"
   nameWithType: "InventoryItem.systemData()"
-  summary: "Gets the system<wbr>Data property: The system data."
+  summary: "Gets the system<wbr>Data property: Azure Resource Manager metadata containing created<wbr>By and modified<wbr>By information."
   modifiers:
   - "abstract"
   syntax: "public abstract SystemData systemData()"
-  desc: "Gets the systemData property: The system data."
+  desc: "Gets the systemData property: Azure Resource Manager metadata containing createdBy and modifiedBy information."
   returns:
     description: "the systemData value."
     type: "<xref href=\"com.azure.core.management.SystemData?alt=com.azure.core.management.SystemData&text=SystemData\" data-throw-if-not-resolved=\"False\" />"
@@ -142,20 +118,8 @@ methods:
   returns:
     description: "the type value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.scvmm.models.InventoryItem.uuid()"
-  fullName: "com.azure.resourcemanager.scvmm.models.InventoryItem.uuid()"
-  name: "uuid()"
-  nameWithType: "InventoryItem.uuid()"
-  summary: "Gets the uuid property: Gets the UUID (which is assigned by VMM) for the inventory item."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract String uuid()"
-  desc: "Gets the uuid property: Gets the UUID (which is assigned by VMM) for the inventory item."
-  returns:
-    description: "the uuid value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 type: "interface"
 desc: "An immutable client-side representation of InventoryItem."
 metadata: {}
 package: "com.azure.resourcemanager.scvmm.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-scvmm:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-scvmm:1.1.0-alpha.20261214.1

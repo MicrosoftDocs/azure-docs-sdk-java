@@ -15,12 +15,10 @@ inheritedClassMethods:
   - "<xref href=\"com.azure.resourcemanager.security.fluent.models.SettingInner.id()?alt=com.azure.resourcemanager.security.fluent.models.SettingInner.id&text=id\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.security.fluent.models.SettingInner.kind()?alt=com.azure.resourcemanager.security.fluent.models.SettingInner.kind&text=kind\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.security.fluent.models.SettingInner.name()?alt=com.azure.resourcemanager.security.fluent.models.SettingInner.name&text=name\" data-throw-if-not-resolved=\"False\" />"
-  - "<xref href=\"com.azure.resourcemanager.security.fluent.models.SettingInner.properties()?alt=com.azure.resourcemanager.security.fluent.models.SettingInner.properties&text=properties\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.security.fluent.models.SettingInner.systemData()?alt=com.azure.resourcemanager.security.fluent.models.SettingInner.systemData&text=systemData\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.security.fluent.models.SettingInner.toJson(com.azure.json.JsonWriter)?alt=com.azure.resourcemanager.security.fluent.models.SettingInner.toJson&text=toJson\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.security.fluent.models.SettingInner.type()?alt=com.azure.resourcemanager.security.fluent.models.SettingInner.type&text=type\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.security.fluent.models.SettingInner.validate()?alt=com.azure.resourcemanager.security.fluent.models.SettingInner.validate&text=validate\" data-throw-if-not-resolved=\"False\" />"
-  - "<xref href=\"com.azure.resourcemanager.security.fluent.models.SettingInner.withProperties(com.azure.resourcemanager.security.models.SettingProperties)?alt=com.azure.resourcemanager.security.fluent.models.SettingInner.withProperties&text=withProperties\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
   methodsRef:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
@@ -163,21 +161,8 @@ methods:
   returns:
     description: "the DataExportSettings object itself."
     type: "<xref href=\"com.azure.resourcemanager.security.models.DataExportSettings?alt=com.azure.resourcemanager.security.models.DataExportSettings&text=DataExportSettings\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.security.models.DataExportSettings.withProperties(com.azure.resourcemanager.security.models.SettingProperties)"
-  fullName: "com.azure.resourcemanager.security.models.DataExportSettings.withProperties(SettingProperties properties)"
-  name: "withProperties(SettingProperties properties)"
-  nameWithType: "DataExportSettings.withProperties(SettingProperties properties)"
-  summary: "Set the properties property: The resource-specific properties for this resource."
-  overridden: "com.azure.resourcemanager.security.fluent.models.SettingInner.withProperties(com.azure.resourcemanager.security.models.SettingProperties)"
-  parameters:
-  - name: "properties"
-    type: "<xref href=\"com.azure.resourcemanager.security.models.SettingProperties?alt=com.azure.resourcemanager.security.models.SettingProperties&text=SettingProperties\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public DataExportSettings withProperties(SettingProperties properties)"
-  desc: "Set the properties property: The resource-specific properties for this resource."
-  returns:
-    type: "<xref href=\"com.azure.resourcemanager.security.models.DataExportSettings?alt=com.azure.resourcemanager.security.models.DataExportSettings&text=DataExportSettings\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Represents a data export setting."
 metadata: {}
 package: "com.azure.resourcemanager.security.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-security:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-security:1.1.0-alpha.20261214.1

@@ -151,4 +151,4 @@ type: "class"
 desc: "An independently managed LoRA adapter attached to a managed compute deployment."
 metadata: {}
 package: "com.azure.resourcemanager.cognitiveservices.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-cognitiveservices:1.6.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-cognitiveservices:1.6.0-alpha.20261214.1

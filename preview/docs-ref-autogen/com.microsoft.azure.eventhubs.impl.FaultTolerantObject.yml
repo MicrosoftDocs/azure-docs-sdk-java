@@ -1,0 +1,64 @@
+### YamlMime:JavaType
+uid: "com.microsoft.azure.eventhubs.impl.FaultTolerantObject"
+fullName: "com.microsoft.azure.eventhubs.impl.FaultTolerantObject<T>"
+name: "FaultTolerantObject<T>"
+nameWithType: "FaultTolerantObject<T>"
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public class **FaultTolerantObject<T>**"
+constructors:
+- uid: "com.microsoft.azure.eventhubs.impl.FaultTolerantObject.FaultTolerantObject(com.microsoft.azure.eventhubs.impl.Operation<T>,com.microsoft.azure.eventhubs.impl.Operation<java.lang.Void>,java.lang.String,java.lang.String)"
+  fullName: "com.microsoft.azure.eventhubs.impl.FaultTolerantObject<T>.FaultTolerantObject(Operation<T> openAsync, Operation<Void> closeAsync, String clientId, String sessionName)"
+  name: "FaultTolerantObject(Operation<T> openAsync, Operation<Void> closeAsync, String clientId, String sessionName)"
+  nameWithType: "FaultTolerantObject<T>.FaultTolerantObject(Operation<T> openAsync, Operation<Void> closeAsync, String clientId, String sessionName)"
+  parameters:
+  - name: "openAsync"
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.Operation?alt=com.microsoft.azure.eventhubs.impl.Operation&text=Operation\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"T?alt=T&text=T\" data-throw-if-not-resolved=\"False\" />&gt;"
+  - name: "closeAsync"
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.Operation?alt=com.microsoft.azure.eventhubs.impl.Operation&text=Operation\" data-throw-if-not-resolved=\"False\" />&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Void.html\">Void</a>&gt;"
+  - name: "clientId"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - name: "sessionName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public FaultTolerantObject(Operation<T> openAsync, Operation<Void> closeAsync, String clientId, String sessionName)"
+methods:
+- uid: "com.microsoft.azure.eventhubs.impl.FaultTolerantObject.close(com.microsoft.azure.eventhubs.impl.ReactorDispatcher,com.microsoft.azure.eventhubs.impl.OperationResult<java.lang.Void,java.lang.Exception>)"
+  fullName: "com.microsoft.azure.eventhubs.impl.FaultTolerantObject<T>.close(ReactorDispatcher dispatcher, OperationResult<Void,Exception> closeCallback)"
+  name: "close(ReactorDispatcher dispatcher, OperationResult<Void,Exception> closeCallback)"
+  nameWithType: "FaultTolerantObject<T>.close(ReactorDispatcher dispatcher, OperationResult<Void,Exception> closeCallback)"
+  parameters:
+  - name: "dispatcher"
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.ReactorDispatcher?alt=com.microsoft.azure.eventhubs.impl.ReactorDispatcher&text=ReactorDispatcher\" data-throw-if-not-resolved=\"False\" />"
+  - name: "closeCallback"
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.OperationResult?alt=com.microsoft.azure.eventhubs.impl.OperationResult&text=OperationResult\" data-throw-if-not-resolved=\"False\" />&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Void.html\">Void</a>,<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Exception.html\">Exception</a>&gt;"
+  syntax: "public void close(ReactorDispatcher dispatcher, OperationResult<Void,Exception> closeCallback)"
+- uid: "com.microsoft.azure.eventhubs.impl.FaultTolerantObject.runOnOpenedObject(com.microsoft.azure.eventhubs.impl.ReactorDispatcher,com.microsoft.azure.eventhubs.impl.OperationResult<T,java.lang.Exception>)"
+  fullName: "com.microsoft.azure.eventhubs.impl.FaultTolerantObject<T>.runOnOpenedObject(ReactorDispatcher dispatcher, OperationResult<T,Exception> openCallback)"
+  name: "runOnOpenedObject(ReactorDispatcher dispatcher, OperationResult<T,Exception> openCallback)"
+  nameWithType: "FaultTolerantObject<T>.runOnOpenedObject(ReactorDispatcher dispatcher, OperationResult<T,Exception> openCallback)"
+  parameters:
+  - name: "dispatcher"
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.ReactorDispatcher?alt=com.microsoft.azure.eventhubs.impl.ReactorDispatcher&text=ReactorDispatcher\" data-throw-if-not-resolved=\"False\" />"
+  - name: "openCallback"
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.OperationResult?alt=com.microsoft.azure.eventhubs.impl.OperationResult&text=OperationResult\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"T?alt=T&text=T\" data-throw-if-not-resolved=\"False\" />,<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Exception.html\">Exception</a>&gt;"
+  syntax: "public void runOnOpenedObject(ReactorDispatcher dispatcher, OperationResult<T,Exception> openCallback)"
+type: "class"
+typeParameters:
+- name: "T"
+metadata: {}
+package: "com.microsoft.azure.eventhubs.impl"
+artifact: com.microsoft.azure:azure-eventhubs:3.4.0-alpha.20261214.1

@@ -42,62 +42,62 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.DotNetComponentProvisioningState.CANCELED"
   name: "CANCELED"
   nameWithType: "DotNetComponentProvisioningState.CANCELED"
-  summary: "Static value Canceled for Dot<wbr>Net<wbr>Component<wbr>Provisioning<wbr>State."
+  summary: "Provisioning of the .NET component was canceled."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.DotNetComponentProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.DotNetComponentProvisioningState&text=DotNetComponentProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final DotNetComponentProvisioningState CANCELED"
-  desc: "Static value Canceled for DotNetComponentProvisioningState."
+  desc: "Provisioning of the .NET component was canceled."
 - uid: "com.azure.resourcemanager.appcontainers.models.DotNetComponentProvisioningState.DELETING"
   fullName: "com.azure.resourcemanager.appcontainers.models.DotNetComponentProvisioningState.DELETING"
   name: "DELETING"
   nameWithType: "DotNetComponentProvisioningState.DELETING"
-  summary: "Static value Deleting for Dot<wbr>Net<wbr>Component<wbr>Provisioning<wbr>State."
+  summary: "The .NET component is being deleted."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.DotNetComponentProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.DotNetComponentProvisioningState&text=DotNetComponentProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final DotNetComponentProvisioningState DELETING"
-  desc: "Static value Deleting for DotNetComponentProvisioningState."
+  desc: "The .NET component is being deleted."
 - uid: "com.azure.resourcemanager.appcontainers.models.DotNetComponentProvisioningState.FAILED"
   fullName: "com.azure.resourcemanager.appcontainers.models.DotNetComponentProvisioningState.FAILED"
   name: "FAILED"
   nameWithType: "DotNetComponentProvisioningState.FAILED"
-  summary: "Static value Failed for Dot<wbr>Net<wbr>Component<wbr>Provisioning<wbr>State."
+  summary: "The .NET component failed to provision."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.DotNetComponentProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.DotNetComponentProvisioningState&text=DotNetComponentProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final DotNetComponentProvisioningState FAILED"
-  desc: "Static value Failed for DotNetComponentProvisioningState."
+  desc: "The .NET component failed to provision."
 - uid: "com.azure.resourcemanager.appcontainers.models.DotNetComponentProvisioningState.IN_PROGRESS"
   fullName: "com.azure.resourcemanager.appcontainers.models.DotNetComponentProvisioningState.IN_PROGRESS"
   name: "IN_PROGRESS"
   nameWithType: "DotNetComponentProvisioningState.IN_PROGRESS"
-  summary: "Static value In<wbr>Progress for Dot<wbr>Net<wbr>Component<wbr>Provisioning<wbr>State."
+  summary: "The .NET component is being provisioned."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.DotNetComponentProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.DotNetComponentProvisioningState&text=DotNetComponentProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final DotNetComponentProvisioningState IN_PROGRESS"
-  desc: "Static value InProgress for DotNetComponentProvisioningState."
+  desc: "The .NET component is being provisioned."
 - uid: "com.azure.resourcemanager.appcontainers.models.DotNetComponentProvisioningState.SUCCEEDED"
   fullName: "com.azure.resourcemanager.appcontainers.models.DotNetComponentProvisioningState.SUCCEEDED"
   name: "SUCCEEDED"
   nameWithType: "DotNetComponentProvisioningState.SUCCEEDED"
-  summary: "Static value Succeeded for Dot<wbr>Net<wbr>Component<wbr>Provisioning<wbr>State."
+  summary: "The .NET component was provisioned successfully."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.DotNetComponentProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.DotNetComponentProvisioningState&text=DotNetComponentProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final DotNetComponentProvisioningState SUCCEEDED"
-  desc: "Static value Succeeded for DotNetComponentProvisioningState."
+  desc: "The .NET component was provisioned successfully."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.DotNetComponentProvisioningState.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.DotNetComponentProvisioningState.fromString(String name)"
@@ -131,4 +131,4 @@ type: "class"
 desc: "Provisioning state of the .NET Component."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

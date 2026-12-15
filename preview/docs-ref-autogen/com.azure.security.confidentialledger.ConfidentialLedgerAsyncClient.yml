@@ -1088,4 +1088,4 @@ type: "class"
 desc: "Initializes a new instance of the asynchronous ConfidentialLedgerClient type."
 metadata: {}
 package: "com.azure.security.confidentialledger"
-artifact: com.azure:azure-security-confidentialledger:2.0.2-beta.1
+artifact: com.azure:azure-security-confidentialledger:2.0.2-alpha.20261214.1

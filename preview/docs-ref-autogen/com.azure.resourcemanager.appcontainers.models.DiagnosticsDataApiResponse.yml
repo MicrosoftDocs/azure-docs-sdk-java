@@ -21,14 +21,6 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **DiagnosticsDataApiResponse**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.DiagnosticsDataApiResponse?alt=com.azure.resourcemanager.appcontainers.models.DiagnosticsDataApiResponse&text=DiagnosticsDataApiResponse\" data-throw-if-not-resolved=\"False\" />&gt;"
-constructors:
-- uid: "com.azure.resourcemanager.appcontainers.models.DiagnosticsDataApiResponse.DiagnosticsDataApiResponse()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.DiagnosticsDataApiResponse.DiagnosticsDataApiResponse()"
-  name: "DiagnosticsDataApiResponse()"
-  nameWithType: "DiagnosticsDataApiResponse.DiagnosticsDataApiResponse()"
-  summary: "Creates an instance of Diagnostics<wbr>Data<wbr>Api<wbr>Response class."
-  syntax: "public DiagnosticsDataApiResponse()"
-  desc: "Creates an instance of DiagnosticsDataApiResponse class."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.DiagnosticsDataApiResponse.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.appcontainers.models.DiagnosticsDataApiResponse.fromJson(JsonReader jsonReader)"
@@ -81,45 +73,10 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.DiagnosticsDataApiResponse.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.DiagnosticsDataApiResponse.validate()"
-  name: "validate()"
-  nameWithType: "DiagnosticsDataApiResponse.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.appcontainers.models.DiagnosticsDataApiResponse.withRenderingProperties(com.azure.resourcemanager.appcontainers.models.DiagnosticRendering)"
-  fullName: "com.azure.resourcemanager.appcontainers.models.DiagnosticsDataApiResponse.withRenderingProperties(DiagnosticRendering renderingProperties)"
-  name: "withRenderingProperties(DiagnosticRendering renderingProperties)"
-  nameWithType: "DiagnosticsDataApiResponse.withRenderingProperties(DiagnosticRendering renderingProperties)"
-  summary: "Set the rendering<wbr>Properties property: Details of the table response."
-  parameters:
-  - description: "the renderingProperties value to set."
-    name: "renderingProperties"
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.DiagnosticRendering?alt=com.azure.resourcemanager.appcontainers.models.DiagnosticRendering&text=DiagnosticRendering\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public DiagnosticsDataApiResponse withRenderingProperties(DiagnosticRendering renderingProperties)"
-  desc: "Set the renderingProperties property: Details of the table response."
-  returns:
-    description: "the DiagnosticsDataApiResponse object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.DiagnosticsDataApiResponse?alt=com.azure.resourcemanager.appcontainers.models.DiagnosticsDataApiResponse&text=DiagnosticsDataApiResponse\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.DiagnosticsDataApiResponse.withTable(com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject)"
-  fullName: "com.azure.resourcemanager.appcontainers.models.DiagnosticsDataApiResponse.withTable(DiagnosticDataTableResponseObject table)"
-  name: "withTable(DiagnosticDataTableResponseObject table)"
-  nameWithType: "DiagnosticsDataApiResponse.withTable(DiagnosticDataTableResponseObject table)"
-  summary: "Set the table property: Table response."
-  parameters:
-  - description: "the table value to set."
-    name: "table"
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject?alt=com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject&text=DiagnosticDataTableResponseObject\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public DiagnosticsDataApiResponse withTable(DiagnosticDataTableResponseObject table)"
-  desc: "Set the table property: Table response."
-  returns:
-    description: "the DiagnosticsDataApiResponse object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.DiagnosticsDataApiResponse?alt=com.azure.resourcemanager.appcontainers.models.DiagnosticsDataApiResponse&text=DiagnosticsDataApiResponse\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Diagnostics data returned from a detector."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.DiagnosticsDataApiResponse?alt=com.azure.resourcemanager.appcontainers.models.DiagnosticsDataApiResponse&text=DiagnosticsDataApiResponse\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

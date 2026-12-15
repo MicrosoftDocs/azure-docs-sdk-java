@@ -50,16 +50,6 @@ methods:
   returns:
     description: "the customDomainVerificationId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties.deploymentErrors()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties.deploymentErrors()"
-  name: "deploymentErrors()"
-  nameWithType: "ContainerAppProperties.deploymentErrors()"
-  summary: "Get the deployment<wbr>Errors property: Any errors that occurred during deployment."
-  syntax: "public String deploymentErrors()"
-  desc: "Get the deploymentErrors property: Any errors that occurred during deployment."
-  returns:
-    description: "the deploymentErrors value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties.environmentId()"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties.environmentId()"
   name: "environmentId()"
@@ -139,6 +129,16 @@ methods:
   returns:
     description: "the managedEnvironmentId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties.networking()"
+  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties.networking()"
+  name: "networking()"
+  nameWithType: "ContainerAppProperties.networking()"
+  summary: "Get the networking property: Networking configuration for the Container App."
+  syntax: "public ContainerAppNetworkingConfiguration networking()"
+  desc: "Get the networking property: Networking configuration for the Container App."
+  returns:
+    description: "the networking value."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerAppNetworkingConfiguration?alt=com.azure.resourcemanager.appcontainers.models.ContainerAppNetworkingConfiguration&text=ContainerAppNetworkingConfiguration\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties.outboundIpAddresses()"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties.outboundIpAddresses()"
   name: "outboundIpAddresses()"
@@ -149,16 +149,6 @@ methods:
   returns:
     description: "the outboundIpAddresses value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties.patchingConfiguration()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties.patchingConfiguration()"
-  name: "patchingConfiguration()"
-  nameWithType: "ContainerAppProperties.patchingConfiguration()"
-  summary: "Get the patching<wbr>Configuration property: Container App auto patch configuration."
-  syntax: "public ContainerAppPropertiesPatchingConfiguration patchingConfiguration()"
-  desc: "Get the patchingConfiguration property: Container App auto patch configuration."
-  returns:
-    description: "the patchingConfiguration value."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerAppPropertiesPatchingConfiguration?alt=com.azure.resourcemanager.appcontainers.models.ContainerAppPropertiesPatchingConfiguration&text=ContainerAppPropertiesPatchingConfiguration\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties.provisioningState()"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties.provisioningState()"
   name: "provisioningState()"
@@ -201,13 +191,6 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties.validate()"
-  name: "validate()"
-  nameWithType: "ContainerAppProperties.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties.withConfiguration(com.azure.resourcemanager.appcontainers.models.Configuration)"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties.withConfiguration(Configuration configuration)"
   name: "withConfiguration(Configuration configuration)"
@@ -250,17 +233,17 @@ methods:
   returns:
     description: "the ContainerAppProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties?alt=com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties&text=ContainerAppProperties\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties.withPatchingConfiguration(com.azure.resourcemanager.appcontainers.models.ContainerAppPropertiesPatchingConfiguration)"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties.withPatchingConfiguration(ContainerAppPropertiesPatchingConfiguration patchingConfiguration)"
-  name: "withPatchingConfiguration(ContainerAppPropertiesPatchingConfiguration patchingConfiguration)"
-  nameWithType: "ContainerAppProperties.withPatchingConfiguration(ContainerAppPropertiesPatchingConfiguration patchingConfiguration)"
-  summary: "Set the patching<wbr>Configuration property: Container App auto patch configuration."
+- uid: "com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties.withNetworking(com.azure.resourcemanager.appcontainers.models.ContainerAppNetworkingConfiguration)"
+  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties.withNetworking(ContainerAppNetworkingConfiguration networking)"
+  name: "withNetworking(ContainerAppNetworkingConfiguration networking)"
+  nameWithType: "ContainerAppProperties.withNetworking(ContainerAppNetworkingConfiguration networking)"
+  summary: "Set the networking property: Networking configuration for the Container App."
   parameters:
-  - description: "the patchingConfiguration value to set."
-    name: "patchingConfiguration"
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerAppPropertiesPatchingConfiguration?alt=com.azure.resourcemanager.appcontainers.models.ContainerAppPropertiesPatchingConfiguration&text=ContainerAppPropertiesPatchingConfiguration\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public ContainerAppProperties withPatchingConfiguration(ContainerAppPropertiesPatchingConfiguration patchingConfiguration)"
-  desc: "Set the patchingConfiguration property: Container App auto patch configuration."
+  - description: "the networking value to set."
+    name: "networking"
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerAppNetworkingConfiguration?alt=com.azure.resourcemanager.appcontainers.models.ContainerAppNetworkingConfiguration&text=ContainerAppNetworkingConfiguration\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public ContainerAppProperties withNetworking(ContainerAppNetworkingConfiguration networking)"
+  desc: "Set the networking property: Networking configuration for the Container App."
   returns:
     description: "the ContainerAppProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties?alt=com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties&text=ContainerAppProperties\" data-throw-if-not-resolved=\"False\" />"
@@ -308,4 +291,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties?alt=com.azure.resourcemanager.appcontainers.fluent.models.ContainerAppProperties&text=ContainerAppProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

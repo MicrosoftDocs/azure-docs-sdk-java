@@ -42,38 +42,38 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.JobRunningState.PROGRESSING"
   name: "PROGRESSING"
   nameWithType: "JobRunningState.PROGRESSING"
-  summary: "Static value Progressing for Job<wbr>Running<wbr>State."
+  summary: "The job is transitioning to its target state."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.JobRunningState?alt=com.azure.resourcemanager.appcontainers.models.JobRunningState&text=JobRunningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final JobRunningState PROGRESSING"
-  desc: "Static value Progressing for JobRunningState."
+  desc: "The job is transitioning to its target state."
 - uid: "com.azure.resourcemanager.appcontainers.models.JobRunningState.READY"
   fullName: "com.azure.resourcemanager.appcontainers.models.JobRunningState.READY"
   name: "READY"
   nameWithType: "JobRunningState.READY"
-  summary: "Static value Ready for Job<wbr>Running<wbr>State."
+  summary: "The job is ready to run."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.JobRunningState?alt=com.azure.resourcemanager.appcontainers.models.JobRunningState&text=JobRunningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final JobRunningState READY"
-  desc: "Static value Ready for JobRunningState."
+  desc: "The job is ready to run."
 - uid: "com.azure.resourcemanager.appcontainers.models.JobRunningState.SUSPENDED"
   fullName: "com.azure.resourcemanager.appcontainers.models.JobRunningState.SUSPENDED"
   name: "SUSPENDED"
   nameWithType: "JobRunningState.SUSPENDED"
-  summary: "Static value Suspended for Job<wbr>Running<wbr>State."
+  summary: "The job is suspended."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.JobRunningState?alt=com.azure.resourcemanager.appcontainers.models.JobRunningState&text=JobRunningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final JobRunningState SUSPENDED"
-  desc: "Static value Suspended for JobRunningState."
+  desc: "The job is suspended."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.JobRunningState.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.JobRunningState.fromString(String name)"
@@ -107,4 +107,4 @@ type: "class"
 desc: "Current running state of the job."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

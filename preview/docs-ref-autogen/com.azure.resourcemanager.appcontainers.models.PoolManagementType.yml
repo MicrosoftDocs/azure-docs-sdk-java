@@ -42,26 +42,26 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.PoolManagementType.DYNAMIC"
   name: "DYNAMIC"
   nameWithType: "PoolManagementType.DYNAMIC"
-  summary: "Static value Dynamic for Pool<wbr>Management<wbr>Type."
+  summary: "Dynamic."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.PoolManagementType?alt=com.azure.resourcemanager.appcontainers.models.PoolManagementType&text=PoolManagementType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final PoolManagementType DYNAMIC"
-  desc: "Static value Dynamic for PoolManagementType."
+  desc: "Dynamic."
 - uid: "com.azure.resourcemanager.appcontainers.models.PoolManagementType.MANUAL"
   fullName: "com.azure.resourcemanager.appcontainers.models.PoolManagementType.MANUAL"
   name: "MANUAL"
   nameWithType: "PoolManagementType.MANUAL"
-  summary: "Static value Manual for Pool<wbr>Management<wbr>Type."
+  summary: "Manual."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.PoolManagementType?alt=com.azure.resourcemanager.appcontainers.models.PoolManagementType&text=PoolManagementType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final PoolManagementType MANUAL"
-  desc: "Static value Manual for PoolManagementType."
+  desc: "Manual."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.PoolManagementType.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.PoolManagementType.fromString(String name)"
@@ -95,4 +95,4 @@ type: "class"
 desc: "The pool management type of the session pool."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

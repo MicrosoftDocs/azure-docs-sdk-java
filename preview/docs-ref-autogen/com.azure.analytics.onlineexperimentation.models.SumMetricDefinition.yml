@@ -107,4 +107,4 @@ type: "class"
 desc: "The definition of a Sum metric definition. Calculates the sum of a specified event property. Experiment analysis accounts for unequal traffic allocation."
 metadata: {}
 package: "com.azure.analytics.onlineexperimentation.models"
-artifact: com.azure:azure-analytics-onlineexperimentation:1.0.0-beta.1
+artifact: com.azure:azure-analytics-onlineexperimentation:1.0.0-alpha.20261214.1

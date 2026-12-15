@@ -120,4 +120,4 @@ type: "class"
 desc: "The CommunicationRoom model."
 metadata: {}
 package: "com.azure.communication.rooms.models"
-artifact: com.azure:azure-communication-rooms:1.1.0-beta.1
+artifact: com.azure:azure-communication-rooms:1.4.0-alpha.20261214.1

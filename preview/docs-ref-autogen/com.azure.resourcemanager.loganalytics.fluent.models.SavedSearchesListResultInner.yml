@@ -20,21 +20,39 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **SavedSearchesListResultInner**"
-constructors:
-- uid: "com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchesListResultInner.SavedSearchesListResultInner()"
-  fullName: "com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchesListResultInner.SavedSearchesListResultInner()"
-  name: "SavedSearchesListResultInner()"
-  nameWithType: "SavedSearchesListResultInner.SavedSearchesListResultInner()"
-  syntax: "public SavedSearchesListResultInner()"
+syntax: "public final class **SavedSearchesListResultInner**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchesListResultInner?alt=com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchesListResultInner&text=SavedSearchesListResultInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 methods:
-- uid: "com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchesListResultInner.validate()"
-  fullName: "com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchesListResultInner.validate()"
-  name: "validate()"
-  nameWithType: "SavedSearchesListResultInner.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
+- uid: "com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchesListResultInner.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchesListResultInner.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "SavedSearchesListResultInner.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Saved<wbr>Searches<wbr>List<wbr>Result<wbr>Inner from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static SavedSearchesListResultInner fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the SavedSearchesListResultInner."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of SavedSearchesListResultInner from the JsonReader."
+  returns:
+    description: "An instance of SavedSearchesListResultInner if the JsonReader was pointing to an instance of it, or null\n if it was pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchesListResultInner?alt=com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchesListResultInner&text=SavedSearchesListResultInner\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchesListResultInner.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchesListResultInner.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "SavedSearchesListResultInner.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchesListResultInner.value()"
   fullName: "com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchesListResultInner.value()"
   name: "value()"
@@ -45,22 +63,10 @@ methods:
   returns:
     description: "the value value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchInner?alt=com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchInner&text=SavedSearchInner\" data-throw-if-not-resolved=\"False\" />&gt;"
-- uid: "com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchesListResultInner.withValue(java.util.List<com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchInner>)"
-  fullName: "com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchesListResultInner.withValue(List<SavedSearchInner> value)"
-  name: "withValue(List<SavedSearchInner> value)"
-  nameWithType: "SavedSearchesListResultInner.withValue(List<SavedSearchInner> value)"
-  summary: "Set the value property: The array of result values."
-  parameters:
-  - description: "the value value to set."
-    name: "value"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchInner?alt=com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchInner&text=SavedSearchInner\" data-throw-if-not-resolved=\"False\" />&gt;"
-  syntax: "public SavedSearchesListResultInner withValue(List<SavedSearchInner> value)"
-  desc: "Set the value property: The array of result values."
-  returns:
-    description: "the SavedSearchesListResultInner object itself."
-    type: "<xref href=\"com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchesListResultInner?alt=com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchesListResultInner&text=SavedSearchesListResultInner\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "The saved search list operation response."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchesListResultInner?alt=com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchesListResultInner&text=SavedSearchesListResultInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.loganalytics.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-loganalytics:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-loganalytics:2.4.0-alpha.20261214.1

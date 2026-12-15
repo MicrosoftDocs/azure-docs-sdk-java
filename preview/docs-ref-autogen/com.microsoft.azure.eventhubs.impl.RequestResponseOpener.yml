@@ -1,0 +1,60 @@
+### YamlMime:JavaType
+uid: "com.microsoft.azure.eventhubs.impl.RequestResponseOpener"
+fullName: "com.microsoft.azure.eventhubs.impl.RequestResponseOpener"
+name: "RequestResponseOpener"
+nameWithType: "RequestResponseOpener"
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public class **RequestResponseOpener**</br> implements <xref href=\"com.microsoft.azure.eventhubs.impl.Operation?alt=com.microsoft.azure.eventhubs.impl.Operation&text=Operation\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.microsoft.azure.eventhubs.impl.RequestResponseChannel?alt=com.microsoft.azure.eventhubs.impl.RequestResponseChannel&text=RequestResponseChannel\" data-throw-if-not-resolved=\"False\" />&gt;"
+constructors:
+- uid: "com.microsoft.azure.eventhubs.impl.RequestResponseOpener.RequestResponseOpener(com.microsoft.azure.eventhubs.impl.SessionProvider,java.lang.String,java.lang.String,java.lang.String,java.lang.String,com.microsoft.azure.eventhubs.impl.AmqpConnection,java.util.concurrent.ScheduledExecutorService)"
+  fullName: "com.microsoft.azure.eventhubs.impl.RequestResponseOpener.RequestResponseOpener(SessionProvider sessionProvider, String clientId, String sessionName, String linkName, String endpointAddress, AmqpConnection eventDispatcher, ScheduledExecutorService executor)"
+  name: "RequestResponseOpener(SessionProvider sessionProvider, String clientId, String sessionName, String linkName, String endpointAddress, AmqpConnection eventDispatcher, ScheduledExecutorService executor)"
+  nameWithType: "RequestResponseOpener.RequestResponseOpener(SessionProvider sessionProvider, String clientId, String sessionName, String linkName, String endpointAddress, AmqpConnection eventDispatcher, ScheduledExecutorService executor)"
+  parameters:
+  - name: "sessionProvider"
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.SessionProvider?alt=com.microsoft.azure.eventhubs.impl.SessionProvider&text=SessionProvider\" data-throw-if-not-resolved=\"False\" />"
+  - name: "clientId"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - name: "sessionName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - name: "linkName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - name: "endpointAddress"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - name: "eventDispatcher"
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.AmqpConnection?alt=com.microsoft.azure.eventhubs.impl.AmqpConnection&text=AmqpConnection\" data-throw-if-not-resolved=\"False\" />"
+  - name: "executor"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/ScheduledExecutorService.html\">ScheduledExecutorService</a>"
+  syntax: "public RequestResponseOpener(SessionProvider sessionProvider, String clientId, String sessionName, String linkName, String endpointAddress, AmqpConnection eventDispatcher, ScheduledExecutorService executor)"
+methods:
+- uid: "com.microsoft.azure.eventhubs.impl.RequestResponseOpener.run(com.microsoft.azure.eventhubs.impl.OperationResult<com.microsoft.azure.eventhubs.impl.RequestResponseChannel,java.lang.Exception>)"
+  fullName: "com.microsoft.azure.eventhubs.impl.RequestResponseOpener.run(OperationResult<RequestResponseChannel,Exception> operationCallback)"
+  name: "run(OperationResult<RequestResponseChannel,Exception> operationCallback)"
+  nameWithType: "RequestResponseOpener.run(OperationResult<RequestResponseChannel,Exception> operationCallback)"
+  modifiers:
+  - "synchronized"
+  parameters:
+  - name: "operationCallback"
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.OperationResult?alt=com.microsoft.azure.eventhubs.impl.OperationResult&text=OperationResult\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.microsoft.azure.eventhubs.impl.RequestResponseChannel?alt=com.microsoft.azure.eventhubs.impl.RequestResponseChannel&text=RequestResponseChannel\" data-throw-if-not-resolved=\"False\" />,<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Exception.html\">Exception</a>&gt;"
+  syntax: "public synchronized void run(OperationResult<RequestResponseChannel,Exception> operationCallback)"
+type: "class"
+implements:
+- "<xref href=\"com.microsoft.azure.eventhubs.impl.Operation?alt=com.microsoft.azure.eventhubs.impl.Operation&text=Operation\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.microsoft.azure.eventhubs.impl.RequestResponseChannel?alt=com.microsoft.azure.eventhubs.impl.RequestResponseChannel&text=RequestResponseChannel\" data-throw-if-not-resolved=\"False\" />&gt;"
+metadata: {}
+package: "com.microsoft.azure.eventhubs.impl"
+artifact: com.microsoft.azure:azure-eventhubs:3.4.0-alpha.20261214.1

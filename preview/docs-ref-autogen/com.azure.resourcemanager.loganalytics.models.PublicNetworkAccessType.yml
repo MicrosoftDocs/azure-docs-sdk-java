@@ -3,7 +3,7 @@ uid: "com.azure.resourcemanager.loganalytics.models.PublicNetworkAccessType"
 fullName: "com.azure.resourcemanager.loganalytics.models.PublicNetworkAccessType"
 name: "PublicNetworkAccessType"
 nameWithType: "PublicNetworkAccessType"
-summary: "Defines values for Public<wbr>Network<wbr>Access<wbr>Type."
+summary: "The network access type for operating on the Log Analytics Workspace."
 inheritances:
 - "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
 - "<xref href=\"com.azure.core.util.ExpandableStringEnum?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
@@ -13,6 +13,7 @@ inheritedClassMethods:
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>fromString(java.lang.String,java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>fromString&text=<T>fromString\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>values(java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>values&text=<T>values\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.equals(java.lang.Object)?alt=com.azure.core.util.ExpandableStringEnum.equals&text=equals\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.getValue()?alt=com.azure.core.util.ExpandableStringEnum.getValue&text=getValue\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.hashCode()?alt=com.azure.core.util.ExpandableStringEnum.hashCode&text=hashCode\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.toString()?alt=com.azure.core.util.ExpandableStringEnum.toString&text=toString\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
@@ -31,32 +32,48 @@ constructors:
   fullName: "com.azure.resourcemanager.loganalytics.models.PublicNetworkAccessType.PublicNetworkAccessType()"
   name: "PublicNetworkAccessType()"
   nameWithType: "PublicNetworkAccessType.PublicNetworkAccessType()"
-  syntax: "public PublicNetworkAccessType()"
+  summary: "Creates a new instance of Public<wbr>Network<wbr>Access<wbr>Type value."
+  deprecatedTag: "Use the <xref uid=\"com.azure.resourcemanager.loganalytics.models.PublicNetworkAccessType.fromString(java.lang.String)\" data-throw-if-not-resolved=\"false\" data-raw-source=\"#fromString(String)\"></xref> factory method."
+  syntax: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Deprecated.html\">@Deprecated</a></br>public PublicNetworkAccessType()"
+  desc: "Creates a new instance of PublicNetworkAccessType value."
+  hasDeprecatedTag: true
 fields:
 - uid: "com.azure.resourcemanager.loganalytics.models.PublicNetworkAccessType.DISABLED"
   fullName: "com.azure.resourcemanager.loganalytics.models.PublicNetworkAccessType.DISABLED"
   name: "DISABLED"
   nameWithType: "PublicNetworkAccessType.DISABLED"
-  summary: "Static value Disabled for Public<wbr>Network<wbr>Access<wbr>Type."
+  summary: "Disables public connectivity to Log Analytics through public DNS."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.loganalytics.models.PublicNetworkAccessType?alt=com.azure.resourcemanager.loganalytics.models.PublicNetworkAccessType&text=PublicNetworkAccessType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final PublicNetworkAccessType DISABLED"
-  desc: "Static value Disabled for PublicNetworkAccessType."
+  desc: "Disables public connectivity to Log Analytics through public DNS."
 - uid: "com.azure.resourcemanager.loganalytics.models.PublicNetworkAccessType.ENABLED"
   fullName: "com.azure.resourcemanager.loganalytics.models.PublicNetworkAccessType.ENABLED"
   name: "ENABLED"
   nameWithType: "PublicNetworkAccessType.ENABLED"
-  summary: "Static value Enabled for Public<wbr>Network<wbr>Access<wbr>Type."
+  summary: "Enables connectivity to Log Analytics through public DNS."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.loganalytics.models.PublicNetworkAccessType?alt=com.azure.resourcemanager.loganalytics.models.PublicNetworkAccessType&text=PublicNetworkAccessType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final PublicNetworkAccessType ENABLED"
-  desc: "Static value Enabled for PublicNetworkAccessType."
+  desc: "Enables connectivity to Log Analytics through public DNS."
+- uid: "com.azure.resourcemanager.loganalytics.models.PublicNetworkAccessType.SECURED_BY_PERIMETER"
+  fullName: "com.azure.resourcemanager.loganalytics.models.PublicNetworkAccessType.SECURED_BY_PERIMETER"
+  name: "SECURED_BY_PERIMETER"
+  nameWithType: "PublicNetworkAccessType.SECURED_BY_PERIMETER"
+  summary: "Resource is only accessible from private networks and access approved by network security perimeter associated to this resource."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.loganalytics.models.PublicNetworkAccessType?alt=com.azure.resourcemanager.loganalytics.models.PublicNetworkAccessType&text=PublicNetworkAccessType\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final PublicNetworkAccessType SECURED_BY_PERIMETER"
+  desc: "Resource is only accessible from private networks and access approved by network security perimeter associated to this resource."
 methods:
 - uid: "com.azure.resourcemanager.loganalytics.models.PublicNetworkAccessType.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.loganalytics.models.PublicNetworkAccessType.fromString(String name)"
@@ -87,7 +104,7 @@ methods:
     description: "known PublicNetworkAccessType values."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html\">Collection</a>&lt;<xref href=\"com.azure.resourcemanager.loganalytics.models.PublicNetworkAccessType?alt=com.azure.resourcemanager.loganalytics.models.PublicNetworkAccessType&text=PublicNetworkAccessType\" data-throw-if-not-resolved=\"False\" />&gt;"
 type: "class"
-desc: "Defines values for PublicNetworkAccessType."
+desc: "The network access type for operating on the Log Analytics Workspace. By default it is Enabled."
 metadata: {}
 package: "com.azure.resourcemanager.loganalytics.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-loganalytics:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-loganalytics:2.4.0-alpha.20261214.1

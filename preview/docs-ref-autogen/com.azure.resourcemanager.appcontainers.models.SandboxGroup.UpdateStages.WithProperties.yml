@@ -1,0 +1,29 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.appcontainers.models.SandboxGroup.UpdateStages.WithProperties"
+fullName: "com.azure.resourcemanager.appcontainers.models.SandboxGroup.UpdateStages.WithProperties"
+name: "SandboxGroup.UpdateStages.WithProperties"
+nameWithType: "SandboxGroup.UpdateStages.WithProperties"
+summary: "The stage of the Sandbox<wbr>Group update allowing to specify properties."
+syntax: "public static interface **SandboxGroup.UpdateStages.WithProperties**"
+methods:
+- uid: "com.azure.resourcemanager.appcontainers.models.SandboxGroup.UpdateStages.WithProperties.withProperties(com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.SandboxGroup.UpdateStages.WithProperties.withProperties(SandboxGroupPatchProperties properties)"
+  name: "withProperties(SandboxGroupPatchProperties properties)"
+  nameWithType: "SandboxGroup.UpdateStages.WithProperties.withProperties(SandboxGroupPatchProperties properties)"
+  summary: "Specifies the properties property: Sandbox<wbr>Group properties that can be updated.."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "SandboxGroup properties that can be updated."
+    name: "properties"
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties?alt=com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties&text=SandboxGroupPatchProperties\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract SandboxGroup.Update withProperties(SandboxGroupPatchProperties properties)"
+  desc: "Specifies the properties property: SandboxGroup properties that can be updated.."
+  returns:
+    description: "the next definition stage."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.SandboxGroup.Update?alt=com.azure.resourcemanager.appcontainers.models.SandboxGroup.Update&text=Update\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The stage of the SandboxGroup update allowing to specify properties."
+metadata: {}
+package: "com.azure.resourcemanager.appcontainers.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

@@ -14,7 +14,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract Integer chunkSize()"
-  desc: "Gets the chunkSize property: Size of each chunk."
+  desc: "Gets the chunkSize property: Size of each chunk. The size of each chunk should be provided in bytes and must not exceed 2.5 megabytes (MB)."
   returns:
     description: "the chunkSize value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
@@ -38,7 +38,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract Integer fileSize()"
-  desc: "Gets the fileSize property: Size of the file to be uploaded."
+  desc: "Gets the fileSize property: Size of the file to be uploaded. The file size must not exceed 5 MB and should be provided in bytes."
   returns:
     description: "the fileSize value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
@@ -86,7 +86,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract Integer numberOfChunks()"
-  desc: "Gets the numberOfChunks property: Number of chunks to be uploaded."
+  desc: "Gets the numberOfChunks property: Number of chunks to be uploaded. The maximum number of allowed chunks is 2."
   returns:
     description: "the numberOfChunks value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
@@ -178,4 +178,4 @@ type: "interface"
 desc: "An immutable client-side representation of FileDetails."
 metadata: {}
 package: "com.azure.resourcemanager.support.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-support:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-support:1.2.0-alpha.20261214.1

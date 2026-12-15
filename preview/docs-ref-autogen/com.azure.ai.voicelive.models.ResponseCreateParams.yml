@@ -95,7 +95,7 @@ methods:
   nameWithType: "ResponseCreateParams.getInvokeInput()"
   summary: "Get the invoke<wbr>Input property: Input data to invoke the hosted agent."
   syntax: "public Map<String,BinaryData> getInvokeInput()"
-  desc: "Get the invokeInput property: Input data to invoke the hosted agent. This feature is in preview."
+  desc: "Get the invokeInput property: Input data to invoke the hosted agent."
   returns:
     description: "the invokeInput value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Map.html\">Map</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>,<xref href=\"com.azure.core.util.BinaryData?alt=com.azure.core.util.BinaryData&text=BinaryData\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -313,7 +313,7 @@ methods:
     name: "invokeInput"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Map.html\">Map</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>,<xref href=\"com.azure.core.util.BinaryData?alt=com.azure.core.util.BinaryData&text=BinaryData\" data-throw-if-not-resolved=\"False\" />&gt;"
   syntax: "public ResponseCreateParams setInvokeInput(Map<String,BinaryData> invokeInput)"
-  desc: "Set the invokeInput property: Input data to invoke the hosted agent. This feature is in preview."
+  desc: "Set the invokeInput property: Input data to invoke the hosted agent."
   returns:
     description: "the ResponseCreateParams object itself."
     type: "<xref href=\"com.azure.ai.voicelive.models.ResponseCreateParams?alt=com.azure.ai.voicelive.models.ResponseCreateParams&text=ResponseCreateParams\" data-throw-if-not-resolved=\"False\" />"
@@ -475,4 +475,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.voicelive.models.ResponseCreateParams?alt=com.azure.ai.voicelive.models.ResponseCreateParams&text=ResponseCreateParams\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.ai.voicelive.models"
-artifact: com.azure:azure-ai-voicelive:1.1.0-beta.1
+artifact: com.azure:azure-ai-voicelive:1.2.0-alpha.20261214.1

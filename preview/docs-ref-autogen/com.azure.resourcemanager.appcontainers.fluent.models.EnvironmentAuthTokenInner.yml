@@ -36,14 +36,6 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **EnvironmentAuthTokenInner**</br> extends <xref href=\"com.azure.core.management.Resource?alt=com.azure.core.management.Resource&text=Resource\" data-throw-if-not-resolved=\"False\" />"
-constructors:
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenInner.EnvironmentAuthTokenInner()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenInner.EnvironmentAuthTokenInner()"
-  name: "EnvironmentAuthTokenInner()"
-  nameWithType: "EnvironmentAuthTokenInner.EnvironmentAuthTokenInner()"
-  summary: "Creates an instance of Environment<wbr>Auth<wbr>Token<wbr>Inner class."
-  syntax: "public EnvironmentAuthTokenInner()"
-  desc: "Creates an instance of EnvironmentAuthTokenInner class."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenInner.expires()"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenInner.expires()"
@@ -140,37 +132,8 @@ methods:
   returns:
     description: "the type value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenInner.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenInner.validate()"
-  name: "validate()"
-  nameWithType: "EnvironmentAuthTokenInner.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenInner.withLocation(java.lang.String)"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenInner.withLocation(String location)"
-  name: "withLocation(String location)"
-  nameWithType: "EnvironmentAuthTokenInner.withLocation(String location)"
-  overridden: "com.azure.core.management.Resource.withLocation(java.lang.String)"
-  parameters:
-  - name: "location"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  syntax: "public EnvironmentAuthTokenInner withLocation(String location)"
-  returns:
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenInner?alt=com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenInner&text=EnvironmentAuthTokenInner\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenInner.withTags(java.util.Map<java.lang.String,java.lang.String>)"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenInner.withTags(Map<String,String> tags)"
-  name: "withTags(Map<String,String> tags)"
-  nameWithType: "EnvironmentAuthTokenInner.withTags(Map<String,String> tags)"
-  overridden: "com.azure.core.management.Resource.withTags(java.util.Map<java.lang.String,java.lang.String>)"
-  parameters:
-  - name: "tags"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Map.html\">Map</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>,<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
-  syntax: "public EnvironmentAuthTokenInner withTags(Map<String,String> tags)"
-  returns:
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenInner?alt=com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenInner&text=EnvironmentAuthTokenInner\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Environment Auth Token."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

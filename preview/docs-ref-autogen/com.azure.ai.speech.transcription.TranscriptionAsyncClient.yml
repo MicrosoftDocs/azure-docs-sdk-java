@@ -36,17 +36,20 @@ methods:
   returns:
     description: "the result of the transcribe operation on successful completion of <xref uid=\"reactor.core.publisher.Mono\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Mono\"></xref>."
     type: "<xref href=\"reactor.core.publisher.Mono?alt=reactor.core.publisher.Mono&text=Mono\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.speech.transcription.models.TranscriptionResult?alt=com.azure.ai.speech.transcription.models.TranscriptionResult&text=TranscriptionResult\" data-throw-if-not-resolved=\"False\" />&gt;"
-- uid: "com.azure.ai.speech.transcription.TranscriptionAsyncClient.transcribeWithResponse(com.azure.ai.speech.transcription.models.TranscriptionOptions)"
-  fullName: "com.azure.ai.speech.transcription.TranscriptionAsyncClient.transcribeWithResponse(TranscriptionOptions options)"
-  name: "transcribeWithResponse(TranscriptionOptions options)"
-  nameWithType: "TranscriptionAsyncClient.transcribeWithResponse(TranscriptionOptions options)"
+- uid: "com.azure.ai.speech.transcription.TranscriptionAsyncClient.transcribeWithResponse(com.azure.ai.speech.transcription.models.TranscriptionOptions,com.azure.core.http.rest.RequestOptions)"
+  fullName: "com.azure.ai.speech.transcription.TranscriptionAsyncClient.transcribeWithResponse(TranscriptionOptions options, RequestOptions requestOptions)"
+  name: "transcribeWithResponse(TranscriptionOptions options, RequestOptions requestOptions)"
+  nameWithType: "TranscriptionAsyncClient.transcribeWithResponse(TranscriptionOptions options, RequestOptions requestOptions)"
   summary: "Transcribes the provided audio stream with the specified options and returns the full HTTP response, useful for inspecting status code and headers (for example the `x-ms-request-id` header used in support escalations)."
   parameters:
   - description: "the transcription options including audio file details or audio URL"
     name: "options"
     type: "<xref href=\"com.azure.ai.speech.transcription.models.TranscriptionOptions?alt=com.azure.ai.speech.transcription.models.TranscriptionOptions&text=TranscriptionOptions\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public Mono<Response<TranscriptionResult>> transcribeWithResponse(TranscriptionOptions options)"
-  desc: "Transcribes the provided audio stream with the specified options and returns the full HTTP response, useful for inspecting status code and headers (for example the `x-ms-request-id` header used in support escalations).\n\n**Sample**\n\n```java\nclient.transcribeWithResponse(new TranscriptionOptions(\"https://example.com/audio.wav\"))\n     .subscribe(response -> System.out.println(\"Status: \" + response.getStatusCode()));\n```"
+  - description: "the options to configure the HTTP request before HTTP client sends it"
+    name: "requestOptions"
+    type: "<xref href=\"com.azure.core.http.rest.RequestOptions?alt=com.azure.core.http.rest.RequestOptions&text=RequestOptions\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public Mono<Response<TranscriptionResult>> transcribeWithResponse(TranscriptionOptions options, RequestOptions requestOptions)"
+  desc: "Transcribes the provided audio stream with the specified options and returns the full HTTP response, useful for inspecting status code and headers (for example the `x-ms-request-id` header used in support escalations).\n\n**Sample**\n\n```java\nclient.transcribeWithResponse(new TranscriptionOptions(\"https://example.com/audio.wav\"), new RequestOptions())\n     .subscribe(response -> System.out.println(\"Status: \" + response.getStatusCode()));\n```"
   returns:
     description: "the response containing the result of the transcribe operation on successful completion of <xref uid=\"reactor.core.publisher.Mono\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Mono\"></xref>."
     type: "<xref href=\"reactor.core.publisher.Mono?alt=reactor.core.publisher.Mono&text=Mono\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.speech.transcription.models.TranscriptionResult?alt=com.azure.ai.speech.transcription.models.TranscriptionResult&text=TranscriptionResult\" data-throw-if-not-resolved=\"False\" />&gt;&gt;"
@@ -54,4 +57,4 @@ type: "class"
 desc: "Initializes a new instance of the asynchronous TranscriptionAsyncClient type.\n\nConstruct an instance using the <xref uid=\"com.azure.ai.speech.transcription.TranscriptionClientBuilder\" data-throw-if-not-resolved=\"false\" data-raw-source=\"TranscriptionClientBuilder\"></xref>:\n\n```java\nTranscriptionAsyncClient client\n     = new TranscriptionClientBuilder().endpoint(\"https://{resource}.cognitiveservices.azure.com/\")\n         .credential(new KeyCredential(\"{api-key}\"))\n         .buildAsyncClient();\n```"
 metadata: {}
 package: "com.azure.ai.speech.transcription"
-artifact: com.azure:azure-ai-speech-transcription:1.0.0-beta.3
+artifact: com.azure:azure-ai-speech-transcription:1.1.0-alpha.20261214.1

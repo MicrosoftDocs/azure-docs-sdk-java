@@ -95,4 +95,4 @@ type: "class"
 desc: "A role defining the data plane operations that a principal can perform on a Time Series Insights client."
 metadata: {}
 package: "com.azure.resourcemanager.timeseriesinsights.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-timeseriesinsights:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-timeseriesinsights:1.1.0-alpha.20261214.1

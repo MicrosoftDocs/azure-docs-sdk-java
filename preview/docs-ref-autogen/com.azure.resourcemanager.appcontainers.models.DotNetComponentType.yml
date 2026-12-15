@@ -42,14 +42,14 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.DotNetComponentType.ASPIRE_DASHBOARD"
   name: "ASPIRE_DASHBOARD"
   nameWithType: "DotNetComponentType.ASPIRE_DASHBOARD"
-  summary: "Static value Aspire<wbr>Dashboard for Dot<wbr>Net<wbr>Component<wbr>Type."
+  summary: "An Aspire dashboard component."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.DotNetComponentType?alt=com.azure.resourcemanager.appcontainers.models.DotNetComponentType&text=DotNetComponentType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final DotNetComponentType ASPIRE_DASHBOARD"
-  desc: "Static value AspireDashboard for DotNetComponentType."
+  desc: "An Aspire dashboard component."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.DotNetComponentType.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.DotNetComponentType.fromString(String name)"
@@ -83,4 +83,4 @@ type: "class"
 desc: "Type of the .NET Component."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

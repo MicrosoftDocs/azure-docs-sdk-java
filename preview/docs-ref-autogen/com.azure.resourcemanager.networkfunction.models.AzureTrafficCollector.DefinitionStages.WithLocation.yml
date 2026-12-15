@@ -14,7 +14,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The geo-location where the resource lives."
+  - description: "Resource location."
     name: "location"
     type: "<xref href=\"com.azure.core.management.Region?alt=com.azure.core.management.Region&text=Region\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract AzureTrafficCollector.DefinitionStages.WithResourceGroup withRegion(Region location)"
@@ -30,7 +30,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The geo-location where the resource lives."
+  - description: "Resource location."
     name: "location"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract AzureTrafficCollector.DefinitionStages.WithResourceGroup withRegion(String location)"
@@ -42,4 +42,4 @@ type: "interface"
 desc: "The stage of the AzureTrafficCollector definition allowing to specify location."
 metadata: {}
 package: "com.azure.resourcemanager.networkfunction.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-networkfunction:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-networkfunction:1.1.0-alpha.20261214.1

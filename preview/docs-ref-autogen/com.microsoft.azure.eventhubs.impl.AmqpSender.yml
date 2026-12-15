@@ -1,0 +1,33 @@
+### YamlMime:JavaType
+uid: "com.microsoft.azure.eventhubs.impl.AmqpSender"
+fullName: "com.microsoft.azure.eventhubs.impl.AmqpSender"
+name: "AmqpSender"
+nameWithType: "AmqpSender"
+syntax: "public interface **AmqpSender**</br> extends <xref href=\"com.microsoft.azure.eventhubs.impl.AmqpLink?alt=com.microsoft.azure.eventhubs.impl.AmqpLink&text=AmqpLink\" data-throw-if-not-resolved=\"False\" />"
+methods:
+- uid: "com.microsoft.azure.eventhubs.impl.AmqpSender.onFlow(int)"
+  fullName: "com.microsoft.azure.eventhubs.impl.AmqpSender.onFlow(int creditIssued)"
+  name: "onFlow(int creditIssued)"
+  nameWithType: "AmqpSender.onFlow(int creditIssued)"
+  modifiers:
+  - "abstract"
+  parameters:
+  - name: "creditIssued"
+    type: "<xref href=\"int?alt=int&text=int\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract void onFlow(int creditIssued)"
+- uid: "com.microsoft.azure.eventhubs.impl.AmqpSender.onSendComplete(org.apache.qpid.proton.engine.Delivery)"
+  fullName: "com.microsoft.azure.eventhubs.impl.AmqpSender.onSendComplete(Delivery delivery)"
+  name: "onSendComplete(Delivery delivery)"
+  nameWithType: "AmqpSender.onSendComplete(Delivery delivery)"
+  modifiers:
+  - "abstract"
+  parameters:
+  - name: "delivery"
+    type: "<xref href=\"org.apache.qpid.proton.engine.Delivery?alt=org.apache.qpid.proton.engine.Delivery&text=Delivery\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract void onSendComplete(Delivery delivery)"
+type: "interface"
+implements:
+- "<xref href=\"com.microsoft.azure.eventhubs.impl.AmqpLink?alt=com.microsoft.azure.eventhubs.impl.AmqpLink&text=AmqpLink\" data-throw-if-not-resolved=\"False\" />"
+metadata: {}
+package: "com.microsoft.azure.eventhubs.impl"
+artifact: com.microsoft.azure:azure-eventhubs:3.4.0-alpha.20261214.1

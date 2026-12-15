@@ -42,14 +42,14 @@ fields:
   fullName: "com.azure.resourcemanager.resourcehealth.models.IssueNameParameter.DEFAULT"
   name: "DEFAULT"
   nameWithType: "IssueNameParameter.DEFAULT"
-  summary: "Static value default for Issue<wbr>Name<wbr>Parameter."
+  summary: "default."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.IssueNameParameter?alt=com.azure.resourcemanager.resourcehealth.models.IssueNameParameter&text=IssueNameParameter\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final IssueNameParameter DEFAULT"
-  desc: "Static value default for IssueNameParameter."
+  desc: "default."
 methods:
 - uid: "com.azure.resourcemanager.resourcehealth.models.IssueNameParameter.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.resourcehealth.models.IssueNameParameter.fromString(String name)"
@@ -83,4 +83,4 @@ type: "class"
 desc: "Defines values for IssueNameParameter."
 metadata: {}
 package: "com.azure.resourcemanager.resourcehealth.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.2.0-alpha.20261214.1

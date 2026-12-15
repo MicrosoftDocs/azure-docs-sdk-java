@@ -42,26 +42,26 @@ fields:
   fullName: "com.azure.resourcemanager.resourcehealth.models.LinkTypeValues.BUTTON"
   name: "BUTTON"
   nameWithType: "LinkTypeValues.BUTTON"
-  summary: "Static value Button for Link<wbr>Type<wbr>Values."
+  summary: "Button."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.LinkTypeValues?alt=com.azure.resourcemanager.resourcehealth.models.LinkTypeValues&text=LinkTypeValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final LinkTypeValues BUTTON"
-  desc: "Static value Button for LinkTypeValues."
+  desc: "Button."
 - uid: "com.azure.resourcemanager.resourcehealth.models.LinkTypeValues.HYPERLINK"
   fullName: "com.azure.resourcemanager.resourcehealth.models.LinkTypeValues.HYPERLINK"
   name: "HYPERLINK"
   nameWithType: "LinkTypeValues.HYPERLINK"
-  summary: "Static value Hyperlink for Link<wbr>Type<wbr>Values."
+  summary: "Hyperlink."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.LinkTypeValues?alt=com.azure.resourcemanager.resourcehealth.models.LinkTypeValues&text=LinkTypeValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final LinkTypeValues HYPERLINK"
-  desc: "Static value Hyperlink for LinkTypeValues."
+  desc: "Hyperlink."
 methods:
 - uid: "com.azure.resourcemanager.resourcehealth.models.LinkTypeValues.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.resourcehealth.models.LinkTypeValues.fromString(String name)"
@@ -95,4 +95,4 @@ type: "class"
 desc: "Type of link."
 metadata: {}
 package: "com.azure.resourcemanager.resourcehealth.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.2.0-alpha.20261214.1

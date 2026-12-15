@@ -83,4 +83,4 @@ type: "class"
 desc: "Authentication type for connecting to the AmazonRdsForOracle database. Only used for Version 2.0."
 metadata: {}
 package: "com.azure.resourcemanager.datafactory.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datafactory:1.3.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-datafactory:1.3.0-alpha.20261214.1

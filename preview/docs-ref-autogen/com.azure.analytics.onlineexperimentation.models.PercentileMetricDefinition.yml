@@ -131,4 +131,4 @@ type: "class"
 desc: "The definition of a Percentile metric definition. Calculates a specified percentile of an event property."
 metadata: {}
 package: "com.azure.analytics.onlineexperimentation.models"
-artifact: com.azure:azure-analytics-onlineexperimentation:1.0.0-beta.1
+artifact: com.azure:azure-analytics-onlineexperimentation:1.0.0-alpha.20261214.1

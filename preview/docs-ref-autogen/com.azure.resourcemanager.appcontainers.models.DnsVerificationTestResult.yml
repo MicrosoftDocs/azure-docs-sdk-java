@@ -35,20 +35,20 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.DnsVerificationTestResult.FAILED"
   name: "FAILED"
   nameWithType: "DnsVerificationTestResult.FAILED"
-  summary: "Enum value Failed."
-  desc: "Enum value Failed."
+  summary: "Failed."
+  desc: "Failed."
 - uid: "com.azure.resourcemanager.appcontainers.models.DnsVerificationTestResult.PASSED"
   fullName: "com.azure.resourcemanager.appcontainers.models.DnsVerificationTestResult.PASSED"
   name: "PASSED"
   nameWithType: "DnsVerificationTestResult.PASSED"
-  summary: "Enum value Passed."
-  desc: "Enum value Passed."
+  summary: "Passed."
+  desc: "Passed."
 - uid: "com.azure.resourcemanager.appcontainers.models.DnsVerificationTestResult.SKIPPED"
   fullName: "com.azure.resourcemanager.appcontainers.models.DnsVerificationTestResult.SKIPPED"
   name: "SKIPPED"
   nameWithType: "DnsVerificationTestResult.SKIPPED"
-  summary: "Enum value Skipped."
-  desc: "Enum value Skipped."
+  summary: "Skipped."
+  desc: "Skipped."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.DnsVerificationTestResult.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.DnsVerificationTestResult.fromString(String value)"
@@ -98,4 +98,4 @@ methods:
 desc: "DNS verification test result."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

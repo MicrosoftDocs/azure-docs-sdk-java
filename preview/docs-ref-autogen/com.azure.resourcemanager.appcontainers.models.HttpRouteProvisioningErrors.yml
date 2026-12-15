@@ -3,7 +3,7 @@ uid: "com.azure.resourcemanager.appcontainers.models.HttpRouteProvisioningErrors
 fullName: "com.azure.resourcemanager.appcontainers.models.HttpRouteProvisioningErrors"
 name: "HttpRouteProvisioningErrors"
 nameWithType: "HttpRouteProvisioningErrors"
-summary: "List of provisioning errors for a http route config object."
+summary: "List of provisioning errors for a Http Route Config object."
 inheritances:
 - "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
 inheritedClassMethods:
@@ -21,14 +21,6 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **HttpRouteProvisioningErrors**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.HttpRouteProvisioningErrors?alt=com.azure.resourcemanager.appcontainers.models.HttpRouteProvisioningErrors&text=HttpRouteProvisioningErrors\" data-throw-if-not-resolved=\"False\" />&gt;"
-constructors:
-- uid: "com.azure.resourcemanager.appcontainers.models.HttpRouteProvisioningErrors.HttpRouteProvisioningErrors()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.HttpRouteProvisioningErrors.HttpRouteProvisioningErrors()"
-  name: "HttpRouteProvisioningErrors()"
-  nameWithType: "HttpRouteProvisioningErrors.HttpRouteProvisioningErrors()"
-  summary: "Creates an instance of Http<wbr>Route<wbr>Provisioning<wbr>Errors class."
-  syntax: "public HttpRouteProvisioningErrors()"
-  desc: "Creates an instance of HttpRouteProvisioningErrors class."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.HttpRouteProvisioningErrors.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.appcontainers.models.HttpRouteProvisioningErrors.fromJson(JsonReader jsonReader)"
@@ -81,17 +73,10 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.HttpRouteProvisioningErrors.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.HttpRouteProvisioningErrors.validate()"
-  name: "validate()"
-  nameWithType: "HttpRouteProvisioningErrors.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 type: "class"
-desc: "List of provisioning errors for a http route config object."
+desc: "List of provisioning errors for a Http Route Config object."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.HttpRouteProvisioningErrors?alt=com.azure.resourcemanager.appcontainers.models.HttpRouteProvisioningErrors&text=HttpRouteProvisioningErrors\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

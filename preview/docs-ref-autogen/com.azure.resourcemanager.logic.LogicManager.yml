@@ -356,4 +356,4 @@ type: "class"
 desc: "Entry point to LogicManager. REST API for Azure Logic Apps."
 metadata: {}
 package: "com.azure.resourcemanager.logic"
-artifact: com.azure.resourcemanager:azure-resourcemanager-logic:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-logic:1.1.0-alpha.20261214.1

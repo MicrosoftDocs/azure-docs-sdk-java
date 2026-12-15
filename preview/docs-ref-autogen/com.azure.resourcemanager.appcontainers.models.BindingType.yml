@@ -42,38 +42,38 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.BindingType.AUTO"
   name: "AUTO"
   nameWithType: "BindingType.AUTO"
-  summary: "Static value Auto for Binding<wbr>Type."
+  summary: "Auto."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.BindingType?alt=com.azure.resourcemanager.appcontainers.models.BindingType&text=BindingType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final BindingType AUTO"
-  desc: "Static value Auto for BindingType."
+  desc: "Auto."
 - uid: "com.azure.resourcemanager.appcontainers.models.BindingType.DISABLED"
   fullName: "com.azure.resourcemanager.appcontainers.models.BindingType.DISABLED"
   name: "DISABLED"
   nameWithType: "BindingType.DISABLED"
-  summary: "Static value Disabled for Binding<wbr>Type."
+  summary: "Disabled."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.BindingType?alt=com.azure.resourcemanager.appcontainers.models.BindingType&text=BindingType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final BindingType DISABLED"
-  desc: "Static value Disabled for BindingType."
+  desc: "Disabled."
 - uid: "com.azure.resourcemanager.appcontainers.models.BindingType.SNI_ENABLED"
   fullName: "com.azure.resourcemanager.appcontainers.models.BindingType.SNI_ENABLED"
   name: "SNI_ENABLED"
   nameWithType: "BindingType.SNI_ENABLED"
-  summary: "Static value Sni<wbr>Enabled for Binding<wbr>Type."
+  summary: "Sni<wbr>Enabled."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.BindingType?alt=com.azure.resourcemanager.appcontainers.models.BindingType&text=BindingType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final BindingType SNI_ENABLED"
-  desc: "Static value SniEnabled for BindingType."
+  desc: "SniEnabled."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.BindingType.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.BindingType.fromString(String name)"
@@ -107,4 +107,4 @@ type: "class"
 desc: "Custom Domain binding type."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

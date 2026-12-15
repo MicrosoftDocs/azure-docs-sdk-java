@@ -17,13 +17,13 @@ methods:
   - description: "Support ticket name."
     name: "supportTicketName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  syntax: "public abstract CommunicationDetails.DefinitionStages.WithCreate withExistingSupportTicket(String supportTicketName)"
+  syntax: "public abstract CommunicationDetails.DefinitionStages.WithSubject withExistingSupportTicket(String supportTicketName)"
   desc: "Specifies supportTicketName."
   returns:
     description: "the next definition stage."
-    type: "<xref href=\"com.azure.resourcemanager.support.models.CommunicationDetails.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.support.models.CommunicationDetails.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+    type: "<xref href=\"com.azure.resourcemanager.support.models.CommunicationDetails.DefinitionStages.WithSubject?alt=com.azure.resourcemanager.support.models.CommunicationDetails.DefinitionStages.WithSubject&text=WithSubject\" data-throw-if-not-resolved=\"False\" />"
 type: "interface"
 desc: "The stage of the CommunicationDetails definition allowing to specify parent resource."
 metadata: {}
 package: "com.azure.resourcemanager.support.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-support:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-support:1.2.0-alpha.20261214.1

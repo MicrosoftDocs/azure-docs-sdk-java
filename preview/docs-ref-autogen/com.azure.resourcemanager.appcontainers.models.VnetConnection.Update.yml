@@ -1,0 +1,43 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.appcontainers.models.VnetConnection.Update"
+fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnection.Update"
+name: "VnetConnection.Update"
+nameWithType: "VnetConnection.Update"
+summary: "The template for Vnet<wbr>Connection update."
+syntax: "public static interface **VnetConnection.Update**</br> extends <xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnection.UpdateStages.WithProperties?alt=com.azure.resourcemanager.appcontainers.models.VnetConnection.UpdateStages.WithProperties&text=WithProperties\" data-throw-if-not-resolved=\"False\" />"
+methods:
+- uid: "com.azure.resourcemanager.appcontainers.models.VnetConnection.Update.apply()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnection.Update.apply()"
+  name: "apply()"
+  nameWithType: "VnetConnection.Update.apply()"
+  summary: "Executes the update request."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract VnetConnection apply()"
+  desc: "Executes the update request."
+  returns:
+    description: "the updated resource."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnection?alt=com.azure.resourcemanager.appcontainers.models.VnetConnection&text=VnetConnection\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.appcontainers.models.VnetConnection.Update.apply(com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnection.Update.apply(Context context)"
+  name: "apply(Context context)"
+  nameWithType: "VnetConnection.Update.apply(Context context)"
+  summary: "Executes the update request."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The context to associate with this operation."
+    name: "context"
+    type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract VnetConnection apply(Context context)"
+  desc: "Executes the update request."
+  returns:
+    description: "the updated resource."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnection?alt=com.azure.resourcemanager.appcontainers.models.VnetConnection&text=VnetConnection\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The template for VnetConnection update."
+implements:
+- "<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnection.UpdateStages.WithProperties?alt=com.azure.resourcemanager.appcontainers.models.VnetConnection.UpdateStages.WithProperties&text=WithProperties\" data-throw-if-not-resolved=\"False\" />"
+metadata: {}
+package: "com.azure.resourcemanager.appcontainers.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

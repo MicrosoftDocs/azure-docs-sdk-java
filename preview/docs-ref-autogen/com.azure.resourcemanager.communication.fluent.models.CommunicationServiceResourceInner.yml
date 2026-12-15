@@ -16,8 +16,10 @@ inheritedClassMethods:
   - "<xref href=\"com.azure.core.management.ProxyResource.type()?alt=com.azure.core.management.ProxyResource.type&text=type\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "<xref href=\"com.azure.core.management.Resource?alt=com.azure.core.management.Resource&text=Resource\" data-throw-if-not-resolved=\"False\" />"
   methodsRef:
+  - "<xref href=\"com.azure.core.management.Resource.fromJson(com.azure.json.JsonReader)?alt=com.azure.core.management.Resource.fromJson&text=fromJson\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.management.Resource.location()?alt=com.azure.core.management.Resource.location&text=location\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.management.Resource.tags()?alt=com.azure.core.management.Resource.tags&text=tags\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.management.Resource.toJson(com.azure.json.JsonWriter)?alt=com.azure.core.management.Resource.toJson&text=toJson\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.management.Resource.withLocation(java.lang.String)?alt=com.azure.core.management.Resource.withLocation&text=withLocation\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.management.Resource.withTags(java.util.Map<java.lang.String,java.lang.String>)?alt=com.azure.core.management.Resource.withTags&text=withTags\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
@@ -53,6 +55,35 @@ methods:
   returns:
     description: "the dataLocation value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.disableLocalAuth()"
+  fullName: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.disableLocalAuth()"
+  name: "disableLocalAuth()"
+  nameWithType: "CommunicationServiceResourceInner.disableLocalAuth()"
+  summary: "Get the disable<wbr>Local<wbr>Auth property: Disable local authentication for the Communication<wbr>Service."
+  syntax: "public Boolean disableLocalAuth()"
+  desc: "Get the disableLocalAuth property: Disable local authentication for the CommunicationService."
+  returns:
+    description: "the disableLocalAuth value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
+- uid: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "CommunicationServiceResourceInner.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Communication<wbr>Service<wbr>Resource<wbr>Inner from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static CommunicationServiceResourceInner fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If the deserialized JSON object was missing any required properties."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of CommunicationServiceResourceInner from the JsonReader."
+  returns:
+    description: "An instance of CommunicationServiceResourceInner if the JsonReader was pointing to an instance of it, or\n null if it was pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner?alt=com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner&text=CommunicationServiceResourceInner\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.hostname()"
   fullName: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.hostname()"
   name: "hostname()"
@@ -62,6 +93,17 @@ methods:
   desc: "Get the hostname property: FQDN of the CommunicationService instance."
   returns:
     description: "the hostname value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.id()"
+  fullName: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.id()"
+  name: "id()"
+  nameWithType: "CommunicationServiceResourceInner.id()"
+  summary: "Get the id property: Fully qualified resource Id for the resource."
+  overridden: "com.azure.core.management.ProxyResource.id()"
+  syntax: "public String id()"
+  desc: "Get the id property: Fully qualified resource Id for the resource."
+  returns:
+    description: "the id value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.identity()"
   fullName: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.identity()"
@@ -93,6 +135,17 @@ methods:
   returns:
     description: "the linkedDomains value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
+- uid: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.name()"
+  fullName: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.name()"
+  name: "name()"
+  nameWithType: "CommunicationServiceResourceInner.name()"
+  summary: "Get the name property: The name of the resource."
+  overridden: "com.azure.core.management.ProxyResource.name()"
+  syntax: "public String name()"
+  desc: "Get the name property: The name of the resource."
+  returns:
+    description: "the name value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.notificationHubId()"
   fullName: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.notificationHubId()"
   name: "notificationHubId()"
@@ -113,6 +166,16 @@ methods:
   returns:
     description: "the provisioningState value."
     type: "<xref href=\"com.azure.resourcemanager.communication.models.CommunicationServicesProvisioningState?alt=com.azure.resourcemanager.communication.models.CommunicationServicesProvisioningState&text=CommunicationServicesProvisioningState\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.publicNetworkAccess()"
+  fullName: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.publicNetworkAccess()"
+  name: "publicNetworkAccess()"
+  nameWithType: "CommunicationServiceResourceInner.publicNetworkAccess()"
+  summary: "Get the public<wbr>Network<wbr>Access property: Allow, disallow, or let network security perimeter configuration control public network access to the protected resource."
+  syntax: "public PublicNetworkAccess publicNetworkAccess()"
+  desc: "Get the publicNetworkAccess property: Allow, disallow, or let network security perimeter configuration control public network access to the protected resource. Value is optional but if passed in, it must be 'Enabled', 'Disabled' or 'SecuredByPerimeter'."
+  returns:
+    description: "the publicNetworkAccess value."
+    type: "<xref href=\"com.azure.resourcemanager.communication.models.PublicNetworkAccess?alt=com.azure.resourcemanager.communication.models.PublicNetworkAccess&text=PublicNetworkAccess\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.systemData()"
   fullName: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.systemData()"
   name: "systemData()"
@@ -123,6 +186,30 @@ methods:
   returns:
     description: "the systemData value."
     type: "<xref href=\"com.azure.core.management.SystemData?alt=com.azure.core.management.SystemData&text=SystemData\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "CommunicationServiceResourceInner.toJson(JsonWriter jsonWriter)"
+  overridden: "com.azure.core.management.Resource.toJson(com.azure.json.JsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.type()"
+  fullName: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.type()"
+  name: "type()"
+  nameWithType: "CommunicationServiceResourceInner.type()"
+  summary: "Get the type property: The type of the resource."
+  overridden: "com.azure.core.management.ProxyResource.type()"
+  syntax: "public String type()"
+  desc: "Get the type property: The type of the resource."
+  returns:
+    description: "the type value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.validate()"
   fullName: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.validate()"
   name: "validate()"
@@ -151,6 +238,20 @@ methods:
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public CommunicationServiceResourceInner withDataLocation(String dataLocation)"
   desc: "Set the dataLocation property: The location where the communication service stores its data at rest."
+  returns:
+    description: "the CommunicationServiceResourceInner object itself."
+    type: "<xref href=\"com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner?alt=com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner&text=CommunicationServiceResourceInner\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.withDisableLocalAuth(java.lang.Boolean)"
+  fullName: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.withDisableLocalAuth(Boolean disableLocalAuth)"
+  name: "withDisableLocalAuth(Boolean disableLocalAuth)"
+  nameWithType: "CommunicationServiceResourceInner.withDisableLocalAuth(Boolean disableLocalAuth)"
+  summary: "Set the disable<wbr>Local<wbr>Auth property: Disable local authentication for the Communication<wbr>Service."
+  parameters:
+  - description: "the disableLocalAuth value to set."
+    name: "disableLocalAuth"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
+  syntax: "public CommunicationServiceResourceInner withDisableLocalAuth(Boolean disableLocalAuth)"
+  desc: "Set the disableLocalAuth property: Disable local authentication for the CommunicationService."
   returns:
     description: "the CommunicationServiceResourceInner object itself."
     type: "<xref href=\"com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner?alt=com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner&text=CommunicationServiceResourceInner\" data-throw-if-not-resolved=\"False\" />"
@@ -193,6 +294,20 @@ methods:
   syntax: "public CommunicationServiceResourceInner withLocation(String location)"
   returns:
     type: "<xref href=\"com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner?alt=com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner&text=CommunicationServiceResourceInner\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.withPublicNetworkAccess(com.azure.resourcemanager.communication.models.PublicNetworkAccess)"
+  fullName: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.withPublicNetworkAccess(PublicNetworkAccess publicNetworkAccess)"
+  name: "withPublicNetworkAccess(PublicNetworkAccess publicNetworkAccess)"
+  nameWithType: "CommunicationServiceResourceInner.withPublicNetworkAccess(PublicNetworkAccess publicNetworkAccess)"
+  summary: "Set the public<wbr>Network<wbr>Access property: Allow, disallow, or let network security perimeter configuration control public network access to the protected resource."
+  parameters:
+  - description: "the publicNetworkAccess value to set."
+    name: "publicNetworkAccess"
+    type: "<xref href=\"com.azure.resourcemanager.communication.models.PublicNetworkAccess?alt=com.azure.resourcemanager.communication.models.PublicNetworkAccess&text=PublicNetworkAccess\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public CommunicationServiceResourceInner withPublicNetworkAccess(PublicNetworkAccess publicNetworkAccess)"
+  desc: "Set the publicNetworkAccess property: Allow, disallow, or let network security perimeter configuration control public network access to the protected resource. Value is optional but if passed in, it must be 'Enabled', 'Disabled' or 'SecuredByPerimeter'."
+  returns:
+    description: "the CommunicationServiceResourceInner object itself."
+    type: "<xref href=\"com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner?alt=com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner&text=CommunicationServiceResourceInner\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.withTags(java.util.Map<java.lang.String,java.lang.String>)"
   fullName: "com.azure.resourcemanager.communication.fluent.models.CommunicationServiceResourceInner.withTags(Map<String,String> tags)"
   name: "withTags(Map<String,String> tags)"
@@ -208,4 +323,4 @@ type: "class"
 desc: "A class representing a CommunicationService resource."
 metadata: {}
 package: "com.azure.resourcemanager.communication.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-communication:2.1.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-communication:2.4.0-alpha.20261214.1

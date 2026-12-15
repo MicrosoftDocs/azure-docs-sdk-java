@@ -1,0 +1,104 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties"
+fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties"
+name: "VnetConnectionProperties"
+nameWithType: "VnetConnectionProperties"
+summary: "Vnet<wbr>Connection resource specific properties."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **VnetConnectionProperties**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties?alt=com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties&text=VnetConnectionProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
+constructors:
+- uid: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties.VnetConnectionProperties()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties.VnetConnectionProperties()"
+  name: "VnetConnectionProperties()"
+  nameWithType: "VnetConnectionProperties.VnetConnectionProperties()"
+  summary: "Creates an instance of Vnet<wbr>Connection<wbr>Properties class."
+  syntax: "public VnetConnectionProperties()"
+  desc: "Creates an instance of VnetConnectionProperties class."
+methods:
+- uid: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "VnetConnectionProperties.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Vnet<wbr>Connection<wbr>Properties from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static VnetConnectionProperties fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the VnetConnectionProperties."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of VnetConnectionProperties from the JsonReader."
+  returns:
+    description: "An instance of VnetConnectionProperties if the JsonReader was pointing to an instance of it, or null if\n it was pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties?alt=com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties&text=VnetConnectionProperties\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties.provisioningState()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties.provisioningState()"
+  name: "provisioningState()"
+  nameWithType: "VnetConnectionProperties.provisioningState()"
+  summary: "Get the provisioning<wbr>State property: The provisioning<wbr>State property."
+  syntax: "public VnetConnectionProvisioningState provisioningState()"
+  desc: "Get the provisioningState property: The provisioningState property."
+  returns:
+    description: "the provisioningState value."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState&text=VnetConnectionProvisioningState\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties.subnetId()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties.subnetId()"
+  name: "subnetId()"
+  nameWithType: "VnetConnectionProperties.subnetId()"
+  summary: "Get the subnet<wbr>Id property: Resource ID of the subnet that sandboxes in the parent Sandbox<wbr>Group will be connected to."
+  syntax: "public String subnetId()"
+  desc: "Get the subnetId property: Resource ID of the subnet that sandboxes in the parent SandboxGroup will be connected to."
+  returns:
+    description: "the subnetId value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "VnetConnectionProperties.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties.withSubnetId(java.lang.String)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties.withSubnetId(String subnetId)"
+  name: "withSubnetId(String subnetId)"
+  nameWithType: "VnetConnectionProperties.withSubnetId(String subnetId)"
+  summary: "Set the subnet<wbr>Id property: Resource ID of the subnet that sandboxes in the parent Sandbox<wbr>Group will be connected to."
+  parameters:
+  - description: "the subnetId value to set."
+    name: "subnetId"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public VnetConnectionProperties withSubnetId(String subnetId)"
+  desc: "Set the subnetId property: Resource ID of the subnet that sandboxes in the parent SandboxGroup will be connected to."
+  returns:
+    description: "the VnetConnectionProperties object itself."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties?alt=com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties&text=VnetConnectionProperties\" data-throw-if-not-resolved=\"False\" />"
+type: "class"
+desc: "VnetConnection resource specific properties."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties?alt=com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties&text=VnetConnectionProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
+metadata: {}
+package: "com.azure.resourcemanager.appcontainers.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

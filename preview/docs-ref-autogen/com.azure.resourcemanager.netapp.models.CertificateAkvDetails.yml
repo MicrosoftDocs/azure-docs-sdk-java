@@ -81,16 +81,6 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.netapp.models.CertificateAkvDetails.userAssignedIdentity()"
-  fullName: "com.azure.resourcemanager.netapp.models.CertificateAkvDetails.userAssignedIdentity()"
-  name: "userAssignedIdentity()"
-  nameWithType: "CertificateAkvDetails.userAssignedIdentity()"
-  summary: "Get the user<wbr>Assigned<wbr>Identity property: Optional resource ID of the managed identity that has access to the Azure Key Vault (AKV) secret."
-  syntax: "public String userAssignedIdentity()"
-  desc: "Get the userAssignedIdentity property: Optional resource ID of the managed identity that has access to the Azure Key Vault (AKV) secret. If a value is provided, it is used to find a matching entry in the account's collection of user-assigned managed identities. If no match is found, an exception is thrown. If no value is provided, the system-assigned managed identity is used."
-  returns:
-    description: "the userAssignedIdentity value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.netapp.models.CertificateAkvDetails.validate()"
   fullName: "com.azure.resourcemanager.netapp.models.CertificateAkvDetails.validate()"
   name: "validate()"
@@ -126,24 +116,10 @@ methods:
   returns:
     description: "the CertificateAkvDetails object itself."
     type: "<xref href=\"com.azure.resourcemanager.netapp.models.CertificateAkvDetails?alt=com.azure.resourcemanager.netapp.models.CertificateAkvDetails&text=CertificateAkvDetails\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.netapp.models.CertificateAkvDetails.withUserAssignedIdentity(java.lang.String)"
-  fullName: "com.azure.resourcemanager.netapp.models.CertificateAkvDetails.withUserAssignedIdentity(String userAssignedIdentity)"
-  name: "withUserAssignedIdentity(String userAssignedIdentity)"
-  nameWithType: "CertificateAkvDetails.withUserAssignedIdentity(String userAssignedIdentity)"
-  summary: "Set the user<wbr>Assigned<wbr>Identity property: Optional resource ID of the managed identity that has access to the Azure Key Vault (AKV) secret."
-  parameters:
-  - description: "the userAssignedIdentity value to set."
-    name: "userAssignedIdentity"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  syntax: "public CertificateAkvDetails withUserAssignedIdentity(String userAssignedIdentity)"
-  desc: "Set the userAssignedIdentity property: Optional resource ID of the managed identity that has access to the Azure Key Vault (AKV) secret. If a value is provided, it is used to find a matching entry in the account's collection of user-assigned managed identities. If no match is found, an exception is thrown. If no value is provided, the system-assigned managed identity is used."
-  returns:
-    description: "the CertificateAkvDetails object itself."
-    type: "<xref href=\"com.azure.resourcemanager.netapp.models.CertificateAkvDetails?alt=com.azure.resourcemanager.netapp.models.CertificateAkvDetails&text=CertificateAkvDetails\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Specifies the Azure Key Vault settings for retrieving the bucket server certificate."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.netapp.models.CertificateAkvDetails?alt=com.azure.resourcemanager.netapp.models.CertificateAkvDetails&text=CertificateAkvDetails\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.netapp.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-netapp:2.7.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-netapp:2.8.0-alpha.20261214.1

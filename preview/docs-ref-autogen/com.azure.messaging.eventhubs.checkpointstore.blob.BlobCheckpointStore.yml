@@ -114,13 +114,13 @@ methods:
   nameWithType: "BlobCheckpointStore.updateCheckpoint(Checkpoint checkpoint)"
   summary: "Updates the checkpoint in Storage Blobs for a partition."
   parameters:
-  - description: "Checkpoint information containing sequence number and offset to be stored for this partition."
+  - description: "Checkpoint information containing the sequence number and/or offset (as <code>offsetString</code>\n or the deprecated <code>offset</code>) to be stored for this partition."
     name: "checkpoint"
     type: "<xref href=\"com.azure.messaging.eventhubs.models.Checkpoint?alt=com.azure.messaging.eventhubs.models.Checkpoint&text=Checkpoint\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public Mono<Void> updateCheckpoint(Checkpoint checkpoint)"
-  desc: "Updates the checkpoint in Storage Blobs for a partition."
+  desc: "Updates the checkpoint in Storage Blobs for a partition.\n\nAt least one of `sequenceNumber`, `offsetString`, or the deprecated `offset` must be populated on the supplied <xref uid=\"com.azure.messaging.eventhubs.models.Checkpoint\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Checkpoint\"></xref>. When both `offsetString` and the deprecated `offset` are populated, `offsetString` is preferred and persisted as the offset metadata value."
   returns:
-    description: "The new ETag on successful update."
+    description: "A <xref uid=\"reactor.core.publisher.Mono\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Mono\"></xref> that completes when the checkpoint metadata has been persisted."
     type: "<xref href=\"reactor.core.publisher.Mono?alt=reactor.core.publisher.Mono&text=Mono\" data-throw-if-not-resolved=\"False\" />&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Void.html\">Void</a>&gt;"
 type: "class"
 desc: "Implementation of <xref uid=\"com.azure.messaging.eventhubs.CheckpointStore\" data-throw-if-not-resolved=\"false\" data-raw-source=\"CheckpointStore\"></xref> that uses [Storage Blobs][] for persisting partition ownership and checkpoint information. <xref uid=\"\" data-throw-if-not-resolved=\"false\" data-raw-source=\"EventProcessors\"></xref> can use this implementation to load balance and update checkpoints.\n\n\n[Storage Blobs]: https://docs.microsoft.com/en-us/azure/storage/common/storage-introduction#blob-storage"
@@ -128,4 +128,4 @@ implements:
 - "<xref href=\"com.azure.messaging.eventhubs.CheckpointStore?alt=com.azure.messaging.eventhubs.CheckpointStore&text=CheckpointStore\" data-throw-if-not-resolved=\"False\" />"
 metadata: {}
 package: "com.azure.messaging.eventhubs.checkpointstore.blob"
-artifact: com.azure:azure-messaging-eventhubs-checkpointstore-blob:1.21.0-beta.1
+artifact: com.azure:azure-messaging-eventhubs-checkpointstore-blob:1.23.0-alpha.20261214.1

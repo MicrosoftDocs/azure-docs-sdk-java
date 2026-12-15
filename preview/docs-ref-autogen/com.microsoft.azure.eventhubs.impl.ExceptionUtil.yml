@@ -1,0 +1,114 @@
+### YamlMime:JavaType
+uid: "com.microsoft.azure.eventhubs.impl.ExceptionUtil"
+fullName: "com.microsoft.azure.eventhubs.impl.ExceptionUtil"
+name: "ExceptionUtil"
+nameWithType: "ExceptionUtil"
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **ExceptionUtil**"
+constructors:
+- uid: "com.microsoft.azure.eventhubs.impl.ExceptionUtil.ExceptionUtil()"
+  fullName: "com.microsoft.azure.eventhubs.impl.ExceptionUtil.ExceptionUtil()"
+  name: "ExceptionUtil()"
+  nameWithType: "ExceptionUtil.ExceptionUtil()"
+  syntax: "public ExceptionUtil()"
+methods:
+- uid: "com.microsoft.azure.eventhubs.impl.ExceptionUtil.getExceptionFromCompletedFuture(java.util.concurrent.CompletableFuture<?>)"
+  fullName: "com.microsoft.azure.eventhubs.impl.ExceptionUtil.getExceptionFromCompletedFuture(CompletableFuture<?> exceptionallyCompletedFuture)"
+  name: "getExceptionFromCompletedFuture(CompletableFuture<?> exceptionallyCompletedFuture)"
+  nameWithType: "ExceptionUtil.getExceptionFromCompletedFuture(CompletableFuture<?> exceptionallyCompletedFuture)"
+  modifiers:
+  - "static"
+  parameters:
+  - name: "exceptionallyCompletedFuture"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/CompletableFuture.html\">CompletableFuture</a>&lt;?&gt;"
+  syntax: "public static Throwable getExceptionFromCompletedFuture(CompletableFuture<?> exceptionallyCompletedFuture)"
+  returns:
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Throwable.html\">Throwable</a>"
+- uid: "com.microsoft.azure.eventhubs.impl.ExceptionUtil.<T>sync(com.microsoft.azure.eventhubs.impl.ExceptionUtil.SyncFactory<T>)"
+  fullName: "com.microsoft.azure.eventhubs.impl.ExceptionUtil.sync(ExceptionUtil.SyncFactory<T> factory)"
+  name: "sync(ExceptionUtil.SyncFactory<T> factory)"
+  nameWithType: "ExceptionUtil.sync(ExceptionUtil.SyncFactory<T> factory)"
+  modifiers:
+  - "static"
+  parameters:
+  - name: "factory"
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.ExceptionUtil.SyncFactory?alt=com.microsoft.azure.eventhubs.impl.ExceptionUtil.SyncFactory&text=SyncFactory\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"T?alt=T&text=T\" data-throw-if-not-resolved=\"False\" />&gt;"
+  syntax: "public static T <T>sync(ExceptionUtil.SyncFactory<T> factory)"
+  exceptions:
+  - type: "<xref href=\"com.microsoft.azure.eventhubs.EventHubException?alt=com.microsoft.azure.eventhubs.EventHubException&text=EventHubException\" data-throw-if-not-resolved=\"False\" />"
+  returns:
+    type: "<xref href=\"T?alt=T&text=T\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.microsoft.azure.eventhubs.impl.ExceptionUtil.syncVoid(com.microsoft.azure.eventhubs.impl.ExceptionUtil.SyncFactoryVoid)"
+  fullName: "com.microsoft.azure.eventhubs.impl.ExceptionUtil.syncVoid(ExceptionUtil.SyncFactoryVoid factory)"
+  name: "syncVoid(ExceptionUtil.SyncFactoryVoid factory)"
+  nameWithType: "ExceptionUtil.syncVoid(ExceptionUtil.SyncFactoryVoid factory)"
+  modifiers:
+  - "static"
+  parameters:
+  - name: "factory"
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.ExceptionUtil.SyncFactoryVoid?alt=com.microsoft.azure.eventhubs.impl.ExceptionUtil.SyncFactoryVoid&text=SyncFactoryVoid\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static void syncVoid(ExceptionUtil.SyncFactoryVoid factory)"
+  exceptions:
+  - type: "<xref href=\"com.microsoft.azure.eventhubs.EventHubException?alt=com.microsoft.azure.eventhubs.EventHubException&text=EventHubException\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.microsoft.azure.eventhubs.impl.ExceptionUtil.<T>syncWithIllegalArgException(com.microsoft.azure.eventhubs.impl.ExceptionUtil.SyncFactoryWithIllegalArgException<T>)"
+  fullName: "com.microsoft.azure.eventhubs.impl.ExceptionUtil.syncWithIllegalArgException(ExceptionUtil.SyncFactoryWithIllegalArgException<T> factory)"
+  name: "syncWithIllegalArgException(ExceptionUtil.SyncFactoryWithIllegalArgException<T> factory)"
+  nameWithType: "ExceptionUtil.syncWithIllegalArgException(ExceptionUtil.SyncFactoryWithIllegalArgException<T> factory)"
+  modifiers:
+  - "static"
+  parameters:
+  - name: "factory"
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.ExceptionUtil.SyncFactoryWithIllegalArgException?alt=com.microsoft.azure.eventhubs.impl.ExceptionUtil.SyncFactoryWithIllegalArgException&text=SyncFactoryWithIllegalArgException\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"T?alt=T&text=T\" data-throw-if-not-resolved=\"False\" />&gt;"
+  syntax: "public static T <T>syncWithIllegalArgException(ExceptionUtil.SyncFactoryWithIllegalArgException<T> factory)"
+  exceptions:
+  - type: "<xref href=\"com.microsoft.azure.eventhubs.EventHubException?alt=com.microsoft.azure.eventhubs.EventHubException&text=EventHubException\" data-throw-if-not-resolved=\"False\" />"
+  returns:
+    type: "<xref href=\"T?alt=T&text=T\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.microsoft.azure.eventhubs.impl.ExceptionUtil.<T>syncWithIOException(com.microsoft.azure.eventhubs.impl.ExceptionUtil.SyncFactoryWithIOException<T>)"
+  fullName: "com.microsoft.azure.eventhubs.impl.ExceptionUtil.syncWithIOException(ExceptionUtil.SyncFactoryWithIOException<T> factory)"
+  name: "syncWithIOException(ExceptionUtil.SyncFactoryWithIOException<T> factory)"
+  nameWithType: "ExceptionUtil.syncWithIOException(ExceptionUtil.SyncFactoryWithIOException<T> factory)"
+  modifiers:
+  - "static"
+  parameters:
+  - name: "factory"
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.ExceptionUtil.SyncFactoryWithIOException?alt=com.microsoft.azure.eventhubs.impl.ExceptionUtil.SyncFactoryWithIOException&text=SyncFactoryWithIOException\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"T?alt=T&text=T\" data-throw-if-not-resolved=\"False\" />&gt;"
+  syntax: "public static T <T>syncWithIOException(ExceptionUtil.SyncFactoryWithIOException<T> factory)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  - type: "<xref href=\"com.microsoft.azure.eventhubs.EventHubException?alt=com.microsoft.azure.eventhubs.EventHubException&text=EventHubException\" data-throw-if-not-resolved=\"False\" />"
+  returns:
+    type: "<xref href=\"T?alt=T&text=T\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.microsoft.azure.eventhubs.impl.ExceptionUtil.toStackTraceString(java.lang.Throwable,java.lang.String)"
+  fullName: "com.microsoft.azure.eventhubs.impl.ExceptionUtil.toStackTraceString(Throwable exception, String customErrorMessage)"
+  name: "toStackTraceString(Throwable exception, String customErrorMessage)"
+  nameWithType: "ExceptionUtil.toStackTraceString(Throwable exception, String customErrorMessage)"
+  modifiers:
+  - "static"
+  parameters:
+  - name: "exception"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Throwable.html\">Throwable</a>"
+  - name: "customErrorMessage"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public static String toStackTraceString(Throwable exception, String customErrorMessage)"
+  returns:
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+type: "class"
+metadata: {}
+package: "com.microsoft.azure.eventhubs.impl"
+artifact: com.microsoft.azure:azure-eventhubs:3.4.0-alpha.20261214.1

@@ -22,12 +22,16 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **TranscriptionDiarizationOptions**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.speech.transcription.models.TranscriptionDiarizationOptions?alt=com.azure.ai.speech.transcription.models.TranscriptionDiarizationOptions&text=TranscriptionDiarizationOptions\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
-- uid: "com.azure.ai.speech.transcription.models.TranscriptionDiarizationOptions.TranscriptionDiarizationOptions()"
-  fullName: "com.azure.ai.speech.transcription.models.TranscriptionDiarizationOptions.TranscriptionDiarizationOptions()"
-  name: "TranscriptionDiarizationOptions()"
-  nameWithType: "TranscriptionDiarizationOptions.TranscriptionDiarizationOptions()"
+- uid: "com.azure.ai.speech.transcription.models.TranscriptionDiarizationOptions.TranscriptionDiarizationOptions(boolean)"
+  fullName: "com.azure.ai.speech.transcription.models.TranscriptionDiarizationOptions.TranscriptionDiarizationOptions(boolean enabled)"
+  name: "TranscriptionDiarizationOptions(boolean enabled)"
+  nameWithType: "TranscriptionDiarizationOptions.TranscriptionDiarizationOptions(boolean enabled)"
   summary: "Creates an instance of Transcription<wbr>Diarization<wbr>Options class."
-  syntax: "public TranscriptionDiarizationOptions()"
+  parameters:
+  - description: "whether speaker diarization is enabled for this transcription request."
+    name: "enabled"
+    type: "<xref href=\"boolean?alt=boolean&text=boolean\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public TranscriptionDiarizationOptions(boolean enabled)"
   desc: "Creates an instance of TranscriptionDiarizationOptions class."
 methods:
 - uid: "com.azure.ai.speech.transcription.models.TranscriptionDiarizationOptions.fromJson(com.azure.json.JsonReader)"
@@ -63,9 +67,9 @@ methods:
   fullName: "com.azure.ai.speech.transcription.models.TranscriptionDiarizationOptions.isEnabled()"
   name: "isEnabled()"
   nameWithType: "TranscriptionDiarizationOptions.isEnabled()"
-  summary: "Get the enabled property: Enable speaker diarization."
+  summary: "Get the enabled property: whether speaker diarization is enabled for this transcription request."
   syntax: "public Boolean isEnabled()"
-  desc: "Get the enabled property: Enable speaker diarization. This is automatically set to true when maxSpeakers is specified."
+  desc: "Get the enabled property: whether speaker diarization is enabled for this transcription request. The value is supplied via the constructor; the client does not auto-enable diarization when maxSpeakers is specified."
   returns:
     description: "the enabled value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
@@ -101,4 +105,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.speech.transcription.models.TranscriptionDiarizationOptions?alt=com.azure.ai.speech.transcription.models.TranscriptionDiarizationOptions&text=TranscriptionDiarizationOptions\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.ai.speech.transcription.models"
-artifact: com.azure:azure-ai-speech-transcription:1.0.0-beta.3
+artifact: com.azure:azure-ai-speech-transcription:1.1.0-alpha.20261214.1

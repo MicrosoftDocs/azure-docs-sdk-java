@@ -1,0 +1,12 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.appcontainers.models.SandboxGroup.DefinitionStages"
+fullName: "com.azure.resourcemanager.appcontainers.models.SandboxGroup.DefinitionStages"
+name: "SandboxGroup.DefinitionStages"
+nameWithType: "SandboxGroup.DefinitionStages"
+summary: "The Sandbox<wbr>Group definition stages."
+syntax: "public static interface **SandboxGroup.DefinitionStages**"
+type: "interface"
+desc: "The SandboxGroup definition stages."
+metadata: {}
+package: "com.azure.resourcemanager.appcontainers.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

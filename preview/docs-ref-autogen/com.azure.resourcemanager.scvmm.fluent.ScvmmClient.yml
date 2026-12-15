@@ -66,6 +66,18 @@ methods:
   returns:
     description: "the endpoint value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.scvmm.fluent.ScvmmClient.getGuestAgents()"
+  fullName: "com.azure.resourcemanager.scvmm.fluent.ScvmmClient.getGuestAgents()"
+  name: "getGuestAgents()"
+  nameWithType: "ScvmmClient.getGuestAgents()"
+  summary: "Gets the Guest<wbr>Agents<wbr>Client object to access its operations."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract GuestAgentsClient getGuestAgents()"
+  desc: "Gets the GuestAgentsClient object to access its operations."
+  returns:
+    description: "the GuestAgentsClient object."
+    type: "<xref href=\"com.azure.resourcemanager.scvmm.fluent.GuestAgentsClient?alt=com.azure.resourcemanager.scvmm.fluent.GuestAgentsClient&text=GuestAgentsClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.scvmm.fluent.ScvmmClient.getHttpPipeline()"
   fullName: "com.azure.resourcemanager.scvmm.fluent.ScvmmClient.getHttpPipeline()"
   name: "getHttpPipeline()"
@@ -106,26 +118,26 @@ methods:
   fullName: "com.azure.resourcemanager.scvmm.fluent.ScvmmClient.getSubscriptionId()"
   name: "getSubscriptionId()"
   nameWithType: "ScvmmClient.getSubscriptionId()"
-  summary: "Gets The Azure subscription ID."
+  summary: "Gets The ID of the target subscription."
   modifiers:
   - "abstract"
   syntax: "public abstract String getSubscriptionId()"
-  desc: "Gets The Azure subscription ID. This is a GUID-formatted string (e.g. 00000000-0000-0000-0000-000000000000)."
+  desc: "Gets The ID of the target subscription. The value must be an UUID."
   returns:
     description: "the subscriptionId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.scvmm.fluent.ScvmmClient.getVirtualMachines()"
-  fullName: "com.azure.resourcemanager.scvmm.fluent.ScvmmClient.getVirtualMachines()"
-  name: "getVirtualMachines()"
-  nameWithType: "ScvmmClient.getVirtualMachines()"
-  summary: "Gets the Virtual<wbr>Machines<wbr>Client object to access its operations."
+- uid: "com.azure.resourcemanager.scvmm.fluent.ScvmmClient.getVirtualMachineInstances()"
+  fullName: "com.azure.resourcemanager.scvmm.fluent.ScvmmClient.getVirtualMachineInstances()"
+  name: "getVirtualMachineInstances()"
+  nameWithType: "ScvmmClient.getVirtualMachineInstances()"
+  summary: "Gets the Virtual<wbr>Machine<wbr>Instances<wbr>Client object to access its operations."
   modifiers:
   - "abstract"
-  syntax: "public abstract VirtualMachinesClient getVirtualMachines()"
-  desc: "Gets the VirtualMachinesClient object to access its operations."
+  syntax: "public abstract VirtualMachineInstancesClient getVirtualMachineInstances()"
+  desc: "Gets the VirtualMachineInstancesClient object to access its operations."
   returns:
-    description: "the VirtualMachinesClient object."
-    type: "<xref href=\"com.azure.resourcemanager.scvmm.fluent.VirtualMachinesClient?alt=com.azure.resourcemanager.scvmm.fluent.VirtualMachinesClient&text=VirtualMachinesClient\" data-throw-if-not-resolved=\"False\" />"
+    description: "the VirtualMachineInstancesClient object."
+    type: "<xref href=\"com.azure.resourcemanager.scvmm.fluent.VirtualMachineInstancesClient?alt=com.azure.resourcemanager.scvmm.fluent.VirtualMachineInstancesClient&text=VirtualMachineInstancesClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.scvmm.fluent.ScvmmClient.getVirtualMachineTemplates()"
   fullName: "com.azure.resourcemanager.scvmm.fluent.ScvmmClient.getVirtualMachineTemplates()"
   name: "getVirtualMachineTemplates()"
@@ -150,6 +162,18 @@ methods:
   returns:
     description: "the VirtualNetworksClient object."
     type: "<xref href=\"com.azure.resourcemanager.scvmm.fluent.VirtualNetworksClient?alt=com.azure.resourcemanager.scvmm.fluent.VirtualNetworksClient&text=VirtualNetworksClient\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.scvmm.fluent.ScvmmClient.getVmInstanceHybridIdentityMetadatas()"
+  fullName: "com.azure.resourcemanager.scvmm.fluent.ScvmmClient.getVmInstanceHybridIdentityMetadatas()"
+  name: "getVmInstanceHybridIdentityMetadatas()"
+  nameWithType: "ScvmmClient.getVmInstanceHybridIdentityMetadatas()"
+  summary: "Gets the Vm<wbr>Instance<wbr>Hybrid<wbr>Identity<wbr>Metadatas<wbr>Client object to access its operations."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract VmInstanceHybridIdentityMetadatasClient getVmInstanceHybridIdentityMetadatas()"
+  desc: "Gets the VmInstanceHybridIdentityMetadatasClient object to access its operations."
+  returns:
+    description: "the VmInstanceHybridIdentityMetadatasClient object."
+    type: "<xref href=\"com.azure.resourcemanager.scvmm.fluent.VmInstanceHybridIdentityMetadatasClient?alt=com.azure.resourcemanager.scvmm.fluent.VmInstanceHybridIdentityMetadatasClient&text=VmInstanceHybridIdentityMetadatasClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.scvmm.fluent.ScvmmClient.getVmmServers()"
   fullName: "com.azure.resourcemanager.scvmm.fluent.ScvmmClient.getVmmServers()"
   name: "getVmmServers()"
@@ -166,4 +190,4 @@ type: "interface"
 desc: "The interface for ScvmmClient class."
 metadata: {}
 package: "com.azure.resourcemanager.scvmm.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-scvmm:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-scvmm:1.1.0-alpha.20261214.1

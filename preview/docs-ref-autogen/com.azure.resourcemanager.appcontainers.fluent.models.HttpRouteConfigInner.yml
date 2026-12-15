@@ -3,7 +3,7 @@ uid: "com.azure.resourcemanager.appcontainers.fluent.models.HttpRouteConfigInner
 fullName: "com.azure.resourcemanager.appcontainers.fluent.models.HttpRouteConfigInner"
 name: "HttpRouteConfigInner"
 nameWithType: "HttpRouteConfigInner"
-summary: "Advanced Ingress routing for path/header based routing for a Container App Environment."
+summary: "A set of host names and http request routing rules for a Container App Environment."
 inheritances:
 - "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
 - "<xref href=\"com.azure.core.management.ProxyResource?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
@@ -123,13 +123,6 @@ methods:
   returns:
     description: "the type value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.HttpRouteConfigInner.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.HttpRouteConfigInner.validate()"
-  name: "validate()"
-  nameWithType: "HttpRouteConfigInner.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.HttpRouteConfigInner.withProperties(com.azure.resourcemanager.appcontainers.models.HttpRouteConfigProperties)"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.HttpRouteConfigInner.withProperties(HttpRouteConfigProperties properties)"
   name: "withProperties(HttpRouteConfigProperties properties)"
@@ -145,7 +138,7 @@ methods:
     description: "the HttpRouteConfigInner object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.HttpRouteConfigInner?alt=com.azure.resourcemanager.appcontainers.fluent.models.HttpRouteConfigInner&text=HttpRouteConfigInner\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
-desc: "Advanced Ingress routing for path/header based routing for a Container App Environment."
+desc: "A set of host names and http request routing rules for a Container App Environment."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

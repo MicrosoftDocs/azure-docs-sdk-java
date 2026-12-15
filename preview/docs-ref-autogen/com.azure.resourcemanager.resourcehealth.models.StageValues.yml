@@ -42,38 +42,38 @@ fields:
   fullName: "com.azure.resourcemanager.resourcehealth.models.StageValues.ACTIVE"
   name: "ACTIVE"
   nameWithType: "StageValues.ACTIVE"
-  summary: "Static value Active for Stage<wbr>Values."
+  summary: "Active."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.StageValues?alt=com.azure.resourcemanager.resourcehealth.models.StageValues&text=StageValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final StageValues ACTIVE"
-  desc: "Static value Active for StageValues."
+  desc: "Active."
 - uid: "com.azure.resourcemanager.resourcehealth.models.StageValues.ARCHIVED"
   fullName: "com.azure.resourcemanager.resourcehealth.models.StageValues.ARCHIVED"
   name: "ARCHIVED"
   nameWithType: "StageValues.ARCHIVED"
-  summary: "Static value Archived for Stage<wbr>Values."
+  summary: "Archived."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.StageValues?alt=com.azure.resourcemanager.resourcehealth.models.StageValues&text=StageValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final StageValues ARCHIVED"
-  desc: "Static value Archived for StageValues."
+  desc: "Archived."
 - uid: "com.azure.resourcemanager.resourcehealth.models.StageValues.RESOLVE"
   fullName: "com.azure.resourcemanager.resourcehealth.models.StageValues.RESOLVE"
   name: "RESOLVE"
   nameWithType: "StageValues.RESOLVE"
-  summary: "Static value Resolve for Stage<wbr>Values."
+  summary: "Resolve."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.StageValues?alt=com.azure.resourcemanager.resourcehealth.models.StageValues&text=StageValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final StageValues RESOLVE"
-  desc: "Static value Resolve for StageValues."
+  desc: "Resolve."
 methods:
 - uid: "com.azure.resourcemanager.resourcehealth.models.StageValues.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.resourcehealth.models.StageValues.fromString(String name)"
@@ -107,4 +107,4 @@ type: "class"
 desc: "The stage of this active event."
 metadata: {}
 package: "com.azure.resourcemanager.resourcehealth.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.2.0-alpha.20261214.1

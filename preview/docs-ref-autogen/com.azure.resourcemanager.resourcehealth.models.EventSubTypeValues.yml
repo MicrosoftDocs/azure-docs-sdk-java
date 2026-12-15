@@ -3,7 +3,7 @@ uid: "com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues"
 fullName: "com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues"
 name: "EventSubTypeValues"
 nameWithType: "EventSubTypeValues"
-summary: "Sub type of the event."
+summary: "Sub-type of event."
 inheritances:
 - "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
 - "<xref href=\"com.azure.core.util.ExpandableStringEnum?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
@@ -38,18 +38,102 @@ constructors:
   desc: "Creates a new instance of EventSubTypeValues value."
   hasDeprecatedTag: true
 fields:
+- uid: "com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues.FOREIGN_EXCHANGE_RATE_CHANGE"
+  fullName: "com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues.FOREIGN_EXCHANGE_RATE_CHANGE"
+  name: "FOREIGN_EXCHANGE_RATE_CHANGE"
+  nameWithType: "EventSubTypeValues.FOREIGN_EXCHANGE_RATE_CHANGE"
+  summary: "Foreign<wbr>Exchange<wbr>Rate<wbr>Change."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues?alt=com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues&text=EventSubTypeValues\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final EventSubTypeValues FOREIGN_EXCHANGE_RATE_CHANGE"
+  desc: "ForeignExchangeRateChange."
+- uid: "com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues.METER_IDCHANGES"
+  fullName: "com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues.METER_IDCHANGES"
+  name: "METER_IDCHANGES"
+  nameWithType: "EventSubTypeValues.METER_IDCHANGES"
+  summary: "Meter<wbr>IDChanges."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues?alt=com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues&text=EventSubTypeValues\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final EventSubTypeValues METER_IDCHANGES"
+  desc: "MeterIDChanges."
+- uid: "com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues.OVERBILLING"
+  fullName: "com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues.OVERBILLING"
+  name: "OVERBILLING"
+  nameWithType: "EventSubTypeValues.OVERBILLING"
+  summary: "Overbilling."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues?alt=com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues&text=EventSubTypeValues\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final EventSubTypeValues OVERBILLING"
+  desc: "Overbilling."
+- uid: "com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues.PRICE_CHANGES"
+  fullName: "com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues.PRICE_CHANGES"
+  name: "PRICE_CHANGES"
+  nameWithType: "EventSubTypeValues.PRICE_CHANGES"
+  summary: "Price<wbr>Changes."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues?alt=com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues&text=EventSubTypeValues\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final EventSubTypeValues PRICE_CHANGES"
+  desc: "PriceChanges."
 - uid: "com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues.RETIREMENT"
   fullName: "com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues.RETIREMENT"
   name: "RETIREMENT"
   nameWithType: "EventSubTypeValues.RETIREMENT"
-  summary: "Static value Retirement for Event<wbr>Sub<wbr>Type<wbr>Values."
+  summary: "Retirement."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues?alt=com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues&text=EventSubTypeValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final EventSubTypeValues RETIREMENT"
-  desc: "Static value Retirement for EventSubTypeValues."
+  desc: "Retirement."
+- uid: "com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues.TAX_CHANGES"
+  fullName: "com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues.TAX_CHANGES"
+  name: "TAX_CHANGES"
+  nameWithType: "EventSubTypeValues.TAX_CHANGES"
+  summary: "Tax<wbr>Changes."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues?alt=com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues&text=EventSubTypeValues\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final EventSubTypeValues TAX_CHANGES"
+  desc: "TaxChanges."
+- uid: "com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues.UNAUTHORIZED_PARTY_ABUSE"
+  fullName: "com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues.UNAUTHORIZED_PARTY_ABUSE"
+  name: "UNAUTHORIZED_PARTY_ABUSE"
+  nameWithType: "EventSubTypeValues.UNAUTHORIZED_PARTY_ABUSE"
+  summary: "Unauthorized<wbr>Party<wbr>Abuse."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues?alt=com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues&text=EventSubTypeValues\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final EventSubTypeValues UNAUTHORIZED_PARTY_ABUSE"
+  desc: "UnauthorizedPartyAbuse."
+- uid: "com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues.UNDERBILLING"
+  fullName: "com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues.UNDERBILLING"
+  name: "UNDERBILLING"
+  nameWithType: "EventSubTypeValues.UNDERBILLING"
+  summary: "Underbilling."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues?alt=com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues&text=EventSubTypeValues\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final EventSubTypeValues UNDERBILLING"
+  desc: "Underbilling."
 methods:
 - uid: "com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues.fromString(String name)"
@@ -80,7 +164,7 @@ methods:
     description: "known EventSubTypeValues values."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html\">Collection</a>&lt;<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues?alt=com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues&text=EventSubTypeValues\" data-throw-if-not-resolved=\"False\" />&gt;"
 type: "class"
-desc: "Sub type of the event. Currently used to determine retirement communications for health advisory events."
+desc: "Sub-type of event."
 metadata: {}
 package: "com.azure.resourcemanager.resourcehealth.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.2.0-alpha.20261214.1

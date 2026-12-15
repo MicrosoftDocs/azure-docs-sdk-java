@@ -42,14 +42,14 @@ fields:
   fullName: "com.azure.resourcemanager.networkfunction.models.SourceType.RESOURCE"
   name: "RESOURCE"
   nameWithType: "SourceType.RESOURCE"
-  summary: "Static value Resource for Source<wbr>Type."
+  summary: "Resource."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.networkfunction.models.SourceType?alt=com.azure.resourcemanager.networkfunction.models.SourceType&text=SourceType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final SourceType RESOURCE"
-  desc: "Static value Resource for SourceType."
+  desc: "Resource."
 methods:
 - uid: "com.azure.resourcemanager.networkfunction.models.SourceType.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.networkfunction.models.SourceType.fromString(String name)"
@@ -83,4 +83,4 @@ type: "class"
 desc: "Ingestion source type."
 metadata: {}
 package: "com.azure.resourcemanager.networkfunction.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-networkfunction:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-networkfunction:1.1.0-alpha.20261214.1

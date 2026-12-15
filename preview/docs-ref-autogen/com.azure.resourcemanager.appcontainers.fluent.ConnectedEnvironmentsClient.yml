@@ -105,7 +105,7 @@ methods:
   - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the Managed Environment."
+  - description: "Name of the connectedEnvironment."
     name: "connectedEnvironmentName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The check connectedEnvironmentName availability request."
@@ -127,7 +127,7 @@ methods:
   - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the Managed Environment."
+  - description: "Name of the connectedEnvironment."
     name: "connectedEnvironmentName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The check connectedEnvironmentName availability request."
@@ -327,10 +327,10 @@ methods:
   returns:
     description: "all connectedEnvironments in a resource group as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.ConnectedEnvironmentInner?alt=com.azure.resourcemanager.appcontainers.fluent.models.ConnectedEnvironmentInner&text=ConnectedEnvironmentInner\" data-throw-if-not-resolved=\"False\" />&gt;"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.ConnectedEnvironmentsClient.update(java.lang.String,java.lang.String)"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.ConnectedEnvironmentsClient.update(String resourceGroupName, String connectedEnvironmentName)"
-  name: "update(String resourceGroupName, String connectedEnvironmentName)"
-  nameWithType: "ConnectedEnvironmentsClient.update(String resourceGroupName, String connectedEnvironmentName)"
+- uid: "com.azure.resourcemanager.appcontainers.fluent.ConnectedEnvironmentsClient.update(java.lang.String,java.lang.String,com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentPatchResource)"
+  fullName: "com.azure.resourcemanager.appcontainers.fluent.ConnectedEnvironmentsClient.update(String resourceGroupName, String connectedEnvironmentName, ConnectedEnvironmentPatchResource environmentEnvelope)"
+  name: "update(String resourceGroupName, String connectedEnvironmentName, ConnectedEnvironmentPatchResource environmentEnvelope)"
+  nameWithType: "ConnectedEnvironmentsClient.update(String resourceGroupName, String connectedEnvironmentName, ConnectedEnvironmentPatchResource environmentEnvelope)"
   summary: "Update connected Environment's properties."
   modifiers:
   - "abstract"
@@ -341,7 +341,10 @@ methods:
   - description: "Name of the connectedEnvironment."
     name: "connectedEnvironmentName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  syntax: "public abstract ConnectedEnvironmentInner update(String resourceGroupName, String connectedEnvironmentName)"
+  - description: "Configuration details of the connectedEnvironment."
+    name: "environmentEnvelope"
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentPatchResource?alt=com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentPatchResource&text=ConnectedEnvironmentPatchResource\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract ConnectedEnvironmentInner update(String resourceGroupName, String connectedEnvironmentName, ConnectedEnvironmentPatchResource environmentEnvelope)"
   desc: "Update connected Environment's properties. Patches a Managed Environment. Only patching of tags is supported currently."
   returns:
     description: "an environment for Kubernetes cluster specialized for web workloads by Azure App Service."
@@ -375,4 +378,4 @@ type: "interface"
 desc: "An instance of this class provides access to all the operations defined in ConnectedEnvironmentsClient."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

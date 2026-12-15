@@ -78,7 +78,7 @@ methods:
   nameWithType: "NotificationHubsManager.namespaces()"
   summary: "Gets the resource collection API of Namespaces."
   syntax: "public Namespaces namespaces()"
-  desc: "Gets the resource collection API of Namespaces. It manages NamespaceResource."
+  desc: "Gets the resource collection API of Namespaces. It manages NamespaceResource, SharedAccessAuthorizationRuleResource."
   returns:
     description: "Resource collection API of Namespaces."
     type: "<xref href=\"com.azure.resourcemanager.notificationhubs.models.Namespaces?alt=com.azure.resourcemanager.notificationhubs.models.Namespaces&text=Namespaces\" data-throw-if-not-resolved=\"False\" />"
@@ -88,7 +88,7 @@ methods:
   nameWithType: "NotificationHubsManager.notificationHubs()"
   summary: "Gets the resource collection API of Notification<wbr>Hubs."
   syntax: "public NotificationHubs notificationHubs()"
-  desc: "Gets the resource collection API of NotificationHubs. It manages NotificationHubResource, SharedAccessAuthorizationRuleResource."
+  desc: "Gets the resource collection API of NotificationHubs. It manages NotificationHubResource."
   returns:
     description: "Resource collection API of NotificationHubs."
     type: "<xref href=\"com.azure.resourcemanager.notificationhubs.models.NotificationHubs?alt=com.azure.resourcemanager.notificationhubs.models.NotificationHubs&text=NotificationHubs\" data-throw-if-not-resolved=\"False\" />"
@@ -102,28 +102,18 @@ methods:
   returns:
     description: "Resource collection API of Operations."
     type: "<xref href=\"com.azure.resourcemanager.notificationhubs.models.Operations?alt=com.azure.resourcemanager.notificationhubs.models.Operations&text=Operations\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.notificationhubs.NotificationHubsManager.privateEndpointConnections()"
-  fullName: "com.azure.resourcemanager.notificationhubs.NotificationHubsManager.privateEndpointConnections()"
-  name: "privateEndpointConnections()"
-  nameWithType: "NotificationHubsManager.privateEndpointConnections()"
-  summary: "Gets the resource collection API of Private<wbr>Endpoint<wbr>Connections."
-  syntax: "public PrivateEndpointConnections privateEndpointConnections()"
-  desc: "Gets the resource collection API of PrivateEndpointConnections."
-  returns:
-    description: "Resource collection API of PrivateEndpointConnections."
-    type: "<xref href=\"com.azure.resourcemanager.notificationhubs.models.PrivateEndpointConnections?alt=com.azure.resourcemanager.notificationhubs.models.PrivateEndpointConnections&text=PrivateEndpointConnections\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.notificationhubs.NotificationHubsManager.serviceClient()"
   fullName: "com.azure.resourcemanager.notificationhubs.NotificationHubsManager.serviceClient()"
   name: "serviceClient()"
   nameWithType: "NotificationHubsManager.serviceClient()"
-  summary: "Gets wrapped service client Notification<wbr>Hubs<wbr>RPClient providing direct access to the underlying auto-generated API implementation, based on Azure REST API."
-  syntax: "public NotificationHubsRPClient serviceClient()"
-  desc: "Gets wrapped service client NotificationHubsRPClient providing direct access to the underlying auto-generated API implementation, based on Azure REST API."
+  summary: "Gets wrapped service client Notification<wbr>Hubs<wbr>Management<wbr>Client providing direct access to the underlying auto-generated API implementation, based on Azure REST API."
+  syntax: "public NotificationHubsManagementClient serviceClient()"
+  desc: "Gets wrapped service client NotificationHubsManagementClient providing direct access to the underlying auto-generated API implementation, based on Azure REST API."
   returns:
-    description: "Wrapped service client NotificationHubsRPClient."
-    type: "<xref href=\"com.azure.resourcemanager.notificationhubs.fluent.NotificationHubsRPClient?alt=com.azure.resourcemanager.notificationhubs.fluent.NotificationHubsRPClient&text=NotificationHubsRPClient\" data-throw-if-not-resolved=\"False\" />"
+    description: "Wrapped service client NotificationHubsManagementClient."
+    type: "<xref href=\"com.azure.resourcemanager.notificationhubs.fluent.NotificationHubsManagementClient?alt=com.azure.resourcemanager.notificationhubs.fluent.NotificationHubsManagementClient&text=NotificationHubsManagementClient\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
-desc: "Entry point to NotificationHubsManager. Microsoft Notification Hubs Resource Provider REST API."
+desc: "Entry point to NotificationHubsManager. Azure NotificationHub client."
 metadata: {}
 package: "com.azure.resourcemanager.notificationhubs"
-artifact: com.azure.resourcemanager:azure-resourcemanager-notificationhubs:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-notificationhubs:1.1.0-alpha.20261214.1

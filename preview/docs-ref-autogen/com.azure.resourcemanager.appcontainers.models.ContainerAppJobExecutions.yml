@@ -22,11 +22,11 @@ methods:
   fullName: "com.azure.resourcemanager.appcontainers.models.ContainerAppJobExecutions.nextLink()"
   name: "nextLink()"
   nameWithType: "ContainerAppJobExecutions.nextLink()"
-  summary: "Gets the next<wbr>Link property: Link to next page of resources."
+  summary: "Gets the next<wbr>Link property: The link to the next page of items."
   modifiers:
   - "abstract"
   syntax: "public abstract String nextLink()"
-  desc: "Gets the nextLink property: Link to next page of resources."
+  desc: "Gets the nextLink property: The link to the next page of items."
   returns:
     description: "the nextLink value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -34,11 +34,11 @@ methods:
   fullName: "com.azure.resourcemanager.appcontainers.models.ContainerAppJobExecutions.value()"
   name: "value()"
   nameWithType: "ContainerAppJobExecutions.value()"
-  summary: "Gets the value property: Collection of resources."
+  summary: "Gets the value property: The Job<wbr>Execution items on this page."
   modifiers:
   - "abstract"
   syntax: "public abstract List<JobExecution> value()"
-  desc: "Gets the value property: Collection of resources."
+  desc: "Gets the value property: The JobExecution items on this page."
   returns:
     description: "the value value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.JobExecution?alt=com.azure.resourcemanager.appcontainers.models.JobExecution&text=JobExecution\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -46,4 +46,4 @@ type: "interface"
 desc: "An immutable client-side representation of ContainerAppJobExecutions."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

@@ -155,4 +155,4 @@ type: "class"
 desc: "Parameters supplied to the Update Event Source operation to update an IoTHub event source."
 metadata: {}
 package: "com.azure.resourcemanager.timeseriesinsights.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-timeseriesinsights:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-timeseriesinsights:1.1.0-alpha.20261214.1

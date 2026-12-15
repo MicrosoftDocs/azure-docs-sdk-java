@@ -81,13 +81,6 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.networkfunction.fluent.models.AzureTrafficCollectorPropertiesFormat.validate()"
-  fullName: "com.azure.resourcemanager.networkfunction.fluent.models.AzureTrafficCollectorPropertiesFormat.validate()"
-  name: "validate()"
-  nameWithType: "AzureTrafficCollectorPropertiesFormat.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.networkfunction.fluent.models.AzureTrafficCollectorPropertiesFormat.virtualHub()"
   fullName: "com.azure.resourcemanager.networkfunction.fluent.models.AzureTrafficCollectorPropertiesFormat.virtualHub()"
   name: "virtualHub()"
@@ -118,4 +111,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.networkfunction.fluent.models.AzureTrafficCollectorPropertiesFormat?alt=com.azure.resourcemanager.networkfunction.fluent.models.AzureTrafficCollectorPropertiesFormat&text=AzureTrafficCollectorPropertiesFormat\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.networkfunction.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-networkfunction:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-networkfunction:1.1.0-alpha.20261214.1

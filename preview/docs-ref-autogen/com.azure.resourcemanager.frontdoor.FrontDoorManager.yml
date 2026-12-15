@@ -196,12 +196,14 @@ methods:
   fullName: "com.azure.resourcemanager.frontdoor.FrontDoorManager.serviceClient()"
   name: "serviceClient()"
   nameWithType: "FrontDoorManager.serviceClient()"
+  summary: "Gets wrapped service client Front<wbr>Door<wbr>Management<wbr>Client providing direct access to the underlying auto-generated API implementation, based on Azure REST API."
   syntax: "public FrontDoorManagementClient serviceClient()"
+  desc: "Gets wrapped service client FrontDoorManagementClient providing direct access to the underlying auto-generated API implementation, based on Azure REST API."
   returns:
-    description: "Wrapped service client FrontDoorManagementClient providing direct access to the underlying auto-generated\n     API implementation, based on Azure REST API."
+    description: "Wrapped service client FrontDoorManagementClient."
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.fluent.FrontDoorManagementClient?alt=com.azure.resourcemanager.frontdoor.fluent.FrontDoorManagementClient&text=FrontDoorManagementClient\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Entry point to FrontDoorManager. FrontDoor Client."
 metadata: {}
 package: "com.azure.resourcemanager.frontdoor"
-artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.2.0-alpha.20261214.1

@@ -42,50 +42,50 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.IngressTransportMethod.AUTO"
   name: "AUTO"
   nameWithType: "IngressTransportMethod.AUTO"
-  summary: "Static value auto for Ingress<wbr>Transport<wbr>Method."
+  summary: "auto."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.IngressTransportMethod?alt=com.azure.resourcemanager.appcontainers.models.IngressTransportMethod&text=IngressTransportMethod\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final IngressTransportMethod AUTO"
-  desc: "Static value auto for IngressTransportMethod."
+  desc: "auto."
 - uid: "com.azure.resourcemanager.appcontainers.models.IngressTransportMethod.HTTP"
   fullName: "com.azure.resourcemanager.appcontainers.models.IngressTransportMethod.HTTP"
   name: "HTTP"
   nameWithType: "IngressTransportMethod.HTTP"
-  summary: "Static value http for Ingress<wbr>Transport<wbr>Method."
+  summary: "http."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.IngressTransportMethod?alt=com.azure.resourcemanager.appcontainers.models.IngressTransportMethod&text=IngressTransportMethod\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final IngressTransportMethod HTTP"
-  desc: "Static value http for IngressTransportMethod."
+  desc: "http."
 - uid: "com.azure.resourcemanager.appcontainers.models.IngressTransportMethod.HTTP2"
   fullName: "com.azure.resourcemanager.appcontainers.models.IngressTransportMethod.HTTP2"
   name: "HTTP2"
   nameWithType: "IngressTransportMethod.HTTP2"
-  summary: "Static value http2 for Ingress<wbr>Transport<wbr>Method."
+  summary: "http2."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.IngressTransportMethod?alt=com.azure.resourcemanager.appcontainers.models.IngressTransportMethod&text=IngressTransportMethod\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final IngressTransportMethod HTTP2"
-  desc: "Static value http2 for IngressTransportMethod."
+  desc: "http2."
 - uid: "com.azure.resourcemanager.appcontainers.models.IngressTransportMethod.TCP"
   fullName: "com.azure.resourcemanager.appcontainers.models.IngressTransportMethod.TCP"
   name: "TCP"
   nameWithType: "IngressTransportMethod.TCP"
-  summary: "Static value tcp for Ingress<wbr>Transport<wbr>Method."
+  summary: "tcp."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.IngressTransportMethod?alt=com.azure.resourcemanager.appcontainers.models.IngressTransportMethod&text=IngressTransportMethod\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final IngressTransportMethod TCP"
-  desc: "Static value tcp for IngressTransportMethod."
+  desc: "tcp."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.IngressTransportMethod.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.IngressTransportMethod.fromString(String name)"
@@ -119,4 +119,4 @@ type: "class"
 desc: "Ingress transport protocol."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

@@ -1,0 +1,64 @@
+### YamlMime:JavaType
+uid: "com.microsoft.azure.eventhubs.impl.WorkItem"
+fullName: "com.microsoft.azure.eventhubs.impl.WorkItem<T>"
+name: "WorkItem<T>"
+nameWithType: "WorkItem<T>"
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public class **WorkItem<T>**"
+constructors:
+- uid: "com.microsoft.azure.eventhubs.impl.WorkItem.WorkItem(java.util.concurrent.CompletableFuture<T>,com.microsoft.azure.eventhubs.impl.TimeoutTracker)"
+  fullName: "com.microsoft.azure.eventhubs.impl.WorkItem<T>.WorkItem(CompletableFuture<T> completableFuture, TimeoutTracker tracker)"
+  name: "WorkItem(CompletableFuture<T> completableFuture, TimeoutTracker tracker)"
+  nameWithType: "WorkItem<T>.WorkItem(CompletableFuture<T> completableFuture, TimeoutTracker tracker)"
+  parameters:
+  - name: "completableFuture"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/CompletableFuture.html\">CompletableFuture</a>&lt;<xref href=\"T?alt=T&text=T\" data-throw-if-not-resolved=\"False\" />&gt;"
+  - name: "tracker"
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.TimeoutTracker?alt=com.microsoft.azure.eventhubs.impl.TimeoutTracker&text=TimeoutTracker\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public WorkItem(CompletableFuture<T> completableFuture, TimeoutTracker tracker)"
+- uid: "com.microsoft.azure.eventhubs.impl.WorkItem.WorkItem(java.util.concurrent.CompletableFuture<T>,java.time.Duration)"
+  fullName: "com.microsoft.azure.eventhubs.impl.WorkItem<T>.WorkItem(CompletableFuture<T> completableFuture, Duration timeout)"
+  name: "WorkItem(CompletableFuture<T> completableFuture, Duration timeout)"
+  nameWithType: "WorkItem<T>.WorkItem(CompletableFuture<T> completableFuture, Duration timeout)"
+  parameters:
+  - name: "completableFuture"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/CompletableFuture.html\">CompletableFuture</a>&lt;<xref href=\"T?alt=T&text=T\" data-throw-if-not-resolved=\"False\" />&gt;"
+  - name: "timeout"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/time/Duration.html\">Duration</a>"
+  syntax: "public WorkItem(CompletableFuture<T> completableFuture, Duration timeout)"
+methods:
+- uid: "com.microsoft.azure.eventhubs.impl.WorkItem.getTimeoutTracker()"
+  fullName: "com.microsoft.azure.eventhubs.impl.WorkItem<T>.getTimeoutTracker()"
+  name: "getTimeoutTracker()"
+  nameWithType: "WorkItem<T>.getTimeoutTracker()"
+  syntax: "public TimeoutTracker getTimeoutTracker()"
+  returns:
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.TimeoutTracker?alt=com.microsoft.azure.eventhubs.impl.TimeoutTracker&text=TimeoutTracker\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.microsoft.azure.eventhubs.impl.WorkItem.getWork()"
+  fullName: "com.microsoft.azure.eventhubs.impl.WorkItem<T>.getWork()"
+  name: "getWork()"
+  nameWithType: "WorkItem<T>.getWork()"
+  syntax: "public CompletableFuture<T> getWork()"
+  returns:
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/CompletableFuture.html\">CompletableFuture</a>&lt;<xref href=\"T?alt=T&text=T\" data-throw-if-not-resolved=\"False\" />&gt;"
+type: "class"
+typeParameters:
+- name: "T"
+metadata: {}
+package: "com.microsoft.azure.eventhubs.impl"
+artifact: com.microsoft.azure:azure-eventhubs:3.4.0-alpha.20261214.1

@@ -151,4 +151,4 @@ type: "class"
 desc: "An Azure resource, which encapsulate the entire info requires to display a data connector page in Azure portal, and the info required to define data connections."
 metadata: {}
 package: "com.azure.resourcemanager.securityinsights.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-securityinsights:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-securityinsights:1.1.0-alpha.20261214.1

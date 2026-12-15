@@ -150,18 +150,6 @@ methods:
   returns:
     description: "the httpPipeline value."
     type: "<xref href=\"com.azure.core.http.HttpPipeline?alt=com.azure.core.http.HttpPipeline&text=HttpPipeline\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.support.fluent.MicrosoftSupport.getLookUpResourceIds()"
-  fullName: "com.azure.resourcemanager.support.fluent.MicrosoftSupport.getLookUpResourceIds()"
-  name: "getLookUpResourceIds()"
-  nameWithType: "MicrosoftSupport.getLookUpResourceIds()"
-  summary: "Gets the Look<wbr>UpResource<wbr>Ids<wbr>Client object to access its operations."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract LookUpResourceIdsClient getLookUpResourceIds()"
-  desc: "Gets the LookUpResourceIdsClient object to access its operations."
-  returns:
-    description: "the LookUpResourceIdsClient object."
-    type: "<xref href=\"com.azure.resourcemanager.support.fluent.LookUpResourceIdsClient?alt=com.azure.resourcemanager.support.fluent.LookUpResourceIdsClient&text=LookUpResourceIdsClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.support.fluent.MicrosoftSupport.getOperations()"
   fullName: "com.azure.resourcemanager.support.fluent.MicrosoftSupport.getOperations()"
   name: "getOperations()"
@@ -186,42 +174,6 @@ methods:
   returns:
     description: "the ProblemClassificationsClient object."
     type: "<xref href=\"com.azure.resourcemanager.support.fluent.ProblemClassificationsClient?alt=com.azure.resourcemanager.support.fluent.ProblemClassificationsClient&text=ProblemClassificationsClient\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.support.fluent.MicrosoftSupport.getProblemClassificationsNoSubscriptions()"
-  fullName: "com.azure.resourcemanager.support.fluent.MicrosoftSupport.getProblemClassificationsNoSubscriptions()"
-  name: "getProblemClassificationsNoSubscriptions()"
-  nameWithType: "MicrosoftSupport.getProblemClassificationsNoSubscriptions()"
-  summary: "Gets the Problem<wbr>Classifications<wbr>NoSubscriptions<wbr>Client object to access its operations."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract ProblemClassificationsNoSubscriptionsClient getProblemClassificationsNoSubscriptions()"
-  desc: "Gets the ProblemClassificationsNoSubscriptionsClient object to access its operations."
-  returns:
-    description: "the ProblemClassificationsNoSubscriptionsClient object."
-    type: "<xref href=\"com.azure.resourcemanager.support.fluent.ProblemClassificationsNoSubscriptionsClient?alt=com.azure.resourcemanager.support.fluent.ProblemClassificationsNoSubscriptionsClient&text=ProblemClassificationsNoSubscriptionsClient\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.support.fluent.MicrosoftSupport.getServiceClassifications()"
-  fullName: "com.azure.resourcemanager.support.fluent.MicrosoftSupport.getServiceClassifications()"
-  name: "getServiceClassifications()"
-  nameWithType: "MicrosoftSupport.getServiceClassifications()"
-  summary: "Gets the Service<wbr>Classifications<wbr>Client object to access its operations."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract ServiceClassificationsClient getServiceClassifications()"
-  desc: "Gets the ServiceClassificationsClient object to access its operations."
-  returns:
-    description: "the ServiceClassificationsClient object."
-    type: "<xref href=\"com.azure.resourcemanager.support.fluent.ServiceClassificationsClient?alt=com.azure.resourcemanager.support.fluent.ServiceClassificationsClient&text=ServiceClassificationsClient\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.support.fluent.MicrosoftSupport.getServiceClassificationsNoSubscriptions()"
-  fullName: "com.azure.resourcemanager.support.fluent.MicrosoftSupport.getServiceClassificationsNoSubscriptions()"
-  name: "getServiceClassificationsNoSubscriptions()"
-  nameWithType: "MicrosoftSupport.getServiceClassificationsNoSubscriptions()"
-  summary: "Gets the Service<wbr>Classifications<wbr>NoSubscriptions<wbr>Client object to access its operations."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract ServiceClassificationsNoSubscriptionsClient getServiceClassificationsNoSubscriptions()"
-  desc: "Gets the ServiceClassificationsNoSubscriptionsClient object to access its operations."
-  returns:
-    description: "the ServiceClassificationsNoSubscriptionsClient object."
-    type: "<xref href=\"com.azure.resourcemanager.support.fluent.ServiceClassificationsNoSubscriptionsClient?alt=com.azure.resourcemanager.support.fluent.ServiceClassificationsNoSubscriptionsClient&text=ServiceClassificationsNoSubscriptionsClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.support.fluent.MicrosoftSupport.getServices()"
   fullName: "com.azure.resourcemanager.support.fluent.MicrosoftSupport.getServices()"
   name: "getServices()"
@@ -274,4 +226,4 @@ type: "interface"
 desc: "The interface for MicrosoftSupport class."
 metadata: {}
 package: "com.azure.resourcemanager.support.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-support:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-support:1.2.0-alpha.20261214.1

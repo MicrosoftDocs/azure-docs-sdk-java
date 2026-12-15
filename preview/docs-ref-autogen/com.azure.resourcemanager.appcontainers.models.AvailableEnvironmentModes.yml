@@ -1,0 +1,48 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.appcontainers.models.AvailableEnvironmentModes"
+fullName: "com.azure.resourcemanager.appcontainers.models.AvailableEnvironmentModes"
+name: "AvailableEnvironmentModes"
+nameWithType: "AvailableEnvironmentModes"
+summary: "Resource collection API of Available<wbr>Environment<wbr>Modes."
+syntax: "public interface **AvailableEnvironmentModes**"
+methods:
+- uid: "com.azure.resourcemanager.appcontainers.models.AvailableEnvironmentModes.list(java.lang.String)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.AvailableEnvironmentModes.list(String location)"
+  name: "list(String location)"
+  nameWithType: "AvailableEnvironmentModes.list(String location)"
+  summary: "Get available environment modes by location."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the Azure region."
+    name: "location"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public abstract PagedIterable<AvailableEnvironmentMode> list(String location)"
+  desc: "Get available environment modes by location. Gets the environment modes available to a subscription in a location."
+  returns:
+    description: "available environment modes by location.\n \n Gets the environment modes available to a subscription in a location as paginated response with\n <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.AvailableEnvironmentMode?alt=com.azure.resourcemanager.appcontainers.models.AvailableEnvironmentMode&text=AvailableEnvironmentMode\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.azure.resourcemanager.appcontainers.models.AvailableEnvironmentModes.list(java.lang.String,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.AvailableEnvironmentModes.list(String location, Context context)"
+  name: "list(String location, Context context)"
+  nameWithType: "AvailableEnvironmentModes.list(String location, Context context)"
+  summary: "Get available environment modes by location."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the Azure region."
+    name: "location"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The context to associate with this operation."
+    name: "context"
+    type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract PagedIterable<AvailableEnvironmentMode> list(String location, Context context)"
+  desc: "Get available environment modes by location. Gets the environment modes available to a subscription in a location."
+  returns:
+    description: "available environment modes by location.\n \n Gets the environment modes available to a subscription in a location as paginated response with\n <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.AvailableEnvironmentMode?alt=com.azure.resourcemanager.appcontainers.models.AvailableEnvironmentMode&text=AvailableEnvironmentMode\" data-throw-if-not-resolved=\"False\" />&gt;"
+type: "interface"
+desc: "Resource collection API of AvailableEnvironmentModes."
+metadata: {}
+package: "com.azure.resourcemanager.appcontainers.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

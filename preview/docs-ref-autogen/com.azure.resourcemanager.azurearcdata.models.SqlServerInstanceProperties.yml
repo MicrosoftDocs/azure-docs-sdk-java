@@ -454,4 +454,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.azurearcdata.models.SqlServerInstanceProperties?alt=com.azure.resourcemanager.azurearcdata.models.SqlServerInstanceProperties&text=SqlServerInstanceProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.azurearcdata.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-azurearcdata:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-azurearcdata:1.1.0-alpha.20261214.1

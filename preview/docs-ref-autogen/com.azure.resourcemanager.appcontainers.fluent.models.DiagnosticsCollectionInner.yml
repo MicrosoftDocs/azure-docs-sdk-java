@@ -21,14 +21,6 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **DiagnosticsCollectionInner**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsCollectionInner?alt=com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsCollectionInner&text=DiagnosticsCollectionInner\" data-throw-if-not-resolved=\"False\" />&gt;"
-constructors:
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsCollectionInner.DiagnosticsCollectionInner()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsCollectionInner.DiagnosticsCollectionInner()"
-  name: "DiagnosticsCollectionInner()"
-  nameWithType: "DiagnosticsCollectionInner.DiagnosticsCollectionInner()"
-  summary: "Creates an instance of Diagnostics<wbr>Collection<wbr>Inner class."
-  syntax: "public DiagnosticsCollectionInner()"
-  desc: "Creates an instance of DiagnosticsCollectionInner class."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsCollectionInner.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsCollectionInner.fromJson(JsonReader jsonReader)"
@@ -53,9 +45,9 @@ methods:
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsCollectionInner.nextLink()"
   name: "nextLink()"
   nameWithType: "DiagnosticsCollectionInner.nextLink()"
-  summary: "Get the next<wbr>Link property: Link to next page of resources."
+  summary: "Get the next<wbr>Link property: The link to the next page of items."
   syntax: "public String nextLink()"
-  desc: "Get the nextLink property: Link to next page of resources."
+  desc: "Get the nextLink property: The link to the next page of items."
   returns:
     description: "the nextLink value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -71,41 +63,20 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsCollectionInner.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsCollectionInner.validate()"
-  name: "validate()"
-  nameWithType: "DiagnosticsCollectionInner.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsCollectionInner.value()"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsCollectionInner.value()"
   name: "value()"
   nameWithType: "DiagnosticsCollectionInner.value()"
-  summary: "Get the value property: Collection of diagnostic data."
+  summary: "Get the value property: The Diagnostics items on this page."
   syntax: "public List<DiagnosticsInner> value()"
-  desc: "Get the value property: Collection of diagnostic data."
+  desc: "Get the value property: The Diagnostics items on this page."
   returns:
     description: "the value value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsInner?alt=com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsInner&text=DiagnosticsInner\" data-throw-if-not-resolved=\"False\" />&gt;"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsCollectionInner.withValue(java.util.List<com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsInner>)"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsCollectionInner.withValue(List<DiagnosticsInner> value)"
-  name: "withValue(List<DiagnosticsInner> value)"
-  nameWithType: "DiagnosticsCollectionInner.withValue(List<DiagnosticsInner> value)"
-  summary: "Set the value property: Collection of diagnostic data."
-  parameters:
-  - description: "the value value to set."
-    name: "value"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsInner?alt=com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsInner&text=DiagnosticsInner\" data-throw-if-not-resolved=\"False\" />&gt;"
-  syntax: "public DiagnosticsCollectionInner withValue(List<DiagnosticsInner> value)"
-  desc: "Set the value property: Collection of diagnostic data."
-  returns:
-    description: "the DiagnosticsCollectionInner object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsCollectionInner?alt=com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsCollectionInner&text=DiagnosticsCollectionInner\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Diagnostics data collection for a resource."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsCollectionInner?alt=com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsCollectionInner&text=DiagnosticsCollectionInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

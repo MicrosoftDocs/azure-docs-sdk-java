@@ -42,26 +42,26 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.LifecycleType.ON_CONTAINER_EXIT"
   name: "ON_CONTAINER_EXIT"
   nameWithType: "LifecycleType.ON_CONTAINER_EXIT"
-  summary: "Static value On<wbr>Container<wbr>Exit for Lifecycle<wbr>Type."
+  summary: "On<wbr>Container<wbr>Exit."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.LifecycleType?alt=com.azure.resourcemanager.appcontainers.models.LifecycleType&text=LifecycleType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final LifecycleType ON_CONTAINER_EXIT"
-  desc: "Static value OnContainerExit for LifecycleType."
+  desc: "OnContainerExit."
 - uid: "com.azure.resourcemanager.appcontainers.models.LifecycleType.TIMED"
   fullName: "com.azure.resourcemanager.appcontainers.models.LifecycleType.TIMED"
   name: "TIMED"
   nameWithType: "LifecycleType.TIMED"
-  summary: "Static value Timed for Lifecycle<wbr>Type."
+  summary: "Timed."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.LifecycleType?alt=com.azure.resourcemanager.appcontainers.models.LifecycleType&text=LifecycleType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final LifecycleType TIMED"
-  desc: "Static value Timed for LifecycleType."
+  desc: "Timed."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.LifecycleType.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.LifecycleType.fromString(String name)"
@@ -95,4 +95,4 @@ type: "class"
 desc: "The lifecycle type of the session pool."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

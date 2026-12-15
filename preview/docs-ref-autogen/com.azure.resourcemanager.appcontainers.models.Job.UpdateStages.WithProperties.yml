@@ -10,15 +10,15 @@ methods:
   fullName: "com.azure.resourcemanager.appcontainers.models.Job.UpdateStages.WithProperties.withProperties(JobPatchPropertiesProperties properties)"
   name: "withProperties(JobPatchPropertiesProperties properties)"
   nameWithType: "Job.UpdateStages.WithProperties.withProperties(JobPatchPropertiesProperties properties)"
-  summary: "Specifies the properties property: The properties property.."
+  summary: "Specifies the properties property: Container Apps Job patch resource properties.."
   modifiers:
   - "abstract"
   parameters:
-  - description: "The properties property."
+  - description: "Container Apps Job patch resource properties."
     name: "properties"
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.JobPatchPropertiesProperties?alt=com.azure.resourcemanager.appcontainers.models.JobPatchPropertiesProperties&text=JobPatchPropertiesProperties\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract Job.Update withProperties(JobPatchPropertiesProperties properties)"
-  desc: "Specifies the properties property: The properties property.."
+  desc: "Specifies the properties property: Container Apps Job patch resource properties.."
   returns:
     description: "the next definition stage."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Job.Update?alt=com.azure.resourcemanager.appcontainers.models.Job.Update&text=Update\" data-throw-if-not-resolved=\"False\" />"
@@ -26,4 +26,4 @@ type: "interface"
 desc: "The stage of the Job update allowing to specify properties."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

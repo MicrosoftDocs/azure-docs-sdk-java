@@ -152,7 +152,7 @@ methods:
   - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the Container App for which Revisions are needed."
+  - description: "Name of the Container App."
     name: "containerAppName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract PagedIterable<RevisionInner> listRevisions(String resourceGroupName, String containerAppName)"
@@ -171,7 +171,7 @@ methods:
   - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the Container App for which Revisions are needed."
+  - description: "Name of the Container App."
     name: "containerAppName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The filter to apply on the operation."
@@ -233,4 +233,4 @@ type: "interface"
 desc: "An instance of this class provides access to all the operations defined in ContainerAppsRevisionsClient."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

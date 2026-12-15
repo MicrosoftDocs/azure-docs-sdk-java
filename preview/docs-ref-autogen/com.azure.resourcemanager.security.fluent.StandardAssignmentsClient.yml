@@ -171,4 +171,4 @@ type: "interface"
 desc: "An instance of this class provides access to all the operations defined in StandardAssignmentsClient."
 metadata: {}
 package: "com.azure.resourcemanager.security.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-security:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-security:1.1.0-alpha.20261214.1

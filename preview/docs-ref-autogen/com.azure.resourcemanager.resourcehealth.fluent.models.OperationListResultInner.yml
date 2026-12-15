@@ -21,14 +21,6 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **OperationListResultInner**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.resourcehealth.fluent.models.OperationListResultInner?alt=com.azure.resourcemanager.resourcehealth.fluent.models.OperationListResultInner&text=OperationListResultInner\" data-throw-if-not-resolved=\"False\" />&gt;"
-constructors:
-- uid: "com.azure.resourcemanager.resourcehealth.fluent.models.OperationListResultInner.OperationListResultInner()"
-  fullName: "com.azure.resourcemanager.resourcehealth.fluent.models.OperationListResultInner.OperationListResultInner()"
-  name: "OperationListResultInner()"
-  nameWithType: "OperationListResultInner.OperationListResultInner()"
-  summary: "Creates an instance of Operation<wbr>List<wbr>Result<wbr>Inner class."
-  syntax: "public OperationListResultInner()"
-  desc: "Creates an instance of OperationListResultInner class."
 methods:
 - uid: "com.azure.resourcemanager.resourcehealth.fluent.models.OperationListResultInner.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.resourcehealth.fluent.models.OperationListResultInner.fromJson(JsonReader jsonReader)"
@@ -61,13 +53,6 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.resourcehealth.fluent.models.OperationListResultInner.validate()"
-  fullName: "com.azure.resourcemanager.resourcehealth.fluent.models.OperationListResultInner.validate()"
-  name: "validate()"
-  nameWithType: "OperationListResultInner.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.resourcehealth.fluent.models.OperationListResultInner.value()"
   fullName: "com.azure.resourcemanager.resourcehealth.fluent.models.OperationListResultInner.value()"
   name: "value()"
@@ -78,24 +63,10 @@ methods:
   returns:
     description: "the value value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.resourcehealth.models.Operation?alt=com.azure.resourcemanager.resourcehealth.models.Operation&text=Operation\" data-throw-if-not-resolved=\"False\" />&gt;"
-- uid: "com.azure.resourcemanager.resourcehealth.fluent.models.OperationListResultInner.withValue(java.util.List<com.azure.resourcemanager.resourcehealth.models.Operation>)"
-  fullName: "com.azure.resourcemanager.resourcehealth.fluent.models.OperationListResultInner.withValue(List<Operation> value)"
-  name: "withValue(List<Operation> value)"
-  nameWithType: "OperationListResultInner.withValue(List<Operation> value)"
-  summary: "Set the value property: List of operations available in the Microsoft.<wbr>Resource<wbr>Health resource provider."
-  parameters:
-  - description: "the value value to set."
-    name: "value"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.resourcehealth.models.Operation?alt=com.azure.resourcemanager.resourcehealth.models.Operation&text=Operation\" data-throw-if-not-resolved=\"False\" />&gt;"
-  syntax: "public OperationListResultInner withValue(List<Operation> value)"
-  desc: "Set the value property: List of operations available in the Microsoft.ResourceHealth resource provider."
-  returns:
-    description: "the OperationListResultInner object itself."
-    type: "<xref href=\"com.azure.resourcemanager.resourcehealth.fluent.models.OperationListResultInner?alt=com.azure.resourcemanager.resourcehealth.fluent.models.OperationListResultInner&text=OperationListResultInner\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Lists the operations response."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.resourcehealth.fluent.models.OperationListResultInner?alt=com.azure.resourcemanager.resourcehealth.fluent.models.OperationListResultInner&text=OperationListResultInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.resourcehealth.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.2.0-alpha.20261214.1

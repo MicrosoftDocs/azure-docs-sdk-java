@@ -1,0 +1,12 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages"
+fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages"
+name: "VnetConnection.DefinitionStages"
+nameWithType: "VnetConnection.DefinitionStages"
+summary: "The Vnet<wbr>Connection definition stages."
+syntax: "public static interface **VnetConnection.DefinitionStages**"
+type: "interface"
+desc: "The VnetConnection definition stages."
+metadata: {}
+package: "com.azure.resourcemanager.appcontainers.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

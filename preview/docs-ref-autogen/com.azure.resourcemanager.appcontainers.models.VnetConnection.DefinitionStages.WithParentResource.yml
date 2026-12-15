@@ -1,0 +1,32 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithParentResource"
+fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithParentResource"
+name: "VnetConnection.DefinitionStages.WithParentResource"
+nameWithType: "VnetConnection.DefinitionStages.WithParentResource"
+summary: "The stage of the Vnet<wbr>Connection definition allowing to specify parent resource."
+syntax: "public static interface **VnetConnection.DefinitionStages.WithParentResource**"
+methods:
+- uid: "com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithParentResource.withExistingSandboxGroup(java.lang.String,java.lang.String)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithParentResource.withExistingSandboxGroup(String resourceGroupName, String sandboxGroupName)"
+  name: "withExistingSandboxGroup(String resourceGroupName, String sandboxGroupName)"
+  nameWithType: "VnetConnection.DefinitionStages.WithParentResource.withExistingSandboxGroup(String resourceGroupName, String sandboxGroupName)"
+  summary: "Specifies resource<wbr>Group<wbr>Name, sandbox<wbr>Group<wbr>Name."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the resource group. The name is case insensitive."
+    name: "resourceGroupName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The name of the SandboxGroup."
+    name: "sandboxGroupName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public abstract VnetConnection.DefinitionStages.WithCreate withExistingSandboxGroup(String resourceGroupName, String sandboxGroupName)"
+  desc: "Specifies resourceGroupName, sandboxGroupName."
+  returns:
+    description: "the next definition stage."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The stage of the VnetConnection definition allowing to specify parent resource."
+metadata: {}
+package: "com.azure.resourcemanager.appcontainers.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

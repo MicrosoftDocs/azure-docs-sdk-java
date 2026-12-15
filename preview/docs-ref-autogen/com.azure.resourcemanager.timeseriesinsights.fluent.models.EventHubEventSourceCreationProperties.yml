@@ -296,4 +296,4 @@ type: "class"
 desc: "Properties of the EventHub event source that are required on create or update requests."
 metadata: {}
 package: "com.azure.resourcemanager.timeseriesinsights.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-timeseriesinsights:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-timeseriesinsights:1.1.0-alpha.20261214.1

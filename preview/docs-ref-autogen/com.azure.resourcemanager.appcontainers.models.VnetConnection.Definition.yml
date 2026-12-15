@@ -1,0 +1,16 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.appcontainers.models.VnetConnection.Definition"
+fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnection.Definition"
+name: "VnetConnection.Definition"
+nameWithType: "VnetConnection.Definition"
+summary: "The entirety of the Vnet<wbr>Connection definition."
+syntax: "public static interface **VnetConnection.Definition**</br> extends <xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.Blank?alt=com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.Blank&text=Blank\" data-throw-if-not-resolved=\"False\" />, <xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithParentResource?alt=com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithParentResource&text=WithParentResource\" data-throw-if-not-resolved=\"False\" />, <xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The entirety of the VnetConnection definition."
+implements:
+- "<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.Blank?alt=com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.Blank&text=Blank\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithParentResource?alt=com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithParentResource&text=WithParentResource\" data-throw-if-not-resolved=\"False\" />"
+metadata: {}
+package: "com.azure.resourcemanager.appcontainers.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

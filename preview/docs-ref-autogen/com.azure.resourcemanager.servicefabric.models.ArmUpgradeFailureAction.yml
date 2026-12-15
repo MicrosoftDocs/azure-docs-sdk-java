@@ -95,4 +95,4 @@ type: "class"
 desc: "The activation Mode of the service package."
 metadata: {}
 package: "com.azure.resourcemanager.servicefabric.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-servicefabric:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-servicefabric:1.1.0-alpha.20261214.1

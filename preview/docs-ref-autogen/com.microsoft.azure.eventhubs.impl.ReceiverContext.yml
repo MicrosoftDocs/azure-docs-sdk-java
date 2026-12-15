@@ -1,0 +1,39 @@
+### YamlMime:JavaType
+uid: "com.microsoft.azure.eventhubs.impl.ReceiverContext"
+fullName: "com.microsoft.azure.eventhubs.impl.ReceiverContext"
+name: "ReceiverContext"
+nameWithType: "ReceiverContext"
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"com.microsoft.azure.eventhubs.ErrorContext?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "<xref href=\"com.microsoft.azure.eventhubs.ErrorContext?alt=com.microsoft.azure.eventhubs.ErrorContext&text=ErrorContext\" data-throw-if-not-resolved=\"False\" />"
+  methodsRef:
+  - "<xref href=\"com.microsoft.azure.eventhubs.ErrorContext.getNamespaceName()?alt=com.microsoft.azure.eventhubs.ErrorContext.getNamespaceName&text=getNamespaceName\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.microsoft.azure.eventhubs.ErrorContext.toString()?alt=com.microsoft.azure.eventhubs.ErrorContext.toString&text=toString\" data-throw-if-not-resolved=\"False\" />"
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public class **ReceiverContext**</br> extends <xref href=\"com.microsoft.azure.eventhubs.ErrorContext?alt=com.microsoft.azure.eventhubs.ErrorContext&text=ErrorContext\" data-throw-if-not-resolved=\"False\" />"
+methods:
+- uid: "com.microsoft.azure.eventhubs.impl.ReceiverContext.toString()"
+  fullName: "com.microsoft.azure.eventhubs.impl.ReceiverContext.toString()"
+  name: "toString()"
+  nameWithType: "ReceiverContext.toString()"
+  overridden: "com.microsoft.azure.eventhubs.ErrorContext.toString()"
+  syntax: "public String toString()"
+  returns:
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+type: "class"
+metadata: {}
+package: "com.microsoft.azure.eventhubs.impl"
+artifact: com.microsoft.azure:azure-eventhubs:3.4.0-alpha.20261214.1

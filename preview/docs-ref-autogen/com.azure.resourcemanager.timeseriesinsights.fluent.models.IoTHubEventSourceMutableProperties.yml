@@ -119,4 +119,4 @@ type: "class"
 desc: "An object that represents a set of mutable IoTHub event source resource properties."
 metadata: {}
 package: "com.azure.resourcemanager.timeseriesinsights.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-timeseriesinsights:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-timeseriesinsights:1.1.0-alpha.20261214.1

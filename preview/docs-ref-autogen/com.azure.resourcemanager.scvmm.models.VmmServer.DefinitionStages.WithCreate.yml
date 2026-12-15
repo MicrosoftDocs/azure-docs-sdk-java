@@ -4,7 +4,7 @@ fullName: "com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.Wit
 name: "VmmServer.DefinitionStages.WithCreate"
 nameWithType: "VmmServer.DefinitionStages.WithCreate"
 summary: "The stage of the Vmm<wbr>Server definition which contains all the minimum required properties for the resource to be created, but also allows for any other optional properties to be specified."
-syntax: "public static interface **VmmServer.DefinitionStages.WithCreate**</br> extends <xref href=\"com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithTags?alt=com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithTags&text=WithTags\" data-throw-if-not-resolved=\"False\" />, <xref href=\"com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithCredentials?alt=com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithCredentials&text=WithCredentials\" data-throw-if-not-resolved=\"False\" />, <xref href=\"com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithPort?alt=com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithPort&text=WithPort\" data-throw-if-not-resolved=\"False\" />"
+syntax: "public static interface **VmmServer.DefinitionStages.WithCreate**</br> extends <xref href=\"com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithTags?alt=com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithTags&text=WithTags\" data-throw-if-not-resolved=\"False\" />, <xref href=\"com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithProperties?alt=com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithProperties&text=WithProperties\" data-throw-if-not-resolved=\"False\" />"
 methods:
 - uid: "com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithCreate.create()"
   fullName: "com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithCreate.create()"
@@ -37,9 +37,8 @@ methods:
 type: "interface"
 desc: "The stage of the VmmServer definition which contains all the minimum required properties for the resource to be created, but also allows for any other optional properties to be specified."
 implements:
-- "<xref href=\"com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithCredentials?alt=com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithCredentials&text=WithCredentials\" data-throw-if-not-resolved=\"False\" />"
-- "<xref href=\"com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithPort?alt=com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithPort&text=WithPort\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithProperties?alt=com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithProperties&text=WithProperties\" data-throw-if-not-resolved=\"False\" />"
 - "<xref href=\"com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithTags?alt=com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithTags&text=WithTags\" data-throw-if-not-resolved=\"False\" />"
 metadata: {}
 package: "com.azure.resourcemanager.scvmm.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-scvmm:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-scvmm:1.1.0-alpha.20261214.1

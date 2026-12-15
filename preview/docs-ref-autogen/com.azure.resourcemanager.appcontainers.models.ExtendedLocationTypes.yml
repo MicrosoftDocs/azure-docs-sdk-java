@@ -42,14 +42,14 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.ExtendedLocationTypes.CUSTOM_LOCATION"
   name: "CUSTOM_LOCATION"
   nameWithType: "ExtendedLocationTypes.CUSTOM_LOCATION"
-  summary: "Static value Custom<wbr>Location for Extended<wbr>Location<wbr>Types."
+  summary: "Custom<wbr>Location."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ExtendedLocationTypes?alt=com.azure.resourcemanager.appcontainers.models.ExtendedLocationTypes&text=ExtendedLocationTypes\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ExtendedLocationTypes CUSTOM_LOCATION"
-  desc: "Static value CustomLocation for ExtendedLocationTypes."
+  desc: "CustomLocation."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.ExtendedLocationTypes.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.ExtendedLocationTypes.fromString(String name)"
@@ -83,4 +83,4 @@ type: "class"
 desc: "The type of extendedLocation."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

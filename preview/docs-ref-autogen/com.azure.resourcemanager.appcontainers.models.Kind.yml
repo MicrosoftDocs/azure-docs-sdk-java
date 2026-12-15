@@ -3,7 +3,7 @@ uid: "com.azure.resourcemanager.appcontainers.models.Kind"
 fullName: "com.azure.resourcemanager.appcontainers.models.Kind"
 name: "Kind"
 nameWithType: "Kind"
-summary: "Metadata used to render different experiences for resources of the same type; e.<wbr>g."
+summary: "Metadata to represent the container app kind, representing if a container app is workflowapp or functionapp."
 inheritances:
 - "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
 - "<xref href=\"com.azure.core.util.ExpandableStringEnum?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
@@ -38,18 +38,30 @@ constructors:
   desc: "Creates a new instance of Kind value."
   hasDeprecatedTag: true
 fields:
+- uid: "com.azure.resourcemanager.appcontainers.models.Kind.FUNCTIONAPP"
+  fullName: "com.azure.resourcemanager.appcontainers.models.Kind.FUNCTIONAPP"
+  name: "FUNCTIONAPP"
+  nameWithType: "Kind.FUNCTIONAPP"
+  summary: "functionapp."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Kind?alt=com.azure.resourcemanager.appcontainers.models.Kind&text=Kind\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final Kind FUNCTIONAPP"
+  desc: "functionapp."
 - uid: "com.azure.resourcemanager.appcontainers.models.Kind.WORKFLOWAPP"
   fullName: "com.azure.resourcemanager.appcontainers.models.Kind.WORKFLOWAPP"
   name: "WORKFLOWAPP"
   nameWithType: "Kind.WORKFLOWAPP"
-  summary: "Static value workflowapp for Kind."
+  summary: "workflowapp."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Kind?alt=com.azure.resourcemanager.appcontainers.models.Kind&text=Kind\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final Kind WORKFLOWAPP"
-  desc: "Static value workflowapp for Kind."
+  desc: "workflowapp."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.Kind.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.Kind.fromString(String name)"
@@ -80,7 +92,7 @@ methods:
     description: "known Kind values."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html\">Collection</a>&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.Kind?alt=com.azure.resourcemanager.appcontainers.models.Kind&text=Kind\" data-throw-if-not-resolved=\"False\" />&gt;"
 type: "class"
-desc: "Metadata used to render different experiences for resources of the same type; e.g. WorkflowApp is a kind of Microsoft.App/ContainerApps type. If supported, the resource provider must validate and persist this value."
+desc: "Metadata to represent the container app kind, representing if a container app is workflowapp or functionapp."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

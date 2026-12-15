@@ -50,4 +50,4 @@ classes:
 desc: "Package containing the data models for ConfidentialLedger. Write and retrieve ledger entries against the Confidential Ledger service."
 metadata: {}
 package: "com.azure.security.confidentialledger.models"
-artifact: com.azure:azure-security-confidentialledger:2.0.2-beta.1
+artifact: com.azure:azure-security-confidentialledger:2.0.2-alpha.20261214.1

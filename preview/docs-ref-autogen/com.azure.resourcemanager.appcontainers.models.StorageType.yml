@@ -42,62 +42,50 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.StorageType.AZURE_FILE"
   name: "AZURE_FILE"
   nameWithType: "StorageType.AZURE_FILE"
-  summary: "Static value Azure<wbr>File for Storage<wbr>Type."
+  summary: "Azure<wbr>File."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.StorageType?alt=com.azure.resourcemanager.appcontainers.models.StorageType&text=StorageType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final StorageType AZURE_FILE"
-  desc: "Static value AzureFile for StorageType."
+  desc: "AzureFile."
 - uid: "com.azure.resourcemanager.appcontainers.models.StorageType.EMPTY_DIR"
   fullName: "com.azure.resourcemanager.appcontainers.models.StorageType.EMPTY_DIR"
   name: "EMPTY_DIR"
   nameWithType: "StorageType.EMPTY_DIR"
-  summary: "Static value Empty<wbr>Dir for Storage<wbr>Type."
+  summary: "Empty<wbr>Dir."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.StorageType?alt=com.azure.resourcemanager.appcontainers.models.StorageType&text=StorageType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final StorageType EMPTY_DIR"
-  desc: "Static value EmptyDir for StorageType."
+  desc: "EmptyDir."
 - uid: "com.azure.resourcemanager.appcontainers.models.StorageType.NFS_AZURE_FILE"
   fullName: "com.azure.resourcemanager.appcontainers.models.StorageType.NFS_AZURE_FILE"
   name: "NFS_AZURE_FILE"
   nameWithType: "StorageType.NFS_AZURE_FILE"
-  summary: "Static value Nfs<wbr>Azure<wbr>File for Storage<wbr>Type."
+  summary: "Nfs<wbr>Azure<wbr>File."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.StorageType?alt=com.azure.resourcemanager.appcontainers.models.StorageType&text=StorageType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final StorageType NFS_AZURE_FILE"
-  desc: "Static value NfsAzureFile for StorageType."
+  desc: "NfsAzureFile."
 - uid: "com.azure.resourcemanager.appcontainers.models.StorageType.SECRET"
   fullName: "com.azure.resourcemanager.appcontainers.models.StorageType.SECRET"
   name: "SECRET"
   nameWithType: "StorageType.SECRET"
-  summary: "Static value Secret for Storage<wbr>Type."
+  summary: "Secret."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.StorageType?alt=com.azure.resourcemanager.appcontainers.models.StorageType&text=StorageType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final StorageType SECRET"
-  desc: "Static value Secret for StorageType."
-- uid: "com.azure.resourcemanager.appcontainers.models.StorageType.SMB"
-  fullName: "com.azure.resourcemanager.appcontainers.models.StorageType.SMB"
-  name: "SMB"
-  nameWithType: "StorageType.SMB"
-  summary: "Static value Smb for Storage<wbr>Type."
-  modifiers:
-  - "static"
-  - "final"
-  field:
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.StorageType?alt=com.azure.resourcemanager.appcontainers.models.StorageType&text=StorageType\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public static final StorageType SMB"
-  desc: "Static value Smb for StorageType."
+  desc: "Secret."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.StorageType.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.StorageType.fromString(String name)"
@@ -131,4 +119,4 @@ type: "class"
 desc: "Storage type for the volume. If not provided, use EmptyDir."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

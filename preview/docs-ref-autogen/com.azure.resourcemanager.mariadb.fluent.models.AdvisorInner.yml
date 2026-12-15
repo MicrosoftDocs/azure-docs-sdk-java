@@ -138,4 +138,4 @@ type: "class"
 desc: "Represents a recommendation action advisor."
 metadata: {}
 package: "com.azure.resourcemanager.mariadb.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-mariadb:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-mariadb:1.1.0-alpha.20261214.1

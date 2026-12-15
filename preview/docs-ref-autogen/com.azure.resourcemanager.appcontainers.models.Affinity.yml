@@ -42,26 +42,26 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.Affinity.NONE"
   name: "NONE"
   nameWithType: "Affinity.NONE"
-  summary: "Static value none for Affinity."
+  summary: "none."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Affinity?alt=com.azure.resourcemanager.appcontainers.models.Affinity&text=Affinity\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final Affinity NONE"
-  desc: "Static value none for Affinity."
+  desc: "none."
 - uid: "com.azure.resourcemanager.appcontainers.models.Affinity.STICKY"
   fullName: "com.azure.resourcemanager.appcontainers.models.Affinity.STICKY"
   name: "STICKY"
   nameWithType: "Affinity.STICKY"
-  summary: "Static value sticky for Affinity."
+  summary: "sticky."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Affinity?alt=com.azure.resourcemanager.appcontainers.models.Affinity&text=Affinity\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final Affinity STICKY"
-  desc: "Static value sticky for Affinity."
+  desc: "sticky."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.Affinity.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.Affinity.fromString(String name)"
@@ -95,4 +95,4 @@ type: "class"
 desc: "Sticky Session Affinity."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

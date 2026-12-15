@@ -95,4 +95,4 @@ type: "class"
 desc: "Represents the kind of an application claim."
 metadata: {}
 package: "com.azure.security.confidentialledger.models"
-artifact: com.azure:azure-security-confidentialledger:2.0.2-beta.1
+artifact: com.azure:azure-security-confidentialledger:2.0.2-alpha.20261214.1

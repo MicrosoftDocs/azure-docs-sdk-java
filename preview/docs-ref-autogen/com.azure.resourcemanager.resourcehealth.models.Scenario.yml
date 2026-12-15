@@ -42,14 +42,14 @@ fields:
   fullName: "com.azure.resourcemanager.resourcehealth.models.Scenario.ALERTS"
   name: "ALERTS"
   nameWithType: "Scenario.ALERTS"
-  summary: "Static value Alerts for Scenario."
+  summary: "Alerts."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.Scenario?alt=com.azure.resourcemanager.resourcehealth.models.Scenario&text=Scenario\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final Scenario ALERTS"
-  desc: "Static value Alerts for Scenario."
+  desc: "Alerts."
 methods:
 - uid: "com.azure.resourcemanager.resourcehealth.models.Scenario.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.resourcehealth.models.Scenario.fromString(String name)"
@@ -83,4 +83,4 @@ type: "class"
 desc: "Defines values for Scenario."
 metadata: {}
 package: "com.azure.resourcemanager.resourcehealth.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.2.0-alpha.20261214.1

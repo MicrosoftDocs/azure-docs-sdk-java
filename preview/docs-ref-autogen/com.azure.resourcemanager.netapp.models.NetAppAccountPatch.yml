@@ -50,16 +50,6 @@ methods:
   returns:
     description: "the encryption value."
     type: "<xref href=\"com.azure.resourcemanager.netapp.models.AccountEncryptionPatch?alt=com.azure.resourcemanager.netapp.models.AccountEncryptionPatch&text=AccountEncryptionPatch\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.netapp.models.NetAppAccountPatch.entraIdConfig()"
-  fullName: "com.azure.resourcemanager.netapp.models.NetAppAccountPatch.entraIdConfig()"
-  name: "entraIdConfig()"
-  nameWithType: "NetAppAccountPatch.entraIdConfig()"
-  summary: "Get the entra<wbr>IdConfig property: Entra ID configuration for the account."
-  syntax: "public EntraIdConfigPatch entraIdConfig()"
-  desc: "Get the entraIdConfig property: Entra ID configuration for the account."
-  returns:
-    description: "the entraIdConfig value."
-    type: "<xref href=\"com.azure.resourcemanager.netapp.models.EntraIdConfigPatch?alt=com.azure.resourcemanager.netapp.models.EntraIdConfigPatch&text=EntraIdConfigPatch\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.netapp.models.NetAppAccountPatch.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.netapp.models.NetAppAccountPatch.fromJson(JsonReader jsonReader)"
   name: "fromJson(JsonReader jsonReader)"
@@ -166,20 +156,6 @@ methods:
   returns:
     description: "the NetAppAccountPatch object itself."
     type: "<xref href=\"com.azure.resourcemanager.netapp.models.NetAppAccountPatch?alt=com.azure.resourcemanager.netapp.models.NetAppAccountPatch&text=NetAppAccountPatch\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.netapp.models.NetAppAccountPatch.withEntraIdConfig(com.azure.resourcemanager.netapp.models.EntraIdConfigPatch)"
-  fullName: "com.azure.resourcemanager.netapp.models.NetAppAccountPatch.withEntraIdConfig(EntraIdConfigPatch entraIdConfig)"
-  name: "withEntraIdConfig(EntraIdConfigPatch entraIdConfig)"
-  nameWithType: "NetAppAccountPatch.withEntraIdConfig(EntraIdConfigPatch entraIdConfig)"
-  summary: "Set the entra<wbr>IdConfig property: Entra ID configuration for the account."
-  parameters:
-  - description: "the entraIdConfig value to set."
-    name: "entraIdConfig"
-    type: "<xref href=\"com.azure.resourcemanager.netapp.models.EntraIdConfigPatch?alt=com.azure.resourcemanager.netapp.models.EntraIdConfigPatch&text=EntraIdConfigPatch\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public NetAppAccountPatch withEntraIdConfig(EntraIdConfigPatch entraIdConfig)"
-  desc: "Set the entraIdConfig property: Entra ID configuration for the account."
-  returns:
-    description: "the NetAppAccountPatch object itself."
-    type: "<xref href=\"com.azure.resourcemanager.netapp.models.NetAppAccountPatch?alt=com.azure.resourcemanager.netapp.models.NetAppAccountPatch&text=NetAppAccountPatch\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.netapp.models.NetAppAccountPatch.withIdentity(com.azure.resourcemanager.netapp.models.ManagedServiceIdentity)"
   fullName: "com.azure.resourcemanager.netapp.models.NetAppAccountPatch.withIdentity(ManagedServiceIdentity identity)"
   name: "withIdentity(ManagedServiceIdentity identity)"
@@ -242,4 +218,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.netapp.models.NetAppAccountPatch?alt=com.azure.resourcemanager.netapp.models.NetAppAccountPatch&text=NetAppAccountPatch\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.netapp.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-netapp:2.7.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-netapp:2.8.0-alpha.20261214.1

@@ -2,7 +2,7 @@
 uid: "com.azure.resourcemanager.resourcehealth.fluent"
 fullName: "com.azure.resourcemanager.resourcehealth.fluent"
 name: "com.azure.resourcemanager.resourcehealth.fluent"
-summary: "Package containing the service clients for Microsoft<wbr>Resource<wbr>Health."
+summary: "Package containing the service clients for Resource<wbr>Health."
 interfaces:
 - "com.azure.resourcemanager.resourcehealth.fluent.AvailabilityStatusesClient"
 - "com.azure.resourcemanager.resourcehealth.fluent.ChildAvailabilityStatusesClient"
@@ -15,7 +15,7 @@ interfaces:
 - "com.azure.resourcemanager.resourcehealth.fluent.MicrosoftResourceHealth"
 - "com.azure.resourcemanager.resourcehealth.fluent.OperationsClient"
 - "com.azure.resourcemanager.resourcehealth.fluent.SecurityAdvisoryImpactedResourcesClient"
-desc: "Package containing the service clients for MicrosoftResourceHealth. The Resource Health Client."
+desc: "Package containing the service clients for ResourceHealth. The Resource Health Client."
 metadata: {}
 package: "com.azure.resourcemanager.resourcehealth.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.2.0-alpha.20261214.1

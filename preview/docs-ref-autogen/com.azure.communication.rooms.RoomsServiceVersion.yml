@@ -37,12 +37,18 @@ fields:
   nameWithType: "RoomsServiceVersion.V2023_06_14"
   summary: "Service version `2023-06-14`"
   desc: "Service version `2023-06-14`"
-- uid: "com.azure.communication.rooms.RoomsServiceVersion.V2023_10_30_PREVIEW"
-  fullName: "com.azure.communication.rooms.RoomsServiceVersion.V2023_10_30_PREVIEW"
-  name: "V2023_10_30_PREVIEW"
-  nameWithType: "RoomsServiceVersion.V2023_10_30_PREVIEW"
-  summary: "Service version `2023-10-30-preview`"
-  desc: "Service version `2023-10-30-preview`"
+- uid: "com.azure.communication.rooms.RoomsServiceVersion.V2024_04_15"
+  fullName: "com.azure.communication.rooms.RoomsServiceVersion.V2024_04_15"
+  name: "V2024_04_15"
+  nameWithType: "RoomsServiceVersion.V2024_04_15"
+  summary: "Service version `2024-04-15`"
+  desc: "Service version `2024-04-15`"
+- uid: "com.azure.communication.rooms.RoomsServiceVersion.V2025_03_13"
+  fullName: "com.azure.communication.rooms.RoomsServiceVersion.V2025_03_13"
+  name: "V2025_03_13"
+  nameWithType: "RoomsServiceVersion.V2025_03_13"
+  summary: "Service version `2025-03-13`"
+  desc: "Service version `2025-03-13`"
 methods:
 - uid: "com.azure.communication.rooms.RoomsServiceVersion.getLatest()"
   fullName: "com.azure.communication.rooms.RoomsServiceVersion.getLatest()"
@@ -89,4 +95,4 @@ implements:
 - "<xref href=\"com.azure.core.util.ServiceVersion?alt=com.azure.core.util.ServiceVersion&text=ServiceVersion\" data-throw-if-not-resolved=\"False\" />"
 metadata: {}
 package: "com.azure.communication.rooms"
-artifact: com.azure:azure-communication-rooms:1.1.0-beta.1
+artifact: com.azure:azure-communication-rooms:1.4.0-alpha.20261214.1

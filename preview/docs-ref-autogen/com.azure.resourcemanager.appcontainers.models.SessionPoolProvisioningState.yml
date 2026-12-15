@@ -42,62 +42,62 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.SessionPoolProvisioningState.CANCELED"
   name: "CANCELED"
   nameWithType: "SessionPoolProvisioningState.CANCELED"
-  summary: "Static value Canceled for Session<wbr>Pool<wbr>Provisioning<wbr>State."
+  summary: "Canceled."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.SessionPoolProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.SessionPoolProvisioningState&text=SessionPoolProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final SessionPoolProvisioningState CANCELED"
-  desc: "Static value Canceled for SessionPoolProvisioningState."
+  desc: "Canceled."
 - uid: "com.azure.resourcemanager.appcontainers.models.SessionPoolProvisioningState.DELETING"
   fullName: "com.azure.resourcemanager.appcontainers.models.SessionPoolProvisioningState.DELETING"
   name: "DELETING"
   nameWithType: "SessionPoolProvisioningState.DELETING"
-  summary: "Static value Deleting for Session<wbr>Pool<wbr>Provisioning<wbr>State."
+  summary: "Deleting."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.SessionPoolProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.SessionPoolProvisioningState&text=SessionPoolProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final SessionPoolProvisioningState DELETING"
-  desc: "Static value Deleting for SessionPoolProvisioningState."
+  desc: "Deleting."
 - uid: "com.azure.resourcemanager.appcontainers.models.SessionPoolProvisioningState.FAILED"
   fullName: "com.azure.resourcemanager.appcontainers.models.SessionPoolProvisioningState.FAILED"
   name: "FAILED"
   nameWithType: "SessionPoolProvisioningState.FAILED"
-  summary: "Static value Failed for Session<wbr>Pool<wbr>Provisioning<wbr>State."
+  summary: "Failed."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.SessionPoolProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.SessionPoolProvisioningState&text=SessionPoolProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final SessionPoolProvisioningState FAILED"
-  desc: "Static value Failed for SessionPoolProvisioningState."
+  desc: "Failed."
 - uid: "com.azure.resourcemanager.appcontainers.models.SessionPoolProvisioningState.IN_PROGRESS"
   fullName: "com.azure.resourcemanager.appcontainers.models.SessionPoolProvisioningState.IN_PROGRESS"
   name: "IN_PROGRESS"
   nameWithType: "SessionPoolProvisioningState.IN_PROGRESS"
-  summary: "Static value In<wbr>Progress for Session<wbr>Pool<wbr>Provisioning<wbr>State."
+  summary: "In<wbr>Progress."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.SessionPoolProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.SessionPoolProvisioningState&text=SessionPoolProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final SessionPoolProvisioningState IN_PROGRESS"
-  desc: "Static value InProgress for SessionPoolProvisioningState."
+  desc: "InProgress."
 - uid: "com.azure.resourcemanager.appcontainers.models.SessionPoolProvisioningState.SUCCEEDED"
   fullName: "com.azure.resourcemanager.appcontainers.models.SessionPoolProvisioningState.SUCCEEDED"
   name: "SUCCEEDED"
   nameWithType: "SessionPoolProvisioningState.SUCCEEDED"
-  summary: "Static value Succeeded for Session<wbr>Pool<wbr>Provisioning<wbr>State."
+  summary: "Succeeded."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.SessionPoolProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.SessionPoolProvisioningState&text=SessionPoolProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final SessionPoolProvisioningState SUCCEEDED"
-  desc: "Static value Succeeded for SessionPoolProvisioningState."
+  desc: "Succeeded."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.SessionPoolProvisioningState.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.SessionPoolProvisioningState.fromString(String name)"
@@ -131,4 +131,4 @@ type: "class"
 desc: "Provisioning state of the session pool."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

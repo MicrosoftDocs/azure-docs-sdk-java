@@ -42,26 +42,26 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.Scheme.HTTP"
   name: "HTTP"
   nameWithType: "Scheme.HTTP"
-  summary: "Static value HTTP for Scheme."
+  summary: "HTTP."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Scheme?alt=com.azure.resourcemanager.appcontainers.models.Scheme&text=Scheme\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final Scheme HTTP"
-  desc: "Static value HTTP for Scheme."
+  desc: "HTTP."
 - uid: "com.azure.resourcemanager.appcontainers.models.Scheme.HTTPS"
   fullName: "com.azure.resourcemanager.appcontainers.models.Scheme.HTTPS"
   name: "HTTPS"
   nameWithType: "Scheme.HTTPS"
-  summary: "Static value HTTPS for Scheme."
+  summary: "HTTPS."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Scheme?alt=com.azure.resourcemanager.appcontainers.models.Scheme&text=Scheme\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final Scheme HTTPS"
-  desc: "Static value HTTPS for Scheme."
+  desc: "HTTPS."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.Scheme.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.Scheme.fromString(String name)"
@@ -95,4 +95,4 @@ type: "class"
 desc: "Scheme to use for connecting to the host. Defaults to HTTP."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

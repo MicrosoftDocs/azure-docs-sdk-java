@@ -18,6 +18,13 @@ classes:
 - "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaceSkuTier"
 - "com.azure.resourcemanager.onlineexperimentation.models.OperationDisplay"
 - "com.azure.resourcemanager.onlineexperimentation.models.Origin"
+- "com.azure.resourcemanager.onlineexperimentation.models.PrivateEndpoint"
+- "com.azure.resourcemanager.onlineexperimentation.models.PrivateEndpointConnectionProperties"
+- "com.azure.resourcemanager.onlineexperimentation.models.PrivateEndpointConnectionProvisioningState"
+- "com.azure.resourcemanager.onlineexperimentation.models.PrivateEndpointServiceConnectionStatus"
+- "com.azure.resourcemanager.onlineexperimentation.models.PrivateLinkResourceProperties"
+- "com.azure.resourcemanager.onlineexperimentation.models.PrivateLinkServiceConnectionState"
+- "com.azure.resourcemanager.onlineexperimentation.models.PublicNetworkAccessType"
 - "com.azure.resourcemanager.onlineexperimentation.models.ResourceEncryptionConfiguration"
 - "com.azure.resourcemanager.onlineexperimentation.models.ResourceProvisioningState"
 - "com.azure.resourcemanager.onlineexperimentation.models.UserAssignedIdentity"
@@ -42,7 +49,11 @@ interfaces:
 - "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspaces"
 - "com.azure.resourcemanager.onlineexperimentation.models.Operation"
 - "com.azure.resourcemanager.onlineexperimentation.models.Operations"
+- "com.azure.resourcemanager.onlineexperimentation.models.PrivateEndpointConnection"
+- "com.azure.resourcemanager.onlineexperimentation.models.PrivateEndpointConnections"
+- "com.azure.resourcemanager.onlineexperimentation.models.PrivateLinkResource"
+- "com.azure.resourcemanager.onlineexperimentation.models.PrivateLinkResources"
 desc: "Package containing the data models for OnlineExperimentation. Microsoft.OnlineExperimentation Resource Provider management API."
 metadata: {}
 package: "com.azure.resourcemanager.onlineexperimentation.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-onlineexperimentation:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-onlineexperimentation:1.0.0-alpha.20261214.1

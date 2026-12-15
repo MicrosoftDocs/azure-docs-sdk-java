@@ -81,10 +81,10 @@ methods:
   fullName: "com.azure.communication.messages.models.VideoNotificationContent.getKind()"
   name: "getKind()"
   nameWithType: "VideoNotificationContent.getKind()"
-  summary: "Get the kind property: The type discriminator describing a notification type."
+  summary: "Get the kind property: The type discriminator describing a message type."
   overridden: "com.azure.communication.messages.models.NotificationContent.getKind()"
   syntax: "public CommunicationMessageKind getKind()"
-  desc: "Get the kind property: The type discriminator describing a notification type."
+  desc: "Get the kind property: The type discriminator describing a message type."
   returns:
     description: "the kind value."
     type: "<xref href=\"com.azure.communication.messages.models.CommunicationMessageKind?alt=com.azure.communication.messages.models.CommunicationMessageKind&text=CommunicationMessageKind\" data-throw-if-not-resolved=\"False\" />"
@@ -129,4 +129,4 @@ type: "class"
 desc: "A request to send a video notification."
 metadata: {}
 package: "com.azure.communication.messages.models"
-artifact: com.azure:azure-communication-messages:1.2.0-beta.1
+artifact: com.azure:azure-communication-messages:1.3.0-alpha.20261214.1

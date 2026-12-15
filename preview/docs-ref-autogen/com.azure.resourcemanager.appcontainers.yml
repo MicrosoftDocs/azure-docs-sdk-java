@@ -2,11 +2,11 @@
 uid: "com.azure.resourcemanager.appcontainers"
 fullName: "com.azure.resourcemanager.appcontainers"
 name: "com.azure.resourcemanager.appcontainers"
-summary: "Package containing the classes for Container<wbr>Apps<wbr>Api<wbr>Client."
+summary: "Package containing the classes for Container<wbr>Apps<wbr>Api."
 classes:
 - "com.azure.resourcemanager.appcontainers.ContainerAppsApiManager"
 - "com.azure.resourcemanager.appcontainers.ContainerAppsApiManager.Configurable"
-desc: "Package containing the classes for ContainerAppsApiClient. Functions is an extension resource to revisions and the api listed is used to proxy the call from Web RP to the function app's host process, this api is not exposed to users and only Web RP is allowed to invoke functions extension resource."
+desc: "Package containing the classes for ContainerAppsApi. Functions is an extension resource to revisions and the api listed is used to proxy the call from Web RP to the function app's host process, this api is not exposed to users and only Web RP is allowed to invoke functions extension resource."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

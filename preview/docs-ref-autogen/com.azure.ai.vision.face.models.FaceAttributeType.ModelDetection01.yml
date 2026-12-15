@@ -21,12 +21,6 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public static final class **FaceAttributeType.ModelDetection01**"
-constructors:
-- uid: "com.azure.ai.vision.face.models.FaceAttributeType.ModelDetection01.ModelDetection01()"
-  fullName: "com.azure.ai.vision.face.models.FaceAttributeType.ModelDetection01.ModelDetection01()"
-  name: "ModelDetection01()"
-  nameWithType: "FaceAttributeType.ModelDetection01.ModelDetection01()"
-  syntax: "public ModelDetection01()"
 fields:
 - uid: "com.azure.ai.vision.face.models.FaceAttributeType.ModelDetection01.ACCESSORIES"
   fullName: "com.azure.ai.vision.face.models.FaceAttributeType.ModelDetection01.ACCESSORIES"
@@ -116,4 +110,4 @@ type: "class"
 desc: "Face attribute supported by Detection01."
 metadata: {}
 package: "com.azure.ai.vision.face.models"
-artifact: com.azure:azure-ai-vision-face:1.0.0-beta.2
+artifact: com.azure:azure-ai-vision-face:1.0.0-alpha.20261214.1

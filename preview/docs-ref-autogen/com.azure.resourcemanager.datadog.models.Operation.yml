@@ -131,4 +131,4 @@ type: "class"
 desc: "The operation for the patch on the resource."
 metadata: {}
 package: "com.azure.resourcemanager.datadog.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datadog:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-datadog:1.2.0-alpha.20261214.1

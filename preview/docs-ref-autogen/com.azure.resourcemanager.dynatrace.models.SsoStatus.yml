@@ -95,4 +95,4 @@ type: "class"
 desc: "Indicates whether SSO is enabled or not."
 metadata: {}
 package: "com.azure.resourcemanager.dynatrace.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-dynatrace:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-dynatrace:1.1.0-alpha.20261214.1

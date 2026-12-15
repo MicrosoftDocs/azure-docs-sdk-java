@@ -10,11 +10,11 @@ methods:
   fullName: "com.azure.resourcemanager.resourcehealth.fluent.MicrosoftResourceHealth.getApiVersion()"
   name: "getApiVersion()"
   nameWithType: "MicrosoftResourceHealth.getApiVersion()"
-  summary: "Gets Api Version."
+  summary: "Gets Version parameter."
   modifiers:
   - "abstract"
   syntax: "public abstract String getApiVersion()"
-  desc: "Gets Api Version."
+  desc: "Gets Version parameter."
   returns:
     description: "the apiVersion value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -82,11 +82,11 @@ methods:
   fullName: "com.azure.resourcemanager.resourcehealth.fluent.MicrosoftResourceHealth.getEndpoint()"
   name: "getEndpoint()"
   nameWithType: "MicrosoftResourceHealth.getEndpoint()"
-  summary: "Gets server parameter."
+  summary: "Gets Service host."
   modifiers:
   - "abstract"
   syntax: "public abstract String getEndpoint()"
-  desc: "Gets server parameter."
+  desc: "Gets Service host."
   returns:
     description: "the endpoint value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -182,7 +182,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract String getSubscriptionId()"
-  desc: "Gets The ID of the target subscription."
+  desc: "Gets The ID of the target subscription. The value must be an UUID."
   returns:
     description: "the subscriptionId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -190,4 +190,4 @@ type: "interface"
 desc: "The interface for MicrosoftResourceHealth class."
 metadata: {}
 package: "com.azure.resourcemanager.resourcehealth.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.2.0-alpha.20261214.1

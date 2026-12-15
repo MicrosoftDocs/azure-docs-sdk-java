@@ -1,0 +1,51 @@
+### YamlMime:JavaType
+uid: "com.azure.messaging.servicebus.models.PurgeMessagesResult"
+fullName: "com.azure.messaging.servicebus.models.PurgeMessagesResult"
+name: "PurgeMessagesResult"
+nameWithType: "PurgeMessagesResult"
+summary: "The result of purging messages from a Service Bus entity."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **PurgeMessagesResult**"
+constructors:
+- uid: "com.azure.messaging.servicebus.models.PurgeMessagesResult.PurgeMessagesResult(long)"
+  fullName: "com.azure.messaging.servicebus.models.PurgeMessagesResult.PurgeMessagesResult(long deletedCount)"
+  name: "PurgeMessagesResult(long deletedCount)"
+  nameWithType: "PurgeMessagesResult.PurgeMessagesResult(long deletedCount)"
+  summary: "Creates an instance of <xref uid=\"com.azure.messaging.servicebus.models.PurgeMessagesResult\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PurgeMessagesResult\"></xref>."
+  parameters:
+  - description: "The total number of messages deleted by the service."
+    name: "deletedCount"
+    type: "<xref href=\"long?alt=long&text=long\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public PurgeMessagesResult(long deletedCount)"
+  desc: "Creates an instance of <xref uid=\"com.azure.messaging.servicebus.models.PurgeMessagesResult\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PurgeMessagesResult\"></xref>."
+methods:
+- uid: "com.azure.messaging.servicebus.models.PurgeMessagesResult.getDeletedCount()"
+  fullName: "com.azure.messaging.servicebus.models.PurgeMessagesResult.getDeletedCount()"
+  name: "getDeletedCount()"
+  nameWithType: "PurgeMessagesResult.getDeletedCount()"
+  summary: "Gets the total number of messages deleted by the service."
+  syntax: "public long getDeletedCount()"
+  desc: "Gets the total number of messages deleted by the service."
+  returns:
+    description: "The total number of deleted messages."
+    type: "<xref href=\"long?alt=long&text=long\" data-throw-if-not-resolved=\"False\" />"
+type: "class"
+desc: "The result of purging messages from a Service Bus entity."
+metadata: {}
+package: "com.azure.messaging.servicebus.models"
+artifact: com.azure:azure-messaging-servicebus:7.20.0-alpha.20261214.1

@@ -21,14 +21,6 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **EnvironmentAuthTokenProperties**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenProperties?alt=com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenProperties&text=EnvironmentAuthTokenProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
-constructors:
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenProperties.EnvironmentAuthTokenProperties()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenProperties.EnvironmentAuthTokenProperties()"
-  name: "EnvironmentAuthTokenProperties()"
-  nameWithType: "EnvironmentAuthTokenProperties.EnvironmentAuthTokenProperties()"
-  summary: "Creates an instance of Environment<wbr>Auth<wbr>Token<wbr>Properties class."
-  syntax: "public EnvironmentAuthTokenProperties()"
-  desc: "Creates an instance of EnvironmentAuthTokenProperties class."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenProperties.expires()"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenProperties.expires()"
@@ -81,17 +73,10 @@ methods:
   returns:
     description: "the token value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenProperties.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenProperties.validate()"
-  name: "validate()"
-  nameWithType: "EnvironmentAuthTokenProperties.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 type: "class"
 desc: "Environment auth token resource specific properties."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenProperties?alt=com.azure.resourcemanager.appcontainers.fluent.models.EnvironmentAuthTokenProperties&text=EnvironmentAuthTokenProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

@@ -95,4 +95,4 @@ type: "class"
 desc: "The type of identity to use."
 metadata: {}
 package: "com.azure.resourcemanager.onlineexperimentation.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-onlineexperimentation:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-onlineexperimentation:1.0.0-alpha.20261214.1

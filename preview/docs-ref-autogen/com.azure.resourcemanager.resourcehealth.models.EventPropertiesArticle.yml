@@ -21,14 +21,6 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **EventPropertiesArticle**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle?alt=com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle&text=EventPropertiesArticle\" data-throw-if-not-resolved=\"False\" />&gt;"
-constructors:
-- uid: "com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle.EventPropertiesArticle()"
-  fullName: "com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle.EventPropertiesArticle()"
-  name: "EventPropertiesArticle()"
-  nameWithType: "EventPropertiesArticle.EventPropertiesArticle()"
-  summary: "Creates an instance of Event<wbr>Properties<wbr>Article class."
-  syntax: "public EventPropertiesArticle()"
-  desc: "Creates an instance of EventPropertiesArticle class."
 methods:
 - uid: "com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle.articleContent()"
   fullName: "com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle.articleContent()"
@@ -91,59 +83,10 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle.validate()"
-  fullName: "com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle.validate()"
-  name: "validate()"
-  nameWithType: "EventPropertiesArticle.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle.withArticleContent(java.lang.String)"
-  fullName: "com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle.withArticleContent(String articleContent)"
-  name: "withArticleContent(String articleContent)"
-  nameWithType: "EventPropertiesArticle.withArticleContent(String articleContent)"
-  summary: "Set the article<wbr>Content property: Article content of event."
-  parameters:
-  - description: "the articleContent value to set."
-    name: "articleContent"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  syntax: "public EventPropertiesArticle withArticleContent(String articleContent)"
-  desc: "Set the articleContent property: Article content of event."
-  returns:
-    description: "the EventPropertiesArticle object itself."
-    type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle?alt=com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle&text=EventPropertiesArticle\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle.withArticleId(java.lang.String)"
-  fullName: "com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle.withArticleId(String articleId)"
-  name: "withArticleId(String articleId)"
-  nameWithType: "EventPropertiesArticle.withArticleId(String articleId)"
-  summary: "Set the article<wbr>Id property: Article Id."
-  parameters:
-  - description: "the articleId value to set."
-    name: "articleId"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  syntax: "public EventPropertiesArticle withArticleId(String articleId)"
-  desc: "Set the articleId property: Article Id."
-  returns:
-    description: "the EventPropertiesArticle object itself."
-    type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle?alt=com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle&text=EventPropertiesArticle\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle.withParameters(java.lang.Object)"
-  fullName: "com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle.withParameters(Object parameters)"
-  name: "withParameters(Object parameters)"
-  nameWithType: "EventPropertiesArticle.withParameters(Object parameters)"
-  summary: "Set the parameters property: It provides a map of parameter name and value."
-  parameters:
-  - description: "the parameters value to set."
-    name: "parameters"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
-  syntax: "public EventPropertiesArticle withParameters(Object parameters)"
-  desc: "Set the parameters property: It provides a map of parameter name and value."
-  returns:
-    description: "the EventPropertiesArticle object itself."
-    type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle?alt=com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle&text=EventPropertiesArticle\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Article of event."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle?alt=com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle&text=EventPropertiesArticle\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.resourcehealth.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.2.0-alpha.20261214.1

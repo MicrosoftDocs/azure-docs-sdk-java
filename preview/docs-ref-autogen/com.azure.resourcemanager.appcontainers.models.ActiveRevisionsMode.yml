@@ -3,7 +3,7 @@ uid: "com.azure.resourcemanager.appcontainers.models.ActiveRevisionsMode"
 fullName: "com.azure.resourcemanager.appcontainers.models.ActiveRevisionsMode"
 name: "ActiveRevisionsMode"
 nameWithType: "ActiveRevisionsMode"
-summary: "Active<wbr>Revisions<wbr>Mode controls how active revisions are handled for the Container app: <list><item>Single: Only one revision can be active at a time."
+summary: "Controls how active revisions are handled for the Container app."
 inheritances:
 - "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
 - "<xref href=\"com.azure.core.util.ExpandableStringEnum?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
@@ -38,42 +38,30 @@ constructors:
   desc: "Creates a new instance of ActiveRevisionsMode value."
   hasDeprecatedTag: true
 fields:
-- uid: "com.azure.resourcemanager.appcontainers.models.ActiveRevisionsMode.LABELS"
-  fullName: "com.azure.resourcemanager.appcontainers.models.ActiveRevisionsMode.LABELS"
-  name: "LABELS"
-  nameWithType: "ActiveRevisionsMode.LABELS"
-  summary: "Static value Labels for Active<wbr>Revisions<wbr>Mode."
-  modifiers:
-  - "static"
-  - "final"
-  field:
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ActiveRevisionsMode?alt=com.azure.resourcemanager.appcontainers.models.ActiveRevisionsMode&text=ActiveRevisionsMode\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public static final ActiveRevisionsMode LABELS"
-  desc: "Static value Labels for ActiveRevisionsMode."
 - uid: "com.azure.resourcemanager.appcontainers.models.ActiveRevisionsMode.MULTIPLE"
   fullName: "com.azure.resourcemanager.appcontainers.models.ActiveRevisionsMode.MULTIPLE"
   name: "MULTIPLE"
   nameWithType: "ActiveRevisionsMode.MULTIPLE"
-  summary: "Static value Multiple for Active<wbr>Revisions<wbr>Mode."
+  summary: "Multiple."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ActiveRevisionsMode?alt=com.azure.resourcemanager.appcontainers.models.ActiveRevisionsMode&text=ActiveRevisionsMode\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ActiveRevisionsMode MULTIPLE"
-  desc: "Static value Multiple for ActiveRevisionsMode."
+  desc: "Multiple."
 - uid: "com.azure.resourcemanager.appcontainers.models.ActiveRevisionsMode.SINGLE"
   fullName: "com.azure.resourcemanager.appcontainers.models.ActiveRevisionsMode.SINGLE"
   name: "SINGLE"
   nameWithType: "ActiveRevisionsMode.SINGLE"
-  summary: "Static value Single for Active<wbr>Revisions<wbr>Mode."
+  summary: "Single."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ActiveRevisionsMode?alt=com.azure.resourcemanager.appcontainers.models.ActiveRevisionsMode&text=ActiveRevisionsMode\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ActiveRevisionsMode SINGLE"
-  desc: "Static value Single for ActiveRevisionsMode."
+  desc: "Single."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.ActiveRevisionsMode.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.ActiveRevisionsMode.fromString(String name)"
@@ -104,7 +92,7 @@ methods:
     description: "known ActiveRevisionsMode values."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html\">Collection</a>&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.ActiveRevisionsMode?alt=com.azure.resourcemanager.appcontainers.models.ActiveRevisionsMode&text=ActiveRevisionsMode\" data-throw-if-not-resolved=\"False\" />&gt;"
 type: "class"
-desc: "ActiveRevisionsMode controls how active revisions are handled for the Container app: <list><item>Single: Only one revision can be active at a time. Traffic weights cannot be used. This is the default.</item><item>Multiple: Multiple revisions can be active, including optional traffic weights and labels.</item><item>Labels: Only revisions with labels are active. Traffic weights can be applied to labels.</item></list>."
+desc: "Controls how active revisions are handled for the Container app."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

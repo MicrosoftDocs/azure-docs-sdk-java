@@ -30,13 +30,23 @@ constructors:
   syntax: "public Scale()"
   desc: "Creates an instance of Scale class."
 methods:
+- uid: "com.azure.resourcemanager.appcontainers.models.Scale.allowScalingRuleOverride()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.Scale.allowScalingRuleOverride()"
+  name: "allowScalingRuleOverride()"
+  nameWithType: "Scale.allowScalingRuleOverride()"
+  summary: "Get the allow<wbr>Scaling<wbr>Rule<wbr>Override property: Optional."
+  syntax: "public Boolean allowScalingRuleOverride()"
+  desc: "Get the allowScalingRuleOverride property: Optional. Whether custom scale rules can override the automatic scale rules. This property is only applicable to Function Apps."
+  returns:
+    description: "the allowScalingRuleOverride value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
 - uid: "com.azure.resourcemanager.appcontainers.models.Scale.cooldownPeriod()"
   fullName: "com.azure.resourcemanager.appcontainers.models.Scale.cooldownPeriod()"
   name: "cooldownPeriod()"
   nameWithType: "Scale.cooldownPeriod()"
   summary: "Get the cooldown<wbr>Period property: Optional."
   syntax: "public Integer cooldownPeriod()"
-  desc: "Get the cooldownPeriod property: Optional. KEDA Cooldown Period. Defaults to 300 seconds if not set."
+  desc: "Get the cooldownPeriod property: Optional. KEDA Cooldown Period in seconds. Defaults to 300 seconds if not set."
   returns:
     description: "the cooldownPeriod value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
@@ -85,7 +95,7 @@ methods:
   nameWithType: "Scale.pollingInterval()"
   summary: "Get the polling<wbr>Interval property: Optional."
   syntax: "public Integer pollingInterval()"
-  desc: "Get the pollingInterval property: Optional. KEDA Polling Interval. Defaults to 30 seconds if not set."
+  desc: "Get the pollingInterval property: Optional. KEDA Polling Interval in seconds. Defaults to 30 seconds if not set."
   returns:
     description: "the pollingInterval value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
@@ -111,13 +121,20 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.Scale.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.Scale.validate()"
-  name: "validate()"
-  nameWithType: "Scale.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
+- uid: "com.azure.resourcemanager.appcontainers.models.Scale.withAllowScalingRuleOverride(java.lang.Boolean)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.Scale.withAllowScalingRuleOverride(Boolean allowScalingRuleOverride)"
+  name: "withAllowScalingRuleOverride(Boolean allowScalingRuleOverride)"
+  nameWithType: "Scale.withAllowScalingRuleOverride(Boolean allowScalingRuleOverride)"
+  summary: "Set the allow<wbr>Scaling<wbr>Rule<wbr>Override property: Optional."
+  parameters:
+  - description: "the allowScalingRuleOverride value to set."
+    name: "allowScalingRuleOverride"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
+  syntax: "public Scale withAllowScalingRuleOverride(Boolean allowScalingRuleOverride)"
+  desc: "Set the allowScalingRuleOverride property: Optional. Whether custom scale rules can override the automatic scale rules. This property is only applicable to Function Apps."
+  returns:
+    description: "the Scale object itself."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Scale?alt=com.azure.resourcemanager.appcontainers.models.Scale&text=Scale\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.appcontainers.models.Scale.withCooldownPeriod(java.lang.Integer)"
   fullName: "com.azure.resourcemanager.appcontainers.models.Scale.withCooldownPeriod(Integer cooldownPeriod)"
   name: "withCooldownPeriod(Integer cooldownPeriod)"
@@ -128,7 +145,7 @@ methods:
     name: "cooldownPeriod"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
   syntax: "public Scale withCooldownPeriod(Integer cooldownPeriod)"
-  desc: "Set the cooldownPeriod property: Optional. KEDA Cooldown Period. Defaults to 300 seconds if not set."
+  desc: "Set the cooldownPeriod property: Optional. KEDA Cooldown Period in seconds. Defaults to 300 seconds if not set."
   returns:
     description: "the Scale object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Scale?alt=com.azure.resourcemanager.appcontainers.models.Scale&text=Scale\" data-throw-if-not-resolved=\"False\" />"
@@ -170,7 +187,7 @@ methods:
     name: "pollingInterval"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
   syntax: "public Scale withPollingInterval(Integer pollingInterval)"
-  desc: "Set the pollingInterval property: Optional. KEDA Polling Interval. Defaults to 30 seconds if not set."
+  desc: "Set the pollingInterval property: Optional. KEDA Polling Interval in seconds. Defaults to 30 seconds if not set."
   returns:
     description: "the Scale object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Scale?alt=com.azure.resourcemanager.appcontainers.models.Scale&text=Scale\" data-throw-if-not-resolved=\"False\" />"
@@ -194,4 +211,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.Scale?alt=com.azure.resourcemanager.appcontainers.models.Scale&text=Scale\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

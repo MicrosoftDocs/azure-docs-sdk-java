@@ -1,0 +1,46 @@
+### YamlMime:JavaType
+uid: "com.microsoft.azure.eventhubs.impl.AmqpLink"
+fullName: "com.microsoft.azure.eventhubs.impl.AmqpLink"
+name: "AmqpLink"
+nameWithType: "AmqpLink"
+syntax: "public interface **AmqpLink**"
+methods:
+- uid: "com.microsoft.azure.eventhubs.impl.AmqpLink.onClose(org.apache.qpid.proton.amqp.transport.ErrorCondition,java.lang.String)"
+  fullName: "com.microsoft.azure.eventhubs.impl.AmqpLink.onClose(ErrorCondition condition, String errorContext)"
+  name: "onClose(ErrorCondition condition, String errorContext)"
+  nameWithType: "AmqpLink.onClose(ErrorCondition condition, String errorContext)"
+  modifiers:
+  - "abstract"
+  parameters:
+  - name: "condition"
+    type: "<xref href=\"org.apache.qpid.proton.amqp.transport.ErrorCondition?alt=org.apache.qpid.proton.amqp.transport.ErrorCondition&text=ErrorCondition\" data-throw-if-not-resolved=\"False\" />"
+  - name: "errorContext"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public abstract void onClose(ErrorCondition condition, String errorContext)"
+- uid: "com.microsoft.azure.eventhubs.impl.AmqpLink.onError(java.lang.Exception,java.lang.String)"
+  fullName: "com.microsoft.azure.eventhubs.impl.AmqpLink.onError(Exception exception, String failingLinkName)"
+  name: "onError(Exception exception, String failingLinkName)"
+  nameWithType: "AmqpLink.onError(Exception exception, String failingLinkName)"
+  modifiers:
+  - "abstract"
+  parameters:
+  - name: "exception"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Exception.html\">Exception</a>"
+  - name: "failingLinkName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public abstract void onError(Exception exception, String failingLinkName)"
+- uid: "com.microsoft.azure.eventhubs.impl.AmqpLink.onOpenComplete(java.lang.Exception)"
+  fullName: "com.microsoft.azure.eventhubs.impl.AmqpLink.onOpenComplete(Exception completionException)"
+  name: "onOpenComplete(Exception completionException)"
+  nameWithType: "AmqpLink.onOpenComplete(Exception completionException)"
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "completionException=null if open is successful"
+    name: "completionException"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Exception.html\">Exception</a>"
+  syntax: "public abstract void onOpenComplete(Exception completionException)"
+type: "interface"
+metadata: {}
+package: "com.microsoft.azure.eventhubs.impl"
+artifact: com.microsoft.azure:azure-eventhubs:3.4.0-alpha.20261214.1

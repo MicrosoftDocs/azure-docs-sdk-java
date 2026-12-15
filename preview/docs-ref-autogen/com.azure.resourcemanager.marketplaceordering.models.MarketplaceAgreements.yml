@@ -291,4 +291,4 @@ type: "interface"
 desc: "Resource collection API of MarketplaceAgreements."
 metadata: {}
 package: "com.azure.resourcemanager.marketplaceordering.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-marketplaceordering:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-marketplaceordering:1.1.0-alpha.20261214.1

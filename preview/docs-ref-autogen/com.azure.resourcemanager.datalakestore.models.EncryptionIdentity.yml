@@ -98,24 +98,10 @@ methods:
   summary: "Validates the instance."
   syntax: "public void validate()"
   desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.datalakestore.models.EncryptionIdentity.withType(java.lang.String)"
-  fullName: "com.azure.resourcemanager.datalakestore.models.EncryptionIdentity.withType(String type)"
-  name: "withType(String type)"
-  nameWithType: "EncryptionIdentity.withType(String type)"
-  summary: "Set the type property: The type of encryption being used."
-  parameters:
-  - description: "the type value to set."
-    name: "type"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  syntax: "public EncryptionIdentity withType(String type)"
-  desc: "Set the type property: The type of encryption being used. Currently the only supported type is 'SystemAssigned'."
-  returns:
-    description: "the EncryptionIdentity object itself."
-    type: "<xref href=\"com.azure.resourcemanager.datalakestore.models.EncryptionIdentity?alt=com.azure.resourcemanager.datalakestore.models.EncryptionIdentity&text=EncryptionIdentity\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "The encryption identity properties."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.datalakestore.models.EncryptionIdentity?alt=com.azure.resourcemanager.datalakestore.models.EncryptionIdentity&text=EncryptionIdentity\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.datalakestore.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datalakestore:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-datalakestore:1.1.0-alpha.20261214.1

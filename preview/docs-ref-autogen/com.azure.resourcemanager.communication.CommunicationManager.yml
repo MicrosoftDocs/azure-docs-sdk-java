@@ -132,6 +132,16 @@ methods:
   returns:
     description: "Wrapped service client CommunicationServiceManagementClient."
     type: "<xref href=\"com.azure.resourcemanager.communication.fluent.CommunicationServiceManagementClient?alt=com.azure.resourcemanager.communication.fluent.CommunicationServiceManagementClient&text=CommunicationServiceManagementClient\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.communication.CommunicationManager.smtpUsernames()"
+  fullName: "com.azure.resourcemanager.communication.CommunicationManager.smtpUsernames()"
+  name: "smtpUsernames()"
+  nameWithType: "CommunicationManager.smtpUsernames()"
+  summary: "Gets the resource collection API of Smtp<wbr>Usernames."
+  syntax: "public SmtpUsernames smtpUsernames()"
+  desc: "Gets the resource collection API of SmtpUsernames. It manages SmtpUsernameResource."
+  returns:
+    description: "Resource collection API of SmtpUsernames."
+    type: "<xref href=\"com.azure.resourcemanager.communication.models.SmtpUsernames?alt=com.azure.resourcemanager.communication.models.SmtpUsernames&text=SmtpUsernames\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.communication.CommunicationManager.suppressionListAddresses()"
   fullName: "com.azure.resourcemanager.communication.CommunicationManager.suppressionListAddresses()"
   name: "suppressionListAddresses()"
@@ -156,4 +166,4 @@ type: "class"
 desc: "Entry point to CommunicationManager. REST API for Azure Communication Services."
 metadata: {}
 package: "com.azure.resourcemanager.communication"
-artifact: com.azure.resourcemanager:azure-resourcemanager-communication:2.1.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-communication:2.4.0-alpha.20261214.1

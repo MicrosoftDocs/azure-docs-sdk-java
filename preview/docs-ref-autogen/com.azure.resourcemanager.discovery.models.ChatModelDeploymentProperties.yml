@@ -197,4 +197,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.discovery.models.ChatModelDeploymentProperties?alt=com.azure.resourcemanager.discovery.models.ChatModelDeploymentProperties&text=ChatModelDeploymentProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.discovery.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-discovery:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-discovery:1.0.0-alpha.20261214.1

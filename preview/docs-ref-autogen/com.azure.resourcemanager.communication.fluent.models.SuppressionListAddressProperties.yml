@@ -20,7 +20,7 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **SuppressionListAddressProperties**"
+syntax: "public final class **SuppressionListAddressProperties**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.communication.fluent.models.SuppressionListAddressProperties?alt=com.azure.resourcemanager.communication.fluent.models.SuppressionListAddressProperties&text=SuppressionListAddressProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
 - uid: "com.azure.resourcemanager.communication.fluent.models.SuppressionListAddressProperties.SuppressionListAddressProperties()"
   fullName: "com.azure.resourcemanager.communication.fluent.models.SuppressionListAddressProperties.SuppressionListAddressProperties()"
@@ -60,6 +60,25 @@ methods:
   returns:
     description: "the firstName value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.communication.fluent.models.SuppressionListAddressProperties.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.communication.fluent.models.SuppressionListAddressProperties.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "SuppressionListAddressProperties.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Suppression<wbr>List<wbr>Address<wbr>Properties from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static SuppressionListAddressProperties fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If the deserialized JSON object was missing any required properties."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of SuppressionListAddressProperties from the JsonReader."
+  returns:
+    description: "An instance of SuppressionListAddressProperties if the JsonReader was pointing to an instance of it, or\n null if it was pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.communication.fluent.models.SuppressionListAddressProperties?alt=com.azure.resourcemanager.communication.fluent.models.SuppressionListAddressProperties&text=SuppressionListAddressProperties\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.communication.fluent.models.SuppressionListAddressProperties.lastModified()"
   fullName: "com.azure.resourcemanager.communication.fluent.models.SuppressionListAddressProperties.lastModified()"
   name: "lastModified()"
@@ -90,6 +109,18 @@ methods:
   returns:
     description: "the notes value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.communication.fluent.models.SuppressionListAddressProperties.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.communication.fluent.models.SuppressionListAddressProperties.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "SuppressionListAddressProperties.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.communication.fluent.models.SuppressionListAddressProperties.validate()"
   fullName: "com.azure.resourcemanager.communication.fluent.models.SuppressionListAddressProperties.validate()"
   name: "validate()"
@@ -155,6 +186,8 @@ methods:
     type: "<xref href=\"com.azure.resourcemanager.communication.fluent.models.SuppressionListAddressProperties?alt=com.azure.resourcemanager.communication.fluent.models.SuppressionListAddressProperties&text=SuppressionListAddressProperties\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "A class that describes the properties of a SuppressionListAddress resource."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.communication.fluent.models.SuppressionListAddressProperties?alt=com.azure.resourcemanager.communication.fluent.models.SuppressionListAddressProperties&text=SuppressionListAddressProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.communication.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-communication:2.1.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-communication:2.4.0-alpha.20261214.1

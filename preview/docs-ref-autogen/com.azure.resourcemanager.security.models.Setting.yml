@@ -54,18 +54,6 @@ methods:
   returns:
     description: "the name value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.security.models.Setting.properties()"
-  fullName: "com.azure.resourcemanager.security.models.Setting.properties()"
-  name: "properties()"
-  nameWithType: "Setting.properties()"
-  summary: "Gets the properties property: The resource-specific properties for this resource."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract SettingProperties properties()"
-  desc: "Gets the properties property: The resource-specific properties for this resource."
-  returns:
-    description: "the properties value."
-    type: "<xref href=\"com.azure.resourcemanager.security.models.SettingProperties?alt=com.azure.resourcemanager.security.models.SettingProperties&text=SettingProperties\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.security.models.Setting.systemData()"
   fullName: "com.azure.resourcemanager.security.models.Setting.systemData()"
   name: "systemData()"
@@ -94,4 +82,4 @@ type: "interface"
 desc: "An immutable client-side representation of Setting."
 metadata: {}
 package: "com.azure.resourcemanager.security.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-security:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-security:1.1.0-alpha.20261214.1

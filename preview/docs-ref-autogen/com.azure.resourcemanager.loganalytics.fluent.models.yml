@@ -2,7 +2,7 @@
 uid: "com.azure.resourcemanager.loganalytics.fluent.models"
 fullName: "com.azure.resourcemanager.loganalytics.fluent.models"
 name: "com.azure.resourcemanager.loganalytics.fluent.models"
-summary: "Package containing the inner data models for Operational<wbr>Insights<wbr>Management<wbr>Client."
+summary: "Package containing the inner data models for Log<wbr>Analytics."
 classes:
 - "com.azure.resourcemanager.loganalytics.fluent.models.AvailableServiceTierInner"
 - "com.azure.resourcemanager.loganalytics.fluent.models.ClusterInner"
@@ -24,6 +24,7 @@ classes:
 - "com.azure.resourcemanager.loganalytics.fluent.models.LogAnalyticsQueryPackQueryProperties"
 - "com.azure.resourcemanager.loganalytics.fluent.models.ManagementGroupInner"
 - "com.azure.resourcemanager.loganalytics.fluent.models.ManagementGroupProperties"
+- "com.azure.resourcemanager.loganalytics.fluent.models.NetworkSecurityPerimeterConfigurationInner"
 - "com.azure.resourcemanager.loganalytics.fluent.models.OperationInner"
 - "com.azure.resourcemanager.loganalytics.fluent.models.OperationStatusInner"
 - "com.azure.resourcemanager.loganalytics.fluent.models.SavedSearchInner"
@@ -33,6 +34,8 @@ classes:
 - "com.azure.resourcemanager.loganalytics.fluent.models.SharedKeysInner"
 - "com.azure.resourcemanager.loganalytics.fluent.models.StorageInsightInner"
 - "com.azure.resourcemanager.loganalytics.fluent.models.StorageInsightProperties"
+- "com.azure.resourcemanager.loganalytics.fluent.models.SummaryLogsInner"
+- "com.azure.resourcemanager.loganalytics.fluent.models.SummaryLogsProperties"
 - "com.azure.resourcemanager.loganalytics.fluent.models.TableInner"
 - "com.azure.resourcemanager.loganalytics.fluent.models.TableProperties"
 - "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner"
@@ -40,7 +43,7 @@ classes:
 - "com.azure.resourcemanager.loganalytics.fluent.models.WorkspaceProperties"
 - "com.azure.resourcemanager.loganalytics.fluent.models.WorkspacePurgeResponseInner"
 - "com.azure.resourcemanager.loganalytics.fluent.models.WorkspacePurgeStatusResponseInner"
-desc: "Package containing the inner data models for OperationalInsightsManagementClient. Operational Insights Client."
+desc: "Package containing the inner data models for LogAnalytics."
 metadata: {}
 package: "com.azure.resourcemanager.loganalytics.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-loganalytics:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-loganalytics:2.4.0-alpha.20261214.1

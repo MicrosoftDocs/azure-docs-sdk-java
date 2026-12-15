@@ -42,50 +42,50 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle.ALL"
   name: "ALL"
   nameWithType: "IdentitySettingsLifeCycle.ALL"
-  summary: "Static value All for Identity<wbr>Settings<wbr>Life<wbr>Cycle."
+  summary: "Use managed identity during all lifecycle stages of the Container App."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle?alt=com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle&text=IdentitySettingsLifeCycle\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final IdentitySettingsLifeCycle ALL"
-  desc: "Static value All for IdentitySettingsLifeCycle."
+  desc: "Use managed identity during all lifecycle stages of the Container App."
 - uid: "com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle.INIT"
   fullName: "com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle.INIT"
   name: "INIT"
   nameWithType: "IdentitySettingsLifeCycle.INIT"
-  summary: "Static value Init for Identity<wbr>Settings<wbr>Life<wbr>Cycle."
+  summary: "Use managed identity during the init stage of the Container App lifecycle."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle?alt=com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle&text=IdentitySettingsLifeCycle\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final IdentitySettingsLifeCycle INIT"
-  desc: "Static value Init for IdentitySettingsLifeCycle."
+  desc: "Use managed identity during the init stage of the Container App lifecycle."
 - uid: "com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle.MAIN"
   fullName: "com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle.MAIN"
   name: "MAIN"
   nameWithType: "IdentitySettingsLifeCycle.MAIN"
-  summary: "Static value Main for Identity<wbr>Settings<wbr>Life<wbr>Cycle."
+  summary: "Use managed identity during the main stage of the Container App lifecycle."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle?alt=com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle&text=IdentitySettingsLifeCycle\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final IdentitySettingsLifeCycle MAIN"
-  desc: "Static value Main for IdentitySettingsLifeCycle."
+  desc: "Use managed identity during the main stage of the Container App lifecycle."
 - uid: "com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle.NONE"
   fullName: "com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle.NONE"
   name: "NONE"
   nameWithType: "IdentitySettingsLifeCycle.NONE"
-  summary: "Static value None for Identity<wbr>Settings<wbr>Life<wbr>Cycle."
+  summary: "Do not use managed identity during any lifecycle stage."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle?alt=com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle&text=IdentitySettingsLifeCycle\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final IdentitySettingsLifeCycle NONE"
-  desc: "Static value None for IdentitySettingsLifeCycle."
+  desc: "Do not use managed identity during any lifecycle stage."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle.fromString(String name)"
@@ -119,4 +119,4 @@ type: "class"
 desc: "Use to select the lifecycle stages of a Container App during which the Managed Identity should be available."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

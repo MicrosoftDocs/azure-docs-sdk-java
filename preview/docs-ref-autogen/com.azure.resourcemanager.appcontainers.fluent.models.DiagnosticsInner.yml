@@ -29,14 +29,6 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **DiagnosticsInner**</br> extends <xref href=\"com.azure.core.management.ProxyResource?alt=com.azure.core.management.ProxyResource&text=ProxyResource\" data-throw-if-not-resolved=\"False\" />"
-constructors:
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsInner.DiagnosticsInner()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsInner.DiagnosticsInner()"
-  name: "DiagnosticsInner()"
-  nameWithType: "DiagnosticsInner.DiagnosticsInner()"
-  summary: "Creates an instance of Diagnostics<wbr>Inner class."
-  syntax: "public DiagnosticsInner()"
-  desc: "Creates an instance of DiagnosticsInner class."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsInner.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsInner.fromJson(JsonReader jsonReader)"
@@ -83,9 +75,9 @@ methods:
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsInner.properties()"
   name: "properties()"
   nameWithType: "DiagnosticsInner.properties()"
-  summary: "Get the properties property: Diagnostics resource specific properties."
+  summary: "Get the properties property: The resource-specific properties for this resource."
   syntax: "public DiagnosticsProperties properties()"
-  desc: "Get the properties property: Diagnostics resource specific properties."
+  desc: "Get the properties property: The resource-specific properties for this resource."
   returns:
     description: "the properties value."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.DiagnosticsProperties?alt=com.azure.resourcemanager.appcontainers.models.DiagnosticsProperties&text=DiagnosticsProperties\" data-throw-if-not-resolved=\"False\" />"
@@ -123,29 +115,8 @@ methods:
   returns:
     description: "the type value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsInner.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsInner.validate()"
-  name: "validate()"
-  nameWithType: "DiagnosticsInner.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsInner.withProperties(com.azure.resourcemanager.appcontainers.models.DiagnosticsProperties)"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsInner.withProperties(DiagnosticsProperties properties)"
-  name: "withProperties(DiagnosticsProperties properties)"
-  nameWithType: "DiagnosticsInner.withProperties(DiagnosticsProperties properties)"
-  summary: "Set the properties property: Diagnostics resource specific properties."
-  parameters:
-  - description: "the properties value to set."
-    name: "properties"
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.DiagnosticsProperties?alt=com.azure.resourcemanager.appcontainers.models.DiagnosticsProperties&text=DiagnosticsProperties\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public DiagnosticsInner withProperties(DiagnosticsProperties properties)"
-  desc: "Set the properties property: Diagnostics resource specific properties."
-  returns:
-    description: "the DiagnosticsInner object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsInner?alt=com.azure.resourcemanager.appcontainers.fluent.models.DiagnosticsInner&text=DiagnosticsInner\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Diagnostics data for a resource."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

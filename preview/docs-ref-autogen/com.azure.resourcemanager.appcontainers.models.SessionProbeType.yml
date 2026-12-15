@@ -42,26 +42,26 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.SessionProbeType.LIVENESS"
   name: "LIVENESS"
   nameWithType: "SessionProbeType.LIVENESS"
-  summary: "Static value Liveness for Session<wbr>Probe<wbr>Type."
+  summary: "Checks whether the session is still running and healthy."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.SessionProbeType?alt=com.azure.resourcemanager.appcontainers.models.SessionProbeType&text=SessionProbeType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final SessionProbeType LIVENESS"
-  desc: "Static value Liveness for SessionProbeType."
+  desc: "Checks whether the session is still running and healthy."
 - uid: "com.azure.resourcemanager.appcontainers.models.SessionProbeType.STARTUP"
   fullName: "com.azure.resourcemanager.appcontainers.models.SessionProbeType.STARTUP"
   name: "STARTUP"
   nameWithType: "SessionProbeType.STARTUP"
-  summary: "Static value Startup for Session<wbr>Probe<wbr>Type."
+  summary: "Checks whether the session has started successfully."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.SessionProbeType?alt=com.azure.resourcemanager.appcontainers.models.SessionProbeType&text=SessionProbeType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final SessionProbeType STARTUP"
-  desc: "Static value Startup for SessionProbeType."
+  desc: "Checks whether the session has started successfully."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.SessionProbeType.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.SessionProbeType.fromString(String name)"
@@ -95,4 +95,4 @@ type: "class"
 desc: "Denotes the type of probe. Can be Liveness or Startup, Readiness probe is not supported in sessions. Type must be unique for each probe within the context of a list of probes (SessionProbes)."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

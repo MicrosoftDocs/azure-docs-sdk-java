@@ -35,14 +35,14 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.CookieExpirationConvention.FIXED_TIME"
   name: "FIXED_TIME"
   nameWithType: "CookieExpirationConvention.FIXED_TIME"
-  summary: "Enum value Fixed<wbr>Time."
-  desc: "Enum value FixedTime."
+  summary: "Fixed<wbr>Time."
+  desc: "FixedTime."
 - uid: "com.azure.resourcemanager.appcontainers.models.CookieExpirationConvention.IDENTITY_PROVIDER_DERIVED"
   fullName: "com.azure.resourcemanager.appcontainers.models.CookieExpirationConvention.IDENTITY_PROVIDER_DERIVED"
   name: "IDENTITY_PROVIDER_DERIVED"
   nameWithType: "CookieExpirationConvention.IDENTITY_PROVIDER_DERIVED"
-  summary: "Enum value Identity<wbr>Provider<wbr>Derived."
-  desc: "Enum value IdentityProviderDerived."
+  summary: "Identity<wbr>Provider<wbr>Derived."
+  desc: "IdentityProviderDerived."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.CookieExpirationConvention.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.CookieExpirationConvention.fromString(String value)"
@@ -92,4 +92,4 @@ methods:
 desc: "The convention used when determining the session cookie's expiration."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

@@ -24,4 +24,4 @@ enums:
 desc: "Package containing models classes for setting up Feature Flags, Feature Filters."
 metadata: {}
 package: "com.azure.spring.cloud.feature.management.models"
-artifact: com.azure.spring:spring-cloud-azure-feature-management:7.0.0-beta.1
+artifact: com.azure.spring:spring-cloud-azure-feature-management:7.6.0-alpha.20261213.1

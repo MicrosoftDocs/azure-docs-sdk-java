@@ -42,26 +42,26 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.AccessMode.READ_ONLY"
   name: "READ_ONLY"
   nameWithType: "AccessMode.READ_ONLY"
-  summary: "Static value Read<wbr>Only for Access<wbr>Mode."
+  summary: "Read<wbr>Only."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.AccessMode?alt=com.azure.resourcemanager.appcontainers.models.AccessMode&text=AccessMode\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final AccessMode READ_ONLY"
-  desc: "Static value ReadOnly for AccessMode."
+  desc: "ReadOnly."
 - uid: "com.azure.resourcemanager.appcontainers.models.AccessMode.READ_WRITE"
   fullName: "com.azure.resourcemanager.appcontainers.models.AccessMode.READ_WRITE"
   name: "READ_WRITE"
   nameWithType: "AccessMode.READ_WRITE"
-  summary: "Static value Read<wbr>Write for Access<wbr>Mode."
+  summary: "Read<wbr>Write."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.AccessMode?alt=com.azure.resourcemanager.appcontainers.models.AccessMode&text=AccessMode\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final AccessMode READ_WRITE"
-  desc: "Static value ReadWrite for AccessMode."
+  desc: "ReadWrite."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.AccessMode.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.AccessMode.fromString(String name)"
@@ -95,4 +95,4 @@ type: "class"
 desc: "Access mode for storage."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

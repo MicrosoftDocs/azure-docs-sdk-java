@@ -65,20 +65,10 @@ methods:
   nameWithType: "IngressConfiguration.requestIdleTimeout()"
   summary: "Get the request<wbr>Idle<wbr>Timeout property: Duration (in minutes) before idle requests are timed out."
   syntax: "public Integer requestIdleTimeout()"
-  desc: "Get the requestIdleTimeout property: Duration (in minutes) before idle requests are timed out. Must be at least 1 minute. Defaults to 4 minutes."
+  desc: "Get the requestIdleTimeout property: Duration (in minutes) before idle requests are timed out. Must be between 4 and 30 inclusive. Defaults to 4 minutes."
   returns:
     description: "the requestIdleTimeout value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
-- uid: "com.azure.resourcemanager.appcontainers.models.IngressConfiguration.scale()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.IngressConfiguration.scale()"
-  name: "scale()"
-  nameWithType: "IngressConfiguration.scale()"
-  summary: "Get the scale property: Scaling configuration for the ingress component."
-  syntax: "public IngressConfigurationScale scale()"
-  desc: "Get the scale property: Scaling configuration for the ingress component. Required."
-  returns:
-    description: "the scale value."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.IngressConfigurationScale?alt=com.azure.resourcemanager.appcontainers.models.IngressConfigurationScale&text=IngressConfigurationScale\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.appcontainers.models.IngressConfiguration.terminationGracePeriodSeconds()"
   fullName: "com.azure.resourcemanager.appcontainers.models.IngressConfiguration.terminationGracePeriodSeconds()"
   name: "terminationGracePeriodSeconds()"
@@ -101,13 +91,6 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.IngressConfiguration.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.IngressConfiguration.validate()"
-  name: "validate()"
-  nameWithType: "IngressConfiguration.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.appcontainers.models.IngressConfiguration.withHeaderCountLimit(java.lang.Integer)"
   fullName: "com.azure.resourcemanager.appcontainers.models.IngressConfiguration.withHeaderCountLimit(Integer headerCountLimit)"
   name: "withHeaderCountLimit(Integer headerCountLimit)"
@@ -132,21 +115,7 @@ methods:
     name: "requestIdleTimeout"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
   syntax: "public IngressConfiguration withRequestIdleTimeout(Integer requestIdleTimeout)"
-  desc: "Set the requestIdleTimeout property: Duration (in minutes) before idle requests are timed out. Must be at least 1 minute. Defaults to 4 minutes."
-  returns:
-    description: "the IngressConfiguration object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.IngressConfiguration?alt=com.azure.resourcemanager.appcontainers.models.IngressConfiguration&text=IngressConfiguration\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.IngressConfiguration.withScale(com.azure.resourcemanager.appcontainers.models.IngressConfigurationScale)"
-  fullName: "com.azure.resourcemanager.appcontainers.models.IngressConfiguration.withScale(IngressConfigurationScale scale)"
-  name: "withScale(IngressConfigurationScale scale)"
-  nameWithType: "IngressConfiguration.withScale(IngressConfigurationScale scale)"
-  summary: "Set the scale property: Scaling configuration for the ingress component."
-  parameters:
-  - description: "the scale value to set."
-    name: "scale"
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.IngressConfigurationScale?alt=com.azure.resourcemanager.appcontainers.models.IngressConfigurationScale&text=IngressConfigurationScale\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public IngressConfiguration withScale(IngressConfigurationScale scale)"
-  desc: "Set the scale property: Scaling configuration for the ingress component. Required."
+  desc: "Set the requestIdleTimeout property: Duration (in minutes) before idle requests are timed out. Must be between 4 and 30 inclusive. Defaults to 4 minutes."
   returns:
     description: "the IngressConfiguration object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.IngressConfiguration?alt=com.azure.resourcemanager.appcontainers.models.IngressConfiguration&text=IngressConfiguration\" data-throw-if-not-resolved=\"False\" />"
@@ -194,4 +163,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.IngressConfiguration?alt=com.azure.resourcemanager.appcontainers.models.IngressConfiguration&text=IngressConfiguration\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

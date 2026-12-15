@@ -166,4 +166,4 @@ type: "class"
 desc: "Entry point to ServiceFabricManager. Azure Service Fabric Resource Provider API Client."
 metadata: {}
 package: "com.azure.resourcemanager.servicefabric"
-artifact: com.azure.resourcemanager:azure-resourcemanager-servicefabric:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-servicefabric:1.1.0-alpha.20261214.1

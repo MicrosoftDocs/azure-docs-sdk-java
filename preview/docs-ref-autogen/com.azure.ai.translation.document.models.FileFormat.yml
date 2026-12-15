@@ -20,8 +20,27 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **FileFormat**"
+syntax: "public final class **FileFormat**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.translation.document.models.FileFormat?alt=com.azure.ai.translation.document.models.FileFormat&text=FileFormat\" data-throw-if-not-resolved=\"False\" />&gt;"
 methods:
+- uid: "com.azure.ai.translation.document.models.FileFormat.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.ai.translation.document.models.FileFormat.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "FileFormat.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of File<wbr>Format from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static FileFormat fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If the deserialized JSON object was missing any required properties."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of FileFormat from the JsonReader."
+  returns:
+    description: "An instance of FileFormat if the JsonReader was pointing to an instance of it, or null if it was pointing\n to JSON null."
+    type: "<xref href=\"com.azure.ai.translation.document.models.FileFormat?alt=com.azure.ai.translation.document.models.FileFormat&text=FileFormat\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.translation.document.models.FileFormat.getContentTypes()"
   fullName: "com.azure.ai.translation.document.models.FileFormat.getContentTypes()"
   name: "getContentTypes()"
@@ -67,11 +86,11 @@ methods:
   name: "getType()"
   nameWithType: "FileFormat.getType()"
   summary: "Get the type property: Supported Type for this format."
-  syntax: "public String getType()"
+  syntax: "public FileFormatType getType()"
   desc: "Get the type property: Supported Type for this format."
   returns:
     description: "the type value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+    type: "<xref href=\"com.azure.ai.translation.document.models.FileFormatType?alt=com.azure.ai.translation.document.models.FileFormatType&text=FileFormatType\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.translation.document.models.FileFormat.getVersions()"
   fullName: "com.azure.ai.translation.document.models.FileFormat.getVersions()"
   name: "getVersions()"
@@ -82,8 +101,22 @@ methods:
   returns:
     description: "the versions value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
+- uid: "com.azure.ai.translation.document.models.FileFormat.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.ai.translation.document.models.FileFormat.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "FileFormat.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "File Format."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.translation.document.models.FileFormat?alt=com.azure.ai.translation.document.models.FileFormat&text=FileFormat\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.ai.translation.document.models"
-artifact: com.azure:azure-ai-translation-document:1.0.0-beta.2
+artifact: com.azure:azure-ai-translation-document:2.2.0-alpha.20261214.1

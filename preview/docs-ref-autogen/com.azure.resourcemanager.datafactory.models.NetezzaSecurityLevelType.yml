@@ -95,4 +95,4 @@ type: "class"
 desc: "Specifies the security level for the driver connection to the data store. PreferredUnSecured : prefer unsecured, allow fallback to secured connection if required. OnlyUnSecured : strictly unsecured, no fallback."
 metadata: {}
 package: "com.azure.resourcemanager.datafactory.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datafactory:1.3.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-datafactory:1.3.0-alpha.20261214.1

@@ -207,4 +207,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.securityinsights.fluent.models.IncidentTaskProperties?alt=com.azure.resourcemanager.securityinsights.fluent.models.IncidentTaskProperties&text=IncidentTaskProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.securityinsights.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-securityinsights:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-securityinsights:1.1.0-alpha.20261214.1

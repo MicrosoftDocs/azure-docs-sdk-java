@@ -1,0 +1,85 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityResponse"
+fullName: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityResponse"
+name: "CheckMigrationEligibilityResponse"
+nameWithType: "CheckMigrationEligibilityResponse"
+summary: "An immutable client-side representation of Check<wbr>Migration<wbr>Eligibility<wbr>Response."
+syntax: "public interface **CheckMigrationEligibilityResponse**"
+methods:
+- uid: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityResponse.currentMode()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityResponse.currentMode()"
+  name: "currentMode()"
+  nameWithType: "CheckMigrationEligibilityResponse.currentMode()"
+  summary: "Gets the current<wbr>Mode property: The current mode of the managed environment."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String currentMode()"
+  desc: "Gets the currentMode property: The current mode of the managed environment."
+  returns:
+    description: "the currentMode value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityResponse.environmentName()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityResponse.environmentName()"
+  name: "environmentName()"
+  nameWithType: "CheckMigrationEligibilityResponse.environmentName()"
+  summary: "Gets the environment<wbr>Name property: The name of the managed environment that was checked."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String environmentName()"
+  desc: "Gets the environmentName property: The name of the managed environment that was checked."
+  returns:
+    description: "the environmentName value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityResponse.failureReasons()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityResponse.failureReasons()"
+  name: "failureReasons()"
+  nameWithType: "CheckMigrationEligibilityResponse.failureReasons()"
+  summary: "Gets the failure<wbr>Reasons property: The blocking reasons preventing migration."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract List<MigrationEligibilityFailureReason> failureReasons()"
+  desc: "Gets the failureReasons property: The blocking reasons preventing migration. Empty when the managed environment is eligible."
+  returns:
+    description: "the failureReasons value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.MigrationEligibilityFailureReason?alt=com.azure.resourcemanager.appcontainers.models.MigrationEligibilityFailureReason&text=MigrationEligibilityFailureReason\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityResponse.innerModel()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityResponse.innerModel()"
+  name: "innerModel()"
+  nameWithType: "CheckMigrationEligibilityResponse.innerModel()"
+  summary: "Gets the inner com.<wbr>azure.<wbr>resourcemanager.<wbr>appcontainers.<wbr>fluent.<wbr>models.<wbr>Check<wbr>Migration<wbr>Eligibility<wbr>Response<wbr>Inner object."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract CheckMigrationEligibilityResponseInner innerModel()"
+  desc: "Gets the inner com.azure.resourcemanager.appcontainers.fluent.models.CheckMigrationEligibilityResponseInner object."
+  returns:
+    description: "the inner object."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.CheckMigrationEligibilityResponseInner?alt=com.azure.resourcemanager.appcontainers.fluent.models.CheckMigrationEligibilityResponseInner&text=CheckMigrationEligibilityResponseInner\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityResponse.isEligible()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityResponse.isEligible()"
+  name: "isEligible()"
+  nameWithType: "CheckMigrationEligibilityResponse.isEligible()"
+  summary: "Gets the is<wbr>Eligible property: Whether the managed environment can migrate to the requested target mode."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract boolean isEligible()"
+  desc: "Gets the isEligible property: Whether the managed environment can migrate to the requested target mode."
+  returns:
+    description: "the isEligible value."
+    type: "<xref href=\"boolean?alt=boolean&text=boolean\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityResponse.targetMode()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.CheckMigrationEligibilityResponse.targetMode()"
+  name: "targetMode()"
+  nameWithType: "CheckMigrationEligibilityResponse.targetMode()"
+  summary: "Gets the target<wbr>Mode property: The requested target mode."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String targetMode()"
+  desc: "Gets the targetMode property: The requested target mode."
+  returns:
+    description: "the targetMode value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+type: "interface"
+desc: "An immutable client-side representation of CheckMigrationEligibilityResponse."
+metadata: {}
+package: "com.azure.resourcemanager.appcontainers.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

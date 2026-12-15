@@ -78,6 +78,30 @@ methods:
   returns:
     description: "the OperationsClient object."
     type: "<xref href=\"com.azure.resourcemanager.onlineexperimentation.fluent.OperationsClient?alt=com.azure.resourcemanager.onlineexperimentation.fluent.OperationsClient&text=OperationsClient\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.onlineexperimentation.fluent.OnlineExperimentationMgmtClient.getPrivateEndpointConnections()"
+  fullName: "com.azure.resourcemanager.onlineexperimentation.fluent.OnlineExperimentationMgmtClient.getPrivateEndpointConnections()"
+  name: "getPrivateEndpointConnections()"
+  nameWithType: "OnlineExperimentationMgmtClient.getPrivateEndpointConnections()"
+  summary: "Gets the Private<wbr>Endpoint<wbr>Connections<wbr>Client object to access its operations."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract PrivateEndpointConnectionsClient getPrivateEndpointConnections()"
+  desc: "Gets the PrivateEndpointConnectionsClient object to access its operations."
+  returns:
+    description: "the PrivateEndpointConnectionsClient object."
+    type: "<xref href=\"com.azure.resourcemanager.onlineexperimentation.fluent.PrivateEndpointConnectionsClient?alt=com.azure.resourcemanager.onlineexperimentation.fluent.PrivateEndpointConnectionsClient&text=PrivateEndpointConnectionsClient\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.onlineexperimentation.fluent.OnlineExperimentationMgmtClient.getPrivateLinkResources()"
+  fullName: "com.azure.resourcemanager.onlineexperimentation.fluent.OnlineExperimentationMgmtClient.getPrivateLinkResources()"
+  name: "getPrivateLinkResources()"
+  nameWithType: "OnlineExperimentationMgmtClient.getPrivateLinkResources()"
+  summary: "Gets the Private<wbr>Link<wbr>Resources<wbr>Client object to access its operations."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract PrivateLinkResourcesClient getPrivateLinkResources()"
+  desc: "Gets the PrivateLinkResourcesClient object to access its operations."
+  returns:
+    description: "the PrivateLinkResourcesClient object."
+    type: "<xref href=\"com.azure.resourcemanager.onlineexperimentation.fluent.PrivateLinkResourcesClient?alt=com.azure.resourcemanager.onlineexperimentation.fluent.PrivateLinkResourcesClient&text=PrivateLinkResourcesClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.onlineexperimentation.fluent.OnlineExperimentationMgmtClient.getSubscriptionId()"
   fullName: "com.azure.resourcemanager.onlineexperimentation.fluent.OnlineExperimentationMgmtClient.getSubscriptionId()"
   name: "getSubscriptionId()"
@@ -94,4 +118,4 @@ type: "interface"
 desc: "The interface for OnlineExperimentationMgmtClient class."
 metadata: {}
 package: "com.azure.resourcemanager.onlineexperimentation.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-onlineexperimentation:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-onlineexperimentation:1.0.0-alpha.20261214.1

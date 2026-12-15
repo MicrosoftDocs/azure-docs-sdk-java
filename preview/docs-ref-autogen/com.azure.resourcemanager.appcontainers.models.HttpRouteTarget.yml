@@ -63,9 +63,9 @@ methods:
   fullName: "com.azure.resourcemanager.appcontainers.models.HttpRouteTarget.label()"
   name: "label()"
   nameWithType: "HttpRouteTarget.label()"
-  summary: "Get the label property: Label/Revision to route requests to."
+  summary: "Get the label property: Label to route requests to."
   syntax: "public String label()"
-  desc: "Get the label property: Label/Revision to route requests to."
+  desc: "Get the label property: Label to route requests to."
   returns:
     description: "the label value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -91,23 +91,6 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.HttpRouteTarget.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.HttpRouteTarget.validate()"
-  name: "validate()"
-  nameWithType: "HttpRouteTarget.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.appcontainers.models.HttpRouteTarget.weight()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.HttpRouteTarget.weight()"
-  name: "weight()"
-  nameWithType: "HttpRouteTarget.weight()"
-  summary: "Get the weight property: Weighted routing."
-  syntax: "public Integer weight()"
-  desc: "Get the weight property: Weighted routing."
-  returns:
-    description: "the weight value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
 - uid: "com.azure.resourcemanager.appcontainers.models.HttpRouteTarget.withContainerApp(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.HttpRouteTarget.withContainerApp(String containerApp)"
   name: "withContainerApp(String containerApp)"
@@ -126,13 +109,13 @@ methods:
   fullName: "com.azure.resourcemanager.appcontainers.models.HttpRouteTarget.withLabel(String label)"
   name: "withLabel(String label)"
   nameWithType: "HttpRouteTarget.withLabel(String label)"
-  summary: "Set the label property: Label/Revision to route requests to."
+  summary: "Set the label property: Label to route requests to."
   parameters:
   - description: "the label value to set."
     name: "label"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public HttpRouteTarget withLabel(String label)"
-  desc: "Set the label property: Label/Revision to route requests to."
+  desc: "Set the label property: Label to route requests to."
   returns:
     description: "the HttpRouteTarget object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.HttpRouteTarget?alt=com.azure.resourcemanager.appcontainers.models.HttpRouteTarget&text=HttpRouteTarget\" data-throw-if-not-resolved=\"False\" />"
@@ -150,24 +133,10 @@ methods:
   returns:
     description: "the HttpRouteTarget object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.HttpRouteTarget?alt=com.azure.resourcemanager.appcontainers.models.HttpRouteTarget&text=HttpRouteTarget\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.HttpRouteTarget.withWeight(java.lang.Integer)"
-  fullName: "com.azure.resourcemanager.appcontainers.models.HttpRouteTarget.withWeight(Integer weight)"
-  name: "withWeight(Integer weight)"
-  nameWithType: "HttpRouteTarget.withWeight(Integer weight)"
-  summary: "Set the weight property: Weighted routing."
-  parameters:
-  - description: "the weight value to set."
-    name: "weight"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
-  syntax: "public HttpRouteTarget withWeight(Integer weight)"
-  desc: "Set the weight property: Weighted routing."
-  returns:
-    description: "the HttpRouteTarget object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.HttpRouteTarget?alt=com.azure.resourcemanager.appcontainers.models.HttpRouteTarget&text=HttpRouteTarget\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Targets - Container App Names, Revision Names, Labels."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.HttpRouteTarget?alt=com.azure.resourcemanager.appcontainers.models.HttpRouteTarget&text=HttpRouteTarget\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

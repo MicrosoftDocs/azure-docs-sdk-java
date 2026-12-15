@@ -97,4 +97,4 @@ type: "class"
 desc: "The message content of type image information."
 metadata: {}
 package: "com.azure.communication.messages.models"
-artifact: com.azure:azure-communication-messages:1.2.0-beta.1
+artifact: com.azure:azure-communication-messages:1.3.0-alpha.20261214.1

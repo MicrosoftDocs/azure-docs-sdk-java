@@ -1,0 +1,29 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.appcontainers.models.ContainerApp.DefinitionStages.WithNetworking"
+fullName: "com.azure.resourcemanager.appcontainers.models.ContainerApp.DefinitionStages.WithNetworking"
+name: "ContainerApp.DefinitionStages.WithNetworking"
+nameWithType: "ContainerApp.DefinitionStages.WithNetworking"
+summary: "The stage of the Container<wbr>App definition allowing to specify networking."
+syntax: "public static interface **ContainerApp.DefinitionStages.WithNetworking**"
+methods:
+- uid: "com.azure.resourcemanager.appcontainers.models.ContainerApp.DefinitionStages.WithNetworking.withNetworking(com.azure.resourcemanager.appcontainers.models.ContainerAppNetworkingConfiguration)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.ContainerApp.DefinitionStages.WithNetworking.withNetworking(ContainerAppNetworkingConfiguration networking)"
+  name: "withNetworking(ContainerAppNetworkingConfiguration networking)"
+  nameWithType: "ContainerApp.DefinitionStages.WithNetworking.withNetworking(ContainerAppNetworkingConfiguration networking)"
+  summary: "Specifies the networking property: Networking configuration for the Container App.."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "Networking configuration for the Container App."
+    name: "networking"
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerAppNetworkingConfiguration?alt=com.azure.resourcemanager.appcontainers.models.ContainerAppNetworkingConfiguration&text=ContainerAppNetworkingConfiguration\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract ContainerApp.DefinitionStages.WithCreate withNetworking(ContainerAppNetworkingConfiguration networking)"
+  desc: "Specifies the networking property: Networking configuration for the Container App.."
+  returns:
+    description: "the next definition stage."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerApp.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.appcontainers.models.ContainerApp.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The stage of the ContainerApp definition allowing to specify networking."
+metadata: {}
+package: "com.azure.resourcemanager.appcontainers.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

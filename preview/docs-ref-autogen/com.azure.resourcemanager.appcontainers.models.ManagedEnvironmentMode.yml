@@ -1,0 +1,122 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode"
+fullName: "com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode"
+name: "ManagedEnvironmentMode"
+nameWithType: "ManagedEnvironmentMode"
+summary: "Mode of the managed environment."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"com.azure.core.util.ExpandableStringEnum?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "<xref href=\"com.azure.core.util.ExpandableStringEnum?alt=com.azure.core.util.ExpandableStringEnum&text=ExpandableStringEnum\" data-throw-if-not-resolved=\"False\" />"
+  methodsRef:
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>fromString(java.lang.String,java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>fromString&text=<T>fromString\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>values(java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>values&text=<T>values\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.equals(java.lang.Object)?alt=com.azure.core.util.ExpandableStringEnum.equals&text=equals\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.getValue()?alt=com.azure.core.util.ExpandableStringEnum.getValue&text=getValue\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.hashCode()?alt=com.azure.core.util.ExpandableStringEnum.hashCode&text=hashCode\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.toString()?alt=com.azure.core.util.ExpandableStringEnum.toString&text=toString\" data-throw-if-not-resolved=\"False\" />"
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **ManagedEnvironmentMode**</br> extends <xref href=\"com.azure.core.util.ExpandableStringEnum?alt=com.azure.core.util.ExpandableStringEnum&text=ExpandableStringEnum\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode?alt=com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode&text=ManagedEnvironmentMode\" data-throw-if-not-resolved=\"False\" />&gt;"
+constructors:
+- uid: "com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode.ManagedEnvironmentMode()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode.ManagedEnvironmentMode()"
+  name: "ManagedEnvironmentMode()"
+  nameWithType: "ManagedEnvironmentMode.ManagedEnvironmentMode()"
+  summary: "Creates a new instance of Managed<wbr>Environment<wbr>Mode value."
+  deprecatedTag: "Use the <xref uid=\"com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode.fromString(java.lang.String)\" data-throw-if-not-resolved=\"false\" data-raw-source=\"#fromString(String)\"></xref> factory method."
+  syntax: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Deprecated.html\">@Deprecated</a></br>public ManagedEnvironmentMode()"
+  desc: "Creates a new instance of ManagedEnvironmentMode value."
+  hasDeprecatedTag: true
+fields:
+- uid: "com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode.ARCHIVED"
+  fullName: "com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode.ARCHIVED"
+  name: "ARCHIVED"
+  nameWithType: "ManagedEnvironmentMode.ARCHIVED"
+  summary: "The environment is archived."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode?alt=com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode&text=ManagedEnvironmentMode\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final ManagedEnvironmentMode ARCHIVED"
+  desc: "The environment is archived."
+- uid: "com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode.CONSUMPTION_ONLY"
+  fullName: "com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode.CONSUMPTION_ONLY"
+  name: "CONSUMPTION_ONLY"
+  nameWithType: "ManagedEnvironmentMode.CONSUMPTION_ONLY"
+  summary: "The environment supports consumption-only workloads."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode?alt=com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode&text=ManagedEnvironmentMode\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final ManagedEnvironmentMode CONSUMPTION_ONLY"
+  desc: "The environment supports consumption-only workloads."
+- uid: "com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode.EXPRESS"
+  fullName: "com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode.EXPRESS"
+  name: "EXPRESS"
+  nameWithType: "ManagedEnvironmentMode.EXPRESS"
+  summary: "The environment uses the Express mode."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode?alt=com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode&text=ManagedEnvironmentMode\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final ManagedEnvironmentMode EXPRESS"
+  desc: "The environment uses the Express mode."
+- uid: "com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode.WORKLOAD_PROFILES"
+  fullName: "com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode.WORKLOAD_PROFILES"
+  name: "WORKLOAD_PROFILES"
+  nameWithType: "ManagedEnvironmentMode.WORKLOAD_PROFILES"
+  summary: "The environment supports workload profiles."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode?alt=com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode&text=ManagedEnvironmentMode\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final ManagedEnvironmentMode WORKLOAD_PROFILES"
+  desc: "The environment supports workload profiles."
+methods:
+- uid: "com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode.fromString(java.lang.String)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode.fromString(String name)"
+  name: "fromString(String name)"
+  nameWithType: "ManagedEnvironmentMode.fromString(String name)"
+  summary: "Creates or finds a Managed<wbr>Environment<wbr>Mode from its string representation."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "a name to look for."
+    name: "name"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public static ManagedEnvironmentMode fromString(String name)"
+  desc: "Creates or finds a ManagedEnvironmentMode from its string representation."
+  returns:
+    description: "the corresponding ManagedEnvironmentMode."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode?alt=com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode&text=ManagedEnvironmentMode\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode.values()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode.values()"
+  name: "values()"
+  nameWithType: "ManagedEnvironmentMode.values()"
+  summary: "Gets known Managed<wbr>Environment<wbr>Mode values."
+  modifiers:
+  - "static"
+  syntax: "public static Collection<ManagedEnvironmentMode> values()"
+  desc: "Gets known ManagedEnvironmentMode values."
+  returns:
+    description: "known ManagedEnvironmentMode values."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html\">Collection</a>&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode?alt=com.azure.resourcemanager.appcontainers.models.ManagedEnvironmentMode&text=ManagedEnvironmentMode\" data-throw-if-not-resolved=\"False\" />&gt;"
+type: "class"
+desc: "Mode of the managed environment."
+metadata: {}
+package: "com.azure.resourcemanager.appcontainers.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

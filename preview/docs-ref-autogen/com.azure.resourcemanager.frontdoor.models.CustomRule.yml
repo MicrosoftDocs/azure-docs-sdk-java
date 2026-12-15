@@ -20,7 +20,7 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **CustomRule**"
+syntax: "public final class **CustomRule**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.frontdoor.models.CustomRule?alt=com.azure.resourcemanager.frontdoor.models.CustomRule&text=CustomRule\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
 - uid: "com.azure.resourcemanager.frontdoor.models.CustomRule.CustomRule()"
   fullName: "com.azure.resourcemanager.frontdoor.models.CustomRule.CustomRule()"
@@ -50,6 +50,35 @@ methods:
   returns:
     description: "the enabledState value."
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.CustomRuleEnabledState?alt=com.azure.resourcemanager.frontdoor.models.CustomRuleEnabledState&text=CustomRuleEnabledState\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.frontdoor.models.CustomRule.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.frontdoor.models.CustomRule.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "CustomRule.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Custom<wbr>Rule from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static CustomRule fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If the deserialized JSON object was missing any required properties."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of CustomRule from the JsonReader."
+  returns:
+    description: "An instance of CustomRule if the JsonReader was pointing to an instance of it, or null if it was pointing\n to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.CustomRule?alt=com.azure.resourcemanager.frontdoor.models.CustomRule&text=CustomRule\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.frontdoor.models.CustomRule.groupBy()"
+  fullName: "com.azure.resourcemanager.frontdoor.models.CustomRule.groupBy()"
+  name: "groupBy()"
+  nameWithType: "CustomRule.groupBy()"
+  summary: "Get the group<wbr>By property: Describes the list of variables to group the rate limit requests."
+  syntax: "public List<GroupByVariable> groupBy()"
+  desc: "Get the groupBy property: Describes the list of variables to group the rate limit requests."
+  returns:
+    description: "the groupBy value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.frontdoor.models.GroupByVariable?alt=com.azure.resourcemanager.frontdoor.models.GroupByVariable&text=GroupByVariable\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.frontdoor.models.CustomRule.matchConditions()"
   fullName: "com.azure.resourcemanager.frontdoor.models.CustomRule.matchConditions()"
   name: "matchConditions()"
@@ -110,6 +139,18 @@ methods:
   returns:
     description: "the ruleType value."
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.RuleType?alt=com.azure.resourcemanager.frontdoor.models.RuleType&text=RuleType\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.frontdoor.models.CustomRule.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.frontdoor.models.CustomRule.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "CustomRule.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.frontdoor.models.CustomRule.validate()"
   fullName: "com.azure.resourcemanager.frontdoor.models.CustomRule.validate()"
   name: "validate()"
@@ -142,6 +183,20 @@ methods:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.CustomRuleEnabledState?alt=com.azure.resourcemanager.frontdoor.models.CustomRuleEnabledState&text=CustomRuleEnabledState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public CustomRule withEnabledState(CustomRuleEnabledState enabledState)"
   desc: "Set the enabledState property: Describes if the custom rule is in enabled or disabled state. Defaults to Enabled if not specified."
+  returns:
+    description: "the CustomRule object itself."
+    type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.CustomRule?alt=com.azure.resourcemanager.frontdoor.models.CustomRule&text=CustomRule\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.frontdoor.models.CustomRule.withGroupBy(java.util.List<com.azure.resourcemanager.frontdoor.models.GroupByVariable>)"
+  fullName: "com.azure.resourcemanager.frontdoor.models.CustomRule.withGroupBy(List<GroupByVariable> groupBy)"
+  name: "withGroupBy(List<GroupByVariable> groupBy)"
+  nameWithType: "CustomRule.withGroupBy(List<GroupByVariable> groupBy)"
+  summary: "Set the group<wbr>By property: Describes the list of variables to group the rate limit requests."
+  parameters:
+  - description: "the groupBy value to set."
+    name: "groupBy"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.frontdoor.models.GroupByVariable?alt=com.azure.resourcemanager.frontdoor.models.GroupByVariable&text=GroupByVariable\" data-throw-if-not-resolved=\"False\" />&gt;"
+  syntax: "public CustomRule withGroupBy(List<GroupByVariable> groupBy)"
+  desc: "Set the groupBy property: Describes the list of variables to group the rate limit requests."
   returns:
     description: "the CustomRule object itself."
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.CustomRule?alt=com.azure.resourcemanager.frontdoor.models.CustomRule&text=CustomRule\" data-throw-if-not-resolved=\"False\" />"
@@ -231,6 +286,8 @@ methods:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.CustomRule?alt=com.azure.resourcemanager.frontdoor.models.CustomRule&text=CustomRule\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Defines contents of a web application rule."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.frontdoor.models.CustomRule?alt=com.azure.resourcemanager.frontdoor.models.CustomRule&text=CustomRule\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.frontdoor.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.2.0-alpha.20261214.1

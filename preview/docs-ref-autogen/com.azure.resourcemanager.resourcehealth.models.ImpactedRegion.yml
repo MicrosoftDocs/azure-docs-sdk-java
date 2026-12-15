@@ -21,14 +21,6 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **ImpactedRegion**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.resourcehealth.models.ImpactedRegion?alt=com.azure.resourcemanager.resourcehealth.models.ImpactedRegion&text=ImpactedRegion\" data-throw-if-not-resolved=\"False\" />&gt;"
-constructors:
-- uid: "com.azure.resourcemanager.resourcehealth.models.ImpactedRegion.ImpactedRegion()"
-  fullName: "com.azure.resourcemanager.resourcehealth.models.ImpactedRegion.ImpactedRegion()"
-  name: "ImpactedRegion()"
-  nameWithType: "ImpactedRegion.ImpactedRegion()"
-  summary: "Creates an instance of Impacted<wbr>Region class."
-  syntax: "public ImpactedRegion()"
-  desc: "Creates an instance of ImpactedRegion class."
 methods:
 - uid: "com.azure.resourcemanager.resourcehealth.models.ImpactedRegion.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.resourcehealth.models.ImpactedRegion.fromJson(JsonReader jsonReader)"
@@ -81,45 +73,10 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.resourcehealth.models.ImpactedRegion.validate()"
-  fullName: "com.azure.resourcemanager.resourcehealth.models.ImpactedRegion.validate()"
-  name: "validate()"
-  nameWithType: "ImpactedRegion.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.resourcehealth.models.ImpactedRegion.withId(java.lang.String)"
-  fullName: "com.azure.resourcemanager.resourcehealth.models.ImpactedRegion.withId(String id)"
-  name: "withId(String id)"
-  nameWithType: "ImpactedRegion.withId(String id)"
-  summary: "Set the id property: The impacted region id."
-  parameters:
-  - description: "the id value to set."
-    name: "id"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  syntax: "public ImpactedRegion withId(String id)"
-  desc: "Set the id property: The impacted region id."
-  returns:
-    description: "the ImpactedRegion object itself."
-    type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.ImpactedRegion?alt=com.azure.resourcemanager.resourcehealth.models.ImpactedRegion&text=ImpactedRegion\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.resourcehealth.models.ImpactedRegion.withName(java.lang.String)"
-  fullName: "com.azure.resourcemanager.resourcehealth.models.ImpactedRegion.withName(String name)"
-  name: "withName(String name)"
-  nameWithType: "ImpactedRegion.withName(String name)"
-  summary: "Set the name property: The impacted region name."
-  parameters:
-  - description: "the name value to set."
-    name: "name"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  syntax: "public ImpactedRegion withName(String name)"
-  desc: "Set the name property: The impacted region name."
-  returns:
-    description: "the ImpactedRegion object itself."
-    type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.ImpactedRegion?alt=com.azure.resourcemanager.resourcehealth.models.ImpactedRegion&text=ImpactedRegion\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Object of impacted region."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.resourcehealth.models.ImpactedRegion?alt=com.azure.resourcemanager.resourcehealth.models.ImpactedRegion&text=ImpactedRegion\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.resourcehealth.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.2.0-alpha.20261214.1

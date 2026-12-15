@@ -3,7 +3,7 @@ uid: "com.azure.resourcemanager.loganalytics.models.TableSubTypeEnum"
 fullName: "com.azure.resourcemanager.loganalytics.models.TableSubTypeEnum"
 name: "TableSubTypeEnum"
 nameWithType: "TableSubTypeEnum"
-summary: "Defines values for Table<wbr>Sub<wbr>Type<wbr>Enum."
+summary: "The subtype describes what APIs can be used to interact with the table, and what features are available against it."
 inheritances:
 - "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
 - "<xref href=\"com.azure.core.util.ExpandableStringEnum?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
@@ -13,6 +13,7 @@ inheritedClassMethods:
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>fromString(java.lang.String,java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>fromString&text=<T>fromString\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>values(java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>values&text=<T>values\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.equals(java.lang.Object)?alt=com.azure.core.util.ExpandableStringEnum.equals&text=equals\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.getValue()?alt=com.azure.core.util.ExpandableStringEnum.getValue&text=getValue\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.hashCode()?alt=com.azure.core.util.ExpandableStringEnum.hashCode&text=hashCode\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.toString()?alt=com.azure.core.util.ExpandableStringEnum.toString&text=toString\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
@@ -31,44 +32,48 @@ constructors:
   fullName: "com.azure.resourcemanager.loganalytics.models.TableSubTypeEnum.TableSubTypeEnum()"
   name: "TableSubTypeEnum()"
   nameWithType: "TableSubTypeEnum.TableSubTypeEnum()"
-  syntax: "public TableSubTypeEnum()"
+  summary: "Creates a new instance of Table<wbr>Sub<wbr>Type<wbr>Enum value."
+  deprecatedTag: "Use the <xref uid=\"com.azure.resourcemanager.loganalytics.models.TableSubTypeEnum.fromString(java.lang.String)\" data-throw-if-not-resolved=\"false\" data-raw-source=\"#fromString(String)\"></xref> factory method."
+  syntax: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Deprecated.html\">@Deprecated</a></br>public TableSubTypeEnum()"
+  desc: "Creates a new instance of TableSubTypeEnum value."
+  hasDeprecatedTag: true
 fields:
 - uid: "com.azure.resourcemanager.loganalytics.models.TableSubTypeEnum.ANY"
   fullName: "com.azure.resourcemanager.loganalytics.models.TableSubTypeEnum.ANY"
   name: "ANY"
   nameWithType: "TableSubTypeEnum.ANY"
-  summary: "Static value Any for Table<wbr>Sub<wbr>Type<wbr>Enum."
+  summary: "The default subtype with which built-in tables are created."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.loganalytics.models.TableSubTypeEnum?alt=com.azure.resourcemanager.loganalytics.models.TableSubTypeEnum&text=TableSubTypeEnum\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final TableSubTypeEnum ANY"
-  desc: "Static value Any for TableSubTypeEnum."
+  desc: "The default subtype with which built-in tables are created."
 - uid: "com.azure.resourcemanager.loganalytics.models.TableSubTypeEnum.CLASSIC"
   fullName: "com.azure.resourcemanager.loganalytics.models.TableSubTypeEnum.CLASSIC"
   name: "CLASSIC"
   nameWithType: "TableSubTypeEnum.CLASSIC"
-  summary: "Static value Classic for Table<wbr>Sub<wbr>Type<wbr>Enum."
+  summary: "Indicates a table created through the Data Collector API or with the custom logs feature of the MMA agent, or any table against which Custom Fields were created."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.loganalytics.models.TableSubTypeEnum?alt=com.azure.resourcemanager.loganalytics.models.TableSubTypeEnum&text=TableSubTypeEnum\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final TableSubTypeEnum CLASSIC"
-  desc: "Static value Classic for TableSubTypeEnum."
+  desc: "Indicates a table created through the Data Collector API or with the custom logs feature of the MMA agent, or any table against which Custom Fields were created."
 - uid: "com.azure.resourcemanager.loganalytics.models.TableSubTypeEnum.DATA_COLLECTION_RULE_BASED"
   fullName: "com.azure.resourcemanager.loganalytics.models.TableSubTypeEnum.DATA_COLLECTION_RULE_BASED"
   name: "DATA_COLLECTION_RULE_BASED"
   nameWithType: "TableSubTypeEnum.DATA_COLLECTION_RULE_BASED"
-  summary: "Static value Data<wbr>Collection<wbr>Rule<wbr>Based for Table<wbr>Sub<wbr>Type<wbr>Enum."
+  summary: "A table eligible to have data sent into it via any of the means supported by Data Collection Rules: the Data Collection Endpoint API, ingestion-time transformations, or any other mechanism provided by Data Collection Rules."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.loganalytics.models.TableSubTypeEnum?alt=com.azure.resourcemanager.loganalytics.models.TableSubTypeEnum&text=TableSubTypeEnum\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final TableSubTypeEnum DATA_COLLECTION_RULE_BASED"
-  desc: "Static value DataCollectionRuleBased for TableSubTypeEnum."
+  desc: "A table eligible to have data sent into it via any of the means supported by Data Collection Rules: the Data Collection Endpoint API, ingestion-time transformations, or any other mechanism provided by Data Collection Rules."
 methods:
 - uid: "com.azure.resourcemanager.loganalytics.models.TableSubTypeEnum.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.loganalytics.models.TableSubTypeEnum.fromString(String name)"
@@ -99,7 +104,7 @@ methods:
     description: "known TableSubTypeEnum values."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html\">Collection</a>&lt;<xref href=\"com.azure.resourcemanager.loganalytics.models.TableSubTypeEnum?alt=com.azure.resourcemanager.loganalytics.models.TableSubTypeEnum&text=TableSubTypeEnum\" data-throw-if-not-resolved=\"False\" />&gt;"
 type: "class"
-desc: "Defines values for TableSubTypeEnum."
+desc: "The subtype describes what APIs can be used to interact with the table, and what features are available against it."
 metadata: {}
 package: "com.azure.resourcemanager.loganalytics.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-loganalytics:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-loganalytics:2.4.0-alpha.20261214.1

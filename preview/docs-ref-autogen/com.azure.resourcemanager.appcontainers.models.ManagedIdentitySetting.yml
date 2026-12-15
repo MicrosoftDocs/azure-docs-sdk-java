@@ -64,11 +64,11 @@ methods:
   name: "lifecycle()"
   nameWithType: "ManagedIdentitySetting.lifecycle()"
   summary: "Get the lifecycle property: Use to select the lifecycle stages of a Session Pool during which the Managed Identity should be available."
-  syntax: "public IdentitySettingsLifeCycle lifecycle()"
+  syntax: "public SessionPoolIdentityLifeCycle lifecycle()"
   desc: "Get the lifecycle property: Use to select the lifecycle stages of a Session Pool during which the Managed Identity should be available."
   returns:
     description: "the lifecycle value."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle?alt=com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle&text=IdentitySettingsLifeCycle\" data-throw-if-not-resolved=\"False\" />"
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.SessionPoolIdentityLifeCycle?alt=com.azure.resourcemanager.appcontainers.models.SessionPoolIdentityLifeCycle&text=SessionPoolIdentityLifeCycle\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.appcontainers.models.ManagedIdentitySetting.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.appcontainers.models.ManagedIdentitySetting.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -81,13 +81,6 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.ManagedIdentitySetting.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.ManagedIdentitySetting.validate()"
-  name: "validate()"
-  nameWithType: "ManagedIdentitySetting.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.appcontainers.models.ManagedIdentitySetting.withIdentity(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.ManagedIdentitySetting.withIdentity(String identity)"
   name: "withIdentity(String identity)"
@@ -102,16 +95,16 @@ methods:
   returns:
     description: "the ManagedIdentitySetting object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ManagedIdentitySetting?alt=com.azure.resourcemanager.appcontainers.models.ManagedIdentitySetting&text=ManagedIdentitySetting\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.ManagedIdentitySetting.withLifecycle(com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle)"
-  fullName: "com.azure.resourcemanager.appcontainers.models.ManagedIdentitySetting.withLifecycle(IdentitySettingsLifeCycle lifecycle)"
-  name: "withLifecycle(IdentitySettingsLifeCycle lifecycle)"
-  nameWithType: "ManagedIdentitySetting.withLifecycle(IdentitySettingsLifeCycle lifecycle)"
+- uid: "com.azure.resourcemanager.appcontainers.models.ManagedIdentitySetting.withLifecycle(com.azure.resourcemanager.appcontainers.models.SessionPoolIdentityLifeCycle)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.ManagedIdentitySetting.withLifecycle(SessionPoolIdentityLifeCycle lifecycle)"
+  name: "withLifecycle(SessionPoolIdentityLifeCycle lifecycle)"
+  nameWithType: "ManagedIdentitySetting.withLifecycle(SessionPoolIdentityLifeCycle lifecycle)"
   summary: "Set the lifecycle property: Use to select the lifecycle stages of a Session Pool during which the Managed Identity should be available."
   parameters:
   - description: "the lifecycle value to set."
     name: "lifecycle"
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle?alt=com.azure.resourcemanager.appcontainers.models.IdentitySettingsLifeCycle&text=IdentitySettingsLifeCycle\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public ManagedIdentitySetting withLifecycle(IdentitySettingsLifeCycle lifecycle)"
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.SessionPoolIdentityLifeCycle?alt=com.azure.resourcemanager.appcontainers.models.SessionPoolIdentityLifeCycle&text=SessionPoolIdentityLifeCycle\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public ManagedIdentitySetting withLifecycle(SessionPoolIdentityLifeCycle lifecycle)"
   desc: "Set the lifecycle property: Use to select the lifecycle stages of a Session Pool during which the Managed Identity should be available."
   returns:
     description: "the ManagedIdentitySetting object itself."
@@ -122,4 +115,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.ManagedIdentitySetting?alt=com.azure.resourcemanager.appcontainers.models.ManagedIdentitySetting&text=ManagedIdentitySetting\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

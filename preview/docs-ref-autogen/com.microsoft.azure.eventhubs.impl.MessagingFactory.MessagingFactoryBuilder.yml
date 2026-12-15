@@ -1,0 +1,109 @@
+### YamlMime:JavaType
+uid: "com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder"
+fullName: "com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder"
+name: "MessagingFactory.MessagingFactoryBuilder"
+nameWithType: "MessagingFactory.MessagingFactoryBuilder"
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public static class **MessagingFactory.MessagingFactoryBuilder**"
+constructors:
+- uid: "com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder.MessagingFactoryBuilder(java.lang.String,com.microsoft.azure.eventhubs.ITokenProvider,java.util.concurrent.ScheduledExecutorService)"
+  fullName: "com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder.MessagingFactoryBuilder(String hostname, ITokenProvider tokenProvider, ScheduledExecutorService executor)"
+  name: "MessagingFactoryBuilder(String hostname, ITokenProvider tokenProvider, ScheduledExecutorService executor)"
+  nameWithType: "MessagingFactory.MessagingFactoryBuilder.MessagingFactoryBuilder(String hostname, ITokenProvider tokenProvider, ScheduledExecutorService executor)"
+  parameters:
+  - name: "hostname"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - name: "tokenProvider"
+    type: "<xref href=\"com.microsoft.azure.eventhubs.ITokenProvider?alt=com.microsoft.azure.eventhubs.ITokenProvider&text=ITokenProvider\" data-throw-if-not-resolved=\"False\" />"
+  - name: "executor"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/ScheduledExecutorService.html\">ScheduledExecutorService</a>"
+  syntax: "public MessagingFactoryBuilder(String hostname, ITokenProvider tokenProvider, ScheduledExecutorService executor)"
+methods:
+- uid: "com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder.build()"
+  fullName: "com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder.build()"
+  name: "build()"
+  nameWithType: "MessagingFactory.MessagingFactoryBuilder.build()"
+  syntax: "public CompletableFuture<MessagingFactory> build()"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/CompletableFuture.html\">CompletableFuture</a>&lt;<xref href=\"com.microsoft.azure.eventhubs.impl.MessagingFactory?alt=com.microsoft.azure.eventhubs.impl.MessagingFactory&text=MessagingFactory\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder.setOperationTimeout(java.time.Duration)"
+  fullName: "com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder.setOperationTimeout(Duration operationTimeout)"
+  name: "setOperationTimeout(Duration operationTimeout)"
+  nameWithType: "MessagingFactory.MessagingFactoryBuilder.setOperationTimeout(Duration operationTimeout)"
+  parameters:
+  - name: "operationTimeout"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/time/Duration.html\">Duration</a>"
+  syntax: "public MessagingFactory.MessagingFactoryBuilder setOperationTimeout(Duration operationTimeout)"
+  returns:
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder?alt=com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder&text=MessagingFactoryBuilder\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder.setProxyConfiguration(com.microsoft.azure.eventhubs.ProxyConfiguration)"
+  fullName: "com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder.setProxyConfiguration(ProxyConfiguration proxyConfiguration)"
+  name: "setProxyConfiguration(ProxyConfiguration proxyConfiguration)"
+  nameWithType: "MessagingFactory.MessagingFactoryBuilder.setProxyConfiguration(ProxyConfiguration proxyConfiguration)"
+  parameters:
+  - name: "proxyConfiguration"
+    type: "<xref href=\"com.microsoft.azure.eventhubs.ProxyConfiguration?alt=com.microsoft.azure.eventhubs.ProxyConfiguration&text=ProxyConfiguration\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public MessagingFactory.MessagingFactoryBuilder setProxyConfiguration(ProxyConfiguration proxyConfiguration)"
+  returns:
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder?alt=com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder&text=MessagingFactoryBuilder\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder.setReactorFactory(com.microsoft.azure.eventhubs.impl.MessagingFactory.ReactorFactory)"
+  fullName: "com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder.setReactorFactory(MessagingFactory.ReactorFactory reactorFactory)"
+  name: "setReactorFactory(MessagingFactory.ReactorFactory reactorFactory)"
+  nameWithType: "MessagingFactory.MessagingFactoryBuilder.setReactorFactory(MessagingFactory.ReactorFactory reactorFactory)"
+  parameters:
+  - name: "reactorFactory"
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.MessagingFactory.ReactorFactory?alt=com.microsoft.azure.eventhubs.impl.MessagingFactory.ReactorFactory&text=ReactorFactory\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public MessagingFactory.MessagingFactoryBuilder setReactorFactory(MessagingFactory.ReactorFactory reactorFactory)"
+  returns:
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder?alt=com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder&text=MessagingFactoryBuilder\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder.setRetryPolicy(com.microsoft.azure.eventhubs.RetryPolicy)"
+  fullName: "com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder.setRetryPolicy(RetryPolicy retryPolicy)"
+  name: "setRetryPolicy(RetryPolicy retryPolicy)"
+  nameWithType: "MessagingFactory.MessagingFactoryBuilder.setRetryPolicy(RetryPolicy retryPolicy)"
+  parameters:
+  - name: "retryPolicy"
+    type: "<xref href=\"com.microsoft.azure.eventhubs.RetryPolicy?alt=com.microsoft.azure.eventhubs.RetryPolicy&text=RetryPolicy\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public MessagingFactory.MessagingFactoryBuilder setRetryPolicy(RetryPolicy retryPolicy)"
+  returns:
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder?alt=com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder&text=MessagingFactoryBuilder\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder.setTransportType(com.microsoft.azure.eventhubs.TransportType)"
+  fullName: "com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder.setTransportType(TransportType transportType)"
+  name: "setTransportType(TransportType transportType)"
+  nameWithType: "MessagingFactory.MessagingFactoryBuilder.setTransportType(TransportType transportType)"
+  parameters:
+  - name: "transportType"
+    type: "<xref href=\"com.microsoft.azure.eventhubs.TransportType?alt=com.microsoft.azure.eventhubs.TransportType&text=TransportType\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public MessagingFactory.MessagingFactoryBuilder setTransportType(TransportType transportType)"
+  returns:
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder?alt=com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder&text=MessagingFactoryBuilder\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder.setWatchdogTriggerTime(java.time.Duration)"
+  fullName: "com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder.setWatchdogTriggerTime(Duration watchdogTriggerTime)"
+  name: "setWatchdogTriggerTime(Duration watchdogTriggerTime)"
+  nameWithType: "MessagingFactory.MessagingFactoryBuilder.setWatchdogTriggerTime(Duration watchdogTriggerTime)"
+  parameters:
+  - name: "watchdogTriggerTime"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/time/Duration.html\">Duration</a>"
+  syntax: "public MessagingFactory.MessagingFactoryBuilder setWatchdogTriggerTime(Duration watchdogTriggerTime)"
+  returns:
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder?alt=com.microsoft.azure.eventhubs.impl.MessagingFactory.MessagingFactoryBuilder&text=MessagingFactoryBuilder\" data-throw-if-not-resolved=\"False\" />"
+type: "class"
+metadata: {}
+package: "com.microsoft.azure.eventhubs.impl"
+artifact: com.microsoft.azure:azure-eventhubs:3.4.0-alpha.20261214.1

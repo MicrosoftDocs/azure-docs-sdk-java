@@ -78,8 +78,9 @@ interfaces:
 - "com.azure.resourcemanager.security.fluent.SubAssessmentsClient"
 - "com.azure.resourcemanager.security.fluent.TasksClient"
 - "com.azure.resourcemanager.security.fluent.TopologiesClient"
+- "com.azure.resourcemanager.security.fluent.TopologyResourcesClient"
 - "com.azure.resourcemanager.security.fluent.WorkspaceSettingsClient"
 desc: "Package containing the service clients for Security. API spec for Microsoft.Security (Azure Security Center) alerts resource provider."
 metadata: {}
 package: "com.azure.resourcemanager.security.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-security:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-security:1.1.0-alpha.20261214.1

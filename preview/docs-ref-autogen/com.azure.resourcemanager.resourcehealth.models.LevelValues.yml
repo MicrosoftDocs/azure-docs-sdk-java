@@ -42,26 +42,26 @@ fields:
   fullName: "com.azure.resourcemanager.resourcehealth.models.LevelValues.CRITICAL"
   name: "CRITICAL"
   nameWithType: "LevelValues.CRITICAL"
-  summary: "Static value Critical for Level<wbr>Values."
+  summary: "Critical."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.LevelValues?alt=com.azure.resourcemanager.resourcehealth.models.LevelValues&text=LevelValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final LevelValues CRITICAL"
-  desc: "Static value Critical for LevelValues."
+  desc: "Critical."
 - uid: "com.azure.resourcemanager.resourcehealth.models.LevelValues.WARNING"
   fullName: "com.azure.resourcemanager.resourcehealth.models.LevelValues.WARNING"
   name: "WARNING"
   nameWithType: "LevelValues.WARNING"
-  summary: "Static value Warning for Level<wbr>Values."
+  summary: "Warning."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.LevelValues?alt=com.azure.resourcemanager.resourcehealth.models.LevelValues&text=LevelValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final LevelValues WARNING"
-  desc: "Static value Warning for LevelValues."
+  desc: "Warning."
 methods:
 - uid: "com.azure.resourcemanager.resourcehealth.models.LevelValues.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.resourcehealth.models.LevelValues.fromString(String name)"
@@ -95,4 +95,4 @@ type: "class"
 desc: "Level of insight."
 metadata: {}
 package: "com.azure.resourcemanager.resourcehealth.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.2.0-alpha.20261214.1

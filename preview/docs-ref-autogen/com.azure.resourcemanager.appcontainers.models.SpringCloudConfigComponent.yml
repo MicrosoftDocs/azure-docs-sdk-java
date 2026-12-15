@@ -17,7 +17,6 @@ inheritedClassMethods:
   - "<xref href=\"com.azure.resourcemanager.appcontainers.models.JavaComponentProperties.scale()?alt=com.azure.resourcemanager.appcontainers.models.JavaComponentProperties.scale&text=scale\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.appcontainers.models.JavaComponentProperties.serviceBinds()?alt=com.azure.resourcemanager.appcontainers.models.JavaComponentProperties.serviceBinds&text=serviceBinds\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.appcontainers.models.JavaComponentProperties.toJson(com.azure.json.JsonWriter)?alt=com.azure.resourcemanager.appcontainers.models.JavaComponentProperties.toJson&text=toJson\" data-throw-if-not-resolved=\"False\" />"
-  - "<xref href=\"com.azure.resourcemanager.appcontainers.models.JavaComponentProperties.validate()?alt=com.azure.resourcemanager.appcontainers.models.JavaComponentProperties.validate&text=validate\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.appcontainers.models.JavaComponentProperties.withConfigurations(java.util.List<com.azure.resourcemanager.appcontainers.models.JavaComponentConfigurationProperty>)?alt=com.azure.resourcemanager.appcontainers.models.JavaComponentProperties.withConfigurations&text=withConfigurations\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.appcontainers.models.JavaComponentProperties.withScale(com.azure.resourcemanager.appcontainers.models.JavaComponentPropertiesScale)?alt=com.azure.resourcemanager.appcontainers.models.JavaComponentProperties.withScale&text=withScale\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.appcontainers.models.JavaComponentProperties.withServiceBinds(java.util.List<com.azure.resourcemanager.appcontainers.models.JavaComponentServiceBind>)?alt=com.azure.resourcemanager.appcontainers.models.JavaComponentProperties.withServiceBinds&text=withServiceBinds\" data-throw-if-not-resolved=\"False\" />"
@@ -87,14 +86,6 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.SpringCloudConfigComponent.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.SpringCloudConfigComponent.validate()"
-  name: "validate()"
-  nameWithType: "SpringCloudConfigComponent.validate()"
-  summary: "Validates the instance."
-  overridden: "com.azure.resourcemanager.appcontainers.models.JavaComponentProperties.validate()"
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.appcontainers.models.SpringCloudConfigComponent.withConfigurations(java.util.List<com.azure.resourcemanager.appcontainers.models.JavaComponentConfigurationProperty>)"
   fullName: "com.azure.resourcemanager.appcontainers.models.SpringCloudConfigComponent.withConfigurations(List<JavaComponentConfigurationProperty> configurations)"
   name: "withConfigurations(List<JavaComponentConfigurationProperty> configurations)"
@@ -138,4 +129,4 @@ type: "class"
 desc: "Spring Cloud Config properties."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

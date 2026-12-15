@@ -21,14 +21,6 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **ReplicaProperties**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.ReplicaProperties?alt=com.azure.resourcemanager.appcontainers.fluent.models.ReplicaProperties&text=ReplicaProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
-constructors:
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.ReplicaProperties.ReplicaProperties()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.ReplicaProperties.ReplicaProperties()"
-  name: "ReplicaProperties()"
-  nameWithType: "ReplicaProperties.ReplicaProperties()"
-  summary: "Creates an instance of Replica<wbr>Properties class."
-  syntax: "public ReplicaProperties()"
-  desc: "Creates an instance of ReplicaProperties class."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.ReplicaProperties.containers()"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.ReplicaProperties.containers()"
@@ -111,45 +103,10 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.ReplicaProperties.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.ReplicaProperties.validate()"
-  name: "validate()"
-  nameWithType: "ReplicaProperties.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.ReplicaProperties.withContainers(java.util.List<com.azure.resourcemanager.appcontainers.models.ReplicaContainer>)"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.ReplicaProperties.withContainers(List<ReplicaContainer> containers)"
-  name: "withContainers(List<ReplicaContainer> containers)"
-  nameWithType: "ReplicaProperties.withContainers(List<ReplicaContainer> containers)"
-  summary: "Set the containers property: The containers collection under a replica."
-  parameters:
-  - description: "the containers value to set."
-    name: "containers"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.ReplicaContainer?alt=com.azure.resourcemanager.appcontainers.models.ReplicaContainer&text=ReplicaContainer\" data-throw-if-not-resolved=\"False\" />&gt;"
-  syntax: "public ReplicaProperties withContainers(List<ReplicaContainer> containers)"
-  desc: "Set the containers property: The containers collection under a replica."
-  returns:
-    description: "the ReplicaProperties object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.ReplicaProperties?alt=com.azure.resourcemanager.appcontainers.fluent.models.ReplicaProperties&text=ReplicaProperties\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.ReplicaProperties.withInitContainers(java.util.List<com.azure.resourcemanager.appcontainers.models.ReplicaContainer>)"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.ReplicaProperties.withInitContainers(List<ReplicaContainer> initContainers)"
-  name: "withInitContainers(List<ReplicaContainer> initContainers)"
-  nameWithType: "ReplicaProperties.withInitContainers(List<ReplicaContainer> initContainers)"
-  summary: "Set the init<wbr>Containers property: The init containers collection under a replica."
-  parameters:
-  - description: "the initContainers value to set."
-    name: "initContainers"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.ReplicaContainer?alt=com.azure.resourcemanager.appcontainers.models.ReplicaContainer&text=ReplicaContainer\" data-throw-if-not-resolved=\"False\" />&gt;"
-  syntax: "public ReplicaProperties withInitContainers(List<ReplicaContainer> initContainers)"
-  desc: "Set the initContainers property: The init containers collection under a replica."
-  returns:
-    description: "the ReplicaProperties object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.ReplicaProperties?alt=com.azure.resourcemanager.appcontainers.fluent.models.ReplicaProperties&text=ReplicaProperties\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Replica resource specific properties."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.ReplicaProperties?alt=com.azure.resourcemanager.appcontainers.fluent.models.ReplicaProperties&text=ReplicaProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

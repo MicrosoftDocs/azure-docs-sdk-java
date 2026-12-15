@@ -72,4 +72,4 @@ interfaces:
 desc: "Package containing the data models for IotCentralClient. Use this API to manage IoT Central Applications in your Azure subscription."
 metadata: {}
 package: "com.azure.resourcemanager.iotcentral.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-iotcentral:1.1.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-iotcentral:1.1.0-alpha.20261214.1

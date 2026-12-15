@@ -146,4 +146,4 @@ type: "class"
 desc: "Entry point to DataLakeStoreManager. Creates an Azure Data Lake Store account management client."
 metadata: {}
 package: "com.azure.resourcemanager.datalakestore"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datalakestore:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-datalakestore:1.1.0-alpha.20261214.1

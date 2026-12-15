@@ -42,26 +42,26 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.ContainerType.CUSTOM_CONTAINER"
   name: "CUSTOM_CONTAINER"
   nameWithType: "ContainerType.CUSTOM_CONTAINER"
-  summary: "Static value Custom<wbr>Container for Container<wbr>Type."
+  summary: "Custom<wbr>Container."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerType?alt=com.azure.resourcemanager.appcontainers.models.ContainerType&text=ContainerType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ContainerType CUSTOM_CONTAINER"
-  desc: "Static value CustomContainer for ContainerType."
+  desc: "CustomContainer."
 - uid: "com.azure.resourcemanager.appcontainers.models.ContainerType.PYTHON_LTS"
   fullName: "com.azure.resourcemanager.appcontainers.models.ContainerType.PYTHON_LTS"
   name: "PYTHON_LTS"
   nameWithType: "ContainerType.PYTHON_LTS"
-  summary: "Static value PythonLTS for Container<wbr>Type."
+  summary: "PythonLTS."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerType?alt=com.azure.resourcemanager.appcontainers.models.ContainerType&text=ContainerType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ContainerType PYTHON_LTS"
-  desc: "Static value PythonLTS for ContainerType."
+  desc: "PythonLTS."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.ContainerType.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.ContainerType.fromString(String name)"
@@ -92,7 +92,7 @@ methods:
     description: "known ContainerType values."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html\">Collection</a>&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerType?alt=com.azure.resourcemanager.appcontainers.models.ContainerType&text=ContainerType\" data-throw-if-not-resolved=\"False\" />&gt;"
 type: "class"
-desc: "The container type of the sessions."
+desc: "The container type of the sessions. You can use your own container to build the session pool, or you can use a predefined container to run workload with specific language."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

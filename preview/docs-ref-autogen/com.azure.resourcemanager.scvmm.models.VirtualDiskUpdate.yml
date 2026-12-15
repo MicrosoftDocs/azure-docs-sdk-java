@@ -3,7 +3,7 @@ uid: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate"
 fullName: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate"
 name: "VirtualDiskUpdate"
 nameWithType: "VirtualDiskUpdate"
-summary: "Virtual disk model."
+summary: "Virtual Disk Update model."
 inheritances:
 - "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
 inheritedClassMethods:
@@ -20,13 +20,15 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **VirtualDiskUpdate**"
+syntax: "public final class **VirtualDiskUpdate**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate?alt=com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate&text=VirtualDiskUpdate\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
 - uid: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate.VirtualDiskUpdate()"
   fullName: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate.VirtualDiskUpdate()"
   name: "VirtualDiskUpdate()"
   nameWithType: "VirtualDiskUpdate.VirtualDiskUpdate()"
+  summary: "Creates an instance of Virtual<wbr>Disk<wbr>Update class."
   syntax: "public VirtualDiskUpdate()"
+  desc: "Creates an instance of VirtualDiskUpdate class."
 methods:
 - uid: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate.bus()"
   fullName: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate.bus()"
@@ -68,6 +70,25 @@ methods:
   returns:
     description: "the diskSizeGB value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
+- uid: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "VirtualDiskUpdate.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Virtual<wbr>Disk<wbr>Update from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static VirtualDiskUpdate fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the VirtualDiskUpdate."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of VirtualDiskUpdate from the JsonReader."
+  returns:
+    description: "An instance of VirtualDiskUpdate if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate?alt=com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate&text=VirtualDiskUpdate\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate.lun()"
   fullName: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate.lun()"
   name: "lun()"
@@ -88,16 +109,28 @@ methods:
   returns:
     description: "the name value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate.storageQoSPolicy()"
-  fullName: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate.storageQoSPolicy()"
-  name: "storageQoSPolicy()"
-  nameWithType: "VirtualDiskUpdate.storageQoSPolicy()"
-  summary: "Get the storage<wbr>QoSPolicy property: The QoS policy for the disk."
-  syntax: "public StorageQoSPolicyDetails storageQoSPolicy()"
-  desc: "Get the storageQoSPolicy property: The QoS policy for the disk."
+- uid: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate.storageQosPolicy()"
+  fullName: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate.storageQosPolicy()"
+  name: "storageQosPolicy()"
+  nameWithType: "VirtualDiskUpdate.storageQosPolicy()"
+  summary: "Get the storage<wbr>Qos<wbr>Policy property: The QoS policy for the disk."
+  syntax: "public StorageQosPolicyDetails storageQosPolicy()"
+  desc: "Get the storageQosPolicy property: The QoS policy for the disk."
   returns:
-    description: "the storageQoSPolicy value."
-    type: "<xref href=\"com.azure.resourcemanager.scvmm.models.StorageQoSPolicyDetails?alt=com.azure.resourcemanager.scvmm.models.StorageQoSPolicyDetails&text=StorageQoSPolicyDetails\" data-throw-if-not-resolved=\"False\" />"
+    description: "the storageQosPolicy value."
+    type: "<xref href=\"com.azure.resourcemanager.scvmm.models.StorageQosPolicyDetails?alt=com.azure.resourcemanager.scvmm.models.StorageQosPolicyDetails&text=StorageQosPolicyDetails\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "VirtualDiskUpdate.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate.validate()"
   fullName: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate.validate()"
   name: "validate()"
@@ -199,17 +232,17 @@ methods:
   returns:
     description: "the VirtualDiskUpdate object itself."
     type: "<xref href=\"com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate?alt=com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate&text=VirtualDiskUpdate\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate.withStorageQoSPolicy(com.azure.resourcemanager.scvmm.models.StorageQoSPolicyDetails)"
-  fullName: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate.withStorageQoSPolicy(StorageQoSPolicyDetails storageQoSPolicy)"
-  name: "withStorageQoSPolicy(StorageQoSPolicyDetails storageQoSPolicy)"
-  nameWithType: "VirtualDiskUpdate.withStorageQoSPolicy(StorageQoSPolicyDetails storageQoSPolicy)"
-  summary: "Set the storage<wbr>QoSPolicy property: The QoS policy for the disk."
+- uid: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate.withStorageQosPolicy(com.azure.resourcemanager.scvmm.models.StorageQosPolicyDetails)"
+  fullName: "com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate.withStorageQosPolicy(StorageQosPolicyDetails storageQosPolicy)"
+  name: "withStorageQosPolicy(StorageQosPolicyDetails storageQosPolicy)"
+  nameWithType: "VirtualDiskUpdate.withStorageQosPolicy(StorageQosPolicyDetails storageQosPolicy)"
+  summary: "Set the storage<wbr>Qos<wbr>Policy property: The QoS policy for the disk."
   parameters:
-  - description: "the storageQoSPolicy value to set."
-    name: "storageQoSPolicy"
-    type: "<xref href=\"com.azure.resourcemanager.scvmm.models.StorageQoSPolicyDetails?alt=com.azure.resourcemanager.scvmm.models.StorageQoSPolicyDetails&text=StorageQoSPolicyDetails\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public VirtualDiskUpdate withStorageQoSPolicy(StorageQoSPolicyDetails storageQoSPolicy)"
-  desc: "Set the storageQoSPolicy property: The QoS policy for the disk."
+  - description: "the storageQosPolicy value to set."
+    name: "storageQosPolicy"
+    type: "<xref href=\"com.azure.resourcemanager.scvmm.models.StorageQosPolicyDetails?alt=com.azure.resourcemanager.scvmm.models.StorageQosPolicyDetails&text=StorageQosPolicyDetails\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public VirtualDiskUpdate withStorageQosPolicy(StorageQosPolicyDetails storageQosPolicy)"
+  desc: "Set the storageQosPolicy property: The QoS policy for the disk."
   returns:
     description: "the VirtualDiskUpdate object itself."
     type: "<xref href=\"com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate?alt=com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate&text=VirtualDiskUpdate\" data-throw-if-not-resolved=\"False\" />"
@@ -228,7 +261,9 @@ methods:
     description: "the VirtualDiskUpdate object itself."
     type: "<xref href=\"com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate?alt=com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate&text=VirtualDiskUpdate\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
-desc: "Virtual disk model."
+desc: "Virtual Disk Update model."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate?alt=com.azure.resourcemanager.scvmm.models.VirtualDiskUpdate&text=VirtualDiskUpdate\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.scvmm.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-scvmm:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-scvmm:1.1.0-alpha.20261214.1

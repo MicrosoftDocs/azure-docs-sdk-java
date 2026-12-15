@@ -43,6 +43,7 @@ inheritedClassMethods:
   - "<xref href=\"org.springframework.data.mapping.model.BasicPersistentEntity.getName()?alt=org.springframework.data.mapping.model.BasicPersistentEntity.getName&text=getName\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"org.springframework.data.mapping.model.BasicPersistentEntity.getPersistentProperties(java.lang.Class<? extends java.lang.annotation.Annotation>)?alt=org.springframework.data.mapping.model.BasicPersistentEntity.getPersistentProperties&text=getPersistentProperties\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"org.springframework.data.mapping.model.BasicPersistentEntity.getPersistentProperty(java.lang.String)?alt=org.springframework.data.mapping.model.BasicPersistentEntity.getPersistentProperty&text=getPersistentProperty\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"org.springframework.data.mapping.model.BasicPersistentEntity.getTransientProperty(java.lang.String)?alt=org.springframework.data.mapping.model.BasicPersistentEntity.getTransientProperty&text=getTransientProperty\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"org.springframework.data.mapping.model.BasicPersistentEntity.getType()?alt=org.springframework.data.mapping.model.BasicPersistentEntity.getType&text=getType\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"org.springframework.data.mapping.model.BasicPersistentEntity.getTypeAlias()?alt=org.springframework.data.mapping.model.BasicPersistentEntity.getTypeAlias&text=getTypeAlias\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"org.springframework.data.mapping.model.BasicPersistentEntity.getTypeInformation()?alt=org.springframework.data.mapping.model.BasicPersistentEntity.getTypeInformation&text=getTypeInformation\" data-throw-if-not-resolved=\"False\" />"
@@ -55,6 +56,7 @@ inheritedClassMethods:
   - "<xref href=\"org.springframework.data.mapping.model.BasicPersistentEntity.isIdProperty(org.springframework.data.mapping.PersistentProperty<?>)?alt=org.springframework.data.mapping.model.BasicPersistentEntity.isIdProperty&text=isIdProperty\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"org.springframework.data.mapping.model.BasicPersistentEntity.isImmutable()?alt=org.springframework.data.mapping.model.BasicPersistentEntity.isImmutable&text=isImmutable\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"org.springframework.data.mapping.model.BasicPersistentEntity.isNew(java.lang.Object)?alt=org.springframework.data.mapping.model.BasicPersistentEntity.isNew&text=isNew\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"org.springframework.data.mapping.model.BasicPersistentEntity.isTransient(java.lang.String)?alt=org.springframework.data.mapping.model.BasicPersistentEntity.isTransient&text=isTransient\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"org.springframework.data.mapping.model.BasicPersistentEntity.isVersionProperty(org.springframework.data.mapping.PersistentProperty<?>)?alt=org.springframework.data.mapping.model.BasicPersistentEntity.isVersionProperty&text=isVersionProperty\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"org.springframework.data.mapping.model.BasicPersistentEntity.iterator()?alt=org.springframework.data.mapping.model.BasicPersistentEntity.iterator&text=iterator\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"org.springframework.data.mapping.model.BasicPersistentEntity.requiresPropertyPopulation()?alt=org.springframework.data.mapping.model.BasicPersistentEntity.requiresPropertyPopulation&text=requiresPropertyPopulation\" data-throw-if-not-resolved=\"False\" />"
@@ -129,4 +131,4 @@ implements:
 - "<xref href=\"org.springframework.context.ApplicationContextAware?alt=org.springframework.context.ApplicationContextAware&text=ApplicationContextAware\" data-throw-if-not-resolved=\"False\" />"
 metadata: {}
 package: "com.azure.spring.data.cosmos.core.mapping"
-artifact: com.azure:azure-spring-data-cosmos:7.0.0-beta.1
+artifact: com.azure:azure-spring-data-cosmos:7.6.0-alpha.20261213.1

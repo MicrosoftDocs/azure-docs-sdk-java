@@ -30,16 +30,6 @@ constructors:
   syntax: "public VolumePatchProperties()"
   desc: "Creates an instance of VolumePatchProperties class."
 methods:
-- uid: "com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties.asyncDirectoryDelete()"
-  fullName: "com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties.asyncDirectoryDelete()"
-  name: "asyncDirectoryDelete()"
-  nameWithType: "VolumePatchProperties.asyncDirectoryDelete()"
-  summary: "Get the async<wbr>Directory<wbr>Delete property: Async Directory Delete configuration for the volume."
-  syntax: "public AsyncDirectoryDelete asyncDirectoryDelete()"
-  desc: "Get the asyncDirectoryDelete property: Async Directory Delete configuration for the volume."
-  returns:
-    description: "the asyncDirectoryDelete value."
-    type: "<xref href=\"com.azure.resourcemanager.netapp.models.AsyncDirectoryDelete?alt=com.azure.resourcemanager.netapp.models.AsyncDirectoryDelete&text=AsyncDirectoryDelete\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties.coolAccess()"
   fullName: "com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties.coolAccess()"
   name: "coolAccess()"
@@ -139,16 +129,6 @@ methods:
   returns:
     description: "An instance of VolumePatchProperties if the JsonReader was pointing to an instance of it, or null if it\n was pointing to JSON null."
     type: "<xref href=\"com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties?alt=com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties&text=VolumePatchProperties\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties.geoNamespaceProperties()"
-  fullName: "com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties.geoNamespaceProperties()"
-  name: "geoNamespaceProperties()"
-  nameWithType: "VolumePatchProperties.geoNamespaceProperties()"
-  summary: "Get the geo<wbr>Namespace<wbr>Properties property: Geographic namespace properties for this volume."
-  syntax: "public VolumePatchNamespaceProperties geoNamespaceProperties()"
-  desc: "Get the geoNamespaceProperties property: Geographic namespace properties for this volume."
-  returns:
-    description: "the geoNamespaceProperties value."
-    type: "<xref href=\"com.azure.resourcemanager.netapp.models.VolumePatchNamespaceProperties?alt=com.azure.resourcemanager.netapp.models.VolumePatchNamespaceProperties&text=VolumePatchNamespaceProperties\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties.isDefaultQuotaEnabled()"
   fullName: "com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties.isDefaultQuotaEnabled()"
   name: "isDefaultQuotaEnabled()"
@@ -257,7 +237,7 @@ methods:
   nameWithType: "VolumePatchProperties.usageThreshold()"
   summary: "Get the usage<wbr>Threshold property: Maximum storage quota allowed for a file system in bytes."
   syntax: "public Long usageThreshold()"
-  desc: "Get the usageThreshold property: Maximum storage quota allowed for a file system in bytes. This is a soft quota used for alerting only. For regular volumes, valid values are in the range 50GiB to 100TiB. For large volumes, valid values are in the range 100TiB to 500TiB, and on an exceptional basis, from to 2400GiB to 2400TiB. For extra large volumes, valid values are in the range 2400GiB to 7200TiB. Values expressed in bytes as multiples of 1 GiB."
+  desc: "Get the usageThreshold property: Maximum storage quota allowed for a file system in bytes. This is a soft quota used for alerting only. For regular volumes, valid values are in the range 50GiB to 100TiB. For large volumes, valid values are in the range 100TiB to 500TiB, and on an exceptional basis, from to 2400GiB to 2400TiB. Values expressed in bytes as multiples of 1 GiB."
   returns:
     description: "the usageThreshold value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Long.html\">Long</a>"
@@ -268,20 +248,6 @@ methods:
   summary: "Validates the instance."
   syntax: "public void validate()"
   desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties.withAsyncDirectoryDelete(com.azure.resourcemanager.netapp.models.AsyncDirectoryDelete)"
-  fullName: "com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties.withAsyncDirectoryDelete(AsyncDirectoryDelete asyncDirectoryDelete)"
-  name: "withAsyncDirectoryDelete(AsyncDirectoryDelete asyncDirectoryDelete)"
-  nameWithType: "VolumePatchProperties.withAsyncDirectoryDelete(AsyncDirectoryDelete asyncDirectoryDelete)"
-  summary: "Set the async<wbr>Directory<wbr>Delete property: Async Directory Delete configuration for the volume."
-  parameters:
-  - description: "the asyncDirectoryDelete value to set."
-    name: "asyncDirectoryDelete"
-    type: "<xref href=\"com.azure.resourcemanager.netapp.models.AsyncDirectoryDelete?alt=com.azure.resourcemanager.netapp.models.AsyncDirectoryDelete&text=AsyncDirectoryDelete\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public VolumePatchProperties withAsyncDirectoryDelete(AsyncDirectoryDelete asyncDirectoryDelete)"
-  desc: "Set the asyncDirectoryDelete property: Async Directory Delete configuration for the volume."
-  returns:
-    description: "the VolumePatchProperties object itself."
-    type: "<xref href=\"com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties?alt=com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties&text=VolumePatchProperties\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties.withCoolAccess(java.lang.Boolean)"
   fullName: "com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties.withCoolAccess(Boolean coolAccess)"
   name: "withCoolAccess(Boolean coolAccess)"
@@ -391,20 +357,6 @@ methods:
     type: "<xref href=\"com.azure.resourcemanager.netapp.models.VolumePatchPropertiesExportPolicy?alt=com.azure.resourcemanager.netapp.models.VolumePatchPropertiesExportPolicy&text=VolumePatchPropertiesExportPolicy\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public VolumePatchProperties withExportPolicy(VolumePatchPropertiesExportPolicy exportPolicy)"
   desc: "Set the exportPolicy property: Set of export policy rules."
-  returns:
-    description: "the VolumePatchProperties object itself."
-    type: "<xref href=\"com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties?alt=com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties&text=VolumePatchProperties\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties.withGeoNamespaceProperties(com.azure.resourcemanager.netapp.models.VolumePatchNamespaceProperties)"
-  fullName: "com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties.withGeoNamespaceProperties(VolumePatchNamespaceProperties geoNamespaceProperties)"
-  name: "withGeoNamespaceProperties(VolumePatchNamespaceProperties geoNamespaceProperties)"
-  nameWithType: "VolumePatchProperties.withGeoNamespaceProperties(VolumePatchNamespaceProperties geoNamespaceProperties)"
-  summary: "Set the geo<wbr>Namespace<wbr>Properties property: Geographic namespace properties for this volume."
-  parameters:
-  - description: "the geoNamespaceProperties value to set."
-    name: "geoNamespaceProperties"
-    type: "<xref href=\"com.azure.resourcemanager.netapp.models.VolumePatchNamespaceProperties?alt=com.azure.resourcemanager.netapp.models.VolumePatchNamespaceProperties&text=VolumePatchNamespaceProperties\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public VolumePatchProperties withGeoNamespaceProperties(VolumePatchNamespaceProperties geoNamespaceProperties)"
-  desc: "Set the geoNamespaceProperties property: Geographic namespace properties for this volume."
   returns:
     description: "the VolumePatchProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties?alt=com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties&text=VolumePatchProperties\" data-throw-if-not-resolved=\"False\" />"
@@ -544,7 +496,7 @@ methods:
     name: "usageThreshold"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Long.html\">Long</a>"
   syntax: "public VolumePatchProperties withUsageThreshold(Long usageThreshold)"
-  desc: "Set the usageThreshold property: Maximum storage quota allowed for a file system in bytes. This is a soft quota used for alerting only. For regular volumes, valid values are in the range 50GiB to 100TiB. For large volumes, valid values are in the range 100TiB to 500TiB, and on an exceptional basis, from to 2400GiB to 2400TiB. For extra large volumes, valid values are in the range 2400GiB to 7200TiB. Values expressed in bytes as multiples of 1 GiB."
+  desc: "Set the usageThreshold property: Maximum storage quota allowed for a file system in bytes. This is a soft quota used for alerting only. For regular volumes, valid values are in the range 50GiB to 100TiB. For large volumes, valid values are in the range 100TiB to 500TiB, and on an exceptional basis, from to 2400GiB to 2400TiB. Values expressed in bytes as multiples of 1 GiB."
   returns:
     description: "the VolumePatchProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties?alt=com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties&text=VolumePatchProperties\" data-throw-if-not-resolved=\"False\" />"
@@ -554,4 +506,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties?alt=com.azure.resourcemanager.netapp.fluent.models.VolumePatchProperties&text=VolumePatchProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.netapp.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-netapp:2.7.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-netapp:2.8.0-alpha.20261214.1

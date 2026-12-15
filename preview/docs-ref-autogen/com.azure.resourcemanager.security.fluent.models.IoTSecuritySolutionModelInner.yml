@@ -422,4 +422,4 @@ type: "class"
 desc: "IoT Security solution configuration and resource information."
 metadata: {}
 package: "com.azure.resourcemanager.security.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-security:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-security:1.1.0-alpha.20261214.1

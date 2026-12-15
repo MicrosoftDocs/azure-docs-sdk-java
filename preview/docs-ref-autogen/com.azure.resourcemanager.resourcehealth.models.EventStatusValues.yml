@@ -42,26 +42,26 @@ fields:
   fullName: "com.azure.resourcemanager.resourcehealth.models.EventStatusValues.ACTIVE"
   name: "ACTIVE"
   nameWithType: "EventStatusValues.ACTIVE"
-  summary: "Static value Active for Event<wbr>Status<wbr>Values."
+  summary: "Active."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventStatusValues?alt=com.azure.resourcemanager.resourcehealth.models.EventStatusValues&text=EventStatusValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final EventStatusValues ACTIVE"
-  desc: "Static value Active for EventStatusValues."
+  desc: "Active."
 - uid: "com.azure.resourcemanager.resourcehealth.models.EventStatusValues.RESOLVED"
   fullName: "com.azure.resourcemanager.resourcehealth.models.EventStatusValues.RESOLVED"
   name: "RESOLVED"
   nameWithType: "EventStatusValues.RESOLVED"
-  summary: "Static value Resolved for Event<wbr>Status<wbr>Values."
+  summary: "Resolved."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventStatusValues?alt=com.azure.resourcemanager.resourcehealth.models.EventStatusValues&text=EventStatusValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final EventStatusValues RESOLVED"
-  desc: "Static value Resolved for EventStatusValues."
+  desc: "Resolved."
 methods:
 - uid: "com.azure.resourcemanager.resourcehealth.models.EventStatusValues.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.resourcehealth.models.EventStatusValues.fromString(String name)"
@@ -95,4 +95,4 @@ type: "class"
 desc: "Current status of event."
 metadata: {}
 package: "com.azure.resourcemanager.resourcehealth.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.2.0-alpha.20261214.1

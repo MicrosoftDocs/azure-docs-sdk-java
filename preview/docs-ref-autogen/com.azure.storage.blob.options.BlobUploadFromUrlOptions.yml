@@ -74,6 +74,16 @@ methods:
   returns:
     description: "<xref uid=\"com.azure.storage.blob.models.BlobHttpHeaders\" data-throw-if-not-resolved=\"false\" data-raw-source=\"BlobHttpHeaders\"></xref>"
     type: "<xref href=\"com.azure.storage.blob.models.BlobHttpHeaders?alt=com.azure.storage.blob.models.BlobHttpHeaders&text=BlobHttpHeaders\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.storage.blob.options.BlobUploadFromUrlOptions.getMetadata()"
+  fullName: "com.azure.storage.blob.options.BlobUploadFromUrlOptions.getMetadata()"
+  name: "getMetadata()"
+  nameWithType: "BlobUploadFromUrlOptions.getMetadata()"
+  summary: "Gets the metadata to associate with the blob."
+  syntax: "public Map<String,String> getMetadata()"
+  desc: "Gets the metadata to associate with the blob."
+  returns:
+    description: "The metadata to associate with the blob."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Map.html\">Map</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>,<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
 - uid: "com.azure.storage.blob.options.BlobUploadFromUrlOptions.getSourceAuthorization()"
   fullName: "com.azure.storage.blob.options.BlobUploadFromUrlOptions.getSourceAuthorization()"
   name: "getSourceAuthorization()"
@@ -224,6 +234,20 @@ methods:
   returns:
     description: "The updated options"
     type: "<xref href=\"com.azure.storage.blob.options.BlobUploadFromUrlOptions?alt=com.azure.storage.blob.options.BlobUploadFromUrlOptions&text=BlobUploadFromUrlOptions\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.storage.blob.options.BlobUploadFromUrlOptions.setMetadata(java.util.Map<java.lang.String,java.lang.String>)"
+  fullName: "com.azure.storage.blob.options.BlobUploadFromUrlOptions.setMetadata(Map<String,String> metadata)"
+  name: "setMetadata(Map<String,String> metadata)"
+  nameWithType: "BlobUploadFromUrlOptions.setMetadata(Map<String,String> metadata)"
+  summary: "Sets the metadata to associate with the blob."
+  parameters:
+  - description: "The metadata to associate with the blob."
+    name: "metadata"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Map.html\">Map</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>,<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
+  syntax: "public BlobUploadFromUrlOptions setMetadata(Map<String,String> metadata)"
+  desc: "Sets the metadata to associate with the blob."
+  returns:
+    description: "The updated options."
+    type: "<xref href=\"com.azure.storage.blob.options.BlobUploadFromUrlOptions?alt=com.azure.storage.blob.options.BlobUploadFromUrlOptions&text=BlobUploadFromUrlOptions\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.storage.blob.options.BlobUploadFromUrlOptions.setSourceAuthorization(com.azure.core.http.HttpAuthorization)"
   fullName: "com.azure.storage.blob.options.BlobUploadFromUrlOptions.setSourceAuthorization(HttpAuthorization sourceAuthorization)"
   name: "setSourceAuthorization(HttpAuthorization sourceAuthorization)"
@@ -312,4 +336,4 @@ type: "class"
 desc: "Extended options that may be passed when uploading a Block Blob from URL."
 metadata: {}
 package: "com.azure.storage.blob.options"
-artifact: com.azure:azure-storage-blob:12.38.0-beta.1
+artifact: com.azure:azure-storage-blob:12.38.0-alpha.20261214.1

@@ -42,26 +42,26 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.Applicability.CUSTOM"
   name: "CUSTOM"
   nameWithType: "Applicability.CUSTOM"
-  summary: "Static value Custom for Applicability."
+  summary: "Custom."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Applicability?alt=com.azure.resourcemanager.appcontainers.models.Applicability&text=Applicability\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final Applicability CUSTOM"
-  desc: "Static value Custom for Applicability."
+  desc: "Custom."
 - uid: "com.azure.resourcemanager.appcontainers.models.Applicability.LOCATION_DEFAULT"
   fullName: "com.azure.resourcemanager.appcontainers.models.Applicability.LOCATION_DEFAULT"
   name: "LOCATION_DEFAULT"
   nameWithType: "Applicability.LOCATION_DEFAULT"
-  summary: "Static value Location<wbr>Default for Applicability."
+  summary: "Location<wbr>Default."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Applicability?alt=com.azure.resourcemanager.appcontainers.models.Applicability&text=Applicability\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final Applicability LOCATION_DEFAULT"
-  desc: "Static value LocationDefault for Applicability."
+  desc: "LocationDefault."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.Applicability.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.Applicability.fromString(String name)"
@@ -95,4 +95,4 @@ type: "class"
 desc: "indicates whether the profile is default for the location."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

@@ -17,13 +17,13 @@ methods:
   - description: "The extended location."
     name: "extendedLocation"
     type: "<xref href=\"com.azure.resourcemanager.scvmm.models.ExtendedLocation?alt=com.azure.resourcemanager.scvmm.models.ExtendedLocation&text=ExtendedLocation\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract VmmServer.DefinitionStages.WithFqdn withExtendedLocation(ExtendedLocation extendedLocation)"
+  syntax: "public abstract VmmServer.DefinitionStages.WithCreate withExtendedLocation(ExtendedLocation extendedLocation)"
   desc: "Specifies the extendedLocation property: The extended location.."
   returns:
     description: "the next definition stage."
-    type: "<xref href=\"com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithFqdn?alt=com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithFqdn&text=WithFqdn\" data-throw-if-not-resolved=\"False\" />"
+    type: "<xref href=\"com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.scvmm.models.VmmServer.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
 type: "interface"
 desc: "The stage of the VmmServer definition allowing to specify extendedLocation."
 metadata: {}
 package: "com.azure.resourcemanager.scvmm.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-scvmm:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-scvmm:1.1.0-alpha.20261214.1

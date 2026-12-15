@@ -42,38 +42,38 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.ContainerAppContainerRunningState.RUNNING"
   name: "RUNNING"
   nameWithType: "ContainerAppContainerRunningState.RUNNING"
-  summary: "Static value Running for Container<wbr>App<wbr>Container<wbr>Running<wbr>State."
+  summary: "Running."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerAppContainerRunningState?alt=com.azure.resourcemanager.appcontainers.models.ContainerAppContainerRunningState&text=ContainerAppContainerRunningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ContainerAppContainerRunningState RUNNING"
-  desc: "Static value Running for ContainerAppContainerRunningState."
+  desc: "Running."
 - uid: "com.azure.resourcemanager.appcontainers.models.ContainerAppContainerRunningState.TERMINATED"
   fullName: "com.azure.resourcemanager.appcontainers.models.ContainerAppContainerRunningState.TERMINATED"
   name: "TERMINATED"
   nameWithType: "ContainerAppContainerRunningState.TERMINATED"
-  summary: "Static value Terminated for Container<wbr>App<wbr>Container<wbr>Running<wbr>State."
+  summary: "Terminated."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerAppContainerRunningState?alt=com.azure.resourcemanager.appcontainers.models.ContainerAppContainerRunningState&text=ContainerAppContainerRunningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ContainerAppContainerRunningState TERMINATED"
-  desc: "Static value Terminated for ContainerAppContainerRunningState."
+  desc: "Terminated."
 - uid: "com.azure.resourcemanager.appcontainers.models.ContainerAppContainerRunningState.WAITING"
   fullName: "com.azure.resourcemanager.appcontainers.models.ContainerAppContainerRunningState.WAITING"
   name: "WAITING"
   nameWithType: "ContainerAppContainerRunningState.WAITING"
-  summary: "Static value Waiting for Container<wbr>App<wbr>Container<wbr>Running<wbr>State."
+  summary: "Waiting."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerAppContainerRunningState?alt=com.azure.resourcemanager.appcontainers.models.ContainerAppContainerRunningState&text=ContainerAppContainerRunningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ContainerAppContainerRunningState WAITING"
-  desc: "Static value Waiting for ContainerAppContainerRunningState."
+  desc: "Waiting."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.ContainerAppContainerRunningState.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.ContainerAppContainerRunningState.fromString(String name)"
@@ -107,4 +107,4 @@ type: "class"
 desc: "Current running state of the container."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

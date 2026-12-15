@@ -46,11 +46,11 @@ methods:
   name: "getAdditionalProperties()"
   nameWithType: "LivenessResponseBody.getAdditionalProperties()"
   summary: "Get the additional<wbr>Properties property: The response body of detect liveness API call."
-  syntax: "public Map<String,Object> getAdditionalProperties()"
+  syntax: "public Map<String,BinaryData> getAdditionalProperties()"
   desc: "Get the additionalProperties property: The response body of detect liveness API call."
   returns:
     description: "the additionalProperties value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Map.html\">Map</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>,<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>&gt;"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Map.html\">Map</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>,<xref href=\"com.azure.core.util.BinaryData?alt=com.azure.core.util.BinaryData&text=BinaryData\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.ai.vision.face.models.LivenessResponseBody.getLivenessDecision()"
   fullName: "com.azure.ai.vision.face.models.LivenessResponseBody.getLivenessDecision()"
   name: "getLivenessDecision()"
@@ -109,4 +109,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.vision.face.models.LivenessResponseBody?alt=com.azure.ai.vision.face.models.LivenessResponseBody&text=LivenessResponseBody\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.ai.vision.face.models"
-artifact: com.azure:azure-ai-vision-face:1.0.0-beta.2
+artifact: com.azure:azure-ai-vision-face:1.0.0-alpha.20261214.1

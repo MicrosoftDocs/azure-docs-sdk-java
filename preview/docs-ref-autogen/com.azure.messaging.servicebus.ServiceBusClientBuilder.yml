@@ -213,6 +213,16 @@ methods:
   returns:
     description: "A new instance of <xref uid=\"\" data-throw-if-not-resolved=\"false\" data-raw-source=\"ServiceBusProcessorClientBuilder\"></xref>."
     type: "<xref href=\"com.azure.messaging.servicebus.ServiceBusClientBuilder.ServiceBusProcessorClientBuilder?alt=com.azure.messaging.servicebus.ServiceBusClientBuilder.ServiceBusProcessorClientBuilder&text=ServiceBusProcessorClientBuilder\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.messaging.servicebus.ServiceBusClientBuilder.processorAsync()"
+  fullName: "com.azure.messaging.servicebus.ServiceBusClientBuilder.processorAsync()"
+  name: "processorAsync()"
+  nameWithType: "ServiceBusClientBuilder.processorAsync()"
+  summary: "A new instance of <xref uid=\"\" data-throw-if-not-resolved=\"false\" data-raw-source=\"ServiceBusProcessorAsyncClientBuilder\"></xref> used to configure a <xref uid=\"com.azure.messaging.servicebus.ServiceBusProcessorAsyncClient\" data-throw-if-not-resolved=\"false\" data-raw-source=\"ServiceBusProcessorAsyncClient\"></xref> instance that processes messages with reactive, non-blocking handlers."
+  syntax: "public ServiceBusClientBuilder.ServiceBusProcessorAsyncClientBuilder processorAsync()"
+  desc: "A new instance of <xref uid=\"\" data-throw-if-not-resolved=\"false\" data-raw-source=\"ServiceBusProcessorAsyncClientBuilder\"></xref> used to configure a <xref uid=\"com.azure.messaging.servicebus.ServiceBusProcessorAsyncClient\" data-throw-if-not-resolved=\"false\" data-raw-source=\"ServiceBusProcessorAsyncClient\"></xref> instance that processes messages with reactive, non-blocking handlers."
+  returns:
+    description: "A new instance of <xref uid=\"\" data-throw-if-not-resolved=\"false\" data-raw-source=\"ServiceBusProcessorAsyncClientBuilder\"></xref>."
+    type: "<xref href=\"com.azure.messaging.servicebus.ServiceBusClientBuilder.ServiceBusProcessorAsyncClientBuilder?alt=com.azure.messaging.servicebus.ServiceBusClientBuilder.ServiceBusProcessorAsyncClientBuilder&text=ServiceBusProcessorAsyncClientBuilder\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.messaging.servicebus.ServiceBusClientBuilder.proxyOptions(com.azure.core.amqp.ProxyOptions)"
   fullName: "com.azure.messaging.servicebus.ServiceBusClientBuilder.proxyOptions(ProxyOptions proxyOptions)"
   name: "proxyOptions(ProxyOptions proxyOptions)"
@@ -281,6 +291,16 @@ methods:
   returns:
     description: "A new instance of <xref uid=\"\" data-throw-if-not-resolved=\"false\" data-raw-source=\"ServiceBusSessionProcessorClientBuilder\"></xref>."
     type: "<xref href=\"com.azure.messaging.servicebus.ServiceBusClientBuilder.ServiceBusSessionProcessorClientBuilder?alt=com.azure.messaging.servicebus.ServiceBusClientBuilder.ServiceBusSessionProcessorClientBuilder&text=ServiceBusSessionProcessorClientBuilder\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.messaging.servicebus.ServiceBusClientBuilder.sessionProcessorAsync()"
+  fullName: "com.azure.messaging.servicebus.ServiceBusClientBuilder.sessionProcessorAsync()"
+  name: "sessionProcessorAsync()"
+  nameWithType: "ServiceBusClientBuilder.sessionProcessorAsync()"
+  summary: "A new instance of <xref uid=\"\" data-throw-if-not-resolved=\"false\" data-raw-source=\"ServiceBusSessionProcessorAsyncClientBuilder\"></xref> used to configure a <xref uid=\"com.azure.messaging.servicebus.ServiceBusProcessorAsyncClient\" data-throw-if-not-resolved=\"false\" data-raw-source=\"ServiceBusProcessorAsyncClient\"></xref> instance that processes sessions with reactive, non-blocking handlers."
+  syntax: "public ServiceBusClientBuilder.ServiceBusSessionProcessorAsyncClientBuilder sessionProcessorAsync()"
+  desc: "A new instance of <xref uid=\"\" data-throw-if-not-resolved=\"false\" data-raw-source=\"ServiceBusSessionProcessorAsyncClientBuilder\"></xref> used to configure a <xref uid=\"com.azure.messaging.servicebus.ServiceBusProcessorAsyncClient\" data-throw-if-not-resolved=\"false\" data-raw-source=\"ServiceBusProcessorAsyncClient\"></xref> instance that processes sessions with reactive, non-blocking handlers."
+  returns:
+    description: "A new instance of <xref uid=\"\" data-throw-if-not-resolved=\"false\" data-raw-source=\"ServiceBusSessionProcessorAsyncClientBuilder\"></xref>."
+    type: "<xref href=\"com.azure.messaging.servicebus.ServiceBusClientBuilder.ServiceBusSessionProcessorAsyncClientBuilder?alt=com.azure.messaging.servicebus.ServiceBusClientBuilder.ServiceBusSessionProcessorAsyncClientBuilder&text=ServiceBusSessionProcessorAsyncClientBuilder\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.messaging.servicebus.ServiceBusClientBuilder.sessionReceiver()"
   fullName: "com.azure.messaging.servicebus.ServiceBusClientBuilder.sessionReceiver()"
   name: "sessionReceiver()"
@@ -316,4 +336,4 @@ implements:
 - "<xref href=\"com.azure.core.client.traits.TokenCredentialTrait?alt=com.azure.core.client.traits.TokenCredentialTrait&text=TokenCredentialTrait\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.messaging.servicebus.ServiceBusClientBuilder?alt=com.azure.messaging.servicebus.ServiceBusClientBuilder&text=ServiceBusClientBuilder\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.messaging.servicebus"
-artifact: com.azure:azure-messaging-servicebus:7.18.0-beta.3
+artifact: com.azure:azure-messaging-servicebus:7.20.0-alpha.20261214.1

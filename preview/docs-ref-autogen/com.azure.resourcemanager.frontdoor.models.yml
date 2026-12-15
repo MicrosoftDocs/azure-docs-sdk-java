@@ -44,6 +44,7 @@ classes:
 - "com.azure.resourcemanager.frontdoor.models.FrontendEndpointUpdateParameters"
 - "com.azure.resourcemanager.frontdoor.models.FrontendEndpointUpdateParametersWebApplicationFirewallPolicyLink"
 - "com.azure.resourcemanager.frontdoor.models.FrontendEndpointsListResult"
+- "com.azure.resourcemanager.frontdoor.models.GroupByVariable"
 - "com.azure.resourcemanager.frontdoor.models.HeaderAction"
 - "com.azure.resourcemanager.frontdoor.models.HeaderActionType"
 - "com.azure.resourcemanager.frontdoor.models.HealthProbeEnabled"
@@ -97,6 +98,9 @@ classes:
 - "com.azure.resourcemanager.frontdoor.models.RulesEngineOperator"
 - "com.azure.resourcemanager.frontdoor.models.RulesEngineRule"
 - "com.azure.resourcemanager.frontdoor.models.RulesEngineUpdateParameters"
+- "com.azure.resourcemanager.frontdoor.models.ScrubbingRuleEntryMatchOperator"
+- "com.azure.resourcemanager.frontdoor.models.ScrubbingRuleEntryMatchVariable"
+- "com.azure.resourcemanager.frontdoor.models.ScrubbingRuleEntryState"
 - "com.azure.resourcemanager.frontdoor.models.SecurityPolicyLink"
 - "com.azure.resourcemanager.frontdoor.models.SessionAffinityEnabledState"
 - "com.azure.resourcemanager.frontdoor.models.Sku"
@@ -109,7 +113,10 @@ classes:
 - "com.azure.resourcemanager.frontdoor.models.Transform"
 - "com.azure.resourcemanager.frontdoor.models.TransformType"
 - "com.azure.resourcemanager.frontdoor.models.ValidateCustomDomainInput"
+- "com.azure.resourcemanager.frontdoor.models.VariableName"
 - "com.azure.resourcemanager.frontdoor.models.WebApplicationFirewallPolicyList"
+- "com.azure.resourcemanager.frontdoor.models.WebApplicationFirewallScrubbingRules"
+- "com.azure.resourcemanager.frontdoor.models.WebApplicationFirewallScrubbingState"
 enums:
 - "com.azure.resourcemanager.frontdoor.models.ResourceType"
 interfaces:
@@ -219,4 +226,4 @@ interfaces:
 desc: "Package containing the data models for FrontDoorManagementClient. FrontDoor Client."
 metadata: {}
 package: "com.azure.resourcemanager.frontdoor.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.2.0-alpha.20261214.1

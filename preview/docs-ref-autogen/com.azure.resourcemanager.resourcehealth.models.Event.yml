@@ -18,18 +18,18 @@ methods:
   returns:
     description: "the additionalInformation value."
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventPropertiesAdditionalInformation?alt=com.azure.resourcemanager.resourcehealth.models.EventPropertiesAdditionalInformation&text=EventPropertiesAdditionalInformation\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.resourcehealth.models.Event.argQuery()"
-  fullName: "com.azure.resourcemanager.resourcehealth.models.Event.argQuery()"
-  name: "argQuery()"
-  nameWithType: "Event.argQuery()"
-  summary: "Gets the arg<wbr>Query property: Azure Resource Graph query to fetch the affected resources from their existing Azure Resource Graph locations."
+- uid: "com.azure.resourcemanager.resourcehealth.models.Event.advisorRecommendations()"
+  fullName: "com.azure.resourcemanager.resourcehealth.models.Event.advisorRecommendations()"
+  name: "advisorRecommendations()"
+  nameWithType: "Event.advisorRecommendations()"
+  summary: "Gets the advisor<wbr>Recommendations property: Operation for listing Advisor recommendations associated with this event's tracking ID in the response subscription."
   modifiers:
   - "abstract"
-  syntax: "public abstract String argQuery()"
-  desc: "Gets the argQuery property: Azure Resource Graph query to fetch the affected resources from their existing Azure Resource Graph locations."
+  syntax: "public abstract ApiOperationLink advisorRecommendations()"
+  desc: "Gets the advisorRecommendations property: Operation for listing Advisor recommendations associated with this event's tracking ID in the response subscription."
   returns:
-    description: "the argQuery value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+    description: "the advisorRecommendations value."
+    type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.ApiOperationLink?alt=com.azure.resourcemanager.resourcehealth.models.ApiOperationLink&text=ApiOperationLink\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.resourcehealth.models.Event.article()"
   fullName: "com.azure.resourcemanager.resourcehealth.models.Event.article()"
   name: "article()"
@@ -42,6 +42,30 @@ methods:
   returns:
     description: "the article value."
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle?alt=com.azure.resourcemanager.resourcehealth.models.EventPropertiesArticle&text=EventPropertiesArticle\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.resourcehealth.models.Event.billingId()"
+  fullName: "com.azure.resourcemanager.resourcehealth.models.Event.billingId()"
+  name: "billingId()"
+  nameWithType: "Event.billingId()"
+  summary: "Gets the billing<wbr>Id property: Billing identifier information."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String billingId()"
+  desc: "Gets the billingId property: Billing identifier information."
+  returns:
+    description: "the billingId value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.resourcehealth.models.Event.currencyType()"
+  fullName: "com.azure.resourcemanager.resourcehealth.models.Event.currencyType()"
+  name: "currencyType()"
+  nameWithType: "Event.currencyType()"
+  summary: "Gets the currency<wbr>Type property: Billing currency type information."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String currencyType()"
+  desc: "Gets the currencyType property: Billing currency type information. Example: USD, CAD."
+  returns:
+    description: "the currencyType value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.resourcehealth.models.Event.description()"
   fullName: "com.azure.resourcemanager.resourcehealth.models.Event.description()"
   name: "description()"
@@ -50,7 +74,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract String description()"
-  desc: "Gets the description property: Contains the communication message for the event, that could include summary, root cause and other details."
+  desc: "Gets the description property: Contains the communication message for the event, that could include summary, root cause and other details. Use fetchEventDetails endpoint to get description of sensitive events."
   returns:
     description: "the description value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -118,14 +142,26 @@ methods:
   fullName: "com.azure.resourcemanager.resourcehealth.models.Event.eventSubType()"
   name: "eventSubType()"
   nameWithType: "Event.eventSubType()"
-  summary: "Gets the event<wbr>Sub<wbr>Type property: Sub type of the event."
+  summary: "Gets the event<wbr>Sub<wbr>Type property: Sub-type of event."
   modifiers:
   - "abstract"
   syntax: "public abstract EventSubTypeValues eventSubType()"
-  desc: "Gets the eventSubType property: Sub type of the event. Currently used to determine retirement communications for health advisory events."
+  desc: "Gets the eventSubType property: Sub-type of event."
   returns:
     description: "the eventSubType value."
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues?alt=com.azure.resourcemanager.resourcehealth.models.EventSubTypeValues&text=EventSubTypeValues\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.resourcehealth.models.Event.eventTags()"
+  fullName: "com.azure.resourcemanager.resourcehealth.models.Event.eventTags()"
+  name: "eventTags()"
+  nameWithType: "Event.eventTags()"
+  summary: "Gets the event<wbr>Tags property: A list of metadata tags associated with the event."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract List<String> eventTags()"
+  desc: "Gets the eventTags property: A list of metadata tags associated with the event. Possible values include: -Action Recommended: Action may be required by you to avoid possible disruptions or mitigate risks for your services. It is recommended to evaluate these actions and the potential impact on your services. - False Positive: After investigation, we've determined your service is healthy and service issues did not impact your services as originally communicated. - Preliminary PIR: For our largest, most impactful service issues a Preliminary Post Incident Review (PIR) is published generally within 72 hours of mitigation, to summarize what we have learned so far from the still-in-progress investigation. - Final PIR: For service issues, a Final Post Incident Review (PIR) may be published to provide additional details or learnings. Sometimes this requires us to complete an internal retrospective, generally within 14 days of mitigation."
+  returns:
+    description: "the eventTags value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
 - uid: "com.azure.resourcemanager.resourcehealth.models.Event.eventType()"
   fullName: "com.azure.resourcemanager.resourcehealth.models.Event.eventType()"
   name: "eventType()"
@@ -258,6 +294,18 @@ methods:
   returns:
     description: "the inner object."
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.fluent.models.EventInner?alt=com.azure.resourcemanager.resourcehealth.fluent.models.EventInner&text=EventInner\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.resourcehealth.models.Event.isEventSensitive()"
+  fullName: "com.azure.resourcemanager.resourcehealth.models.Event.isEventSensitive()"
+  name: "isEventSensitive()"
+  nameWithType: "Event.isEventSensitive()"
+  summary: "Gets the is<wbr>Event<wbr>Sensitive property: If true the event may contains sensitive data."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract Boolean isEventSensitive()"
+  desc: "Gets the isEventSensitive property: If true the event may contains sensitive data. Use the post events/\\{trackingId\\}/fetchEventDetails endpoint to fetch sensitive data see https://learn.microsoft.com/en-us/azure/service-health/security-advisories-elevated-access."
+  returns:
+    description: "the isEventSensitive value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
 - uid: "com.azure.resourcemanager.resourcehealth.models.Event.isHir()"
   fullName: "com.azure.resourcemanager.resourcehealth.models.Event.isHir()"
   name: "isHir()"
@@ -306,30 +354,6 @@ methods:
   returns:
     description: "the links value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.resourcehealth.models.Link?alt=com.azure.resourcemanager.resourcehealth.models.Link&text=Link\" data-throw-if-not-resolved=\"False\" />&gt;"
-- uid: "com.azure.resourcemanager.resourcehealth.models.Event.maintenanceId()"
-  fullName: "com.azure.resourcemanager.resourcehealth.models.Event.maintenanceId()"
-  name: "maintenanceId()"
-  nameWithType: "Event.maintenanceId()"
-  summary: "Gets the maintenance<wbr>Id property: Unique identifier for planned maintenance event."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract String maintenanceId()"
-  desc: "Gets the maintenanceId property: Unique identifier for planned maintenance event."
-  returns:
-    description: "the maintenanceId value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.resourcehealth.models.Event.maintenanceType()"
-  fullName: "com.azure.resourcemanager.resourcehealth.models.Event.maintenanceType()"
-  name: "maintenanceType()"
-  nameWithType: "Event.maintenanceType()"
-  summary: "Gets the maintenance<wbr>Type property: The type of planned maintenance event."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract String maintenanceType()"
-  desc: "Gets the maintenanceType property: The type of planned maintenance event."
-  returns:
-    description: "the maintenanceType value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.resourcehealth.models.Event.name()"
   fullName: "com.azure.resourcemanager.resourcehealth.models.Event.name()"
   name: "name()"
@@ -342,6 +366,30 @@ methods:
   returns:
     description: "the name value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.resourcehealth.models.Event.newRate()"
+  fullName: "com.azure.resourcemanager.resourcehealth.models.Event.newRate()"
+  name: "newRate()"
+  nameWithType: "Event.newRate()"
+  summary: "Gets the new<wbr>Rate property: Billing rate change information - new rate."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract Double newRate()"
+  desc: "Gets the newRate property: Billing rate change information - new rate."
+  returns:
+    description: "the newRate value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Double.html\">Double</a>"
+- uid: "com.azure.resourcemanager.resourcehealth.models.Event.oldRate()"
+  fullName: "com.azure.resourcemanager.resourcehealth.models.Event.oldRate()"
+  name: "oldRate()"
+  nameWithType: "Event.oldRate()"
+  summary: "Gets the old<wbr>Rate property: Billing rate change information - old rate."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract Double oldRate()"
+  desc: "Gets the oldRate property: Billing rate change information - old rate."
+  returns:
+    description: "the oldRate value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Double.html\">Double</a>"
 - uid: "com.azure.resourcemanager.resourcehealth.models.Event.platformInitiated()"
   fullName: "com.azure.resourcemanager.resourcehealth.models.Event.platformInitiated()"
   name: "platformInitiated()"
@@ -410,7 +458,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract String summary()"
-  desc: "Gets the summary property: Summary text of event."
+  desc: "Gets the summary property: Summary text of event. Use fetchEventDetails endpoint to get summary of sensitive events."
   returns:
     description: "the summary value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -454,4 +502,4 @@ type: "interface"
 desc: "An immutable client-side representation of Event."
 metadata: {}
 package: "com.azure.resourcemanager.resourcehealth.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.2.0-alpha.20261214.1

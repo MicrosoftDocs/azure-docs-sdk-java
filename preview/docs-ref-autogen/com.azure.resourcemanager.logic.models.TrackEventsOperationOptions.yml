@@ -95,4 +95,4 @@ type: "class"
 desc: "The track events operation options."
 metadata: {}
 package: "com.azure.resourcemanager.logic.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-logic:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-logic:1.1.0-alpha.20261214.1

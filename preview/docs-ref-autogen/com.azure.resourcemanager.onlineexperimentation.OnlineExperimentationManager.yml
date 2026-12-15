@@ -92,6 +92,26 @@ methods:
   returns:
     description: "Resource collection API of Operations."
     type: "<xref href=\"com.azure.resourcemanager.onlineexperimentation.models.Operations?alt=com.azure.resourcemanager.onlineexperimentation.models.Operations&text=Operations\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.onlineexperimentation.OnlineExperimentationManager.privateEndpointConnections()"
+  fullName: "com.azure.resourcemanager.onlineexperimentation.OnlineExperimentationManager.privateEndpointConnections()"
+  name: "privateEndpointConnections()"
+  nameWithType: "OnlineExperimentationManager.privateEndpointConnections()"
+  summary: "Gets the resource collection API of Private<wbr>Endpoint<wbr>Connections."
+  syntax: "public PrivateEndpointConnections privateEndpointConnections()"
+  desc: "Gets the resource collection API of PrivateEndpointConnections."
+  returns:
+    description: "Resource collection API of PrivateEndpointConnections."
+    type: "<xref href=\"com.azure.resourcemanager.onlineexperimentation.models.PrivateEndpointConnections?alt=com.azure.resourcemanager.onlineexperimentation.models.PrivateEndpointConnections&text=PrivateEndpointConnections\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.onlineexperimentation.OnlineExperimentationManager.privateLinkResources()"
+  fullName: "com.azure.resourcemanager.onlineexperimentation.OnlineExperimentationManager.privateLinkResources()"
+  name: "privateLinkResources()"
+  nameWithType: "OnlineExperimentationManager.privateLinkResources()"
+  summary: "Gets the resource collection API of Private<wbr>Link<wbr>Resources."
+  syntax: "public PrivateLinkResources privateLinkResources()"
+  desc: "Gets the resource collection API of PrivateLinkResources."
+  returns:
+    description: "Resource collection API of PrivateLinkResources."
+    type: "<xref href=\"com.azure.resourcemanager.onlineexperimentation.models.PrivateLinkResources?alt=com.azure.resourcemanager.onlineexperimentation.models.PrivateLinkResources&text=PrivateLinkResources\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.onlineexperimentation.OnlineExperimentationManager.serviceClient()"
   fullName: "com.azure.resourcemanager.onlineexperimentation.OnlineExperimentationManager.serviceClient()"
   name: "serviceClient()"
@@ -106,4 +126,4 @@ type: "class"
 desc: "Entry point to OnlineExperimentationManager. Microsoft.OnlineExperimentation Resource Provider management API."
 metadata: {}
 package: "com.azure.resourcemanager.onlineexperimentation"
-artifact: com.azure.resourcemanager:azure-resourcemanager-onlineexperimentation:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-onlineexperimentation:1.0.0-alpha.20261214.1

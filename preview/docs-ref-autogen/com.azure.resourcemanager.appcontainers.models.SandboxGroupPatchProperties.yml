@@ -1,0 +1,94 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties"
+fullName: "com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties"
+name: "SandboxGroupPatchProperties"
+nameWithType: "SandboxGroupPatchProperties"
+summary: "Sandbox<wbr>Group resource specific properties for patch requests."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **SandboxGroupPatchProperties**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties?alt=com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties&text=SandboxGroupPatchProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
+constructors:
+- uid: "com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties.SandboxGroupPatchProperties()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties.SandboxGroupPatchProperties()"
+  name: "SandboxGroupPatchProperties()"
+  nameWithType: "SandboxGroupPatchProperties.SandboxGroupPatchProperties()"
+  summary: "Creates an instance of Sandbox<wbr>Group<wbr>Patch<wbr>Properties class."
+  syntax: "public SandboxGroupPatchProperties()"
+  desc: "Creates an instance of SandboxGroupPatchProperties class."
+methods:
+- uid: "com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties.environmentId()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties.environmentId()"
+  name: "environmentId()"
+  nameWithType: "SandboxGroupPatchProperties.environmentId()"
+  summary: "Get the environment<wbr>Id property: The resource ID of the Azure Container Apps environment to link to the sandbox group."
+  syntax: "public String environmentId()"
+  desc: "Get the environmentId property: The resource ID of the Azure Container Apps environment to link to the sandbox group. A sandbox group can be linked after creation, but the link cannot then be changed or removed. For subsequent create-or-update (PUT) requests, specify the same environment ID; omitting or changing it returns 409 Conflict. Omitting it from an update (PATCH) request leaves the existing link unchanged."
+  returns:
+    description: "the environmentId value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "SandboxGroupPatchProperties.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Sandbox<wbr>Group<wbr>Patch<wbr>Properties from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static SandboxGroupPatchProperties fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the SandboxGroupPatchProperties."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of SandboxGroupPatchProperties from the JsonReader."
+  returns:
+    description: "An instance of SandboxGroupPatchProperties if the JsonReader was pointing to an instance of it, or null\n if it was pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties?alt=com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties&text=SandboxGroupPatchProperties\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "SandboxGroupPatchProperties.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties.withEnvironmentId(java.lang.String)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties.withEnvironmentId(String environmentId)"
+  name: "withEnvironmentId(String environmentId)"
+  nameWithType: "SandboxGroupPatchProperties.withEnvironmentId(String environmentId)"
+  summary: "Set the environment<wbr>Id property: The resource ID of the Azure Container Apps environment to link to the sandbox group."
+  parameters:
+  - description: "the environmentId value to set."
+    name: "environmentId"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public SandboxGroupPatchProperties withEnvironmentId(String environmentId)"
+  desc: "Set the environmentId property: The resource ID of the Azure Container Apps environment to link to the sandbox group. A sandbox group can be linked after creation, but the link cannot then be changed or removed. For subsequent create-or-update (PUT) requests, specify the same environment ID; omitting or changing it returns 409 Conflict. Omitting it from an update (PATCH) request leaves the existing link unchanged."
+  returns:
+    description: "the SandboxGroupPatchProperties object itself."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties?alt=com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties&text=SandboxGroupPatchProperties\" data-throw-if-not-resolved=\"False\" />"
+type: "class"
+desc: "SandboxGroup resource specific properties for patch requests."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties?alt=com.azure.resourcemanager.appcontainers.models.SandboxGroupPatchProperties&text=SandboxGroupPatchProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
+metadata: {}
+package: "com.azure.resourcemanager.appcontainers.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

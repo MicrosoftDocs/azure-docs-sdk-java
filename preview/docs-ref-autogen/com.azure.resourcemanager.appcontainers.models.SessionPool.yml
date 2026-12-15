@@ -14,7 +14,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract ContainerType containerType()"
-  desc: "Gets the containerType property: The container type of the sessions."
+  desc: "Gets the containerType property: The container type of the sessions. You can use your own container to build the session pool, or you can use a predefined container to run workload with specific language."
   returns:
     description: "the containerType value."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerType?alt=com.azure.resourcemanager.appcontainers.models.ContainerType&text=ContainerType\" data-throw-if-not-resolved=\"False\" />"
@@ -70,11 +70,11 @@ methods:
   fullName: "com.azure.resourcemanager.appcontainers.models.SessionPool.identity()"
   name: "identity()"
   nameWithType: "SessionPool.identity()"
-  summary: "Gets the identity property: Managed identities needed by a session pool to interact with other Azure services to not maintain any secrets or credentials in code."
+  summary: "Gets the identity property: The managed service identities assigned to this resource."
   modifiers:
   - "abstract"
   syntax: "public abstract ManagedServiceIdentity identity()"
-  desc: "Gets the identity property: Managed identities needed by a session pool to interact with other Azure services to not maintain any secrets or credentials in code."
+  desc: "Gets the identity property: The managed service identities assigned to this resource."
   returns:
     description: "the identity value."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ManagedServiceIdentity?alt=com.azure.resourcemanager.appcontainers.models.ManagedServiceIdentity&text=ManagedServiceIdentity\" data-throw-if-not-resolved=\"False\" />"
@@ -326,4 +326,4 @@ type: "interface"
 desc: "An immutable client-side representation of SessionPool."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

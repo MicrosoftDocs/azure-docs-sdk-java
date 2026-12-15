@@ -400,4 +400,4 @@ type: "class"
 desc: "QuickBooks server linked service. This linked service has supported version property. The Version 1.0 is scheduled for deprecation while your pipeline will continue to run after EOL but without any bug fix or new features."
 metadata: {}
 package: "com.azure.resourcemanager.datafactory.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datafactory:1.3.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-datafactory:1.3.0-alpha.20261214.1

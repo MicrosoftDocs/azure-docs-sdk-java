@@ -332,11 +332,9 @@ classes:
 - "com.azure.resourcemanager.security.models.ServerVulnerabilityAssessmentsAzureSettingSelectedProvider"
 - "com.azure.resourcemanager.security.models.ServerVulnerabilityAssessmentsSettingKind"
 - "com.azure.resourcemanager.security.models.ServerVulnerabilityAssessmentsSettingKindName"
-- "com.azure.resourcemanager.security.models.ServerVulnerabilityAssessmentsSettingProperties"
 - "com.azure.resourcemanager.security.models.ServerVulnerabilityProperties"
 - "com.azure.resourcemanager.security.models.SettingKind"
 - "com.azure.resourcemanager.security.models.SettingName"
-- "com.azure.resourcemanager.security.models.SettingProperties"
 - "com.azure.resourcemanager.security.models.Severity"
 - "com.azure.resourcemanager.security.models.SeverityEnum"
 - "com.azure.resourcemanager.security.models.Source"
@@ -956,6 +954,7 @@ interfaces:
 - "com.azure.resourcemanager.security.models.Tasks"
 - "com.azure.resourcemanager.security.models.Topologies"
 - "com.azure.resourcemanager.security.models.TopologyResource"
+- "com.azure.resourcemanager.security.models.TopologyResources"
 - "com.azure.resourcemanager.security.models.WorkspaceSetting"
 - "com.azure.resourcemanager.security.models.WorkspaceSetting.Definition"
 - "com.azure.resourcemanager.security.models.WorkspaceSetting.DefinitionStages"
@@ -971,4 +970,4 @@ interfaces:
 desc: "Package containing the data models for Security. API spec for Microsoft.Security (Azure Security Center) alerts resource provider."
 metadata: {}
 package: "com.azure.resourcemanager.security.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-security:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-security:1.1.0-alpha.20261214.1

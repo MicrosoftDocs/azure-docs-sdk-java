@@ -20,7 +20,7 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public class **DaprComponentProperties**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties?alt=com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties&text=DaprComponentProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
+syntax: "public final class **DaprComponentProperties**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties?alt=com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties&text=DaprComponentProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.DaprComponentProperties()"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.DaprComponentProperties()"
@@ -39,6 +39,16 @@ methods:
   desc: "Get the componentType property: Component type."
   returns:
     description: "the componentType value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.deploymentErrors()"
+  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.deploymentErrors()"
+  name: "deploymentErrors()"
+  nameWithType: "DaprComponentProperties.deploymentErrors()"
+  summary: "Get the deployment<wbr>Errors property: Any errors that occurred during deployment or deployment validation."
+  syntax: "public String deploymentErrors()"
+  desc: "Get the deploymentErrors property: Any errors that occurred during deployment or deployment validation."
+  returns:
+    description: "the deploymentErrors value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.fromJson(JsonReader jsonReader)"
@@ -89,6 +99,16 @@ methods:
   returns:
     description: "the metadata value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.DaprMetadata?alt=com.azure.resourcemanager.appcontainers.models.DaprMetadata&text=DaprMetadata\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.provisioningState()"
+  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.provisioningState()"
+  name: "provisioningState()"
+  nameWithType: "DaprComponentProperties.provisioningState()"
+  summary: "Get the provisioning<wbr>State property: Provisioning state of the Connected Environment Dapr Component."
+  syntax: "public DaprComponentProvisioningState provisioningState()"
+  desc: "Get the provisioningState property: Provisioning state of the Connected Environment Dapr Component."
+  returns:
+    description: "the provisioningState value."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.DaprComponentProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.DaprComponentProvisioningState&text=DaprComponentProvisioningState\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.scopes()"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.scopes()"
   name: "scopes()"
@@ -119,16 +139,6 @@ methods:
   returns:
     description: "the secretStoreComponent value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.serviceComponentBind()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.serviceComponentBind()"
-  name: "serviceComponentBind()"
-  nameWithType: "DaprComponentProperties.serviceComponentBind()"
-  summary: "Get the service<wbr>Component<wbr>Bind property: List of container app services that are bound to the Dapr component."
-  syntax: "public List<DaprComponentServiceBinding> serviceComponentBind()"
-  desc: "Get the serviceComponentBind property: List of container app services that are bound to the Dapr component."
-  returns:
-    description: "the serviceComponentBind value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.DaprComponentServiceBinding?alt=com.azure.resourcemanager.appcontainers.models.DaprComponentServiceBinding&text=DaprComponentServiceBinding\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -141,13 +151,6 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.validate()"
-  name: "validate()"
-  nameWithType: "DaprComponentProperties.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.version()"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.version()"
   name: "version()"
@@ -256,20 +259,6 @@ methods:
   returns:
     description: "the DaprComponentProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties?alt=com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties&text=DaprComponentProperties\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.withServiceComponentBind(java.util.List<com.azure.resourcemanager.appcontainers.models.DaprComponentServiceBinding>)"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.withServiceComponentBind(List<DaprComponentServiceBinding> serviceComponentBind)"
-  name: "withServiceComponentBind(List<DaprComponentServiceBinding> serviceComponentBind)"
-  nameWithType: "DaprComponentProperties.withServiceComponentBind(List<DaprComponentServiceBinding> serviceComponentBind)"
-  summary: "Set the service<wbr>Component<wbr>Bind property: List of container app services that are bound to the Dapr component."
-  parameters:
-  - description: "the serviceComponentBind value to set."
-    name: "serviceComponentBind"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.DaprComponentServiceBinding?alt=com.azure.resourcemanager.appcontainers.models.DaprComponentServiceBinding&text=DaprComponentServiceBinding\" data-throw-if-not-resolved=\"False\" />&gt;"
-  syntax: "public DaprComponentProperties withServiceComponentBind(List<DaprComponentServiceBinding> serviceComponentBind)"
-  desc: "Set the serviceComponentBind property: List of container app services that are bound to the Dapr component."
-  returns:
-    description: "the DaprComponentProperties object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties?alt=com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties&text=DaprComponentProperties\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.withVersion(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties.withVersion(String version)"
   name: "withVersion(String version)"
@@ -290,4 +279,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties?alt=com.azure.resourcemanager.appcontainers.fluent.models.DaprComponentProperties&text=DaprComponentProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

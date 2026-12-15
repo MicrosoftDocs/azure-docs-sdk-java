@@ -167,4 +167,4 @@ type: "class"
 desc: "Specifies the data types to use when storing values in the registry, or identifies the data type of a value in the registry."
 metadata: {}
 package: "com.azure.resourcemanager.securityinsights.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-securityinsights:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-securityinsights:1.1.0-alpha.20261214.1

@@ -107,4 +107,4 @@ type: "class"
 desc: "Desired direction for an experiment metric value."
 metadata: {}
 package: "com.azure.analytics.onlineexperimentation.models"
-artifact: com.azure:azure-analytics-onlineexperimentation:1.0.0-beta.1
+artifact: com.azure:azure-analytics-onlineexperimentation:1.0.0-alpha.20261214.1

@@ -50,16 +50,6 @@ methods:
   returns:
     description: "the encryption value."
     type: "<xref href=\"com.azure.resourcemanager.netapp.models.AccountEncryptionPatch?alt=com.azure.resourcemanager.netapp.models.AccountEncryptionPatch&text=AccountEncryptionPatch\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.netapp.fluent.models.AccountPropertiesPatch.entraIdConfig()"
-  fullName: "com.azure.resourcemanager.netapp.fluent.models.AccountPropertiesPatch.entraIdConfig()"
-  name: "entraIdConfig()"
-  nameWithType: "AccountPropertiesPatch.entraIdConfig()"
-  summary: "Get the entra<wbr>IdConfig property: Entra ID configuration for the account."
-  syntax: "public EntraIdConfigPatch entraIdConfig()"
-  desc: "Get the entraIdConfig property: Entra ID configuration for the account."
-  returns:
-    description: "the entraIdConfig value."
-    type: "<xref href=\"com.azure.resourcemanager.netapp.models.EntraIdConfigPatch?alt=com.azure.resourcemanager.netapp.models.EntraIdConfigPatch&text=EntraIdConfigPatch\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.netapp.fluent.models.AccountPropertiesPatch.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.netapp.fluent.models.AccountPropertiesPatch.fromJson(JsonReader jsonReader)"
   name: "fromJson(JsonReader jsonReader)"
@@ -146,20 +136,6 @@ methods:
   returns:
     description: "the AccountPropertiesPatch object itself."
     type: "<xref href=\"com.azure.resourcemanager.netapp.fluent.models.AccountPropertiesPatch?alt=com.azure.resourcemanager.netapp.fluent.models.AccountPropertiesPatch&text=AccountPropertiesPatch\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.netapp.fluent.models.AccountPropertiesPatch.withEntraIdConfig(com.azure.resourcemanager.netapp.models.EntraIdConfigPatch)"
-  fullName: "com.azure.resourcemanager.netapp.fluent.models.AccountPropertiesPatch.withEntraIdConfig(EntraIdConfigPatch entraIdConfig)"
-  name: "withEntraIdConfig(EntraIdConfigPatch entraIdConfig)"
-  nameWithType: "AccountPropertiesPatch.withEntraIdConfig(EntraIdConfigPatch entraIdConfig)"
-  summary: "Set the entra<wbr>IdConfig property: Entra ID configuration for the account."
-  parameters:
-  - description: "the entraIdConfig value to set."
-    name: "entraIdConfig"
-    type: "<xref href=\"com.azure.resourcemanager.netapp.models.EntraIdConfigPatch?alt=com.azure.resourcemanager.netapp.models.EntraIdConfigPatch&text=EntraIdConfigPatch\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public AccountPropertiesPatch withEntraIdConfig(EntraIdConfigPatch entraIdConfig)"
-  desc: "Set the entraIdConfig property: Entra ID configuration for the account."
-  returns:
-    description: "the AccountPropertiesPatch object itself."
-    type: "<xref href=\"com.azure.resourcemanager.netapp.fluent.models.AccountPropertiesPatch?alt=com.azure.resourcemanager.netapp.fluent.models.AccountPropertiesPatch&text=AccountPropertiesPatch\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.netapp.fluent.models.AccountPropertiesPatch.withLdapConfiguration(com.azure.resourcemanager.netapp.models.LdapConfigurationPatch)"
   fullName: "com.azure.resourcemanager.netapp.fluent.models.AccountPropertiesPatch.withLdapConfiguration(LdapConfigurationPatch ldapConfiguration)"
   name: "withLdapConfiguration(LdapConfigurationPatch ldapConfiguration)"
@@ -194,4 +170,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.netapp.fluent.models.AccountPropertiesPatch?alt=com.azure.resourcemanager.netapp.fluent.models.AccountPropertiesPatch&text=AccountPropertiesPatch\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.netapp.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-netapp:2.7.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-netapp:2.8.0-alpha.20261214.1

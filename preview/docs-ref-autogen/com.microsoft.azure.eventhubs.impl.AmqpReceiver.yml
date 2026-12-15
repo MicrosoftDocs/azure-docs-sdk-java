@@ -1,0 +1,23 @@
+### YamlMime:JavaType
+uid: "com.microsoft.azure.eventhubs.impl.AmqpReceiver"
+fullName: "com.microsoft.azure.eventhubs.impl.AmqpReceiver"
+name: "AmqpReceiver"
+nameWithType: "AmqpReceiver"
+syntax: "public interface **AmqpReceiver**</br> extends <xref href=\"com.microsoft.azure.eventhubs.impl.AmqpLink?alt=com.microsoft.azure.eventhubs.impl.AmqpLink&text=AmqpLink\" data-throw-if-not-resolved=\"False\" />"
+methods:
+- uid: "com.microsoft.azure.eventhubs.impl.AmqpReceiver.onReceiveComplete(org.apache.qpid.proton.engine.Delivery)"
+  fullName: "com.microsoft.azure.eventhubs.impl.AmqpReceiver.onReceiveComplete(Delivery delivery)"
+  name: "onReceiveComplete(Delivery delivery)"
+  nameWithType: "AmqpReceiver.onReceiveComplete(Delivery delivery)"
+  modifiers:
+  - "abstract"
+  parameters:
+  - name: "delivery"
+    type: "<xref href=\"org.apache.qpid.proton.engine.Delivery?alt=org.apache.qpid.proton.engine.Delivery&text=Delivery\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract void onReceiveComplete(Delivery delivery)"
+type: "interface"
+implements:
+- "<xref href=\"com.microsoft.azure.eventhubs.impl.AmqpLink?alt=com.microsoft.azure.eventhubs.impl.AmqpLink&text=AmqpLink\" data-throw-if-not-resolved=\"False\" />"
+metadata: {}
+package: "com.microsoft.azure.eventhubs.impl"
+artifact: com.microsoft.azure:azure-eventhubs:3.4.0-alpha.20261214.1

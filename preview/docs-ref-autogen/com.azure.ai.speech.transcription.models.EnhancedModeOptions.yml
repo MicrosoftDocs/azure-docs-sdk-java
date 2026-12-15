@@ -26,9 +26,9 @@ constructors:
   fullName: "com.azure.ai.speech.transcription.models.EnhancedModeOptions.EnhancedModeOptions()"
   name: "EnhancedModeOptions()"
   nameWithType: "EnhancedModeOptions.EnhancedModeOptions()"
-  summary: "Creates an instance of Enhanced<wbr>Mode<wbr>Options class with enabled set to true."
+  summary: "Creates an instance of Enhanced<wbr>Mode<wbr>Options class with enhanced mode automatically enabled."
   syntax: "public EnhancedModeOptions()"
-  desc: "Creates an instance of EnhancedModeOptions class with enabled set to true."
+  desc: "Creates an instance of EnhancedModeOptions class with enhanced mode automatically enabled."
 methods:
 - uid: "com.azure.ai.speech.transcription.models.EnhancedModeOptions.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.ai.speech.transcription.models.EnhancedModeOptions.fromJson(JsonReader jsonReader)"
@@ -139,4 +139,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.speech.transcription.models.EnhancedModeOptions?alt=com.azure.ai.speech.transcription.models.EnhancedModeOptions&text=EnhancedModeOptions\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.ai.speech.transcription.models"
-artifact: com.azure:azure-ai-speech-transcription:1.0.0-beta.3
+artifact: com.azure:azure-ai-speech-transcription:1.1.0-alpha.20261214.1

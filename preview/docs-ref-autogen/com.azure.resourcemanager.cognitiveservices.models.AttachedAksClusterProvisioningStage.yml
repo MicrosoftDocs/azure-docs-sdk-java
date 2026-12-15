@@ -203,4 +203,4 @@ type: "class"
 desc: "Provisioning stage reported by an attachment."
 metadata: {}
 package: "com.azure.resourcemanager.cognitiveservices.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-cognitiveservices:1.6.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-cognitiveservices:1.6.0-alpha.20261214.1

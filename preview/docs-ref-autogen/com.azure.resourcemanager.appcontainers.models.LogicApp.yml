@@ -6,34 +6,6 @@ nameWithType: "LogicApp"
 summary: "An immutable client-side representation of Logic<wbr>App."
 syntax: "public interface **LogicApp**"
 methods:
-- uid: "com.azure.resourcemanager.appcontainers.models.LogicApp.deployWorkflowArtifacts()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.LogicApp.deployWorkflowArtifacts()"
-  name: "deployWorkflowArtifacts()"
-  nameWithType: "LogicApp.deployWorkflowArtifacts()"
-  summary: "Creates or updates the artifacts for the logic app."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract void deployWorkflowArtifacts()"
-  desc: "Creates or updates the artifacts for the logic app."
-- uid: "com.azure.resourcemanager.appcontainers.models.LogicApp.deployWorkflowArtifactsWithResponse(com.azure.resourcemanager.appcontainers.models.WorkflowArtifacts,com.azure.core.util.Context)"
-  fullName: "com.azure.resourcemanager.appcontainers.models.LogicApp.deployWorkflowArtifactsWithResponse(WorkflowArtifacts workflowArtifacts, Context context)"
-  name: "deployWorkflowArtifactsWithResponse(WorkflowArtifacts workflowArtifacts, Context context)"
-  nameWithType: "LogicApp.deployWorkflowArtifactsWithResponse(WorkflowArtifacts workflowArtifacts, Context context)"
-  summary: "Creates or updates the artifacts for the logic app."
-  modifiers:
-  - "abstract"
-  parameters:
-  - description: "Application settings and files of the workflow."
-    name: "workflowArtifacts"
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.WorkflowArtifacts?alt=com.azure.resourcemanager.appcontainers.models.WorkflowArtifacts&text=WorkflowArtifacts\" data-throw-if-not-resolved=\"False\" />"
-  - description: "The context to associate with this operation."
-    name: "context"
-    type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract Response<Void> deployWorkflowArtifactsWithResponse(WorkflowArtifacts workflowArtifacts, Context context)"
-  desc: "Creates or updates the artifacts for the logic app."
-  returns:
-    description: "the <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
-    type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Void.html\">Void</a>&gt;"
 - uid: "com.azure.resourcemanager.appcontainers.models.LogicApp.id()"
   fullName: "com.azure.resourcemanager.appcontainers.models.LogicApp.id()"
   name: "id()"
@@ -98,18 +70,6 @@ methods:
   returns:
     description: "the name value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.appcontainers.models.LogicApp.properties()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.LogicApp.properties()"
-  name: "properties()"
-  nameWithType: "LogicApp.properties()"
-  summary: "Gets the properties property: The resource-specific properties for this resource."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract Object properties()"
-  desc: "Gets the properties property: The resource-specific properties for this resource."
-  returns:
-    description: "the properties value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
 - uid: "com.azure.resourcemanager.appcontainers.models.LogicApp.refresh()"
   fullName: "com.azure.resourcemanager.appcontainers.models.LogicApp.refresh()"
   name: "refresh()"
@@ -190,4 +150,4 @@ type: "interface"
 desc: "An immutable client-side representation of LogicApp."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

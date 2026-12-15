@@ -70,11 +70,11 @@ methods:
   fullName: "com.azure.resourcemanager.communication.models.SuppressionListResource.listName()"
   name: "listName()"
   nameWithType: "SuppressionListResource.listName()"
-  summary: "Gets the list<wbr>Name property: The the name of the suppression list."
+  summary: "Gets the list<wbr>Name property: The name of the suppression list."
   modifiers:
   - "abstract"
   syntax: "public abstract String listName()"
-  desc: "Gets the listName property: The the name of the suppression list. This value must match one of the valid sender usernames of the sending domain."
+  desc: "Gets the listName property: The name of the suppression list. This value must match one of the valid sender usernames of the sending domain."
   returns:
     description: "the listName value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -170,4 +170,4 @@ type: "interface"
 desc: "An immutable client-side representation of SuppressionListResource."
 metadata: {}
 package: "com.azure.resourcemanager.communication.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-communication:2.1.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-communication:2.4.0-alpha.20261214.1

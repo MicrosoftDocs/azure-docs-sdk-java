@@ -13,4 +13,4 @@ enums:
 desc: "Package containing the classes for ConfidentialLedger. Write and retrieve ledger entries against the Confidential Ledger service."
 metadata: {}
 package: "com.azure.security.confidentialledger"
-artifact: com.azure:azure-security-confidentialledger:2.0.2-beta.1
+artifact: com.azure:azure-security-confidentialledger:2.0.2-alpha.20261214.1

@@ -59,16 +59,6 @@ methods:
   returns:
     description: "An instance of RuntimeJava if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.RuntimeJava?alt=com.azure.resourcemanager.appcontainers.models.RuntimeJava&text=RuntimeJava\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.RuntimeJava.javaAgent()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.RuntimeJava.javaAgent()"
-  name: "javaAgent()"
-  nameWithType: "RuntimeJava.javaAgent()"
-  summary: "Get the java<wbr>Agent property: Diagnostic capabilities achieved by java agent."
-  syntax: "public RuntimeJavaAgent javaAgent()"
-  desc: "Get the javaAgent property: Diagnostic capabilities achieved by java agent."
-  returns:
-    description: "the javaAgent value."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.RuntimeJavaAgent?alt=com.azure.resourcemanager.appcontainers.models.RuntimeJavaAgent&text=RuntimeJavaAgent\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.appcontainers.models.RuntimeJava.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.appcontainers.models.RuntimeJava.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -81,13 +71,6 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.RuntimeJava.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.RuntimeJava.validate()"
-  name: "validate()"
-  nameWithType: "RuntimeJava.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.appcontainers.models.RuntimeJava.withEnableMetrics(java.lang.Boolean)"
   fullName: "com.azure.resourcemanager.appcontainers.models.RuntimeJava.withEnableMetrics(Boolean enableMetrics)"
   name: "withEnableMetrics(Boolean enableMetrics)"
@@ -102,24 +85,10 @@ methods:
   returns:
     description: "the RuntimeJava object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.RuntimeJava?alt=com.azure.resourcemanager.appcontainers.models.RuntimeJava&text=RuntimeJava\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.RuntimeJava.withJavaAgent(com.azure.resourcemanager.appcontainers.models.RuntimeJavaAgent)"
-  fullName: "com.azure.resourcemanager.appcontainers.models.RuntimeJava.withJavaAgent(RuntimeJavaAgent javaAgent)"
-  name: "withJavaAgent(RuntimeJavaAgent javaAgent)"
-  nameWithType: "RuntimeJava.withJavaAgent(RuntimeJavaAgent javaAgent)"
-  summary: "Set the java<wbr>Agent property: Diagnostic capabilities achieved by java agent."
-  parameters:
-  - description: "the javaAgent value to set."
-    name: "javaAgent"
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.RuntimeJavaAgent?alt=com.azure.resourcemanager.appcontainers.models.RuntimeJavaAgent&text=RuntimeJavaAgent\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public RuntimeJava withJavaAgent(RuntimeJavaAgent javaAgent)"
-  desc: "Set the javaAgent property: Diagnostic capabilities achieved by java agent."
-  returns:
-    description: "the RuntimeJava object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.RuntimeJava?alt=com.azure.resourcemanager.appcontainers.models.RuntimeJava&text=RuntimeJava\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Java app configuration."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.RuntimeJava?alt=com.azure.resourcemanager.appcontainers.models.RuntimeJava&text=RuntimeJava\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

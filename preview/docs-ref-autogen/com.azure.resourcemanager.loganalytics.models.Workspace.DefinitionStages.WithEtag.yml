@@ -10,15 +10,15 @@ methods:
   fullName: "com.azure.resourcemanager.loganalytics.models.Workspace.DefinitionStages.WithEtag.withEtag(String etag)"
   name: "withEtag(String etag)"
   nameWithType: "Workspace.DefinitionStages.WithEtag.withEtag(String etag)"
-  summary: "Specifies the etag property: The ETag of the workspace.."
+  summary: "Specifies the etag property: The etag of the workspace.."
   modifiers:
   - "abstract"
   parameters:
-  - description: "The ETag of the workspace."
+  - description: "The etag of the workspace."
     name: "etag"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract Workspace.DefinitionStages.WithCreate withEtag(String etag)"
-  desc: "Specifies the etag property: The ETag of the workspace.."
+  desc: "Specifies the etag property: The etag of the workspace.."
   returns:
     description: "the next definition stage."
     type: "<xref href=\"com.azure.resourcemanager.loganalytics.models.Workspace.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.loganalytics.models.Workspace.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
@@ -26,4 +26,4 @@ type: "interface"
 desc: "The stage of the Workspace definition allowing to specify etag."
 metadata: {}
 package: "com.azure.resourcemanager.loganalytics.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-loganalytics:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-loganalytics:2.4.0-alpha.20261214.1

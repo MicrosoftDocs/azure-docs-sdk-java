@@ -812,6 +812,16 @@ methods:
   returns:
     description: "Resource collection API of Topologies."
     type: "<xref href=\"com.azure.resourcemanager.security.models.Topologies?alt=com.azure.resourcemanager.security.models.Topologies&text=Topologies\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.security.SecurityManager.topologyResources()"
+  fullName: "com.azure.resourcemanager.security.SecurityManager.topologyResources()"
+  name: "topologyResources()"
+  nameWithType: "SecurityManager.topologyResources()"
+  summary: "Gets the resource collection API of Topology<wbr>Resources."
+  syntax: "public TopologyResources topologyResources()"
+  desc: "Gets the resource collection API of TopologyResources."
+  returns:
+    description: "Resource collection API of TopologyResources."
+    type: "<xref href=\"com.azure.resourcemanager.security.models.TopologyResources?alt=com.azure.resourcemanager.security.models.TopologyResources&text=TopologyResources\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.security.SecurityManager.workspaceSettings()"
   fullName: "com.azure.resourcemanager.security.SecurityManager.workspaceSettings()"
   name: "workspaceSettings()"
@@ -826,4 +836,4 @@ type: "class"
 desc: "Entry point to SecurityManager. API spec for Microsoft.Security (Azure Security Center) alerts resource provider."
 metadata: {}
 package: "com.azure.resourcemanager.security"
-artifact: com.azure.resourcemanager:azure-resourcemanager-security:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-security:1.1.0-alpha.20261214.1

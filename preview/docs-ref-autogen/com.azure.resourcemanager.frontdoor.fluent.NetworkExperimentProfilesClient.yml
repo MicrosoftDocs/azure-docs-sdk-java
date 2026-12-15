@@ -98,7 +98,7 @@ methods:
   fullName: "com.azure.resourcemanager.frontdoor.fluent.NetworkExperimentProfilesClient.beginUpdate(String resourceGroupName, String profileName, ProfileUpdateModel parameters)"
   name: "beginUpdate(String resourceGroupName, String profileName, ProfileUpdateModel parameters)"
   nameWithType: "NetworkExperimentProfilesClient.beginUpdate(String resourceGroupName, String profileName, ProfileUpdateModel parameters)"
-  summary: "Updates an Network<wbr>Experiment<wbr>Profiles by Network<wbr>Experiment<wbr>Profile name"
+  summary: "Updates an Network<wbr>Experiment<wbr>Profiles by Network<wbr>Experiment<wbr>Profile name Updates an Network<wbr>Experiment<wbr>Profiles."
   modifiers:
   - "abstract"
   parameters:
@@ -112,7 +112,7 @@ methods:
     name: "parameters"
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.ProfileUpdateModel?alt=com.azure.resourcemanager.frontdoor.models.ProfileUpdateModel&text=ProfileUpdateModel\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract SyncPoller<PollResult<ProfileInner>,ProfileInner> beginUpdate(String resourceGroupName, String profileName, ProfileUpdateModel parameters)"
-  desc: "Updates an NetworkExperimentProfiles by NetworkExperimentProfile name\n\nUpdates an NetworkExperimentProfiles."
+  desc: "Updates an NetworkExperimentProfiles by NetworkExperimentProfile name Updates an NetworkExperimentProfiles."
   returns:
     description: "the <xref uid=\"com.azure.core.util.polling.SyncPoller\" data-throw-if-not-resolved=\"false\" data-raw-source=\"SyncPoller\"></xref> for polling of defines an Network Experiment Profile and lists of Experiments."
     type: "<xref href=\"com.azure.core.util.polling.SyncPoller?alt=com.azure.core.util.polling.SyncPoller&text=SyncPoller\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.core.management.polling.PollResult?alt=com.azure.core.management.polling.PollResult&text=PollResult\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.frontdoor.fluent.models.ProfileInner?alt=com.azure.resourcemanager.frontdoor.fluent.models.ProfileInner&text=ProfileInner\" data-throw-if-not-resolved=\"False\" />&gt;,<xref href=\"com.azure.resourcemanager.frontdoor.fluent.models.ProfileInner?alt=com.azure.resourcemanager.frontdoor.fluent.models.ProfileInner&text=ProfileInner\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -120,7 +120,7 @@ methods:
   fullName: "com.azure.resourcemanager.frontdoor.fluent.NetworkExperimentProfilesClient.beginUpdate(String resourceGroupName, String profileName, ProfileUpdateModel parameters, Context context)"
   name: "beginUpdate(String resourceGroupName, String profileName, ProfileUpdateModel parameters, Context context)"
   nameWithType: "NetworkExperimentProfilesClient.beginUpdate(String resourceGroupName, String profileName, ProfileUpdateModel parameters, Context context)"
-  summary: "Updates an Network<wbr>Experiment<wbr>Profiles by Network<wbr>Experiment<wbr>Profile name"
+  summary: "Updates an Network<wbr>Experiment<wbr>Profiles by Network<wbr>Experiment<wbr>Profile name Updates an Network<wbr>Experiment<wbr>Profiles."
   modifiers:
   - "abstract"
   parameters:
@@ -137,7 +137,7 @@ methods:
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract SyncPoller<PollResult<ProfileInner>,ProfileInner> beginUpdate(String resourceGroupName, String profileName, ProfileUpdateModel parameters, Context context)"
-  desc: "Updates an NetworkExperimentProfiles by NetworkExperimentProfile name\n\nUpdates an NetworkExperimentProfiles."
+  desc: "Updates an NetworkExperimentProfiles by NetworkExperimentProfile name Updates an NetworkExperimentProfiles."
   returns:
     description: "the <xref uid=\"com.azure.core.util.polling.SyncPoller\" data-throw-if-not-resolved=\"false\" data-raw-source=\"SyncPoller\"></xref> for polling of defines an Network Experiment Profile and lists of Experiments."
     type: "<xref href=\"com.azure.core.util.polling.SyncPoller?alt=com.azure.core.util.polling.SyncPoller&text=SyncPoller\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.core.management.polling.PollResult?alt=com.azure.core.management.polling.PollResult&text=PollResult\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.frontdoor.fluent.models.ProfileInner?alt=com.azure.resourcemanager.frontdoor.fluent.models.ProfileInner&text=ProfileInner\" data-throw-if-not-resolved=\"False\" />&gt;,<xref href=\"com.azure.resourcemanager.frontdoor.fluent.models.ProfileInner?alt=com.azure.resourcemanager.frontdoor.fluent.models.ProfileInner&text=ProfileInner\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -274,7 +274,7 @@ methods:
   syntax: "public abstract PagedIterable<ProfileInner> list()"
   desc: "Gets a list of Network Experiment Profiles under a subscription."
   returns:
-    description: "a list of Network Experiment Profiles under a subscription as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "a list of Network Experiment Profiles under a subscription as paginated response with\n <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.frontdoor.fluent.models.ProfileInner?alt=com.azure.resourcemanager.frontdoor.fluent.models.ProfileInner&text=ProfileInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.frontdoor.fluent.NetworkExperimentProfilesClient.list(com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.frontdoor.fluent.NetworkExperimentProfilesClient.list(Context context)"
@@ -290,7 +290,7 @@ methods:
   syntax: "public abstract PagedIterable<ProfileInner> list(Context context)"
   desc: "Gets a list of Network Experiment Profiles under a subscription."
   returns:
-    description: "a list of Network Experiment Profiles under a subscription as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "a list of Network Experiment Profiles under a subscription as paginated response with\n <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.frontdoor.fluent.models.ProfileInner?alt=com.azure.resourcemanager.frontdoor.fluent.models.ProfileInner&text=ProfileInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.frontdoor.fluent.NetworkExperimentProfilesClient.listByResourceGroup(java.lang.String)"
   fullName: "com.azure.resourcemanager.frontdoor.fluent.NetworkExperimentProfilesClient.listByResourceGroup(String resourceGroupName)"
@@ -306,7 +306,7 @@ methods:
   syntax: "public abstract PagedIterable<ProfileInner> listByResourceGroup(String resourceGroupName)"
   desc: "Gets a list of Network Experiment Profiles within a resource group under a subscription."
   returns:
-    description: "a list of Network Experiment Profiles within a resource group under a subscription as paginated response\n     with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "a list of Network Experiment Profiles within a resource group under a subscription as paginated response\n with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.frontdoor.fluent.models.ProfileInner?alt=com.azure.resourcemanager.frontdoor.fluent.models.ProfileInner&text=ProfileInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.frontdoor.fluent.NetworkExperimentProfilesClient.listByResourceGroup(java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.frontdoor.fluent.NetworkExperimentProfilesClient.listByResourceGroup(String resourceGroupName, Context context)"
@@ -325,13 +325,13 @@ methods:
   syntax: "public abstract PagedIterable<ProfileInner> listByResourceGroup(String resourceGroupName, Context context)"
   desc: "Gets a list of Network Experiment Profiles within a resource group under a subscription."
   returns:
-    description: "a list of Network Experiment Profiles within a resource group under a subscription as paginated response\n     with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "a list of Network Experiment Profiles within a resource group under a subscription as paginated response\n with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.frontdoor.fluent.models.ProfileInner?alt=com.azure.resourcemanager.frontdoor.fluent.models.ProfileInner&text=ProfileInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.frontdoor.fluent.NetworkExperimentProfilesClient.update(java.lang.String,java.lang.String,com.azure.resourcemanager.frontdoor.models.ProfileUpdateModel)"
   fullName: "com.azure.resourcemanager.frontdoor.fluent.NetworkExperimentProfilesClient.update(String resourceGroupName, String profileName, ProfileUpdateModel parameters)"
   name: "update(String resourceGroupName, String profileName, ProfileUpdateModel parameters)"
   nameWithType: "NetworkExperimentProfilesClient.update(String resourceGroupName, String profileName, ProfileUpdateModel parameters)"
-  summary: "Updates an Network<wbr>Experiment<wbr>Profiles by Network<wbr>Experiment<wbr>Profile name"
+  summary: "Updates an Network<wbr>Experiment<wbr>Profiles by Network<wbr>Experiment<wbr>Profile name Updates an Network<wbr>Experiment<wbr>Profiles."
   modifiers:
   - "abstract"
   parameters:
@@ -345,7 +345,7 @@ methods:
     name: "parameters"
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.ProfileUpdateModel?alt=com.azure.resourcemanager.frontdoor.models.ProfileUpdateModel&text=ProfileUpdateModel\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract ProfileInner update(String resourceGroupName, String profileName, ProfileUpdateModel parameters)"
-  desc: "Updates an NetworkExperimentProfiles by NetworkExperimentProfile name\n\nUpdates an NetworkExperimentProfiles."
+  desc: "Updates an NetworkExperimentProfiles by NetworkExperimentProfile name Updates an NetworkExperimentProfiles."
   returns:
     description: "defines an Network Experiment Profile and lists of Experiments."
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.fluent.models.ProfileInner?alt=com.azure.resourcemanager.frontdoor.fluent.models.ProfileInner&text=ProfileInner\" data-throw-if-not-resolved=\"False\" />"
@@ -353,7 +353,7 @@ methods:
   fullName: "com.azure.resourcemanager.frontdoor.fluent.NetworkExperimentProfilesClient.update(String resourceGroupName, String profileName, ProfileUpdateModel parameters, Context context)"
   name: "update(String resourceGroupName, String profileName, ProfileUpdateModel parameters, Context context)"
   nameWithType: "NetworkExperimentProfilesClient.update(String resourceGroupName, String profileName, ProfileUpdateModel parameters, Context context)"
-  summary: "Updates an Network<wbr>Experiment<wbr>Profiles by Network<wbr>Experiment<wbr>Profile name"
+  summary: "Updates an Network<wbr>Experiment<wbr>Profiles by Network<wbr>Experiment<wbr>Profile name Updates an Network<wbr>Experiment<wbr>Profiles."
   modifiers:
   - "abstract"
   parameters:
@@ -370,7 +370,7 @@ methods:
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract ProfileInner update(String resourceGroupName, String profileName, ProfileUpdateModel parameters, Context context)"
-  desc: "Updates an NetworkExperimentProfiles by NetworkExperimentProfile name\n\nUpdates an NetworkExperimentProfiles."
+  desc: "Updates an NetworkExperimentProfiles by NetworkExperimentProfile name Updates an NetworkExperimentProfiles."
   returns:
     description: "defines an Network Experiment Profile and lists of Experiments."
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.fluent.models.ProfileInner?alt=com.azure.resourcemanager.frontdoor.fluent.models.ProfileInner&text=ProfileInner\" data-throw-if-not-resolved=\"False\" />"
@@ -378,4 +378,4 @@ type: "interface"
 desc: "An instance of this class provides access to all the operations defined in NetworkExperimentProfilesClient."
 metadata: {}
 package: "com.azure.resourcemanager.frontdoor.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.2.0-alpha.20261214.1

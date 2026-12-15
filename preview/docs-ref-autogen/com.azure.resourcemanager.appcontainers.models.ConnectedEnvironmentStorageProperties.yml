@@ -79,16 +79,6 @@ methods:
   returns:
     description: "the provisioningState value."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState&text=ConnectedEnvironmentStorageProvisioningState\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProperties.smb()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProperties.smb()"
-  name: "smb()"
-  nameWithType: "ConnectedEnvironmentStorageProperties.smb()"
-  summary: "Get the smb property: SMB storage properties."
-  syntax: "public SmbStorage smb()"
-  desc: "Get the smb property: SMB storage properties."
-  returns:
-    description: "the smb value."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.SmbStorage?alt=com.azure.resourcemanager.appcontainers.models.SmbStorage&text=SmbStorage\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProperties.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProperties.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -101,13 +91,6 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProperties.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProperties.validate()"
-  name: "validate()"
-  nameWithType: "ConnectedEnvironmentStorageProperties.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProperties.withAzureFile(com.azure.resourcemanager.appcontainers.models.AzureFileProperties)"
   fullName: "com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProperties.withAzureFile(AzureFileProperties azureFile)"
   name: "withAzureFile(AzureFileProperties azureFile)"
@@ -122,24 +105,10 @@ methods:
   returns:
     description: "the ConnectedEnvironmentStorageProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProperties?alt=com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProperties&text=ConnectedEnvironmentStorageProperties\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProperties.withSmb(com.azure.resourcemanager.appcontainers.models.SmbStorage)"
-  fullName: "com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProperties.withSmb(SmbStorage smb)"
-  name: "withSmb(SmbStorage smb)"
-  nameWithType: "ConnectedEnvironmentStorageProperties.withSmb(SmbStorage smb)"
-  summary: "Set the smb property: SMB storage properties."
-  parameters:
-  - description: "the smb value to set."
-    name: "smb"
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.SmbStorage?alt=com.azure.resourcemanager.appcontainers.models.SmbStorage&text=SmbStorage\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public ConnectedEnvironmentStorageProperties withSmb(SmbStorage smb)"
-  desc: "Set the smb property: SMB storage properties."
-  returns:
-    description: "the ConnectedEnvironmentStorageProperties object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProperties?alt=com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProperties&text=ConnectedEnvironmentStorageProperties\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Storage properties."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProperties?alt=com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProperties&text=ConnectedEnvironmentStorageProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

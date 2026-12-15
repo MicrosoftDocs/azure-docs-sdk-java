@@ -106,4 +106,4 @@ type: "class"
 desc: "This class contains configuration for applying the HTTP header `Expect: 100-continue` to requests that carry a body."
 metadata: {}
 package: "com.azure.storage.common.policy"
-artifact: com.azure:azure-storage-common:12.37.0-beta.1
+artifact: com.azure:azure-storage-common:12.37.0-alpha.20261214.1

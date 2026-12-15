@@ -51,7 +51,7 @@ methods:
   nameWithType: "SessionPoolInner.containerType()"
   summary: "Get the container<wbr>Type property: The container type of the sessions."
   syntax: "public ContainerType containerType()"
-  desc: "Get the containerType property: The container type of the sessions."
+  desc: "Get the containerType property: The container type of the sessions. You can use your own container to build the session pool, or you can use a predefined container to run workload with specific language."
   returns:
     description: "the containerType value."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerType?alt=com.azure.resourcemanager.appcontainers.models.ContainerType&text=ContainerType\" data-throw-if-not-resolved=\"False\" />"
@@ -119,9 +119,9 @@ methods:
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.SessionPoolInner.identity()"
   name: "identity()"
   nameWithType: "SessionPoolInner.identity()"
-  summary: "Get the identity property: Managed identities needed by a session pool to interact with other Azure services to not maintain any secrets or credentials in code."
+  summary: "Get the identity property: The managed service identities assigned to this resource."
   syntax: "public ManagedServiceIdentity identity()"
-  desc: "Get the identity property: Managed identities needed by a session pool to interact with other Azure services to not maintain any secrets or credentials in code."
+  desc: "Get the identity property: The managed service identities assigned to this resource."
   returns:
     description: "the identity value."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ManagedServiceIdentity?alt=com.azure.resourcemanager.appcontainers.models.ManagedServiceIdentity&text=ManagedServiceIdentity\" data-throw-if-not-resolved=\"False\" />"
@@ -250,13 +250,6 @@ methods:
   returns:
     description: "the type value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.SessionPoolInner.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.SessionPoolInner.validate()"
-  name: "validate()"
-  nameWithType: "SessionPoolInner.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.SessionPoolInner.withContainerType(com.azure.resourcemanager.appcontainers.models.ContainerType)"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.SessionPoolInner.withContainerType(ContainerType containerType)"
   name: "withContainerType(ContainerType containerType)"
@@ -267,7 +260,7 @@ methods:
     name: "containerType"
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerType?alt=com.azure.resourcemanager.appcontainers.models.ContainerType&text=ContainerType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public SessionPoolInner withContainerType(ContainerType containerType)"
-  desc: "Set the containerType property: The container type of the sessions."
+  desc: "Set the containerType property: The container type of the sessions. You can use your own container to build the session pool, or you can use a predefined container to run workload with specific language."
   returns:
     description: "the SessionPoolInner object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.SessionPoolInner?alt=com.azure.resourcemanager.appcontainers.fluent.models.SessionPoolInner&text=SessionPoolInner\" data-throw-if-not-resolved=\"False\" />"
@@ -317,13 +310,13 @@ methods:
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.SessionPoolInner.withIdentity(ManagedServiceIdentity identity)"
   name: "withIdentity(ManagedServiceIdentity identity)"
   nameWithType: "SessionPoolInner.withIdentity(ManagedServiceIdentity identity)"
-  summary: "Set the identity property: Managed identities needed by a session pool to interact with other Azure services to not maintain any secrets or credentials in code."
+  summary: "Set the identity property: The managed service identities assigned to this resource."
   parameters:
   - description: "the identity value to set."
     name: "identity"
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ManagedServiceIdentity?alt=com.azure.resourcemanager.appcontainers.models.ManagedServiceIdentity&text=ManagedServiceIdentity\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public SessionPoolInner withIdentity(ManagedServiceIdentity identity)"
-  desc: "Set the identity property: Managed identities needed by a session pool to interact with other Azure services to not maintain any secrets or credentials in code."
+  desc: "Set the identity property: The managed service identities assigned to this resource."
   returns:
     description: "the SessionPoolInner object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.SessionPoolInner?alt=com.azure.resourcemanager.appcontainers.fluent.models.SessionPoolInner&text=SessionPoolInner\" data-throw-if-not-resolved=\"False\" />"
@@ -423,4 +416,4 @@ type: "class"
 desc: "Container App session pool."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

@@ -258,4 +258,4 @@ type: "class"
 desc: "Payload for iSCSI Target create or update requests."
 metadata: {}
 package: "com.azure.resourcemanager.storagepool.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-storagepool:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-storagepool:1.1.0-alpha.20261214.1

@@ -97,6 +97,17 @@ methods:
   returns:
     description: "the minReplicaSetSize value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
+- uid: "com.azure.resourcemanager.servicefabric.models.StatefulServiceProperties.provisioningState()"
+  fullName: "com.azure.resourcemanager.servicefabric.models.StatefulServiceProperties.provisioningState()"
+  name: "provisioningState()"
+  nameWithType: "StatefulServiceProperties.provisioningState()"
+  summary: "Get the provisioning<wbr>State property: The current deployment or provisioning state, which only appears in the response."
+  overridden: "com.azure.resourcemanager.servicefabric.models.ServiceResourceProperties.provisioningState()"
+  syntax: "public String provisioningState()"
+  desc: "Get the provisioningState property: The current deployment or provisioning state, which only appears in the response."
+  returns:
+    description: "the provisioningState value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.servicefabric.models.StatefulServiceProperties.quorumLossWaitDuration()"
   fullName: "com.azure.resourcemanager.servicefabric.models.StatefulServiceProperties.quorumLossWaitDuration()"
   name: "quorumLossWaitDuration()"
@@ -366,4 +377,4 @@ type: "class"
 desc: "The properties of a stateful service resource."
 metadata: {}
 package: "com.azure.resourcemanager.servicefabric.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-servicefabric:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-servicefabric:1.1.0-alpha.20261214.1

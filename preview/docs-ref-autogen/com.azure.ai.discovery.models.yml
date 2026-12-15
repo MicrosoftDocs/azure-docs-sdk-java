@@ -64,4 +64,4 @@ classes:
 desc: "Package containing the data models for Discovery."
 metadata: {}
 package: "com.azure.ai.discovery.models"
-artifact: com.azure:azure-ai-discovery:1.0.0-beta.1
+artifact: com.azure:azure-ai-discovery:1.0.0-alpha.20261214.1

@@ -790,4 +790,4 @@ type: "interface"
 desc: "The interface for SecurityInsightsManagementClient class."
 metadata: {}
 package: "com.azure.resourcemanager.securityinsights.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-securityinsights:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-securityinsights:1.1.0-alpha.20261214.1

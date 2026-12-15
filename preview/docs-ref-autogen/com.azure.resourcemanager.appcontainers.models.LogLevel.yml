@@ -42,50 +42,50 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.LogLevel.DEBUG"
   name: "DEBUG"
   nameWithType: "LogLevel.DEBUG"
-  summary: "Static value debug for Log<wbr>Level."
+  summary: "debug."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.LogLevel?alt=com.azure.resourcemanager.appcontainers.models.LogLevel&text=LogLevel\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final LogLevel DEBUG"
-  desc: "Static value debug for LogLevel."
+  desc: "debug."
 - uid: "com.azure.resourcemanager.appcontainers.models.LogLevel.ERROR"
   fullName: "com.azure.resourcemanager.appcontainers.models.LogLevel.ERROR"
   name: "ERROR"
   nameWithType: "LogLevel.ERROR"
-  summary: "Static value error for Log<wbr>Level."
+  summary: "error."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.LogLevel?alt=com.azure.resourcemanager.appcontainers.models.LogLevel&text=LogLevel\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final LogLevel ERROR"
-  desc: "Static value error for LogLevel."
+  desc: "error."
 - uid: "com.azure.resourcemanager.appcontainers.models.LogLevel.INFO"
   fullName: "com.azure.resourcemanager.appcontainers.models.LogLevel.INFO"
   name: "INFO"
   nameWithType: "LogLevel.INFO"
-  summary: "Static value info for Log<wbr>Level."
+  summary: "info."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.LogLevel?alt=com.azure.resourcemanager.appcontainers.models.LogLevel&text=LogLevel\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final LogLevel INFO"
-  desc: "Static value info for LogLevel."
+  desc: "info."
 - uid: "com.azure.resourcemanager.appcontainers.models.LogLevel.WARN"
   fullName: "com.azure.resourcemanager.appcontainers.models.LogLevel.WARN"
   name: "WARN"
   nameWithType: "LogLevel.WARN"
-  summary: "Static value warn for Log<wbr>Level."
+  summary: "warn."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.LogLevel?alt=com.azure.resourcemanager.appcontainers.models.LogLevel&text=LogLevel\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final LogLevel WARN"
-  desc: "Static value warn for LogLevel."
+  desc: "warn."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.LogLevel.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.LogLevel.fromString(String name)"
@@ -119,4 +119,4 @@ type: "class"
 desc: "Sets the log level for the Dapr sidecar. Allowed values are debug, info, warn, error. Default is info."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

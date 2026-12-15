@@ -73,7 +73,7 @@ methods:
   syntax: "public abstract CreateDataFlowDebugSessionResponse create(String resourceGroupName, String factoryName, CreateDataFlowDebugSessionRequest request)"
   desc: "Creates a data flow debug session."
   returns:
-    description: "the response."
+    description: "response body structure for creating data flow debug session."
     type: "<xref href=\"com.azure.resourcemanager.datafactory.models.CreateDataFlowDebugSessionResponse?alt=com.azure.resourcemanager.datafactory.models.CreateDataFlowDebugSessionResponse&text=CreateDataFlowDebugSessionResponse\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.datafactory.models.DataFlowDebugSessions.create(java.lang.String,java.lang.String,com.azure.resourcemanager.datafactory.models.CreateDataFlowDebugSessionRequest,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.datafactory.models.DataFlowDebugSessions.create(String resourceGroupName, String factoryName, CreateDataFlowDebugSessionRequest request, Context context)"
@@ -98,7 +98,7 @@ methods:
   syntax: "public abstract CreateDataFlowDebugSessionResponse create(String resourceGroupName, String factoryName, CreateDataFlowDebugSessionRequest request, Context context)"
   desc: "Creates a data flow debug session."
   returns:
-    description: "the response."
+    description: "response body structure for creating data flow debug session."
     type: "<xref href=\"com.azure.resourcemanager.datafactory.models.CreateDataFlowDebugSessionResponse?alt=com.azure.resourcemanager.datafactory.models.CreateDataFlowDebugSessionResponse&text=CreateDataFlowDebugSessionResponse\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.datafactory.models.DataFlowDebugSessions.delete(java.lang.String,java.lang.String,com.azure.resourcemanager.datafactory.models.DeleteDataFlowDebugSessionRequest)"
   fullName: "com.azure.resourcemanager.datafactory.models.DataFlowDebugSessions.delete(String resourceGroupName, String factoryName, DeleteDataFlowDebugSessionRequest request)"
@@ -164,7 +164,7 @@ methods:
   syntax: "public abstract DataFlowDebugCommandResponse executeCommand(String resourceGroupName, String factoryName, DataFlowDebugCommandRequest request)"
   desc: "Execute a data flow debug command."
   returns:
-    description: "the response."
+    description: "response body structure of data flow result for data preview, statistics or expression preview."
     type: "<xref href=\"com.azure.resourcemanager.datafactory.models.DataFlowDebugCommandResponse?alt=com.azure.resourcemanager.datafactory.models.DataFlowDebugCommandResponse&text=DataFlowDebugCommandResponse\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.datafactory.models.DataFlowDebugSessions.executeCommand(java.lang.String,java.lang.String,com.azure.resourcemanager.datafactory.models.DataFlowDebugCommandRequest,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.datafactory.models.DataFlowDebugSessions.executeCommand(String resourceGroupName, String factoryName, DataFlowDebugCommandRequest request, Context context)"
@@ -189,7 +189,7 @@ methods:
   syntax: "public abstract DataFlowDebugCommandResponse executeCommand(String resourceGroupName, String factoryName, DataFlowDebugCommandRequest request, Context context)"
   desc: "Execute a data flow debug command."
   returns:
-    description: "the response."
+    description: "response body structure of data flow result for data preview, statistics or expression preview."
     type: "<xref href=\"com.azure.resourcemanager.datafactory.models.DataFlowDebugCommandResponse?alt=com.azure.resourcemanager.datafactory.models.DataFlowDebugCommandResponse&text=DataFlowDebugCommandResponse\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.datafactory.models.DataFlowDebugSessions.queryByFactory(java.lang.String,java.lang.String)"
   fullName: "com.azure.resourcemanager.datafactory.models.DataFlowDebugSessions.queryByFactory(String resourceGroupName, String factoryName)"
@@ -236,4 +236,4 @@ type: "interface"
 desc: "Resource collection API of DataFlowDebugSessions."
 metadata: {}
 package: "com.azure.resourcemanager.datafactory.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datafactory:1.3.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-datafactory:1.3.0-alpha.20261214.1

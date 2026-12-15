@@ -45,9 +45,9 @@ methods:
   fullName: "com.azure.maps.geolocation.models.CountryRegion.getIsoCode()"
   name: "getIsoCode()"
   nameWithType: "CountryRegion.getIsoCode()"
-  summary: "Get the iso<wbr>Code property: The IP Address's 2-character code \\[(ISO 3166-1)\\](https://www.<wbr>iso.<wbr>org/iso-3166-country-codes.<wbr>html) of the country or region."
+  summary: "Get the iso<wbr>Code property: The IP address's 2-character country or region code (\\[ISO 3166-1\\](https://www.<wbr>iso.<wbr>org/iso-3166-country-codes.<wbr>html))."
   syntax: "public String getIsoCode()"
-  desc: "Get the isoCode property: The IP Address's 2-character code \\[(ISO 3166-1)\\](https://www.iso.org/iso-3166-country-codes.html) of the country or region. Please note, IP address in ranges reserved for special purpose will return Null for country/region."
+  desc: "Get the isoCode property: The IP address's 2-character country or region code (\\[ISO 3166-1\\](https://www.iso.org/iso-3166-country-codes.html)). Note that IP addresses in ranges reserved for special purposes will return Null for country/region."
   returns:
     description: "the isoCode value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -69,4 +69,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.maps.geolocation.models.CountryRegion?alt=com.azure.maps.geolocation.models.CountryRegion&text=CountryRegion\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.maps.geolocation.models"
-artifact: com.azure:azure-maps-geolocation:1.0.0-beta.3
+artifact: com.azure:azure-maps-geolocation:1.0.0-alpha.20261214.1

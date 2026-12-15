@@ -519,4 +519,4 @@ type: "interface"
 desc: "An instance of this class provides access to all the operations defined in AppliancesClient."
 metadata: {}
 package: "com.azure.resourcemanager.resourceconnector.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-resourceconnector:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-resourceconnector:1.2.0-alpha.20261214.1

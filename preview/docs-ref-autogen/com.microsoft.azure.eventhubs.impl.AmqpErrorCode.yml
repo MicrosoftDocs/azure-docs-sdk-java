@@ -1,0 +1,153 @@
+### YamlMime:JavaType
+uid: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode"
+fullName: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode"
+name: "AmqpErrorCode"
+nameWithType: "AmqpErrorCode"
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **AmqpErrorCode**"
+constructors:
+- uid: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.AmqpErrorCode()"
+  fullName: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.AmqpErrorCode()"
+  name: "AmqpErrorCode()"
+  nameWithType: "AmqpErrorCode.AmqpErrorCode()"
+  syntax: "public AmqpErrorCode()"
+fields:
+- uid: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.AmqpLinkDetachForced"
+  fullName: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.AmqpLinkDetachForced"
+  name: "AmqpLinkDetachForced"
+  nameWithType: "AmqpErrorCode.AmqpLinkDetachForced"
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"org.apache.qpid.proton.amqp.Symbol?alt=org.apache.qpid.proton.amqp.Symbol&text=Symbol\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final Symbol AmqpLinkDetachForced"
+- uid: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.ConnectionForced"
+  fullName: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.ConnectionForced"
+  name: "ConnectionForced"
+  nameWithType: "AmqpErrorCode.ConnectionForced"
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"org.apache.qpid.proton.amqp.Symbol?alt=org.apache.qpid.proton.amqp.Symbol&text=Symbol\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final Symbol ConnectionForced"
+- uid: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.IllegalState"
+  fullName: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.IllegalState"
+  name: "IllegalState"
+  nameWithType: "AmqpErrorCode.IllegalState"
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"org.apache.qpid.proton.amqp.Symbol?alt=org.apache.qpid.proton.amqp.Symbol&text=Symbol\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final Symbol IllegalState"
+- uid: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.InternalError"
+  fullName: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.InternalError"
+  name: "InternalError"
+  nameWithType: "AmqpErrorCode.InternalError"
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"org.apache.qpid.proton.amqp.Symbol?alt=org.apache.qpid.proton.amqp.Symbol&text=Symbol\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final Symbol InternalError"
+- uid: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.NotAllowed"
+  fullName: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.NotAllowed"
+  name: "NotAllowed"
+  nameWithType: "AmqpErrorCode.NotAllowed"
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"org.apache.qpid.proton.amqp.Symbol?alt=org.apache.qpid.proton.amqp.Symbol&text=Symbol\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final Symbol NotAllowed"
+- uid: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.NotFound"
+  fullName: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.NotFound"
+  name: "NotFound"
+  nameWithType: "AmqpErrorCode.NotFound"
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"org.apache.qpid.proton.amqp.Symbol?alt=org.apache.qpid.proton.amqp.Symbol&text=Symbol\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final Symbol NotFound"
+- uid: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.NotImplemented"
+  fullName: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.NotImplemented"
+  name: "NotImplemented"
+  nameWithType: "AmqpErrorCode.NotImplemented"
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"org.apache.qpid.proton.amqp.Symbol?alt=org.apache.qpid.proton.amqp.Symbol&text=Symbol\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final Symbol NotImplemented"
+- uid: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.PROTON_IO_ERROR"
+  fullName: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.PROTON_IO_ERROR"
+  name: "PROTON_IO_ERROR"
+  nameWithType: "AmqpErrorCode.PROTON_IO_ERROR"
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"org.apache.qpid.proton.amqp.Symbol?alt=org.apache.qpid.proton.amqp.Symbol&text=Symbol\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final Symbol PROTON_IO_ERROR"
+- uid: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.PayloadSizeExceeded"
+  fullName: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.PayloadSizeExceeded"
+  name: "PayloadSizeExceeded"
+  nameWithType: "AmqpErrorCode.PayloadSizeExceeded"
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"org.apache.qpid.proton.amqp.Symbol?alt=org.apache.qpid.proton.amqp.Symbol&text=Symbol\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final Symbol PayloadSizeExceeded"
+- uid: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.ResourceLimitExceeded"
+  fullName: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.ResourceLimitExceeded"
+  name: "ResourceLimitExceeded"
+  nameWithType: "AmqpErrorCode.ResourceLimitExceeded"
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"org.apache.qpid.proton.amqp.Symbol?alt=org.apache.qpid.proton.amqp.Symbol&text=Symbol\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final Symbol ResourceLimitExceeded"
+- uid: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.Stolen"
+  fullName: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.Stolen"
+  name: "Stolen"
+  nameWithType: "AmqpErrorCode.Stolen"
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"org.apache.qpid.proton.amqp.Symbol?alt=org.apache.qpid.proton.amqp.Symbol&text=Symbol\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final Symbol Stolen"
+- uid: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.UnauthorizedAccess"
+  fullName: "com.microsoft.azure.eventhubs.impl.AmqpErrorCode.UnauthorizedAccess"
+  name: "UnauthorizedAccess"
+  nameWithType: "AmqpErrorCode.UnauthorizedAccess"
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"org.apache.qpid.proton.amqp.Symbol?alt=org.apache.qpid.proton.amqp.Symbol&text=Symbol\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final Symbol UnauthorizedAccess"
+type: "class"
+metadata: {}
+package: "com.microsoft.azure.eventhubs.impl"
+artifact: com.microsoft.azure:azure-eventhubs:3.4.0-alpha.20261214.1

@@ -248,4 +248,4 @@ type: "interface"
 desc: "An instance of this class provides access to all the operations defined in ReferenceDataSetsClient."
 metadata: {}
 package: "com.azure.resourcemanager.timeseriesinsights.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-timeseriesinsights:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-timeseriesinsights:1.1.0-alpha.20261214.1

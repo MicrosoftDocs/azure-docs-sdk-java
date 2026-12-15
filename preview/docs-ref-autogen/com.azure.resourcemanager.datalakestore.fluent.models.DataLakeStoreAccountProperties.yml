@@ -272,4 +272,4 @@ type: "class"
 desc: "Data Lake Store account properties information."
 metadata: {}
 package: "com.azure.resourcemanager.datalakestore.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datalakestore:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-datalakestore:1.1.0-alpha.20261214.1

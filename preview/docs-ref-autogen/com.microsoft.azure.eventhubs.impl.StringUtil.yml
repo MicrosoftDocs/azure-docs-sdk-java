@@ -1,0 +1,91 @@
+### YamlMime:JavaType
+uid: "com.microsoft.azure.eventhubs.impl.StringUtil"
+fullName: "com.microsoft.azure.eventhubs.impl.StringUtil"
+name: "StringUtil"
+nameWithType: "StringUtil"
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **StringUtil**"
+constructors:
+- uid: "com.microsoft.azure.eventhubs.impl.StringUtil.StringUtil()"
+  fullName: "com.microsoft.azure.eventhubs.impl.StringUtil.StringUtil()"
+  name: "StringUtil()"
+  nameWithType: "StringUtil.StringUtil()"
+  syntax: "public StringUtil()"
+fields:
+- uid: "com.microsoft.azure.eventhubs.impl.StringUtil.EMPTY"
+  fullName: "com.microsoft.azure.eventhubs.impl.StringUtil.EMPTY"
+  name: "EMPTY"
+  nameWithType: "StringUtil.EMPTY"
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public static final String EMPTY"
+- uid: "com.microsoft.azure.eventhubs.impl.StringUtil.SEPARATOR"
+  fullName: "com.microsoft.azure.eventhubs.impl.StringUtil.SEPARATOR"
+  name: "SEPARATOR"
+  nameWithType: "StringUtil.SEPARATOR"
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    value: "_"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public static final String SEPARATOR"
+methods:
+- uid: "com.microsoft.azure.eventhubs.impl.StringUtil.getRandomString(java.lang.String)"
+  fullName: "com.microsoft.azure.eventhubs.impl.StringUtil.getRandomString(String prefix)"
+  name: "getRandomString(String prefix)"
+  nameWithType: "StringUtil.getRandomString(String prefix)"
+  modifiers:
+  - "static"
+  parameters:
+  - name: "prefix"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public static String getRandomString(String prefix)"
+  returns:
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.microsoft.azure.eventhubs.impl.StringUtil.isNullOrEmpty(java.lang.String)"
+  fullName: "com.microsoft.azure.eventhubs.impl.StringUtil.isNullOrEmpty(String string)"
+  name: "isNullOrEmpty(String string)"
+  nameWithType: "StringUtil.isNullOrEmpty(String string)"
+  modifiers:
+  - "static"
+  parameters:
+  - name: "string"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public static boolean isNullOrEmpty(String string)"
+  returns:
+    type: "<xref href=\"boolean?alt=boolean&text=boolean\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.microsoft.azure.eventhubs.impl.StringUtil.isNullOrWhiteSpace(java.lang.String)"
+  fullName: "com.microsoft.azure.eventhubs.impl.StringUtil.isNullOrWhiteSpace(String string)"
+  name: "isNullOrWhiteSpace(String string)"
+  nameWithType: "StringUtil.isNullOrWhiteSpace(String string)"
+  modifiers:
+  - "static"
+  parameters:
+  - name: "string"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public static boolean isNullOrWhiteSpace(String string)"
+  returns:
+    type: "<xref href=\"boolean?alt=boolean&text=boolean\" data-throw-if-not-resolved=\"False\" />"
+type: "class"
+metadata: {}
+package: "com.microsoft.azure.eventhubs.impl"
+artifact: com.microsoft.azure:azure-eventhubs:3.4.0-alpha.20261214.1

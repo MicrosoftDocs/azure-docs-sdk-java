@@ -6,7 +6,15 @@ nameWithType: "BillingMeter"
 summary: "Billing meter."
 inheritances:
 - "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"com.azure.core.management.ProxyResource?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
 inheritedClassMethods:
+- classRef: "<xref href=\"com.azure.core.management.ProxyResource?alt=com.azure.core.management.ProxyResource&text=ProxyResource\" data-throw-if-not-resolved=\"False\" />"
+  methodsRef:
+  - "<xref href=\"com.azure.core.management.ProxyResource.fromJson(com.azure.json.JsonReader)?alt=com.azure.core.management.ProxyResource.fromJson&text=fromJson\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.management.ProxyResource.id()?alt=com.azure.core.management.ProxyResource.id&text=id\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.management.ProxyResource.name()?alt=com.azure.core.management.ProxyResource.name&text=name\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.management.ProxyResource.toJson(com.azure.json.JsonWriter)?alt=com.azure.core.management.ProxyResource.toJson&text=toJson\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.management.ProxyResource.type()?alt=com.azure.core.management.ProxyResource.type&text=type\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
   methodsRef:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
@@ -20,15 +28,7 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **BillingMeter**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.BillingMeter?alt=com.azure.resourcemanager.appcontainers.models.BillingMeter&text=BillingMeter\" data-throw-if-not-resolved=\"False\" />&gt;"
-constructors:
-- uid: "com.azure.resourcemanager.appcontainers.models.BillingMeter.BillingMeter()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.BillingMeter.BillingMeter()"
-  name: "BillingMeter()"
-  nameWithType: "BillingMeter.BillingMeter()"
-  summary: "Creates an instance of Billing<wbr>Meter class."
-  syntax: "public BillingMeter()"
-  desc: "Creates an instance of BillingMeter class."
+syntax: "public final class **BillingMeter**</br> extends <xref href=\"com.azure.core.management.ProxyResource?alt=com.azure.core.management.ProxyResource&text=ProxyResource\" data-throw-if-not-resolved=\"False\" />"
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.BillingMeter.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.appcontainers.models.BillingMeter.fromJson(JsonReader jsonReader)"
@@ -43,7 +43,7 @@ methods:
     type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static BillingMeter fromJson(JsonReader jsonReader)"
   exceptions:
-  - description: "If an error occurs while reading the BillingMeter."
+  - description: "If the deserialized JSON object was missing any required properties."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   desc: "Reads an instance of BillingMeter from the JsonReader."
   returns:
@@ -53,9 +53,10 @@ methods:
   fullName: "com.azure.resourcemanager.appcontainers.models.BillingMeter.id()"
   name: "id()"
   nameWithType: "BillingMeter.id()"
-  summary: "Get the id property: Fully qualified resource ID for the resource."
+  summary: "Get the id property: Fully qualified resource Id for the resource."
+  overridden: "com.azure.core.management.ProxyResource.id()"
   syntax: "public String id()"
-  desc: "Get the id property: Fully qualified resource ID for the resource. Ex - /subscriptions/\\{subscriptionId\\}/resourceGroups/\\{resourceGroupName\\}/providers/\\{resourceProviderNamespace\\}/\\{resourceType\\}/\\{resourceName\\}."
+  desc: "Get the id property: Fully qualified resource Id for the resource."
   returns:
     description: "the id value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -74,6 +75,7 @@ methods:
   name: "name()"
   nameWithType: "BillingMeter.name()"
   summary: "Get the name property: The name of the resource."
+  overridden: "com.azure.core.management.ProxyResource.name()"
   syntax: "public String name()"
   desc: "Get the name property: The name of the resource."
   returns:
@@ -103,6 +105,7 @@ methods:
   fullName: "com.azure.resourcemanager.appcontainers.models.BillingMeter.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
   nameWithType: "BillingMeter.toJson(JsonWriter jsonWriter)"
+  overridden: "com.azure.core.management.ProxyResource.toJson(com.azure.json.JsonWriter)"
   parameters:
   - name: "jsonWriter"
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
@@ -116,50 +119,14 @@ methods:
   name: "type()"
   nameWithType: "BillingMeter.type()"
   summary: "Get the type property: The type of the resource."
+  overridden: "com.azure.core.management.ProxyResource.type()"
   syntax: "public String type()"
-  desc: "Get the type property: The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\"."
+  desc: "Get the type property: The type of the resource."
   returns:
     description: "the type value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.appcontainers.models.BillingMeter.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.BillingMeter.validate()"
-  name: "validate()"
-  nameWithType: "BillingMeter.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.appcontainers.models.BillingMeter.withLocation(java.lang.String)"
-  fullName: "com.azure.resourcemanager.appcontainers.models.BillingMeter.withLocation(String location)"
-  name: "withLocation(String location)"
-  nameWithType: "BillingMeter.withLocation(String location)"
-  summary: "Set the location property: Region for the billing meter."
-  parameters:
-  - description: "the location value to set."
-    name: "location"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  syntax: "public BillingMeter withLocation(String location)"
-  desc: "Set the location property: Region for the billing meter."
-  returns:
-    description: "the BillingMeter object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.BillingMeter?alt=com.azure.resourcemanager.appcontainers.models.BillingMeter&text=BillingMeter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.BillingMeter.withProperties(com.azure.resourcemanager.appcontainers.models.BillingMeterProperties)"
-  fullName: "com.azure.resourcemanager.appcontainers.models.BillingMeter.withProperties(BillingMeterProperties properties)"
-  name: "withProperties(BillingMeterProperties properties)"
-  nameWithType: "BillingMeter.withProperties(BillingMeterProperties properties)"
-  summary: "Set the properties property: Revision resource specific properties."
-  parameters:
-  - description: "the properties value to set."
-    name: "properties"
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.BillingMeterProperties?alt=com.azure.resourcemanager.appcontainers.models.BillingMeterProperties&text=BillingMeterProperties\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public BillingMeter withProperties(BillingMeterProperties properties)"
-  desc: "Set the properties property: Revision resource specific properties."
-  returns:
-    description: "the BillingMeter object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.BillingMeter?alt=com.azure.resourcemanager.appcontainers.models.BillingMeter&text=BillingMeter\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Billing meter."
-implements:
-- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.BillingMeter?alt=com.azure.resourcemanager.appcontainers.models.BillingMeter&text=BillingMeter\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

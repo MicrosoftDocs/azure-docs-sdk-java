@@ -34,11 +34,11 @@ methods:
   fullName: "com.azure.resourcemanager.appcontainers.models.JobExecution.id()"
   name: "id()"
   nameWithType: "JobExecution.id()"
-  summary: "Gets the id property: Job execution Id."
+  summary: "Gets the id property: Fully qualified resource Id for the resource."
   modifiers:
   - "abstract"
   syntax: "public abstract String id()"
-  desc: "Gets the id property: Job execution Id."
+  desc: "Gets the id property: Fully qualified resource Id for the resource."
   returns:
     description: "the id value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -54,17 +54,41 @@ methods:
   returns:
     description: "the inner object."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.JobExecutionInner?alt=com.azure.resourcemanager.appcontainers.fluent.models.JobExecutionInner&text=JobExecutionInner\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.appcontainers.models.JobExecution.message()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.JobExecution.message()"
+  name: "message()"
+  nameWithType: "JobExecution.message()"
+  summary: "Gets the message property: Human readable message indicating details about the current condition of the job execution."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String message()"
+  desc: "Gets the message property: Human readable message indicating details about the current condition of the job execution."
+  returns:
+    description: "the message value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.appcontainers.models.JobExecution.name()"
   fullName: "com.azure.resourcemanager.appcontainers.models.JobExecution.name()"
   name: "name()"
   nameWithType: "JobExecution.name()"
-  summary: "Gets the name property: Job execution Name."
+  summary: "Gets the name property: The name of the resource."
   modifiers:
   - "abstract"
   syntax: "public abstract String name()"
-  desc: "Gets the name property: Job execution Name."
+  desc: "Gets the name property: The name of the resource."
   returns:
     description: "the name value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.appcontainers.models.JobExecution.reason()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.JobExecution.reason()"
+  name: "reason()"
+  nameWithType: "JobExecution.reason()"
+  summary: "Gets the reason property: Reason for the current condition of job execution."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String reason()"
+  desc: "Gets the reason property: Reason for the current condition of job execution."
+  returns:
+    description: "the reason value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.appcontainers.models.JobExecution.startTime()"
   fullName: "com.azure.resourcemanager.appcontainers.models.JobExecution.startTime()"
@@ -90,6 +114,18 @@ methods:
   returns:
     description: "the status value."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.JobExecutionRunningState?alt=com.azure.resourcemanager.appcontainers.models.JobExecutionRunningState&text=JobExecutionRunningState\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.appcontainers.models.JobExecution.systemData()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.JobExecution.systemData()"
+  name: "systemData()"
+  nameWithType: "JobExecution.systemData()"
+  summary: "Gets the system<wbr>Data property: Azure Resource Manager metadata containing created<wbr>By and modified<wbr>By information."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract SystemData systemData()"
+  desc: "Gets the systemData property: Azure Resource Manager metadata containing createdBy and modifiedBy information."
+  returns:
+    description: "the systemData value."
+    type: "<xref href=\"com.azure.core.management.SystemData?alt=com.azure.core.management.SystemData&text=SystemData\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.appcontainers.models.JobExecution.template()"
   fullName: "com.azure.resourcemanager.appcontainers.models.JobExecution.template()"
   name: "template()"
@@ -106,11 +142,11 @@ methods:
   fullName: "com.azure.resourcemanager.appcontainers.models.JobExecution.type()"
   name: "type()"
   nameWithType: "JobExecution.type()"
-  summary: "Gets the type property: Job execution type."
+  summary: "Gets the type property: The type of the resource."
   modifiers:
   - "abstract"
   syntax: "public abstract String type()"
-  desc: "Gets the type property: Job execution type."
+  desc: "Gets the type property: The type of the resource."
   returns:
     description: "the type value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -118,4 +154,4 @@ type: "interface"
 desc: "An immutable client-side representation of JobExecution."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

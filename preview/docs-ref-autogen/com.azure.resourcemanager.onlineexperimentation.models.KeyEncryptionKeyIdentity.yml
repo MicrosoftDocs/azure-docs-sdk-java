@@ -91,13 +91,6 @@ methods:
   returns:
     description: "the userAssignedIdentityResourceId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.onlineexperimentation.models.KeyEncryptionKeyIdentity.validate()"
-  fullName: "com.azure.resourcemanager.onlineexperimentation.models.KeyEncryptionKeyIdentity.validate()"
-  name: "validate()"
-  nameWithType: "KeyEncryptionKeyIdentity.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.onlineexperimentation.models.KeyEncryptionKeyIdentity.withFederatedClientId(java.lang.String)"
   fullName: "com.azure.resourcemanager.onlineexperimentation.models.KeyEncryptionKeyIdentity.withFederatedClientId(String federatedClientId)"
   name: "withFederatedClientId(String federatedClientId)"
@@ -146,4 +139,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.onlineexperimentation.models.KeyEncryptionKeyIdentity?alt=com.azure.resourcemanager.onlineexperimentation.models.KeyEncryptionKeyIdentity&text=KeyEncryptionKeyIdentity\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.onlineexperimentation.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-onlineexperimentation:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-onlineexperimentation:1.0.0-alpha.20261214.1

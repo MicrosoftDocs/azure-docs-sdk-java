@@ -79,16 +79,6 @@ methods:
   returns:
     description: "the name value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.LogicAppInner.properties()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.LogicAppInner.properties()"
-  name: "properties()"
-  nameWithType: "LogicAppInner.properties()"
-  summary: "Get the properties property: The resource-specific properties for this resource."
-  syntax: "public Object properties()"
-  desc: "Get the properties property: The resource-specific properties for this resource."
-  returns:
-    description: "the properties value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.LogicAppInner.systemData()"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.LogicAppInner.systemData()"
   name: "systemData()"
@@ -123,29 +113,8 @@ methods:
   returns:
     description: "the type value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.LogicAppInner.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.LogicAppInner.validate()"
-  name: "validate()"
-  nameWithType: "LogicAppInner.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.LogicAppInner.withProperties(java.lang.Object)"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.LogicAppInner.withProperties(Object properties)"
-  name: "withProperties(Object properties)"
-  nameWithType: "LogicAppInner.withProperties(Object properties)"
-  summary: "Set the properties property: The resource-specific properties for this resource."
-  parameters:
-  - description: "the properties value to set."
-    name: "properties"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
-  syntax: "public LogicAppInner withProperties(Object properties)"
-  desc: "Set the properties property: The resource-specific properties for this resource."
-  returns:
-    description: "the LogicAppInner object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.LogicAppInner?alt=com.azure.resourcemanager.appcontainers.fluent.models.LogicAppInner&text=LogicAppInner\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "A logic app extension resource."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

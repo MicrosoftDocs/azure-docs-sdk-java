@@ -30,16 +30,6 @@ constructors:
   syntax: "public Runtime()"
   desc: "Creates an instance of Runtime class."
 methods:
-- uid: "com.azure.resourcemanager.appcontainers.models.Runtime.dotnet()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.Runtime.dotnet()"
-  name: "dotnet()"
-  nameWithType: "Runtime.dotnet()"
-  summary: "Get the dotnet property: .NET app configuration."
-  syntax: "public RuntimeDotnet dotnet()"
-  desc: "Get the dotnet property: .NET app configuration."
-  returns:
-    description: "the dotnet value."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.RuntimeDotnet?alt=com.azure.resourcemanager.appcontainers.models.RuntimeDotnet&text=RuntimeDotnet\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.appcontainers.models.Runtime.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.appcontainers.models.Runtime.fromJson(JsonReader jsonReader)"
   name: "fromJson(JsonReader jsonReader)"
@@ -81,27 +71,6 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.Runtime.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.Runtime.validate()"
-  name: "validate()"
-  nameWithType: "Runtime.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.appcontainers.models.Runtime.withDotnet(com.azure.resourcemanager.appcontainers.models.RuntimeDotnet)"
-  fullName: "com.azure.resourcemanager.appcontainers.models.Runtime.withDotnet(RuntimeDotnet dotnet)"
-  name: "withDotnet(RuntimeDotnet dotnet)"
-  nameWithType: "Runtime.withDotnet(RuntimeDotnet dotnet)"
-  summary: "Set the dotnet property: .NET app configuration."
-  parameters:
-  - description: "the dotnet value to set."
-    name: "dotnet"
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.RuntimeDotnet?alt=com.azure.resourcemanager.appcontainers.models.RuntimeDotnet&text=RuntimeDotnet\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public Runtime withDotnet(RuntimeDotnet dotnet)"
-  desc: "Set the dotnet property: .NET app configuration."
-  returns:
-    description: "the Runtime object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Runtime?alt=com.azure.resourcemanager.appcontainers.models.Runtime&text=Runtime\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.appcontainers.models.Runtime.withJava(com.azure.resourcemanager.appcontainers.models.RuntimeJava)"
   fullName: "com.azure.resourcemanager.appcontainers.models.Runtime.withJava(RuntimeJava java)"
   name: "withJava(RuntimeJava java)"
@@ -122,4 +91,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.Runtime?alt=com.azure.resourcemanager.appcontainers.models.Runtime&text=Runtime\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

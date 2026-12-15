@@ -35,20 +35,20 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.ForwardProxyConvention.CUSTOM"
   name: "CUSTOM"
   nameWithType: "ForwardProxyConvention.CUSTOM"
-  summary: "Enum value Custom."
-  desc: "Enum value Custom."
+  summary: "Custom."
+  desc: "Custom."
 - uid: "com.azure.resourcemanager.appcontainers.models.ForwardProxyConvention.NO_PROXY"
   fullName: "com.azure.resourcemanager.appcontainers.models.ForwardProxyConvention.NO_PROXY"
   name: "NO_PROXY"
   nameWithType: "ForwardProxyConvention.NO_PROXY"
-  summary: "Enum value No<wbr>Proxy."
-  desc: "Enum value NoProxy."
+  summary: "No<wbr>Proxy."
+  desc: "NoProxy."
 - uid: "com.azure.resourcemanager.appcontainers.models.ForwardProxyConvention.STANDARD"
   fullName: "com.azure.resourcemanager.appcontainers.models.ForwardProxyConvention.STANDARD"
   name: "STANDARD"
   nameWithType: "ForwardProxyConvention.STANDARD"
-  summary: "Enum value Standard."
-  desc: "Enum value Standard."
+  summary: "Standard."
+  desc: "Standard."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.ForwardProxyConvention.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.ForwardProxyConvention.fromString(String value)"
@@ -98,4 +98,4 @@ methods:
 desc: "The convention used to determine the url of the request made."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

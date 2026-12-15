@@ -1,0 +1,44 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.appcontainers.models.SandboxGroup.Update"
+fullName: "com.azure.resourcemanager.appcontainers.models.SandboxGroup.Update"
+name: "SandboxGroup.Update"
+nameWithType: "SandboxGroup.Update"
+summary: "The template for Sandbox<wbr>Group update."
+syntax: "public static interface **SandboxGroup.Update**</br> extends <xref href=\"com.azure.resourcemanager.appcontainers.models.SandboxGroup.UpdateStages.WithTags?alt=com.azure.resourcemanager.appcontainers.models.SandboxGroup.UpdateStages.WithTags&text=WithTags\" data-throw-if-not-resolved=\"False\" />, <xref href=\"com.azure.resourcemanager.appcontainers.models.SandboxGroup.UpdateStages.WithProperties?alt=com.azure.resourcemanager.appcontainers.models.SandboxGroup.UpdateStages.WithProperties&text=WithProperties\" data-throw-if-not-resolved=\"False\" />"
+methods:
+- uid: "com.azure.resourcemanager.appcontainers.models.SandboxGroup.Update.apply()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.SandboxGroup.Update.apply()"
+  name: "apply()"
+  nameWithType: "SandboxGroup.Update.apply()"
+  summary: "Executes the update request."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract SandboxGroup apply()"
+  desc: "Executes the update request."
+  returns:
+    description: "the updated resource."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.SandboxGroup?alt=com.azure.resourcemanager.appcontainers.models.SandboxGroup&text=SandboxGroup\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.appcontainers.models.SandboxGroup.Update.apply(com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.SandboxGroup.Update.apply(Context context)"
+  name: "apply(Context context)"
+  nameWithType: "SandboxGroup.Update.apply(Context context)"
+  summary: "Executes the update request."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The context to associate with this operation."
+    name: "context"
+    type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract SandboxGroup apply(Context context)"
+  desc: "Executes the update request."
+  returns:
+    description: "the updated resource."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.SandboxGroup?alt=com.azure.resourcemanager.appcontainers.models.SandboxGroup&text=SandboxGroup\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The template for SandboxGroup update."
+implements:
+- "<xref href=\"com.azure.resourcemanager.appcontainers.models.SandboxGroup.UpdateStages.WithProperties?alt=com.azure.resourcemanager.appcontainers.models.SandboxGroup.UpdateStages.WithProperties&text=WithProperties\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"com.azure.resourcemanager.appcontainers.models.SandboxGroup.UpdateStages.WithTags?alt=com.azure.resourcemanager.appcontainers.models.SandboxGroup.UpdateStages.WithTags&text=WithTags\" data-throw-if-not-resolved=\"False\" />"
+metadata: {}
+package: "com.azure.resourcemanager.appcontainers.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

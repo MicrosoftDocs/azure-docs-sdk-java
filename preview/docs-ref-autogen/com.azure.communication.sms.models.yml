@@ -1,0 +1,12 @@
+### YamlMime:JavaPackage
+uid: "com.azure.communication.sms.models"
+fullName: "com.azure.communication.sms.models"
+name: "com.azure.communication.sms.models"
+summary: "Package containing the data models for Azure<wbr>Communication<wbr>SMSService."
+classes:
+- "com.azure.communication.sms.models.SmsSendOptions"
+- "com.azure.communication.sms.models.SmsSendResult"
+desc: "Package containing the data models for AzureCommunicationSMSService. Azure Communication SMS Service."
+metadata: {}
+package: "com.azure.communication.sms.models"
+artifact: com.azure:azure-communication-sms:1.3.0-alpha.20261214.1

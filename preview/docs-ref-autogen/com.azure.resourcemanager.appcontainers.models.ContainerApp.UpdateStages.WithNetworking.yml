@@ -1,0 +1,29 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.appcontainers.models.ContainerApp.UpdateStages.WithNetworking"
+fullName: "com.azure.resourcemanager.appcontainers.models.ContainerApp.UpdateStages.WithNetworking"
+name: "ContainerApp.UpdateStages.WithNetworking"
+nameWithType: "ContainerApp.UpdateStages.WithNetworking"
+summary: "The stage of the Container<wbr>App update allowing to specify networking."
+syntax: "public static interface **ContainerApp.UpdateStages.WithNetworking**"
+methods:
+- uid: "com.azure.resourcemanager.appcontainers.models.ContainerApp.UpdateStages.WithNetworking.withNetworking(com.azure.resourcemanager.appcontainers.models.ContainerAppNetworkingConfiguration)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.ContainerApp.UpdateStages.WithNetworking.withNetworking(ContainerAppNetworkingConfiguration networking)"
+  name: "withNetworking(ContainerAppNetworkingConfiguration networking)"
+  nameWithType: "ContainerApp.UpdateStages.WithNetworking.withNetworking(ContainerAppNetworkingConfiguration networking)"
+  summary: "Specifies the networking property: Networking configuration for the Container App.."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "Networking configuration for the Container App."
+    name: "networking"
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerAppNetworkingConfiguration?alt=com.azure.resourcemanager.appcontainers.models.ContainerAppNetworkingConfiguration&text=ContainerAppNetworkingConfiguration\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract ContainerApp.Update withNetworking(ContainerAppNetworkingConfiguration networking)"
+  desc: "Specifies the networking property: Networking configuration for the Container App.."
+  returns:
+    description: "the next definition stage."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ContainerApp.Update?alt=com.azure.resourcemanager.appcontainers.models.ContainerApp.Update&text=Update\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The stage of the ContainerApp update allowing to specify networking."
+metadata: {}
+package: "com.azure.resourcemanager.appcontainers.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

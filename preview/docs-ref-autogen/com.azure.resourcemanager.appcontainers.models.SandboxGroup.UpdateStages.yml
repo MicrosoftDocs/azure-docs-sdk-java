@@ -1,0 +1,12 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.appcontainers.models.SandboxGroup.UpdateStages"
+fullName: "com.azure.resourcemanager.appcontainers.models.SandboxGroup.UpdateStages"
+name: "SandboxGroup.UpdateStages"
+nameWithType: "SandboxGroup.UpdateStages"
+summary: "The Sandbox<wbr>Group update stages."
+syntax: "public static interface **SandboxGroup.UpdateStages**"
+type: "interface"
+desc: "The SandboxGroup update stages."
+metadata: {}
+package: "com.azure.resourcemanager.appcontainers.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

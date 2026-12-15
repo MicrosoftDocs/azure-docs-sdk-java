@@ -568,4 +568,4 @@ type: "class"
 desc: "AmazonRdsForOracle database. This linked service has supported version property. The Version 1.0 is scheduled for deprecation while your pipeline will continue to run after EOL but without any bug fix or new features."
 metadata: {}
 package: "com.azure.analytics.synapse.artifacts.models"
-artifact: com.azure:azure-analytics-synapse-artifacts:1.0.0-beta.17
+artifact: com.azure:azure-analytics-synapse-artifacts:1.0.0-alpha.20261214.1

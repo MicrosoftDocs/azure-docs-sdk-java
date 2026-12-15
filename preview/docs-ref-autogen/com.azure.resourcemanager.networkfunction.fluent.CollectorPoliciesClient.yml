@@ -14,7 +14,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Azure Traffic Collector name."
@@ -39,7 +39,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Azure Traffic Collector name."
@@ -67,7 +67,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Azure Traffic Collector name."
@@ -89,7 +89,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Azure Traffic Collector name."
@@ -114,7 +114,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Azure Traffic Collector name."
@@ -139,7 +139,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Azure Traffic Collector name."
@@ -167,7 +167,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Azure Traffic Collector name."
@@ -186,7 +186,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Azure Traffic Collector name."
@@ -208,7 +208,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Azure Traffic Collector name."
@@ -230,7 +230,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Azure Traffic Collector name."
@@ -255,7 +255,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Azure Traffic Collector name."
@@ -264,7 +264,7 @@ methods:
   syntax: "public abstract PagedIterable<CollectorPolicyInner> list(String resourceGroupName, String azureTrafficCollectorName)"
   desc: "Return list of Collector policies in a Azure Traffic Collector."
   returns:
-    description: "response for the ListCollectorPolicies API service call as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "the response of a CollectorPolicy list operation as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.networkfunction.fluent.models.CollectorPolicyInner?alt=com.azure.resourcemanager.networkfunction.fluent.models.CollectorPolicyInner&text=CollectorPolicyInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.networkfunction.fluent.CollectorPoliciesClient.list(java.lang.String,java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.networkfunction.fluent.CollectorPoliciesClient.list(String resourceGroupName, String azureTrafficCollectorName, Context context)"
@@ -274,7 +274,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Azure Traffic Collector name."
@@ -286,7 +286,7 @@ methods:
   syntax: "public abstract PagedIterable<CollectorPolicyInner> list(String resourceGroupName, String azureTrafficCollectorName, Context context)"
   desc: "Return list of Collector policies in a Azure Traffic Collector."
   returns:
-    description: "response for the ListCollectorPolicies API service call as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "the response of a CollectorPolicy list operation as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.networkfunction.fluent.models.CollectorPolicyInner?alt=com.azure.resourcemanager.networkfunction.fluent.models.CollectorPolicyInner&text=CollectorPolicyInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.networkfunction.fluent.CollectorPoliciesClient.updateTags(java.lang.String,java.lang.String,java.lang.String,com.azure.resourcemanager.networkfunction.models.TagsObject)"
   fullName: "com.azure.resourcemanager.networkfunction.fluent.CollectorPoliciesClient.updateTags(String resourceGroupName, String azureTrafficCollectorName, String collectorPolicyName, TagsObject parameters)"
@@ -296,7 +296,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Azure Traffic Collector name."
@@ -305,7 +305,7 @@ methods:
   - description: "Collector Policy Name."
     name: "collectorPolicyName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Parameters supplied to update Collector Policy tags."
+  - description: "The resource properties to be updated."
     name: "parameters"
     type: "<xref href=\"com.azure.resourcemanager.networkfunction.models.TagsObject?alt=com.azure.resourcemanager.networkfunction.models.TagsObject&text=TagsObject\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract CollectorPolicyInner updateTags(String resourceGroupName, String azureTrafficCollectorName, String collectorPolicyName, TagsObject parameters)"
@@ -321,7 +321,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Azure Traffic Collector name."
@@ -330,7 +330,7 @@ methods:
   - description: "Collector Policy Name."
     name: "collectorPolicyName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Parameters supplied to update Collector Policy tags."
+  - description: "The resource properties to be updated."
     name: "parameters"
     type: "<xref href=\"com.azure.resourcemanager.networkfunction.models.TagsObject?alt=com.azure.resourcemanager.networkfunction.models.TagsObject&text=TagsObject\" data-throw-if-not-resolved=\"False\" />"
   - description: "The context to associate with this operation."
@@ -345,4 +345,4 @@ type: "interface"
 desc: "An instance of this class provides access to all the operations defined in CollectorPoliciesClient."
 metadata: {}
 package: "com.azure.resourcemanager.networkfunction.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-networkfunction:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-networkfunction:1.1.0-alpha.20261214.1

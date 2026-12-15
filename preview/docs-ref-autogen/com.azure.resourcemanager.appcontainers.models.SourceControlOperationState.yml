@@ -42,50 +42,50 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.SourceControlOperationState.CANCELED"
   name: "CANCELED"
   nameWithType: "SourceControlOperationState.CANCELED"
-  summary: "Static value Canceled for Source<wbr>Control<wbr>Operation<wbr>State."
+  summary: "Canceled."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.SourceControlOperationState?alt=com.azure.resourcemanager.appcontainers.models.SourceControlOperationState&text=SourceControlOperationState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final SourceControlOperationState CANCELED"
-  desc: "Static value Canceled for SourceControlOperationState."
+  desc: "Canceled."
 - uid: "com.azure.resourcemanager.appcontainers.models.SourceControlOperationState.FAILED"
   fullName: "com.azure.resourcemanager.appcontainers.models.SourceControlOperationState.FAILED"
   name: "FAILED"
   nameWithType: "SourceControlOperationState.FAILED"
-  summary: "Static value Failed for Source<wbr>Control<wbr>Operation<wbr>State."
+  summary: "Failed."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.SourceControlOperationState?alt=com.azure.resourcemanager.appcontainers.models.SourceControlOperationState&text=SourceControlOperationState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final SourceControlOperationState FAILED"
-  desc: "Static value Failed for SourceControlOperationState."
+  desc: "Failed."
 - uid: "com.azure.resourcemanager.appcontainers.models.SourceControlOperationState.IN_PROGRESS"
   fullName: "com.azure.resourcemanager.appcontainers.models.SourceControlOperationState.IN_PROGRESS"
   name: "IN_PROGRESS"
   nameWithType: "SourceControlOperationState.IN_PROGRESS"
-  summary: "Static value In<wbr>Progress for Source<wbr>Control<wbr>Operation<wbr>State."
+  summary: "In<wbr>Progress."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.SourceControlOperationState?alt=com.azure.resourcemanager.appcontainers.models.SourceControlOperationState&text=SourceControlOperationState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final SourceControlOperationState IN_PROGRESS"
-  desc: "Static value InProgress for SourceControlOperationState."
+  desc: "InProgress."
 - uid: "com.azure.resourcemanager.appcontainers.models.SourceControlOperationState.SUCCEEDED"
   fullName: "com.azure.resourcemanager.appcontainers.models.SourceControlOperationState.SUCCEEDED"
   name: "SUCCEEDED"
   nameWithType: "SourceControlOperationState.SUCCEEDED"
-  summary: "Static value Succeeded for Source<wbr>Control<wbr>Operation<wbr>State."
+  summary: "Succeeded."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.SourceControlOperationState?alt=com.azure.resourcemanager.appcontainers.models.SourceControlOperationState&text=SourceControlOperationState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final SourceControlOperationState SUCCEEDED"
-  desc: "Static value Succeeded for SourceControlOperationState."
+  desc: "Succeeded."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.SourceControlOperationState.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.SourceControlOperationState.fromString(String name)"
@@ -119,4 +119,4 @@ type: "class"
 desc: "Current provisioning State of the operation."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

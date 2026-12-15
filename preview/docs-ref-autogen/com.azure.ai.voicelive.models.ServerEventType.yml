@@ -230,30 +230,6 @@ fields:
     type: "<xref href=\"com.azure.ai.voicelive.models.ServerEventType?alt=com.azure.ai.voicelive.models.ServerEventType&text=ServerEventType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ServerEventType OUTPUT_AUDIO_BUFFER_CLEARED"
   desc: "Output audio buffer has been cleared."
-- uid: "com.azure.ai.voicelive.models.ServerEventType.OUTPUT_AUDIO_BUFFER_STARTED"
-  fullName: "com.azure.ai.voicelive.models.ServerEventType.OUTPUT_AUDIO_BUFFER_STARTED"
-  name: "OUTPUT_AUDIO_BUFFER_STARTED"
-  nameWithType: "ServerEventType.OUTPUT_AUDIO_BUFFER_STARTED"
-  summary: "Output audio buffer playback started."
-  modifiers:
-  - "static"
-  - "final"
-  field:
-    type: "<xref href=\"com.azure.ai.voicelive.models.ServerEventType?alt=com.azure.ai.voicelive.models.ServerEventType&text=ServerEventType\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public static final ServerEventType OUTPUT_AUDIO_BUFFER_STARTED"
-  desc: "Output audio buffer playback started."
-- uid: "com.azure.ai.voicelive.models.ServerEventType.OUTPUT_AUDIO_BUFFER_STOPPED"
-  fullName: "com.azure.ai.voicelive.models.ServerEventType.OUTPUT_AUDIO_BUFFER_STOPPED"
-  name: "OUTPUT_AUDIO_BUFFER_STOPPED"
-  nameWithType: "ServerEventType.OUTPUT_AUDIO_BUFFER_STOPPED"
-  summary: "Output audio buffer playback stopped."
-  modifiers:
-  - "static"
-  - "final"
-  field:
-    type: "<xref href=\"com.azure.ai.voicelive.models.ServerEventType?alt=com.azure.ai.voicelive.models.ServerEventType&text=ServerEventType\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public static final ServerEventType OUTPUT_AUDIO_BUFFER_STOPPED"
-  desc: "Output audio buffer playback stopped."
 - uid: "com.azure.ai.voicelive.models.ServerEventType.RESPONSE_ANIMATION_BLENDSHAPES_DELTA"
   fullName: "com.azure.ai.voicelive.models.ServerEventType.RESPONSE_ANIMATION_BLENDSHAPES_DELTA"
   name: "RESPONSE_ANIMATION_BLENDSHAPES_DELTA"
@@ -662,30 +638,6 @@ fields:
     type: "<xref href=\"com.azure.ai.voicelive.models.ServerEventType?alt=com.azure.ai.voicelive.models.ServerEventType&text=ServerEventType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ServerEventType RESPONSE_WEB_SEARCH_CALL_SEARCHING"
   desc: "Web search call is searching."
-- uid: "com.azure.ai.voicelive.models.ServerEventType.RTC_CALL_ERROR"
-  fullName: "com.azure.ai.voicelive.models.ServerEventType.RTC_CALL_ERROR"
-  name: "RTC_CALL_ERROR"
-  nameWithType: "ServerEventType.RTC_CALL_ERROR"
-  summary: "Returned when a WebRTC call operation fails."
-  modifiers:
-  - "static"
-  - "final"
-  field:
-    type: "<xref href=\"com.azure.ai.voicelive.models.ServerEventType?alt=com.azure.ai.voicelive.models.ServerEventType&text=ServerEventType\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public static final ServerEventType RTC_CALL_ERROR"
-  desc: "Returned when a WebRTC call operation fails."
-- uid: "com.azure.ai.voicelive.models.ServerEventType.RTC_CALL_SDP_CREATED"
-  fullName: "com.azure.ai.voicelive.models.ServerEventType.RTC_CALL_SDP_CREATED"
-  name: "RTC_CALL_SDP_CREATED"
-  nameWithType: "ServerEventType.RTC_CALL_SDP_CREATED"
-  summary: "Returned when the WebRTC SDP negotiation completes successfully."
-  modifiers:
-  - "static"
-  - "final"
-  field:
-    type: "<xref href=\"com.azure.ai.voicelive.models.ServerEventType?alt=com.azure.ai.voicelive.models.ServerEventType&text=ServerEventType\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public static final ServerEventType RTC_CALL_SDP_CREATED"
-  desc: "Returned when the WebRTC SDP negotiation completes successfully."
 - uid: "com.azure.ai.voicelive.models.ServerEventType.SESSION_AVATAR_CONNECTING"
   fullName: "com.azure.ai.voicelive.models.ServerEventType.SESSION_AVATAR_CONNECTING"
   name: "SESSION_AVATAR_CONNECTING"
@@ -791,4 +743,4 @@ type: "class"
 desc: "Server event types used in VoiceLive protocol."
 metadata: {}
 package: "com.azure.ai.voicelive.models"
-artifact: com.azure:azure-ai-voicelive:1.1.0-beta.1
+artifact: com.azure:azure-ai-voicelive:1.2.0-alpha.20261214.1

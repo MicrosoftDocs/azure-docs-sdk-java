@@ -1,0 +1,102 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.machinelearning.models.ComputeInstanceLastOperation"
+fullName: "com.azure.resourcemanager.machinelearning.models.ComputeInstanceLastOperation"
+name: "ComputeInstanceLastOperation"
+nameWithType: "ComputeInstanceLastOperation"
+summary: "The last operation on Compute<wbr>Instance."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **ComputeInstanceLastOperation**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.machinelearning.models.ComputeInstanceLastOperation?alt=com.azure.resourcemanager.machinelearning.models.ComputeInstanceLastOperation&text=ComputeInstanceLastOperation\" data-throw-if-not-resolved=\"False\" />&gt;"
+methods:
+- uid: "com.azure.resourcemanager.machinelearning.models.ComputeInstanceLastOperation.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.machinelearning.models.ComputeInstanceLastOperation.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "ComputeInstanceLastOperation.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Compute<wbr>Instance<wbr>Last<wbr>Operation from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static ComputeInstanceLastOperation fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the ComputeInstanceLastOperation."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of ComputeInstanceLastOperation from the JsonReader."
+  returns:
+    description: "An instance of ComputeInstanceLastOperation if the JsonReader was pointing to an instance of it, or null\n if it was pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.machinelearning.models.ComputeInstanceLastOperation?alt=com.azure.resourcemanager.machinelearning.models.ComputeInstanceLastOperation&text=ComputeInstanceLastOperation\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.machinelearning.models.ComputeInstanceLastOperation.operationName()"
+  fullName: "com.azure.resourcemanager.machinelearning.models.ComputeInstanceLastOperation.operationName()"
+  name: "operationName()"
+  nameWithType: "ComputeInstanceLastOperation.operationName()"
+  summary: "Get the operation<wbr>Name property: Name of the last operation."
+  syntax: "public OperationName operationName()"
+  desc: "Get the operationName property: Name of the last operation."
+  returns:
+    description: "the operationName value."
+    type: "<xref href=\"com.azure.resourcemanager.machinelearning.models.OperationName?alt=com.azure.resourcemanager.machinelearning.models.OperationName&text=OperationName\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.machinelearning.models.ComputeInstanceLastOperation.operationStatus()"
+  fullName: "com.azure.resourcemanager.machinelearning.models.ComputeInstanceLastOperation.operationStatus()"
+  name: "operationStatus()"
+  nameWithType: "ComputeInstanceLastOperation.operationStatus()"
+  summary: "Get the operation<wbr>Status property: Operation status."
+  syntax: "public OperationStatus operationStatus()"
+  desc: "Get the operationStatus property: Operation status."
+  returns:
+    description: "the operationStatus value."
+    type: "<xref href=\"com.azure.resourcemanager.machinelearning.models.OperationStatus?alt=com.azure.resourcemanager.machinelearning.models.OperationStatus&text=OperationStatus\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.machinelearning.models.ComputeInstanceLastOperation.operationTime()"
+  fullName: "com.azure.resourcemanager.machinelearning.models.ComputeInstanceLastOperation.operationTime()"
+  name: "operationTime()"
+  nameWithType: "ComputeInstanceLastOperation.operationTime()"
+  summary: "Get the operation<wbr>Time property: Time of the last operation."
+  syntax: "public OffsetDateTime operationTime()"
+  desc: "Get the operationTime property: Time of the last operation."
+  returns:
+    description: "the operationTime value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/time/OffsetDateTime.html\">OffsetDateTime</a>"
+- uid: "com.azure.resourcemanager.machinelearning.models.ComputeInstanceLastOperation.operationTrigger()"
+  fullName: "com.azure.resourcemanager.machinelearning.models.ComputeInstanceLastOperation.operationTrigger()"
+  name: "operationTrigger()"
+  nameWithType: "ComputeInstanceLastOperation.operationTrigger()"
+  summary: "Get the operation<wbr>Trigger property: Trigger of operation."
+  syntax: "public OperationTrigger operationTrigger()"
+  desc: "Get the operationTrigger property: Trigger of operation."
+  returns:
+    description: "the operationTrigger value."
+    type: "<xref href=\"com.azure.resourcemanager.machinelearning.models.OperationTrigger?alt=com.azure.resourcemanager.machinelearning.models.OperationTrigger&text=OperationTrigger\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.machinelearning.models.ComputeInstanceLastOperation.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.machinelearning.models.ComputeInstanceLastOperation.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "ComputeInstanceLastOperation.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+type: "class"
+desc: "The last operation on ComputeInstance."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.machinelearning.models.ComputeInstanceLastOperation?alt=com.azure.resourcemanager.machinelearning.models.ComputeInstanceLastOperation&text=ComputeInstanceLastOperation\" data-throw-if-not-resolved=\"False\" />&gt;"
+metadata: {}
+package: "com.azure.resourcemanager.machinelearning.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-machinelearning:2.1.0-alpha.20261214.1

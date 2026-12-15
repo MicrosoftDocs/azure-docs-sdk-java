@@ -42,14 +42,14 @@ fields:
   fullName: "com.azure.resourcemanager.networkfunction.models.EmissionType.IPFIX"
   name: "IPFIX"
   nameWithType: "EmissionType.IPFIX"
-  summary: "Static value IPFIX for Emission<wbr>Type."
+  summary: "IPFIX."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.networkfunction.models.EmissionType?alt=com.azure.resourcemanager.networkfunction.models.EmissionType&text=EmissionType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final EmissionType IPFIX"
-  desc: "Static value IPFIX for EmissionType."
+  desc: "IPFIX."
 methods:
 - uid: "com.azure.resourcemanager.networkfunction.models.EmissionType.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.networkfunction.models.EmissionType.fromString(String name)"
@@ -83,4 +83,4 @@ type: "class"
 desc: "Emission format type."
 metadata: {}
 package: "com.azure.resourcemanager.networkfunction.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-networkfunction:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-networkfunction:1.1.0-alpha.20261214.1

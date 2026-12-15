@@ -42,38 +42,38 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.Status.FAILED"
   name: "FAILED"
   nameWithType: "Status.FAILED"
-  summary: "Static value Failed for Status."
+  summary: "The label operation failed."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Status?alt=com.azure.resourcemanager.appcontainers.models.Status&text=Status\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final Status FAILED"
-  desc: "Static value Failed for Status."
+  desc: "The label operation failed."
 - uid: "com.azure.resourcemanager.appcontainers.models.Status.STARTING"
   fullName: "com.azure.resourcemanager.appcontainers.models.Status.STARTING"
   name: "STARTING"
   nameWithType: "Status.STARTING"
-  summary: "Static value Starting for Status."
+  summary: "The label operation is starting."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Status?alt=com.azure.resourcemanager.appcontainers.models.Status&text=Status\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final Status STARTING"
-  desc: "Static value Starting for Status."
+  desc: "The label operation is starting."
 - uid: "com.azure.resourcemanager.appcontainers.models.Status.SUCCEEDED"
   fullName: "com.azure.resourcemanager.appcontainers.models.Status.SUCCEEDED"
   name: "SUCCEEDED"
   nameWithType: "Status.SUCCEEDED"
-  summary: "Static value Succeeded for Status."
+  summary: "The label operation completed successfully."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Status?alt=com.azure.resourcemanager.appcontainers.models.Status&text=Status\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final Status SUCCEEDED"
-  desc: "Static value Succeeded for Status."
+  desc: "The label operation completed successfully."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.Status.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.Status.fromString(String name)"
@@ -107,4 +107,4 @@ type: "class"
 desc: "Status of the label history record."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

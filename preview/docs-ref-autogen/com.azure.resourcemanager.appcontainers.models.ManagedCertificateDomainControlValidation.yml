@@ -42,38 +42,38 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.ManagedCertificateDomainControlValidation.CNAME"
   name: "CNAME"
   nameWithType: "ManagedCertificateDomainControlValidation.CNAME"
-  summary: "Static value CNAME for Managed<wbr>Certificate<wbr>Domain<wbr>Control<wbr>Validation."
+  summary: "CNAME."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ManagedCertificateDomainControlValidation?alt=com.azure.resourcemanager.appcontainers.models.ManagedCertificateDomainControlValidation&text=ManagedCertificateDomainControlValidation\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ManagedCertificateDomainControlValidation CNAME"
-  desc: "Static value CNAME for ManagedCertificateDomainControlValidation."
+  desc: "CNAME."
 - uid: "com.azure.resourcemanager.appcontainers.models.ManagedCertificateDomainControlValidation.HTTP"
   fullName: "com.azure.resourcemanager.appcontainers.models.ManagedCertificateDomainControlValidation.HTTP"
   name: "HTTP"
   nameWithType: "ManagedCertificateDomainControlValidation.HTTP"
-  summary: "Static value HTTP for Managed<wbr>Certificate<wbr>Domain<wbr>Control<wbr>Validation."
+  summary: "HTTP."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ManagedCertificateDomainControlValidation?alt=com.azure.resourcemanager.appcontainers.models.ManagedCertificateDomainControlValidation&text=ManagedCertificateDomainControlValidation\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ManagedCertificateDomainControlValidation HTTP"
-  desc: "Static value HTTP for ManagedCertificateDomainControlValidation."
+  desc: "HTTP."
 - uid: "com.azure.resourcemanager.appcontainers.models.ManagedCertificateDomainControlValidation.TXT"
   fullName: "com.azure.resourcemanager.appcontainers.models.ManagedCertificateDomainControlValidation.TXT"
   name: "TXT"
   nameWithType: "ManagedCertificateDomainControlValidation.TXT"
-  summary: "Static value TXT for Managed<wbr>Certificate<wbr>Domain<wbr>Control<wbr>Validation."
+  summary: "TXT."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ManagedCertificateDomainControlValidation?alt=com.azure.resourcemanager.appcontainers.models.ManagedCertificateDomainControlValidation&text=ManagedCertificateDomainControlValidation\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ManagedCertificateDomainControlValidation TXT"
-  desc: "Static value TXT for ManagedCertificateDomainControlValidation."
+  desc: "TXT."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.ManagedCertificateDomainControlValidation.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.ManagedCertificateDomainControlValidation.fromString(String name)"
@@ -107,4 +107,4 @@ type: "class"
 desc: "Selected type of domain control validation for managed certificates."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

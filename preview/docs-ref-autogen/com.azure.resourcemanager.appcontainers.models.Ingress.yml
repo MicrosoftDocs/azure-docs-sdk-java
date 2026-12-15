@@ -159,16 +159,6 @@ methods:
   returns:
     description: "the targetPort value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
-- uid: "com.azure.resourcemanager.appcontainers.models.Ingress.targetPortHttpScheme()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.Ingress.targetPortHttpScheme()"
-  name: "targetPortHttpScheme()"
-  nameWithType: "Ingress.targetPortHttpScheme()"
-  summary: "Get the target<wbr>Port<wbr>Http<wbr>Scheme property: Whether an http app listens on http or https."
-  syntax: "public IngressTargetPortHttpScheme targetPortHttpScheme()"
-  desc: "Get the targetPortHttpScheme property: Whether an http app listens on http or https."
-  returns:
-    description: "the targetPortHttpScheme value."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.IngressTargetPortHttpScheme?alt=com.azure.resourcemanager.appcontainers.models.IngressTargetPortHttpScheme&text=IngressTargetPortHttpScheme\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.appcontainers.models.Ingress.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.appcontainers.models.Ingress.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -201,13 +191,6 @@ methods:
   returns:
     description: "the transport value."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.IngressTransportMethod?alt=com.azure.resourcemanager.appcontainers.models.IngressTransportMethod&text=IngressTransportMethod\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.Ingress.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.Ingress.validate()"
-  name: "validate()"
-  nameWithType: "Ingress.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.appcontainers.models.Ingress.withAdditionalPortMappings(java.util.List<com.azure.resourcemanager.appcontainers.models.IngressPortMapping>)"
   fullName: "com.azure.resourcemanager.appcontainers.models.Ingress.withAdditionalPortMappings(List<IngressPortMapping> additionalPortMappings)"
   name: "withAdditionalPortMappings(List<IngressPortMapping> additionalPortMappings)"
@@ -348,20 +331,6 @@ methods:
   returns:
     description: "the Ingress object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Ingress?alt=com.azure.resourcemanager.appcontainers.models.Ingress&text=Ingress\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.Ingress.withTargetPortHttpScheme(com.azure.resourcemanager.appcontainers.models.IngressTargetPortHttpScheme)"
-  fullName: "com.azure.resourcemanager.appcontainers.models.Ingress.withTargetPortHttpScheme(IngressTargetPortHttpScheme targetPortHttpScheme)"
-  name: "withTargetPortHttpScheme(IngressTargetPortHttpScheme targetPortHttpScheme)"
-  nameWithType: "Ingress.withTargetPortHttpScheme(IngressTargetPortHttpScheme targetPortHttpScheme)"
-  summary: "Set the target<wbr>Port<wbr>Http<wbr>Scheme property: Whether an http app listens on http or https."
-  parameters:
-  - description: "the targetPortHttpScheme value to set."
-    name: "targetPortHttpScheme"
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.IngressTargetPortHttpScheme?alt=com.azure.resourcemanager.appcontainers.models.IngressTargetPortHttpScheme&text=IngressTargetPortHttpScheme\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public Ingress withTargetPortHttpScheme(IngressTargetPortHttpScheme targetPortHttpScheme)"
-  desc: "Set the targetPortHttpScheme property: Whether an http app listens on http or https."
-  returns:
-    description: "the Ingress object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Ingress?alt=com.azure.resourcemanager.appcontainers.models.Ingress&text=Ingress\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.appcontainers.models.Ingress.withTraffic(java.util.List<com.azure.resourcemanager.appcontainers.models.TrafficWeight>)"
   fullName: "com.azure.resourcemanager.appcontainers.models.Ingress.withTraffic(List<TrafficWeight> traffic)"
   name: "withTraffic(List<TrafficWeight> traffic)"
@@ -396,4 +365,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.Ingress?alt=com.azure.resourcemanager.appcontainers.models.Ingress&text=Ingress\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

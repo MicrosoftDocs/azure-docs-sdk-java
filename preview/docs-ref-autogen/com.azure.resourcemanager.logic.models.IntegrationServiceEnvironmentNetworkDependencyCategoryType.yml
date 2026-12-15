@@ -215,4 +215,4 @@ type: "class"
 desc: "The integration service environment network dependency category type."
 metadata: {}
 package: "com.azure.resourcemanager.logic.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-logic:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-logic:1.1.0-alpha.20261214.1

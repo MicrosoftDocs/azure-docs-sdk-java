@@ -83,4 +83,4 @@ type: "class"
 desc: "Defines values returned by the service on a download to hint the client towards a more optimal download strategy."
 metadata: {}
 package: "com.azure.storage.blob.models"
-artifact: com.azure:azure-storage-blob:12.38.0-beta.1
+artifact: com.azure:azure-storage-blob:12.38.0-alpha.20261214.1

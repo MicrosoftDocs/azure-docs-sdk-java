@@ -153,13 +153,6 @@ methods:
   returns:
     description: "the type value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.DotNetComponentInner.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DotNetComponentInner.validate()"
-  name: "validate()"
-  nameWithType: "DotNetComponentInner.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.DotNetComponentInner.withComponentType(com.azure.resourcemanager.appcontainers.models.DotNetComponentType)"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.DotNetComponentInner.withComponentType(DotNetComponentType componentType)"
   name: "withComponentType(DotNetComponentType componentType)"
@@ -206,4 +199,4 @@ type: "class"
 desc: ".NET Component."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

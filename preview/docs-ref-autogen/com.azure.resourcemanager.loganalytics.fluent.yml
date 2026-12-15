@@ -2,7 +2,7 @@
 uid: "com.azure.resourcemanager.loganalytics.fluent"
 fullName: "com.azure.resourcemanager.loganalytics.fluent"
 name: "com.azure.resourcemanager.loganalytics.fluent"
-summary: "Package containing the service clients for Operational<wbr>Insights<wbr>Management<wbr>Client."
+summary: "Package containing the service clients for Log<wbr>Analytics."
 interfaces:
 - "com.azure.resourcemanager.loganalytics.fluent.AvailableServiceTiersClient"
 - "com.azure.resourcemanager.loganalytics.fluent.ClustersClient"
@@ -23,11 +23,12 @@ interfaces:
 - "com.azure.resourcemanager.loganalytics.fluent.SchemasClient"
 - "com.azure.resourcemanager.loganalytics.fluent.SharedKeysOperationsClient"
 - "com.azure.resourcemanager.loganalytics.fluent.StorageInsightConfigsClient"
+- "com.azure.resourcemanager.loganalytics.fluent.SummaryLogsOperationsClient"
 - "com.azure.resourcemanager.loganalytics.fluent.TablesClient"
 - "com.azure.resourcemanager.loganalytics.fluent.UsagesClient"
 - "com.azure.resourcemanager.loganalytics.fluent.WorkspacePurgesClient"
 - "com.azure.resourcemanager.loganalytics.fluent.WorkspacesClient"
-desc: "Package containing the service clients for OperationalInsightsManagementClient. Operational Insights Client."
+desc: "Package containing the service clients for LogAnalytics."
 metadata: {}
 package: "com.azure.resourcemanager.loganalytics.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-loganalytics:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-loganalytics:2.4.0-alpha.20261214.1

@@ -9,6 +9,10 @@ classes:
 - "com.azure.messaging.servicebus.models.CreateMessageBatchOptions"
 - "com.azure.messaging.servicebus.models.DeadLetterOptions"
 - "com.azure.messaging.servicebus.models.DeferOptions"
+- "com.azure.messaging.servicebus.models.DeleteMessagesOptions"
+- "com.azure.messaging.servicebus.models.DeleteMessagesResult"
+- "com.azure.messaging.servicebus.models.PurgeMessagesOptions"
+- "com.azure.messaging.servicebus.models.PurgeMessagesResult"
 enums:
 - "com.azure.messaging.servicebus.models.ServiceBusMessageState"
 - "com.azure.messaging.servicebus.models.ServiceBusReceiveMode"
@@ -16,4 +20,4 @@ enums:
 desc: "Model classes for interacting with Azure Service Bus."
 metadata: {}
 package: "com.azure.messaging.servicebus.models"
-artifact: com.azure:azure-messaging-servicebus:7.18.0-beta.3
+artifact: com.azure:azure-messaging-servicebus:7.20.0-alpha.20261214.1

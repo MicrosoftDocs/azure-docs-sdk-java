@@ -29,14 +29,6 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **LabelHistoryInner**</br> extends <xref href=\"com.azure.core.management.ProxyResource?alt=com.azure.core.management.ProxyResource&text=ProxyResource\" data-throw-if-not-resolved=\"False\" />"
-constructors:
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.LabelHistoryInner.LabelHistoryInner()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.LabelHistoryInner.LabelHistoryInner()"
-  name: "LabelHistoryInner()"
-  nameWithType: "LabelHistoryInner.LabelHistoryInner()"
-  summary: "Creates an instance of Label<wbr>History<wbr>Inner class."
-  syntax: "public LabelHistoryInner()"
-  desc: "Creates an instance of LabelHistoryInner class."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.LabelHistoryInner.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.LabelHistoryInner.fromJson(JsonReader jsonReader)"
@@ -123,29 +115,8 @@ methods:
   returns:
     description: "the type value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.LabelHistoryInner.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.LabelHistoryInner.validate()"
-  name: "validate()"
-  nameWithType: "LabelHistoryInner.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.LabelHistoryInner.withProperties(com.azure.resourcemanager.appcontainers.models.LabelHistoryProperties)"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.LabelHistoryInner.withProperties(LabelHistoryProperties properties)"
-  name: "withProperties(LabelHistoryProperties properties)"
-  nameWithType: "LabelHistoryInner.withProperties(LabelHistoryProperties properties)"
-  summary: "Set the properties property: Container App Label History resource specific properties."
-  parameters:
-  - description: "the properties value to set."
-    name: "properties"
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.LabelHistoryProperties?alt=com.azure.resourcemanager.appcontainers.models.LabelHistoryProperties&text=LabelHistoryProperties\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public LabelHistoryInner withProperties(LabelHistoryProperties properties)"
-  desc: "Set the properties property: Container App Label History resource specific properties."
-  returns:
-    description: "the LabelHistoryInner object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.fluent.models.LabelHistoryInner?alt=com.azure.resourcemanager.appcontainers.fluent.models.LabelHistoryInner&text=LabelHistoryInner\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Container App Label History."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

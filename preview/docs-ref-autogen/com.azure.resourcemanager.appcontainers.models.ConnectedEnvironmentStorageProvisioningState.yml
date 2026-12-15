@@ -42,62 +42,62 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState.CANCELED"
   name: "CANCELED"
   nameWithType: "ConnectedEnvironmentStorageProvisioningState.CANCELED"
-  summary: "Static value Canceled for Connected<wbr>Environment<wbr>Storage<wbr>Provisioning<wbr>State."
+  summary: "Canceled."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState&text=ConnectedEnvironmentStorageProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ConnectedEnvironmentStorageProvisioningState CANCELED"
-  desc: "Static value Canceled for ConnectedEnvironmentStorageProvisioningState."
+  desc: "Canceled."
 - uid: "com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState.DELETING"
   fullName: "com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState.DELETING"
   name: "DELETING"
   nameWithType: "ConnectedEnvironmentStorageProvisioningState.DELETING"
-  summary: "Static value Deleting for Connected<wbr>Environment<wbr>Storage<wbr>Provisioning<wbr>State."
+  summary: "Deleting."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState&text=ConnectedEnvironmentStorageProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ConnectedEnvironmentStorageProvisioningState DELETING"
-  desc: "Static value Deleting for ConnectedEnvironmentStorageProvisioningState."
+  desc: "Deleting."
 - uid: "com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState.FAILED"
   fullName: "com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState.FAILED"
   name: "FAILED"
   nameWithType: "ConnectedEnvironmentStorageProvisioningState.FAILED"
-  summary: "Static value Failed for Connected<wbr>Environment<wbr>Storage<wbr>Provisioning<wbr>State."
+  summary: "Failed."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState&text=ConnectedEnvironmentStorageProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ConnectedEnvironmentStorageProvisioningState FAILED"
-  desc: "Static value Failed for ConnectedEnvironmentStorageProvisioningState."
+  desc: "Failed."
 - uid: "com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState.IN_PROGRESS"
   fullName: "com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState.IN_PROGRESS"
   name: "IN_PROGRESS"
   nameWithType: "ConnectedEnvironmentStorageProvisioningState.IN_PROGRESS"
-  summary: "Static value In<wbr>Progress for Connected<wbr>Environment<wbr>Storage<wbr>Provisioning<wbr>State."
+  summary: "In<wbr>Progress."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState&text=ConnectedEnvironmentStorageProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ConnectedEnvironmentStorageProvisioningState IN_PROGRESS"
-  desc: "Static value InProgress for ConnectedEnvironmentStorageProvisioningState."
+  desc: "InProgress."
 - uid: "com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState.SUCCEEDED"
   fullName: "com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState.SUCCEEDED"
   name: "SUCCEEDED"
   nameWithType: "ConnectedEnvironmentStorageProvisioningState.SUCCEEDED"
-  summary: "Static value Succeeded for Connected<wbr>Environment<wbr>Storage<wbr>Provisioning<wbr>State."
+  summary: "Succeeded."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState&text=ConnectedEnvironmentStorageProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ConnectedEnvironmentStorageProvisioningState SUCCEEDED"
-  desc: "Static value Succeeded for ConnectedEnvironmentStorageProvisioningState."
+  desc: "Succeeded."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.ConnectedEnvironmentStorageProvisioningState.fromString(String name)"
@@ -131,4 +131,4 @@ type: "class"
 desc: "Provisioning state of the storage."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

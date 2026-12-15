@@ -20,13 +20,7 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **UsageMetricInner**"
-constructors:
-- uid: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.UsageMetricInner()"
-  fullName: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.UsageMetricInner()"
-  name: "UsageMetricInner()"
-  nameWithType: "UsageMetricInner.UsageMetricInner()"
-  syntax: "public UsageMetricInner()"
+syntax: "public final class **UsageMetricInner**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner?alt=com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner&text=UsageMetricInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 methods:
 - uid: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.currentValue()"
   fullName: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.currentValue()"
@@ -38,6 +32,25 @@ methods:
   returns:
     description: "the currentValue value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Double.html\">Double</a>"
+- uid: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "UsageMetricInner.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Usage<wbr>Metric<wbr>Inner from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static UsageMetricInner fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the UsageMetricInner."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of UsageMetricInner from the JsonReader."
+  returns:
+    description: "An instance of UsageMetricInner if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner?alt=com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner&text=UsageMetricInner\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.limit()"
   fullName: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.limit()"
   name: "limit()"
@@ -78,6 +91,18 @@ methods:
   returns:
     description: "the quotaPeriod value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "UsageMetricInner.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.unit()"
   fullName: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.unit()"
   name: "unit()"
@@ -88,99 +113,10 @@ methods:
   returns:
     description: "the unit value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.validate()"
-  fullName: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.validate()"
-  name: "validate()"
-  nameWithType: "UsageMetricInner.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.withCurrentValue(java.lang.Double)"
-  fullName: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.withCurrentValue(Double currentValue)"
-  name: "withCurrentValue(Double currentValue)"
-  nameWithType: "UsageMetricInner.withCurrentValue(Double currentValue)"
-  summary: "Set the current<wbr>Value property: The current value of the metric."
-  parameters:
-  - description: "the currentValue value to set."
-    name: "currentValue"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Double.html\">Double</a>"
-  syntax: "public UsageMetricInner withCurrentValue(Double currentValue)"
-  desc: "Set the currentValue property: The current value of the metric."
-  returns:
-    description: "the UsageMetricInner object itself."
-    type: "<xref href=\"com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner?alt=com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner&text=UsageMetricInner\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.withLimit(java.lang.Double)"
-  fullName: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.withLimit(Double limit)"
-  name: "withLimit(Double limit)"
-  nameWithType: "UsageMetricInner.withLimit(Double limit)"
-  summary: "Set the limit property: The quota limit for the metric."
-  parameters:
-  - description: "the limit value to set."
-    name: "limit"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Double.html\">Double</a>"
-  syntax: "public UsageMetricInner withLimit(Double limit)"
-  desc: "Set the limit property: The quota limit for the metric."
-  returns:
-    description: "the UsageMetricInner object itself."
-    type: "<xref href=\"com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner?alt=com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner&text=UsageMetricInner\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.withName(com.azure.resourcemanager.loganalytics.models.MetricName)"
-  fullName: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.withName(MetricName name)"
-  name: "withName(MetricName name)"
-  nameWithType: "UsageMetricInner.withName(MetricName name)"
-  summary: "Set the name property: The name of the metric."
-  parameters:
-  - description: "the name value to set."
-    name: "name"
-    type: "<xref href=\"com.azure.resourcemanager.loganalytics.models.MetricName?alt=com.azure.resourcemanager.loganalytics.models.MetricName&text=MetricName\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public UsageMetricInner withName(MetricName name)"
-  desc: "Set the name property: The name of the metric."
-  returns:
-    description: "the UsageMetricInner object itself."
-    type: "<xref href=\"com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner?alt=com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner&text=UsageMetricInner\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.withNextResetTime(java.time.OffsetDateTime)"
-  fullName: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.withNextResetTime(OffsetDateTime nextResetTime)"
-  name: "withNextResetTime(OffsetDateTime nextResetTime)"
-  nameWithType: "UsageMetricInner.withNextResetTime(OffsetDateTime nextResetTime)"
-  summary: "Set the next<wbr>Reset<wbr>Time property: The time that the metric's value will reset."
-  parameters:
-  - description: "the nextResetTime value to set."
-    name: "nextResetTime"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/time/OffsetDateTime.html\">OffsetDateTime</a>"
-  syntax: "public UsageMetricInner withNextResetTime(OffsetDateTime nextResetTime)"
-  desc: "Set the nextResetTime property: The time that the metric's value will reset."
-  returns:
-    description: "the UsageMetricInner object itself."
-    type: "<xref href=\"com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner?alt=com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner&text=UsageMetricInner\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.withQuotaPeriod(java.lang.String)"
-  fullName: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.withQuotaPeriod(String quotaPeriod)"
-  name: "withQuotaPeriod(String quotaPeriod)"
-  nameWithType: "UsageMetricInner.withQuotaPeriod(String quotaPeriod)"
-  summary: "Set the quota<wbr>Period property: The quota period that determines the length of time between value resets."
-  parameters:
-  - description: "the quotaPeriod value to set."
-    name: "quotaPeriod"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  syntax: "public UsageMetricInner withQuotaPeriod(String quotaPeriod)"
-  desc: "Set the quotaPeriod property: The quota period that determines the length of time between value resets."
-  returns:
-    description: "the UsageMetricInner object itself."
-    type: "<xref href=\"com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner?alt=com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner&text=UsageMetricInner\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.withUnit(java.lang.String)"
-  fullName: "com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner.withUnit(String unit)"
-  name: "withUnit(String unit)"
-  nameWithType: "UsageMetricInner.withUnit(String unit)"
-  summary: "Set the unit property: The units used for the metric."
-  parameters:
-  - description: "the unit value to set."
-    name: "unit"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  syntax: "public UsageMetricInner withUnit(String unit)"
-  desc: "Set the unit property: The units used for the metric."
-  returns:
-    description: "the UsageMetricInner object itself."
-    type: "<xref href=\"com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner?alt=com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner&text=UsageMetricInner\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "A metric describing the usage of a resource."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner?alt=com.azure.resourcemanager.loganalytics.fluent.models.UsageMetricInner&text=UsageMetricInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.loganalytics.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-loganalytics:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-loganalytics:2.4.0-alpha.20261214.1

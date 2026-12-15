@@ -85,7 +85,7 @@ methods:
   nameWithType: "BlobStorageTokenStore.sasUrlSettingName()"
   summary: "Get the sas<wbr>Url<wbr>Setting<wbr>Name property: The name of the app secrets containing the SAS URL of the blob storage containing the tokens."
   syntax: "public String sasUrlSettingName()"
-  desc: "Get the sasUrlSettingName property: The name of the app secrets containing the SAS URL of the blob storage containing the tokens. Should not be used along with blobContainerUri."
+  desc: "Get the sasUrlSettingName property: The name of the app secrets containing the SAS URL of the blob storage containing the tokens."
   returns:
     description: "the sasUrlSettingName value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -101,13 +101,6 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.BlobStorageTokenStore.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.BlobStorageTokenStore.validate()"
-  name: "validate()"
-  nameWithType: "BlobStorageTokenStore.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.appcontainers.models.BlobStorageTokenStore.withBlobContainerUri(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.BlobStorageTokenStore.withBlobContainerUri(String blobContainerUri)"
   name: "withBlobContainerUri(String blobContainerUri)"
@@ -160,7 +153,7 @@ methods:
     name: "sasUrlSettingName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public BlobStorageTokenStore withSasUrlSettingName(String sasUrlSettingName)"
-  desc: "Set the sasUrlSettingName property: The name of the app secrets containing the SAS URL of the blob storage containing the tokens. Should not be used along with blobContainerUri."
+  desc: "Set the sasUrlSettingName property: The name of the app secrets containing the SAS URL of the blob storage containing the tokens."
   returns:
     description: "the BlobStorageTokenStore object itself."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.BlobStorageTokenStore?alt=com.azure.resourcemanager.appcontainers.models.BlobStorageTokenStore&text=BlobStorageTokenStore\" data-throw-if-not-resolved=\"False\" />"
@@ -170,4 +163,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.BlobStorageTokenStore?alt=com.azure.resourcemanager.appcontainers.models.BlobStorageTokenStore&text=BlobStorageTokenStore\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

@@ -21,14 +21,6 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo?alt=com.azure.resourcemanager.appcontainers.models.CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo&text=CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo\" data-throw-if-not-resolved=\"False\" />&gt;"
-constructors:
-- uid: "com.azure.resourcemanager.appcontainers.models.CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo.CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo.CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo()"
-  name: "CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo()"
-  nameWithType: "CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo.CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo()"
-  summary: "Creates an instance of Custom<wbr>Hostname<wbr>Analysis<wbr>Result<wbr>Custom<wbr>Domain<wbr>Verification<wbr>Failure<wbr>Info class."
-  syntax: "public CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo()"
-  desc: "Creates an instance of CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo class."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo.code()"
   fullName: "com.azure.resourcemanager.appcontainers.models.CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo.code()"
@@ -101,31 +93,10 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo.validate()"
-  name: "validate()"
-  nameWithType: "CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.appcontainers.models.CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo.withDetails(java.util.List<com.azure.resourcemanager.appcontainers.models.CustomHostnameAnalysisResultCustomDomainVerificationFailureInfoDetailsItem>)"
-  fullName: "com.azure.resourcemanager.appcontainers.models.CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo.withDetails(List<CustomHostnameAnalysisResultCustomDomainVerificationFailureInfoDetailsItem> details)"
-  name: "withDetails(List<CustomHostnameAnalysisResultCustomDomainVerificationFailureInfoDetailsItem> details)"
-  nameWithType: "CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo.withDetails(List<CustomHostnameAnalysisResultCustomDomainVerificationFailureInfoDetailsItem> details)"
-  summary: "Set the details property: Details or the error."
-  parameters:
-  - description: "the details value to set."
-    name: "details"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.CustomHostnameAnalysisResultCustomDomainVerificationFailureInfoDetailsItem?alt=com.azure.resourcemanager.appcontainers.models.CustomHostnameAnalysisResultCustomDomainVerificationFailureInfoDetailsItem&text=CustomHostnameAnalysisResultCustomDomainVerificationFailureInfoDetailsItem\" data-throw-if-not-resolved=\"False\" />&gt;"
-  syntax: "public CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo withDetails(List<CustomHostnameAnalysisResultCustomDomainVerificationFailureInfoDetailsItem> details)"
-  desc: "Set the details property: Details or the error."
-  returns:
-    description: "the CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo?alt=com.azure.resourcemanager.appcontainers.models.CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo&text=CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Raw failure information if DNS verification fails."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo?alt=com.azure.resourcemanager.appcontainers.models.CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo&text=CustomHostnameAnalysisResultCustomDomainVerificationFailureInfo\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

@@ -1,0 +1,29 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithProperties"
+fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithProperties"
+name: "VnetConnection.DefinitionStages.WithProperties"
+nameWithType: "VnetConnection.DefinitionStages.WithProperties"
+summary: "The stage of the Vnet<wbr>Connection definition allowing to specify properties."
+syntax: "public static interface **VnetConnection.DefinitionStages.WithProperties**"
+methods:
+- uid: "com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithProperties.withProperties(com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithProperties.withProperties(VnetConnectionProperties properties)"
+  name: "withProperties(VnetConnectionProperties properties)"
+  nameWithType: "VnetConnection.DefinitionStages.WithProperties.withProperties(VnetConnectionProperties properties)"
+  summary: "Specifies the properties property: The resource-specific properties for this resource.."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The resource-specific properties for this resource."
+    name: "properties"
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties?alt=com.azure.resourcemanager.appcontainers.models.VnetConnectionProperties&text=VnetConnectionProperties\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract VnetConnection.DefinitionStages.WithCreate withProperties(VnetConnectionProperties properties)"
+  desc: "Specifies the properties property: The resource-specific properties for this resource.."
+  returns:
+    description: "the next definition stage."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The stage of the VnetConnection definition allowing to specify properties."
+metadata: {}
+package: "com.azure.resourcemanager.appcontainers.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

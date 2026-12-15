@@ -1,0 +1,122 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics"
+fullName: "com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics"
+name: "ForecastingPrimaryMetrics"
+nameWithType: "ForecastingPrimaryMetrics"
+summary: "Primary metrics for Forecasting task."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"com.azure.core.util.ExpandableStringEnum?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "<xref href=\"com.azure.core.util.ExpandableStringEnum?alt=com.azure.core.util.ExpandableStringEnum&text=ExpandableStringEnum\" data-throw-if-not-resolved=\"False\" />"
+  methodsRef:
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>fromString(java.lang.String,java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>fromString&text=<T>fromString\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>values(java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>values&text=<T>values\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.equals(java.lang.Object)?alt=com.azure.core.util.ExpandableStringEnum.equals&text=equals\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.getValue()?alt=com.azure.core.util.ExpandableStringEnum.getValue&text=getValue\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.hashCode()?alt=com.azure.core.util.ExpandableStringEnum.hashCode&text=hashCode\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.toString()?alt=com.azure.core.util.ExpandableStringEnum.toString&text=toString\" data-throw-if-not-resolved=\"False\" />"
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **ForecastingPrimaryMetrics**</br> extends <xref href=\"com.azure.core.util.ExpandableStringEnum?alt=com.azure.core.util.ExpandableStringEnum&text=ExpandableStringEnum\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics?alt=com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics&text=ForecastingPrimaryMetrics\" data-throw-if-not-resolved=\"False\" />&gt;"
+constructors:
+- uid: "com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics.ForecastingPrimaryMetrics()"
+  fullName: "com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics.ForecastingPrimaryMetrics()"
+  name: "ForecastingPrimaryMetrics()"
+  nameWithType: "ForecastingPrimaryMetrics.ForecastingPrimaryMetrics()"
+  summary: "Creates a new instance of Forecasting<wbr>Primary<wbr>Metrics value."
+  deprecatedTag: "Use the <xref uid=\"com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics.fromString(java.lang.String)\" data-throw-if-not-resolved=\"false\" data-raw-source=\"#fromString(String)\"></xref> factory method."
+  syntax: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Deprecated.html\">@Deprecated</a></br>public ForecastingPrimaryMetrics()"
+  desc: "Creates a new instance of ForecastingPrimaryMetrics value."
+  hasDeprecatedTag: true
+fields:
+- uid: "com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics.NORMALIZED_MEAN_ABSOLUTE_ERROR"
+  fullName: "com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics.NORMALIZED_MEAN_ABSOLUTE_ERROR"
+  name: "NORMALIZED_MEAN_ABSOLUTE_ERROR"
+  nameWithType: "ForecastingPrimaryMetrics.NORMALIZED_MEAN_ABSOLUTE_ERROR"
+  summary: "The Normalized Mean Absolute Error (NMAE) is a validation metric to compare the Mean Absolute Error (MAE) of (time) series with different scales."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics?alt=com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics&text=ForecastingPrimaryMetrics\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final ForecastingPrimaryMetrics NORMALIZED_MEAN_ABSOLUTE_ERROR"
+  desc: "The Normalized Mean Absolute Error (NMAE) is a validation metric to compare the Mean Absolute Error (MAE) of (time) series with different scales."
+- uid: "com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics.NORMALIZED_ROOT_MEAN_SQUARED_ERROR"
+  fullName: "com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics.NORMALIZED_ROOT_MEAN_SQUARED_ERROR"
+  name: "NORMALIZED_ROOT_MEAN_SQUARED_ERROR"
+  nameWithType: "ForecastingPrimaryMetrics.NORMALIZED_ROOT_MEAN_SQUARED_ERROR"
+  summary: "The Normalized Root Mean Squared Error (NRMSE) the RMSE facilitates the comparison between models with different scales."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics?alt=com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics&text=ForecastingPrimaryMetrics\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final ForecastingPrimaryMetrics NORMALIZED_ROOT_MEAN_SQUARED_ERROR"
+  desc: "The Normalized Root Mean Squared Error (NRMSE) the RMSE facilitates the comparison between models with different scales."
+- uid: "com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics.R2SCORE"
+  fullName: "com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics.R2SCORE"
+  name: "R2SCORE"
+  nameWithType: "ForecastingPrimaryMetrics.R2SCORE"
+  summary: "The R2 score is one of the performance evaluation measures for forecasting-based machine learning models."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics?alt=com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics&text=ForecastingPrimaryMetrics\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final ForecastingPrimaryMetrics R2SCORE"
+  desc: "The R2 score is one of the performance evaluation measures for forecasting-based machine learning models."
+- uid: "com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics.SPEARMAN_CORRELATION"
+  fullName: "com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics.SPEARMAN_CORRELATION"
+  name: "SPEARMAN_CORRELATION"
+  nameWithType: "ForecastingPrimaryMetrics.SPEARMAN_CORRELATION"
+  summary: "The Spearman's rank coefficient of correlation is a non-parametric measure of rank correlation."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics?alt=com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics&text=ForecastingPrimaryMetrics\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final ForecastingPrimaryMetrics SPEARMAN_CORRELATION"
+  desc: "The Spearman's rank coefficient of correlation is a non-parametric measure of rank correlation."
+methods:
+- uid: "com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics.fromString(java.lang.String)"
+  fullName: "com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics.fromString(String name)"
+  name: "fromString(String name)"
+  nameWithType: "ForecastingPrimaryMetrics.fromString(String name)"
+  summary: "Creates or finds a Forecasting<wbr>Primary<wbr>Metrics from its string representation."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "a name to look for."
+    name: "name"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public static ForecastingPrimaryMetrics fromString(String name)"
+  desc: "Creates or finds a ForecastingPrimaryMetrics from its string representation."
+  returns:
+    description: "the corresponding ForecastingPrimaryMetrics."
+    type: "<xref href=\"com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics?alt=com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics&text=ForecastingPrimaryMetrics\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics.values()"
+  fullName: "com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics.values()"
+  name: "values()"
+  nameWithType: "ForecastingPrimaryMetrics.values()"
+  summary: "Gets known Forecasting<wbr>Primary<wbr>Metrics values."
+  modifiers:
+  - "static"
+  syntax: "public static Collection<ForecastingPrimaryMetrics> values()"
+  desc: "Gets known ForecastingPrimaryMetrics values."
+  returns:
+    description: "known ForecastingPrimaryMetrics values."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html\">Collection</a>&lt;<xref href=\"com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics?alt=com.azure.resourcemanager.machinelearning.models.ForecastingPrimaryMetrics&text=ForecastingPrimaryMetrics\" data-throw-if-not-resolved=\"False\" />&gt;"
+type: "class"
+desc: "Primary metrics for Forecasting task."
+metadata: {}
+package: "com.azure.resourcemanager.machinelearning.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-machinelearning:2.1.0-alpha.20261214.1

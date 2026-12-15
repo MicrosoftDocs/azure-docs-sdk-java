@@ -1,0 +1,49 @@
+### YamlMime:JavaType
+uid: "com.microsoft.azure.eventhubs.impl.MessagingFactory.ReactorFactory"
+fullName: "com.microsoft.azure.eventhubs.impl.MessagingFactory.ReactorFactory"
+name: "MessagingFactory.ReactorFactory"
+nameWithType: "MessagingFactory.ReactorFactory"
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public static class **MessagingFactory.ReactorFactory**"
+constructors:
+- uid: "com.microsoft.azure.eventhubs.impl.MessagingFactory.ReactorFactory.ReactorFactory()"
+  fullName: "com.microsoft.azure.eventhubs.impl.MessagingFactory.ReactorFactory.ReactorFactory()"
+  name: "ReactorFactory()"
+  nameWithType: "MessagingFactory.ReactorFactory.ReactorFactory()"
+  syntax: "public ReactorFactory()"
+methods:
+- uid: "com.microsoft.azure.eventhubs.impl.MessagingFactory.ReactorFactory.create(com.microsoft.azure.eventhubs.impl.ReactorHandler,int,java.lang.String)"
+  fullName: "com.microsoft.azure.eventhubs.impl.MessagingFactory.ReactorFactory.create(ReactorHandler reactorHandler, int maxFrameSize, String name)"
+  name: "create(ReactorHandler reactorHandler, int maxFrameSize, String name)"
+  nameWithType: "MessagingFactory.ReactorFactory.create(ReactorHandler reactorHandler, int maxFrameSize, String name)"
+  parameters:
+  - name: "reactorHandler"
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.ReactorHandler?alt=com.microsoft.azure.eventhubs.impl.ReactorHandler&text=ReactorHandler\" data-throw-if-not-resolved=\"False\" />"
+  - name: "maxFrameSize"
+    type: "<xref href=\"int?alt=int&text=int\" data-throw-if-not-resolved=\"False\" />"
+  - name: "name"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public Reactor create(ReactorHandler reactorHandler, int maxFrameSize, String name)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"org.apache.qpid.proton.reactor.Reactor?alt=org.apache.qpid.proton.reactor.Reactor&text=Reactor\" data-throw-if-not-resolved=\"False\" />"
+type: "class"
+metadata: {}
+package: "com.microsoft.azure.eventhubs.impl"
+artifact: com.microsoft.azure:azure-eventhubs:3.4.0-alpha.20261214.1

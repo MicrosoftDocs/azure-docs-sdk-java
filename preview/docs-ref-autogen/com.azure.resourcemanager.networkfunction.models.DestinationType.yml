@@ -42,14 +42,14 @@ fields:
   fullName: "com.azure.resourcemanager.networkfunction.models.DestinationType.AZURE_MONITOR"
   name: "AZURE_MONITOR"
   nameWithType: "DestinationType.AZURE_MONITOR"
-  summary: "Static value Azure<wbr>Monitor for Destination<wbr>Type."
+  summary: "Azure<wbr>Monitor."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.networkfunction.models.DestinationType?alt=com.azure.resourcemanager.networkfunction.models.DestinationType&text=DestinationType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final DestinationType AZURE_MONITOR"
-  desc: "Static value AzureMonitor for DestinationType."
+  desc: "AzureMonitor."
 methods:
 - uid: "com.azure.resourcemanager.networkfunction.models.DestinationType.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.networkfunction.models.DestinationType.fromString(String name)"
@@ -83,4 +83,4 @@ type: "class"
 desc: "Emission destination type."
 metadata: {}
 package: "com.azure.resourcemanager.networkfunction.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-networkfunction:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-networkfunction:1.1.0-alpha.20261214.1

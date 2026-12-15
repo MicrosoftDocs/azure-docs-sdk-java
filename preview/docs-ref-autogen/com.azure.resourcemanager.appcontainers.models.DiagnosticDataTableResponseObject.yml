@@ -21,14 +21,6 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **DiagnosticDataTableResponseObject**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject?alt=com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject&text=DiagnosticDataTableResponseObject\" data-throw-if-not-resolved=\"False\" />&gt;"
-constructors:
-- uid: "com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject.DiagnosticDataTableResponseObject()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject.DiagnosticDataTableResponseObject()"
-  name: "DiagnosticDataTableResponseObject()"
-  nameWithType: "DiagnosticDataTableResponseObject.DiagnosticDataTableResponseObject()"
-  summary: "Creates an instance of Diagnostic<wbr>Data<wbr>Table<wbr>Response<wbr>Object class."
-  syntax: "public DiagnosticDataTableResponseObject()"
-  desc: "Creates an instance of DiagnosticDataTableResponseObject class."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject.columns()"
   fullName: "com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject.columns()"
@@ -91,59 +83,10 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject.validate()"
-  name: "validate()"
-  nameWithType: "DiagnosticDataTableResponseObject.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject.withColumns(java.util.List<com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseColumn>)"
-  fullName: "com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject.withColumns(List<DiagnosticDataTableResponseColumn> columns)"
-  name: "withColumns(List<DiagnosticDataTableResponseColumn> columns)"
-  nameWithType: "DiagnosticDataTableResponseObject.withColumns(List<DiagnosticDataTableResponseColumn> columns)"
-  summary: "Set the columns property: Columns in the table."
-  parameters:
-  - description: "the columns value to set."
-    name: "columns"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseColumn?alt=com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseColumn&text=DiagnosticDataTableResponseColumn\" data-throw-if-not-resolved=\"False\" />&gt;"
-  syntax: "public DiagnosticDataTableResponseObject withColumns(List<DiagnosticDataTableResponseColumn> columns)"
-  desc: "Set the columns property: Columns in the table."
-  returns:
-    description: "the DiagnosticDataTableResponseObject object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject?alt=com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject&text=DiagnosticDataTableResponseObject\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject.withRows(java.util.List<java.lang.Object>)"
-  fullName: "com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject.withRows(List<Object> rows)"
-  name: "withRows(List<Object> rows)"
-  nameWithType: "DiagnosticDataTableResponseObject.withRows(List<Object> rows)"
-  summary: "Set the rows property: Rows in the table."
-  parameters:
-  - description: "the rows value to set."
-    name: "rows"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>&gt;"
-  syntax: "public DiagnosticDataTableResponseObject withRows(List<Object> rows)"
-  desc: "Set the rows property: Rows in the table."
-  returns:
-    description: "the DiagnosticDataTableResponseObject object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject?alt=com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject&text=DiagnosticDataTableResponseObject\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject.withTableName(java.lang.String)"
-  fullName: "com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject.withTableName(String tableName)"
-  name: "withTableName(String tableName)"
-  nameWithType: "DiagnosticDataTableResponseObject.withTableName(String tableName)"
-  summary: "Set the table<wbr>Name property: Table name."
-  parameters:
-  - description: "the tableName value to set."
-    name: "tableName"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  syntax: "public DiagnosticDataTableResponseObject withTableName(String tableName)"
-  desc: "Set the tableName property: Table name."
-  returns:
-    description: "the DiagnosticDataTableResponseObject object itself."
-    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject?alt=com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject&text=DiagnosticDataTableResponseObject\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Diagnostics data table."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject?alt=com.azure.resourcemanager.appcontainers.models.DiagnosticDataTableResponseObject&text=DiagnosticDataTableResponseObject\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

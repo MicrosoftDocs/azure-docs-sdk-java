@@ -42,62 +42,62 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.RevisionProvisioningState.DEPROVISIONED"
   name: "DEPROVISIONED"
   nameWithType: "RevisionProvisioningState.DEPROVISIONED"
-  summary: "Static value Deprovisioned for Revision<wbr>Provisioning<wbr>State."
+  summary: "Deprovisioned."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.RevisionProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.RevisionProvisioningState&text=RevisionProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final RevisionProvisioningState DEPROVISIONED"
-  desc: "Static value Deprovisioned for RevisionProvisioningState."
+  desc: "Deprovisioned."
 - uid: "com.azure.resourcemanager.appcontainers.models.RevisionProvisioningState.DEPROVISIONING"
   fullName: "com.azure.resourcemanager.appcontainers.models.RevisionProvisioningState.DEPROVISIONING"
   name: "DEPROVISIONING"
   nameWithType: "RevisionProvisioningState.DEPROVISIONING"
-  summary: "Static value Deprovisioning for Revision<wbr>Provisioning<wbr>State."
+  summary: "Deprovisioning."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.RevisionProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.RevisionProvisioningState&text=RevisionProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final RevisionProvisioningState DEPROVISIONING"
-  desc: "Static value Deprovisioning for RevisionProvisioningState."
+  desc: "Deprovisioning."
 - uid: "com.azure.resourcemanager.appcontainers.models.RevisionProvisioningState.FAILED"
   fullName: "com.azure.resourcemanager.appcontainers.models.RevisionProvisioningState.FAILED"
   name: "FAILED"
   nameWithType: "RevisionProvisioningState.FAILED"
-  summary: "Static value Failed for Revision<wbr>Provisioning<wbr>State."
+  summary: "Failed."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.RevisionProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.RevisionProvisioningState&text=RevisionProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final RevisionProvisioningState FAILED"
-  desc: "Static value Failed for RevisionProvisioningState."
+  desc: "Failed."
 - uid: "com.azure.resourcemanager.appcontainers.models.RevisionProvisioningState.PROVISIONED"
   fullName: "com.azure.resourcemanager.appcontainers.models.RevisionProvisioningState.PROVISIONED"
   name: "PROVISIONED"
   nameWithType: "RevisionProvisioningState.PROVISIONED"
-  summary: "Static value Provisioned for Revision<wbr>Provisioning<wbr>State."
+  summary: "Provisioned."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.RevisionProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.RevisionProvisioningState&text=RevisionProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final RevisionProvisioningState PROVISIONED"
-  desc: "Static value Provisioned for RevisionProvisioningState."
+  desc: "Provisioned."
 - uid: "com.azure.resourcemanager.appcontainers.models.RevisionProvisioningState.PROVISIONING"
   fullName: "com.azure.resourcemanager.appcontainers.models.RevisionProvisioningState.PROVISIONING"
   name: "PROVISIONING"
   nameWithType: "RevisionProvisioningState.PROVISIONING"
-  summary: "Static value Provisioning for Revision<wbr>Provisioning<wbr>State."
+  summary: "Provisioning."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.RevisionProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.RevisionProvisioningState&text=RevisionProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final RevisionProvisioningState PROVISIONING"
-  desc: "Static value Provisioning for RevisionProvisioningState."
+  desc: "Provisioning."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.RevisionProvisioningState.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.RevisionProvisioningState.fromString(String name)"
@@ -131,4 +131,4 @@ type: "class"
 desc: "Current provisioning State of the revision."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

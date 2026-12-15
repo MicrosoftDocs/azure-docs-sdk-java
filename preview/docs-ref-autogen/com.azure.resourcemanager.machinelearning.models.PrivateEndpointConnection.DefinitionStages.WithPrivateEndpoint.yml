@@ -1,0 +1,29 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.machinelearning.models.PrivateEndpointConnection.DefinitionStages.WithPrivateEndpoint"
+fullName: "com.azure.resourcemanager.machinelearning.models.PrivateEndpointConnection.DefinitionStages.WithPrivateEndpoint"
+name: "PrivateEndpointConnection.DefinitionStages.WithPrivateEndpoint"
+nameWithType: "PrivateEndpointConnection.DefinitionStages.WithPrivateEndpoint"
+summary: "The stage of the Private<wbr>Endpoint<wbr>Connection definition allowing to specify private<wbr>Endpoint."
+syntax: "public static interface **PrivateEndpointConnection.DefinitionStages.WithPrivateEndpoint**"
+methods:
+- uid: "com.azure.resourcemanager.machinelearning.models.PrivateEndpointConnection.DefinitionStages.WithPrivateEndpoint.withPrivateEndpoint(com.azure.resourcemanager.machinelearning.models.WorkspacePrivateEndpointResource)"
+  fullName: "com.azure.resourcemanager.machinelearning.models.PrivateEndpointConnection.DefinitionStages.WithPrivateEndpoint.withPrivateEndpoint(WorkspacePrivateEndpointResource privateEndpoint)"
+  name: "withPrivateEndpoint(WorkspacePrivateEndpointResource privateEndpoint)"
+  nameWithType: "PrivateEndpointConnection.DefinitionStages.WithPrivateEndpoint.withPrivateEndpoint(WorkspacePrivateEndpointResource privateEndpoint)"
+  summary: "Specifies the private<wbr>Endpoint property: The private<wbr>Endpoint property.."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The privateEndpoint property."
+    name: "privateEndpoint"
+    type: "<xref href=\"com.azure.resourcemanager.machinelearning.models.WorkspacePrivateEndpointResource?alt=com.azure.resourcemanager.machinelearning.models.WorkspacePrivateEndpointResource&text=WorkspacePrivateEndpointResource\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract PrivateEndpointConnection.DefinitionStages.WithCreate withPrivateEndpoint(WorkspacePrivateEndpointResource privateEndpoint)"
+  desc: "Specifies the privateEndpoint property: The privateEndpoint property.."
+  returns:
+    description: "the next definition stage."
+    type: "<xref href=\"com.azure.resourcemanager.machinelearning.models.PrivateEndpointConnection.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.machinelearning.models.PrivateEndpointConnection.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The stage of the PrivateEndpointConnection definition allowing to specify privateEndpoint."
+metadata: {}
+package: "com.azure.resourcemanager.machinelearning.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-machinelearning:2.1.0-alpha.20261214.1

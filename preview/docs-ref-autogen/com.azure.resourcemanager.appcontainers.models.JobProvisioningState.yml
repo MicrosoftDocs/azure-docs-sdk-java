@@ -42,62 +42,62 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.JobProvisioningState.CANCELED"
   name: "CANCELED"
   nameWithType: "JobProvisioningState.CANCELED"
-  summary: "Static value Canceled for Job<wbr>Provisioning<wbr>State."
+  summary: "Canceled."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.JobProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.JobProvisioningState&text=JobProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final JobProvisioningState CANCELED"
-  desc: "Static value Canceled for JobProvisioningState."
+  desc: "Canceled."
 - uid: "com.azure.resourcemanager.appcontainers.models.JobProvisioningState.DELETING"
   fullName: "com.azure.resourcemanager.appcontainers.models.JobProvisioningState.DELETING"
   name: "DELETING"
   nameWithType: "JobProvisioningState.DELETING"
-  summary: "Static value Deleting for Job<wbr>Provisioning<wbr>State."
+  summary: "Deleting."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.JobProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.JobProvisioningState&text=JobProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final JobProvisioningState DELETING"
-  desc: "Static value Deleting for JobProvisioningState."
+  desc: "Deleting."
 - uid: "com.azure.resourcemanager.appcontainers.models.JobProvisioningState.FAILED"
   fullName: "com.azure.resourcemanager.appcontainers.models.JobProvisioningState.FAILED"
   name: "FAILED"
   nameWithType: "JobProvisioningState.FAILED"
-  summary: "Static value Failed for Job<wbr>Provisioning<wbr>State."
+  summary: "Failed."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.JobProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.JobProvisioningState&text=JobProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final JobProvisioningState FAILED"
-  desc: "Static value Failed for JobProvisioningState."
+  desc: "Failed."
 - uid: "com.azure.resourcemanager.appcontainers.models.JobProvisioningState.IN_PROGRESS"
   fullName: "com.azure.resourcemanager.appcontainers.models.JobProvisioningState.IN_PROGRESS"
   name: "IN_PROGRESS"
   nameWithType: "JobProvisioningState.IN_PROGRESS"
-  summary: "Static value In<wbr>Progress for Job<wbr>Provisioning<wbr>State."
+  summary: "In<wbr>Progress."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.JobProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.JobProvisioningState&text=JobProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final JobProvisioningState IN_PROGRESS"
-  desc: "Static value InProgress for JobProvisioningState."
+  desc: "InProgress."
 - uid: "com.azure.resourcemanager.appcontainers.models.JobProvisioningState.SUCCEEDED"
   fullName: "com.azure.resourcemanager.appcontainers.models.JobProvisioningState.SUCCEEDED"
   name: "SUCCEEDED"
   nameWithType: "JobProvisioningState.SUCCEEDED"
-  summary: "Static value Succeeded for Job<wbr>Provisioning<wbr>State."
+  summary: "Succeeded."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.JobProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.JobProvisioningState&text=JobProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final JobProvisioningState SUCCEEDED"
-  desc: "Static value Succeeded for JobProvisioningState."
+  desc: "Succeeded."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.JobProvisioningState.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.JobProvisioningState.fromString(String name)"
@@ -131,4 +131,4 @@ type: "class"
 desc: "Provisioning state of the Container Apps Job."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

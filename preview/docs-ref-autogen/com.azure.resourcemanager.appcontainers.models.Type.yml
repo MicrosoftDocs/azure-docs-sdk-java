@@ -42,38 +42,38 @@ fields:
   fullName: "com.azure.resourcemanager.appcontainers.models.Type.LIVENESS"
   name: "LIVENESS"
   nameWithType: "Type.LIVENESS"
-  summary: "Static value Liveness for Type."
+  summary: "Liveness."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Type?alt=com.azure.resourcemanager.appcontainers.models.Type&text=Type\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final Type LIVENESS"
-  desc: "Static value Liveness for Type."
+  desc: "Liveness."
 - uid: "com.azure.resourcemanager.appcontainers.models.Type.READINESS"
   fullName: "com.azure.resourcemanager.appcontainers.models.Type.READINESS"
   name: "READINESS"
   nameWithType: "Type.READINESS"
-  summary: "Static value Readiness for Type."
+  summary: "Readiness."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Type?alt=com.azure.resourcemanager.appcontainers.models.Type&text=Type\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final Type READINESS"
-  desc: "Static value Readiness for Type."
+  desc: "Readiness."
 - uid: "com.azure.resourcemanager.appcontainers.models.Type.STARTUP"
   fullName: "com.azure.resourcemanager.appcontainers.models.Type.STARTUP"
   name: "STARTUP"
   nameWithType: "Type.STARTUP"
-  summary: "Static value Startup for Type."
+  summary: "Startup."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.Type?alt=com.azure.resourcemanager.appcontainers.models.Type&text=Type\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final Type STARTUP"
-  desc: "Static value Startup for Type."
+  desc: "Startup."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.Type.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.appcontainers.models.Type.fromString(String name)"
@@ -107,4 +107,4 @@ type: "class"
 desc: "The type of probe."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

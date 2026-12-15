@@ -83,4 +83,4 @@ type: "class"
 desc: "Represents a supported Fabric/Infra. (AKSEdge etc...)."
 metadata: {}
 package: "com.azure.resourcemanager.resourceconnector.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-resourceconnector:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-resourceconnector:1.2.0-alpha.20261214.1

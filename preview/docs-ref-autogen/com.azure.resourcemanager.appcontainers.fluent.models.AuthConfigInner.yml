@@ -173,13 +173,6 @@ methods:
   returns:
     description: "the type value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.appcontainers.fluent.models.AuthConfigInner.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.fluent.models.AuthConfigInner.validate()"
-  name: "validate()"
-  nameWithType: "AuthConfigInner.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.appcontainers.fluent.models.AuthConfigInner.withEncryptionSettings(com.azure.resourcemanager.appcontainers.models.EncryptionSettings)"
   fullName: "com.azure.resourcemanager.appcontainers.fluent.models.AuthConfigInner.withEncryptionSettings(EncryptionSettings encryptionSettings)"
   name: "withEncryptionSettings(EncryptionSettings encryptionSettings)"
@@ -268,4 +261,4 @@ type: "class"
 desc: "Configuration settings for the Azure ContainerApp Service Authentication / Authorization feature."
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

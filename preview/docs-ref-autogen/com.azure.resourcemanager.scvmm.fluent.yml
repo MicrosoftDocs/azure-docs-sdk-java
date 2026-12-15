@@ -6,14 +6,16 @@ summary: "Package containing the service clients for Scvmm<wbr>Client."
 interfaces:
 - "com.azure.resourcemanager.scvmm.fluent.AvailabilitySetsClient"
 - "com.azure.resourcemanager.scvmm.fluent.CloudsClient"
+- "com.azure.resourcemanager.scvmm.fluent.GuestAgentsClient"
 - "com.azure.resourcemanager.scvmm.fluent.InventoryItemsClient"
 - "com.azure.resourcemanager.scvmm.fluent.OperationsClient"
 - "com.azure.resourcemanager.scvmm.fluent.ScvmmClient"
+- "com.azure.resourcemanager.scvmm.fluent.VirtualMachineInstancesClient"
 - "com.azure.resourcemanager.scvmm.fluent.VirtualMachineTemplatesClient"
-- "com.azure.resourcemanager.scvmm.fluent.VirtualMachinesClient"
 - "com.azure.resourcemanager.scvmm.fluent.VirtualNetworksClient"
+- "com.azure.resourcemanager.scvmm.fluent.VmInstanceHybridIdentityMetadatasClient"
 - "com.azure.resourcemanager.scvmm.fluent.VmmServersClient"
 desc: "Package containing the service clients for ScvmmClient. SCVMM Client."
 metadata: {}
 package: "com.azure.resourcemanager.scvmm.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-scvmm:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-scvmm:1.1.0-alpha.20261214.1

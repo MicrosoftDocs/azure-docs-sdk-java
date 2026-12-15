@@ -1,0 +1,32 @@
+### YamlMime:JavaType
+uid: "com.microsoft.azure.eventhubs.impl.ReceivePump.IPartitionReceiver"
+fullName: "com.microsoft.azure.eventhubs.impl.ReceivePump.IPartitionReceiver"
+name: "ReceivePump.IPartitionReceiver"
+nameWithType: "ReceivePump.IPartitionReceiver"
+syntax: "public static interface **ReceivePump.IPartitionReceiver**"
+methods:
+- uid: "com.microsoft.azure.eventhubs.impl.ReceivePump.IPartitionReceiver.getPartitionId()"
+  fullName: "com.microsoft.azure.eventhubs.impl.ReceivePump.IPartitionReceiver.getPartitionId()"
+  name: "getPartitionId()"
+  nameWithType: "ReceivePump.IPartitionReceiver.getPartitionId()"
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String getPartitionId()"
+  returns:
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.microsoft.azure.eventhubs.impl.ReceivePump.IPartitionReceiver.receive(int)"
+  fullName: "com.microsoft.azure.eventhubs.impl.ReceivePump.IPartitionReceiver.receive(int maxBatchSize)"
+  name: "receive(int maxBatchSize)"
+  nameWithType: "ReceivePump.IPartitionReceiver.receive(int maxBatchSize)"
+  modifiers:
+  - "abstract"
+  parameters:
+  - name: "maxBatchSize"
+    type: "<xref href=\"int?alt=int&text=int\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract CompletableFuture<Iterable<EventData>> receive(int maxBatchSize)"
+  returns:
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/CompletableFuture.html\">CompletableFuture</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Iterable.html\">Iterable</a>&lt;<xref href=\"com.microsoft.azure.eventhubs.EventData?alt=com.microsoft.azure.eventhubs.EventData&text=EventData\" data-throw-if-not-resolved=\"False\" />&gt;&gt;"
+type: "interface"
+metadata: {}
+package: "com.microsoft.azure.eventhubs.impl"
+artifact: com.microsoft.azure:azure-eventhubs:3.4.0-alpha.20261214.1

@@ -250,4 +250,4 @@ type: "class"
 desc: "This activity executes inner activities until the specified boolean expression results to true or timeout is reached, whichever is earlier."
 metadata: {}
 package: "com.azure.resourcemanager.datafactory.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datafactory:1.3.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-datafactory:1.3.0-alpha.20261214.1

@@ -38,78 +38,90 @@ constructors:
   desc: "Creates a new instance of EventTypeValues value."
   hasDeprecatedTag: true
 fields:
+- uid: "com.azure.resourcemanager.resourcehealth.models.EventTypeValues.BILLING"
+  fullName: "com.azure.resourcemanager.resourcehealth.models.EventTypeValues.BILLING"
+  name: "BILLING"
+  nameWithType: "EventTypeValues.BILLING"
+  summary: "Billing."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventTypeValues?alt=com.azure.resourcemanager.resourcehealth.models.EventTypeValues&text=EventTypeValues\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final EventTypeValues BILLING"
+  desc: "Billing."
 - uid: "com.azure.resourcemanager.resourcehealth.models.EventTypeValues.EMERGING_ISSUES"
   fullName: "com.azure.resourcemanager.resourcehealth.models.EventTypeValues.EMERGING_ISSUES"
   name: "EMERGING_ISSUES"
   nameWithType: "EventTypeValues.EMERGING_ISSUES"
-  summary: "Static value Emerging<wbr>Issues for Event<wbr>Type<wbr>Values."
+  summary: "Emerging<wbr>Issues."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventTypeValues?alt=com.azure.resourcemanager.resourcehealth.models.EventTypeValues&text=EventTypeValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final EventTypeValues EMERGING_ISSUES"
-  desc: "Static value EmergingIssues for EventTypeValues."
+  desc: "EmergingIssues."
 - uid: "com.azure.resourcemanager.resourcehealth.models.EventTypeValues.HEALTH_ADVISORY"
   fullName: "com.azure.resourcemanager.resourcehealth.models.EventTypeValues.HEALTH_ADVISORY"
   name: "HEALTH_ADVISORY"
   nameWithType: "EventTypeValues.HEALTH_ADVISORY"
-  summary: "Static value Health<wbr>Advisory for Event<wbr>Type<wbr>Values."
+  summary: "Health<wbr>Advisory."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventTypeValues?alt=com.azure.resourcemanager.resourcehealth.models.EventTypeValues&text=EventTypeValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final EventTypeValues HEALTH_ADVISORY"
-  desc: "Static value HealthAdvisory for EventTypeValues."
+  desc: "HealthAdvisory."
 - uid: "com.azure.resourcemanager.resourcehealth.models.EventTypeValues.PLANNED_MAINTENANCE"
   fullName: "com.azure.resourcemanager.resourcehealth.models.EventTypeValues.PLANNED_MAINTENANCE"
   name: "PLANNED_MAINTENANCE"
   nameWithType: "EventTypeValues.PLANNED_MAINTENANCE"
-  summary: "Static value Planned<wbr>Maintenance for Event<wbr>Type<wbr>Values."
+  summary: "Planned<wbr>Maintenance."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventTypeValues?alt=com.azure.resourcemanager.resourcehealth.models.EventTypeValues&text=EventTypeValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final EventTypeValues PLANNED_MAINTENANCE"
-  desc: "Static value PlannedMaintenance for EventTypeValues."
+  desc: "PlannedMaintenance."
 - uid: "com.azure.resourcemanager.resourcehealth.models.EventTypeValues.RCA"
   fullName: "com.azure.resourcemanager.resourcehealth.models.EventTypeValues.RCA"
   name: "RCA"
   nameWithType: "EventTypeValues.RCA"
-  summary: "Static value RCA for Event<wbr>Type<wbr>Values."
+  summary: "RCA."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventTypeValues?alt=com.azure.resourcemanager.resourcehealth.models.EventTypeValues&text=EventTypeValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final EventTypeValues RCA"
-  desc: "Static value RCA for EventTypeValues."
+  desc: "RCA."
 - uid: "com.azure.resourcemanager.resourcehealth.models.EventTypeValues.SECURITY_ADVISORY"
   fullName: "com.azure.resourcemanager.resourcehealth.models.EventTypeValues.SECURITY_ADVISORY"
   name: "SECURITY_ADVISORY"
   nameWithType: "EventTypeValues.SECURITY_ADVISORY"
-  summary: "Static value Security<wbr>Advisory for Event<wbr>Type<wbr>Values."
+  summary: "Security<wbr>Advisory."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventTypeValues?alt=com.azure.resourcemanager.resourcehealth.models.EventTypeValues&text=EventTypeValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final EventTypeValues SECURITY_ADVISORY"
-  desc: "Static value SecurityAdvisory for EventTypeValues."
+  desc: "SecurityAdvisory."
 - uid: "com.azure.resourcemanager.resourcehealth.models.EventTypeValues.SERVICE_ISSUE"
   fullName: "com.azure.resourcemanager.resourcehealth.models.EventTypeValues.SERVICE_ISSUE"
   name: "SERVICE_ISSUE"
   nameWithType: "EventTypeValues.SERVICE_ISSUE"
-  summary: "Static value Service<wbr>Issue for Event<wbr>Type<wbr>Values."
+  summary: "Service<wbr>Issue."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventTypeValues?alt=com.azure.resourcemanager.resourcehealth.models.EventTypeValues&text=EventTypeValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final EventTypeValues SERVICE_ISSUE"
-  desc: "Static value ServiceIssue for EventTypeValues."
+  desc: "ServiceIssue."
 methods:
 - uid: "com.azure.resourcemanager.resourcehealth.models.EventTypeValues.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.resourcehealth.models.EventTypeValues.fromString(String name)"
@@ -143,4 +155,4 @@ type: "class"
 desc: "Type of event."
 metadata: {}
 package: "com.azure.resourcemanager.resourcehealth.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.2.0-alpha.20261214.1

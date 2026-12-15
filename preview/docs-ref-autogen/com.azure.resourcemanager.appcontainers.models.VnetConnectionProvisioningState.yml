@@ -1,0 +1,146 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState"
+fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState"
+name: "VnetConnectionProvisioningState"
+nameWithType: "VnetConnectionProvisioningState"
+summary: "Provisioning state of the Vnet<wbr>Connection."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"com.azure.core.util.ExpandableStringEnum?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "<xref href=\"com.azure.core.util.ExpandableStringEnum?alt=com.azure.core.util.ExpandableStringEnum&text=ExpandableStringEnum\" data-throw-if-not-resolved=\"False\" />"
+  methodsRef:
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>fromString(java.lang.String,java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>fromString&text=<T>fromString\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>values(java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>values&text=<T>values\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.equals(java.lang.Object)?alt=com.azure.core.util.ExpandableStringEnum.equals&text=equals\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.getValue()?alt=com.azure.core.util.ExpandableStringEnum.getValue&text=getValue\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.hashCode()?alt=com.azure.core.util.ExpandableStringEnum.hashCode&text=hashCode\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.toString()?alt=com.azure.core.util.ExpandableStringEnum.toString&text=toString\" data-throw-if-not-resolved=\"False\" />"
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **VnetConnectionProvisioningState**</br> extends <xref href=\"com.azure.core.util.ExpandableStringEnum?alt=com.azure.core.util.ExpandableStringEnum&text=ExpandableStringEnum\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState&text=VnetConnectionProvisioningState\" data-throw-if-not-resolved=\"False\" />&gt;"
+constructors:
+- uid: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState.VnetConnectionProvisioningState()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState.VnetConnectionProvisioningState()"
+  name: "VnetConnectionProvisioningState()"
+  nameWithType: "VnetConnectionProvisioningState.VnetConnectionProvisioningState()"
+  summary: "Creates a new instance of Vnet<wbr>Connection<wbr>Provisioning<wbr>State value."
+  deprecatedTag: "Use the <xref uid=\"com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState.fromString(java.lang.String)\" data-throw-if-not-resolved=\"false\" data-raw-source=\"#fromString(String)\"></xref> factory method."
+  syntax: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Deprecated.html\">@Deprecated</a></br>public VnetConnectionProvisioningState()"
+  desc: "Creates a new instance of VnetConnectionProvisioningState value."
+  hasDeprecatedTag: true
+fields:
+- uid: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState.CANCELED"
+  fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState.CANCELED"
+  name: "CANCELED"
+  nameWithType: "VnetConnectionProvisioningState.CANCELED"
+  summary: "Resource creation was canceled."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState&text=VnetConnectionProvisioningState\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final VnetConnectionProvisioningState CANCELED"
+  desc: "Resource creation was canceled."
+- uid: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState.DELETING"
+  fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState.DELETING"
+  name: "DELETING"
+  nameWithType: "VnetConnectionProvisioningState.DELETING"
+  summary: "The resource is being deleted."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState&text=VnetConnectionProvisioningState\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final VnetConnectionProvisioningState DELETING"
+  desc: "The resource is being deleted."
+- uid: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState.FAILED"
+  fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState.FAILED"
+  name: "FAILED"
+  nameWithType: "VnetConnectionProvisioningState.FAILED"
+  summary: "Resource creation failed."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState&text=VnetConnectionProvisioningState\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final VnetConnectionProvisioningState FAILED"
+  desc: "Resource creation failed."
+- uid: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState.IN_PROGRESS"
+  fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState.IN_PROGRESS"
+  name: "IN_PROGRESS"
+  nameWithType: "VnetConnectionProvisioningState.IN_PROGRESS"
+  summary: "The resource is being provisioned."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState&text=VnetConnectionProvisioningState\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final VnetConnectionProvisioningState IN_PROGRESS"
+  desc: "The resource is being provisioned."
+- uid: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState.SUCCEEDED"
+  fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState.SUCCEEDED"
+  name: "SUCCEEDED"
+  nameWithType: "VnetConnectionProvisioningState.SUCCEEDED"
+  summary: "Resource has been created."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState&text=VnetConnectionProvisioningState\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final VnetConnectionProvisioningState SUCCEEDED"
+  desc: "Resource has been created."
+- uid: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState.UPDATING"
+  fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState.UPDATING"
+  name: "UPDATING"
+  nameWithType: "VnetConnectionProvisioningState.UPDATING"
+  summary: "The resource is being updated."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState&text=VnetConnectionProvisioningState\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final VnetConnectionProvisioningState UPDATING"
+  desc: "The resource is being updated."
+methods:
+- uid: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState.fromString(java.lang.String)"
+  fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState.fromString(String name)"
+  name: "fromString(String name)"
+  nameWithType: "VnetConnectionProvisioningState.fromString(String name)"
+  summary: "Creates or finds a Vnet<wbr>Connection<wbr>Provisioning<wbr>State from its string representation."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "a name to look for."
+    name: "name"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public static VnetConnectionProvisioningState fromString(String name)"
+  desc: "Creates or finds a VnetConnectionProvisioningState from its string representation."
+  returns:
+    description: "the corresponding VnetConnectionProvisioningState."
+    type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState&text=VnetConnectionProvisioningState\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState.values()"
+  fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState.values()"
+  name: "values()"
+  nameWithType: "VnetConnectionProvisioningState.values()"
+  summary: "Gets known Vnet<wbr>Connection<wbr>Provisioning<wbr>State values."
+  modifiers:
+  - "static"
+  syntax: "public static Collection<VnetConnectionProvisioningState> values()"
+  desc: "Gets known VnetConnectionProvisioningState values."
+  returns:
+    description: "known VnetConnectionProvisioningState values."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html\">Collection</a>&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState?alt=com.azure.resourcemanager.appcontainers.models.VnetConnectionProvisioningState&text=VnetConnectionProvisioningState\" data-throw-if-not-resolved=\"False\" />&gt;"
+type: "class"
+desc: "Provisioning state of the VnetConnection."
+metadata: {}
+package: "com.azure.resourcemanager.appcontainers.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

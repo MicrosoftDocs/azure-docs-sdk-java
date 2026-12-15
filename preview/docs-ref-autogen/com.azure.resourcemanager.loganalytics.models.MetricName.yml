@@ -20,14 +20,27 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **MetricName**"
-constructors:
-- uid: "com.azure.resourcemanager.loganalytics.models.MetricName.MetricName()"
-  fullName: "com.azure.resourcemanager.loganalytics.models.MetricName.MetricName()"
-  name: "MetricName()"
-  nameWithType: "MetricName.MetricName()"
-  syntax: "public MetricName()"
+syntax: "public final class **MetricName**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.loganalytics.models.MetricName?alt=com.azure.resourcemanager.loganalytics.models.MetricName&text=MetricName\" data-throw-if-not-resolved=\"False\" />&gt;"
 methods:
+- uid: "com.azure.resourcemanager.loganalytics.models.MetricName.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.loganalytics.models.MetricName.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "MetricName.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Metric<wbr>Name from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static MetricName fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the MetricName."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of MetricName from the JsonReader."
+  returns:
+    description: "An instance of MetricName if the JsonReader was pointing to an instance of it, or null if it was pointing\n to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.loganalytics.models.MetricName?alt=com.azure.resourcemanager.loganalytics.models.MetricName&text=MetricName\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.loganalytics.models.MetricName.localizedValue()"
   fullName: "com.azure.resourcemanager.loganalytics.models.MetricName.localizedValue()"
   name: "localizedValue()"
@@ -38,13 +51,18 @@ methods:
   returns:
     description: "the localizedValue value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.loganalytics.models.MetricName.validate()"
-  fullName: "com.azure.resourcemanager.loganalytics.models.MetricName.validate()"
-  name: "validate()"
-  nameWithType: "MetricName.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
+- uid: "com.azure.resourcemanager.loganalytics.models.MetricName.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.loganalytics.models.MetricName.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "MetricName.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.loganalytics.models.MetricName.value()"
   fullName: "com.azure.resourcemanager.loganalytics.models.MetricName.value()"
   name: "value()"
@@ -55,36 +73,10 @@ methods:
   returns:
     description: "the value value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.loganalytics.models.MetricName.withLocalizedValue(java.lang.String)"
-  fullName: "com.azure.resourcemanager.loganalytics.models.MetricName.withLocalizedValue(String localizedValue)"
-  name: "withLocalizedValue(String localizedValue)"
-  nameWithType: "MetricName.withLocalizedValue(String localizedValue)"
-  summary: "Set the localized<wbr>Value property: The localized name of the metric."
-  parameters:
-  - description: "the localizedValue value to set."
-    name: "localizedValue"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  syntax: "public MetricName withLocalizedValue(String localizedValue)"
-  desc: "Set the localizedValue property: The localized name of the metric."
-  returns:
-    description: "the MetricName object itself."
-    type: "<xref href=\"com.azure.resourcemanager.loganalytics.models.MetricName?alt=com.azure.resourcemanager.loganalytics.models.MetricName&text=MetricName\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.loganalytics.models.MetricName.withValue(java.lang.String)"
-  fullName: "com.azure.resourcemanager.loganalytics.models.MetricName.withValue(String value)"
-  name: "withValue(String value)"
-  nameWithType: "MetricName.withValue(String value)"
-  summary: "Set the value property: The system name of the metric."
-  parameters:
-  - description: "the value value to set."
-    name: "value"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  syntax: "public MetricName withValue(String value)"
-  desc: "Set the value property: The system name of the metric."
-  returns:
-    description: "the MetricName object itself."
-    type: "<xref href=\"com.azure.resourcemanager.loganalytics.models.MetricName?alt=com.azure.resourcemanager.loganalytics.models.MetricName&text=MetricName\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "The name of a metric."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.loganalytics.models.MetricName?alt=com.azure.resourcemanager.loganalytics.models.MetricName&text=MetricName\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.loganalytics.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-loganalytics:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-loganalytics:2.4.0-alpha.20261214.1

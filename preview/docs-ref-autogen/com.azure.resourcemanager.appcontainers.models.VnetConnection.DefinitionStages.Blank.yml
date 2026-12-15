@@ -1,0 +1,14 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.Blank"
+fullName: "com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.Blank"
+name: "VnetConnection.DefinitionStages.Blank"
+nameWithType: "VnetConnection.DefinitionStages.Blank"
+summary: "The first stage of the Vnet<wbr>Connection definition."
+syntax: "public static interface **VnetConnection.DefinitionStages.Blank**</br> extends <xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithParentResource?alt=com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithParentResource&text=WithParentResource\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The first stage of the VnetConnection definition."
+implements:
+- "<xref href=\"com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithParentResource?alt=com.azure.resourcemanager.appcontainers.models.VnetConnection.DefinitionStages.WithParentResource&text=WithParentResource\" data-throw-if-not-resolved=\"False\" />"
+metadata: {}
+package: "com.azure.resourcemanager.appcontainers.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

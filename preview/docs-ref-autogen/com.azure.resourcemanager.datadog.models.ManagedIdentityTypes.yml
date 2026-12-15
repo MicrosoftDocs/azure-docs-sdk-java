@@ -95,4 +95,4 @@ type: "class"
 desc: "Specifies the identity type of the Datadog Monitor. At this time the only allowed value is 'SystemAssigned'."
 metadata: {}
 package: "com.azure.resourcemanager.datadog.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datadog:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-datadog:1.2.0-alpha.20261214.1

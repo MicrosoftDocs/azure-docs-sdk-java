@@ -20,7 +20,7 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **SuppressionListProperties**"
+syntax: "public final class **SuppressionListProperties**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.communication.fluent.models.SuppressionListProperties?alt=com.azure.resourcemanager.communication.fluent.models.SuppressionListProperties&text=SuppressionListProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
 - uid: "com.azure.resourcemanager.communication.fluent.models.SuppressionListProperties.SuppressionListProperties()"
   fullName: "com.azure.resourcemanager.communication.fluent.models.SuppressionListProperties.SuppressionListProperties()"
@@ -50,6 +50,25 @@ methods:
   returns:
     description: "the dataLocation value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.communication.fluent.models.SuppressionListProperties.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.communication.fluent.models.SuppressionListProperties.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "SuppressionListProperties.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Suppression<wbr>List<wbr>Properties from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static SuppressionListProperties fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the SuppressionListProperties."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of SuppressionListProperties from the JsonReader."
+  returns:
+    description: "An instance of SuppressionListProperties if the JsonReader was pointing to an instance of it, or null if\n it was pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.communication.fluent.models.SuppressionListProperties?alt=com.azure.resourcemanager.communication.fluent.models.SuppressionListProperties&text=SuppressionListProperties\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.communication.fluent.models.SuppressionListProperties.lastUpdatedTimestamp()"
   fullName: "com.azure.resourcemanager.communication.fluent.models.SuppressionListProperties.lastUpdatedTimestamp()"
   name: "lastUpdatedTimestamp()"
@@ -64,12 +83,24 @@ methods:
   fullName: "com.azure.resourcemanager.communication.fluent.models.SuppressionListProperties.listName()"
   name: "listName()"
   nameWithType: "SuppressionListProperties.listName()"
-  summary: "Get the list<wbr>Name property: The the name of the suppression list."
+  summary: "Get the list<wbr>Name property: The name of the suppression list."
   syntax: "public String listName()"
-  desc: "Get the listName property: The the name of the suppression list. This value must match one of the valid sender usernames of the sending domain."
+  desc: "Get the listName property: The name of the suppression list. This value must match one of the valid sender usernames of the sending domain."
   returns:
     description: "the listName value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.communication.fluent.models.SuppressionListProperties.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.communication.fluent.models.SuppressionListProperties.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "SuppressionListProperties.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.communication.fluent.models.SuppressionListProperties.validate()"
   fullName: "com.azure.resourcemanager.communication.fluent.models.SuppressionListProperties.validate()"
   name: "validate()"
@@ -81,18 +112,20 @@ methods:
   fullName: "com.azure.resourcemanager.communication.fluent.models.SuppressionListProperties.withListName(String listName)"
   name: "withListName(String listName)"
   nameWithType: "SuppressionListProperties.withListName(String listName)"
-  summary: "Set the list<wbr>Name property: The the name of the suppression list."
+  summary: "Set the list<wbr>Name property: The name of the suppression list."
   parameters:
   - description: "the listName value to set."
     name: "listName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public SuppressionListProperties withListName(String listName)"
-  desc: "Set the listName property: The the name of the suppression list. This value must match one of the valid sender usernames of the sending domain."
+  desc: "Set the listName property: The name of the suppression list. This value must match one of the valid sender usernames of the sending domain."
   returns:
     description: "the SuppressionListProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.communication.fluent.models.SuppressionListProperties?alt=com.azure.resourcemanager.communication.fluent.models.SuppressionListProperties&text=SuppressionListProperties\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "A class that describes the properties of a SuppressionList resource."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.communication.fluent.models.SuppressionListProperties?alt=com.azure.resourcemanager.communication.fluent.models.SuppressionListProperties&text=SuppressionListProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.communication.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-communication:2.1.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-communication:2.4.0-alpha.20261214.1

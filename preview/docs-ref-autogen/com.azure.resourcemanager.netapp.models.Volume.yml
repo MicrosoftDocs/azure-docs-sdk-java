@@ -30,18 +30,6 @@ methods:
   returns:
     description: "the actualThroughputMibps value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Float.html\">Float</a>"
-- uid: "com.azure.resourcemanager.netapp.models.Volume.asyncDirectoryDelete()"
-  fullName: "com.azure.resourcemanager.netapp.models.Volume.asyncDirectoryDelete()"
-  name: "asyncDirectoryDelete()"
-  nameWithType: "Volume.asyncDirectoryDelete()"
-  summary: "Gets the async<wbr>Directory<wbr>Delete property: Async Directory Delete configuration for the volume."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract AsyncDirectoryDelete asyncDirectoryDelete()"
-  desc: "Gets the asyncDirectoryDelete property: Async Directory Delete configuration for the volume."
-  returns:
-    description: "the asyncDirectoryDelete value."
-    type: "<xref href=\"com.azure.resourcemanager.netapp.models.AsyncDirectoryDelete?alt=com.azure.resourcemanager.netapp.models.AsyncDirectoryDelete&text=AsyncDirectoryDelete\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.netapp.models.Volume.authorizeExternalReplication()"
   fullName: "com.azure.resourcemanager.netapp.models.Volume.authorizeExternalReplication()"
   name: "authorizeExternalReplication()"
@@ -491,18 +479,6 @@ methods:
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract void finalizeRelocation(Context context)"
   desc: "Finalizes the relocation of the volume and cleans up the old volume."
-- uid: "com.azure.resourcemanager.netapp.models.Volume.geoNamespaceProperties()"
-  fullName: "com.azure.resourcemanager.netapp.models.Volume.geoNamespaceProperties()"
-  name: "geoNamespaceProperties()"
-  nameWithType: "Volume.geoNamespaceProperties()"
-  summary: "Gets the geo<wbr>Namespace<wbr>Properties property: Geographic namespace properties for this volume."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract VolumeNamespaceProperties geoNamespaceProperties()"
-  desc: "Gets the geoNamespaceProperties property: Geographic namespace properties for this volume."
-  returns:
-    description: "the geoNamespaceProperties value."
-    type: "<xref href=\"com.azure.resourcemanager.netapp.models.VolumeNamespaceProperties?alt=com.azure.resourcemanager.netapp.models.VolumeNamespaceProperties&text=VolumeNamespaceProperties\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.netapp.models.Volume.id()"
   fullName: "com.azure.resourcemanager.netapp.models.Volume.id()"
   name: "id()"
@@ -599,30 +575,6 @@ methods:
   returns:
     description: "the keyVaultPrivateEndpointResourceId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.netapp.models.Volume.language()"
-  fullName: "com.azure.resourcemanager.netapp.models.Volume.language()"
-  name: "language()"
-  nameWithType: "Volume.language()"
-  summary: "Gets the language property: Language supported for volume."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract VolumeLanguage language()"
-  desc: "Gets the language property: Language supported for volume."
-  returns:
-    description: "the language value."
-    type: "<xref href=\"com.azure.resourcemanager.netapp.models.VolumeLanguage?alt=com.azure.resourcemanager.netapp.models.VolumeLanguage&text=VolumeLanguage\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.netapp.models.Volume.largeVolumeType()"
-  fullName: "com.azure.resourcemanager.netapp.models.Volume.largeVolumeType()"
-  name: "largeVolumeType()"
-  nameWithType: "Volume.largeVolumeType()"
-  summary: "Gets the large<wbr>Volume<wbr>Type property: Specifies the type of the Large Volume."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract LargeVolumeType largeVolumeType()"
-  desc: "Gets the largeVolumeType property: Specifies the type of the Large Volume. When set to 'LargeVolume', the large volume is created with standard configuration. If it is set to 'ExtraLargeVolume7Dot2PiB', the extra large volume is created with higher capacity limit 7.2PiB with cool access enabled, delivering higher capacity limit with lower costs."
-  returns:
-    description: "the largeVolumeType value."
-    type: "<xref href=\"com.azure.resourcemanager.netapp.models.LargeVolumeType?alt=com.azure.resourcemanager.netapp.models.LargeVolumeType&text=LargeVolumeType\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.netapp.models.Volume.ldapEnabled()"
   fullName: "com.azure.resourcemanager.netapp.models.Volume.ldapEnabled()"
   name: "ldapEnabled()"
@@ -1489,7 +1441,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract long usageThreshold()"
-  desc: "Gets the usageThreshold property: Maximum storage quota allowed for a file system in bytes. This is a soft quota used for alerting only. For regular volumes, valid values are in the range 50GiB to 100TiB. For large volumes, valid values are in the range 100TiB to 500TiB, and on an exceptional basis, from to 2400GiB to 2400TiB. For extra large volumes, valid values are in the range 2400GiB to 7200TiB. Values expressed in bytes as multiples of 1 GiB."
+  desc: "Gets the usageThreshold property: Maximum storage quota allowed for a file system in bytes. This is a soft quota used for alerting only. For regular volumes, valid values are in the range 50GiB to 100TiB. For large volumes, valid values are in the range 100TiB to 500TiB, and on an exceptional basis, from to 2400GiB to 2400TiB. Values expressed in bytes as multiples of 1 GiB."
   returns:
     description: "the usageThreshold value."
     type: "<xref href=\"long?alt=long&text=long\" data-throw-if-not-resolved=\"False\" />"
@@ -1529,18 +1481,6 @@ methods:
   returns:
     description: "the volumeType value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.netapp.models.Volume.workloadApplicationType()"
-  fullName: "com.azure.resourcemanager.netapp.models.Volume.workloadApplicationType()"
-  name: "workloadApplicationType()"
-  nameWithType: "Volume.workloadApplicationType()"
-  summary: "Gets the workload<wbr>Application<wbr>Type property: Specifies the workload application type."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract WorkloadApplicationType workloadApplicationType()"
-  desc: "Gets the workloadApplicationType property: Specifies the workload application type."
-  returns:
-    description: "the workloadApplicationType value."
-    type: "<xref href=\"com.azure.resourcemanager.netapp.models.WorkloadApplicationType?alt=com.azure.resourcemanager.netapp.models.WorkloadApplicationType&text=WorkloadApplicationType\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.netapp.models.Volume.zones()"
   fullName: "com.azure.resourcemanager.netapp.models.Volume.zones()"
   name: "zones()"
@@ -1557,4 +1497,4 @@ type: "interface"
 desc: "An immutable client-side representation of Volume."
 metadata: {}
 package: "com.azure.resourcemanager.netapp.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-netapp:2.7.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-netapp:2.8.0-alpha.20261214.1

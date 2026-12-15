@@ -114,4 +114,4 @@ type: "class"
 desc: "The peering service country."
 metadata: {}
 package: "com.azure.resourcemanager.peering.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-peering:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-peering:1.1.0-alpha.20261214.1

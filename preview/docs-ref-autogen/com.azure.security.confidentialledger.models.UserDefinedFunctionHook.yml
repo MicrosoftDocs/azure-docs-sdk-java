@@ -105,4 +105,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.security.confidentialledger.models.UserDefinedFunctionHook?alt=com.azure.security.confidentialledger.models.UserDefinedFunctionHook&text=UserDefinedFunctionHook\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.security.confidentialledger.models"
-artifact: com.azure:azure-security-confidentialledger:2.0.2-beta.1
+artifact: com.azure:azure-security-confidentialledger:2.0.2-alpha.20261214.1

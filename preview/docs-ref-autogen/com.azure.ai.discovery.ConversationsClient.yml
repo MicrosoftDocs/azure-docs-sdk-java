@@ -226,4 +226,4 @@ type: "class"
 desc: "Initializes a new instance of the synchronous WorkspaceClient type."
 metadata: {}
 package: "com.azure.ai.discovery"
-artifact: com.azure:azure-ai-discovery:1.0.0-beta.1
+artifact: com.azure:azure-ai-discovery:1.0.0-alpha.20261214.1

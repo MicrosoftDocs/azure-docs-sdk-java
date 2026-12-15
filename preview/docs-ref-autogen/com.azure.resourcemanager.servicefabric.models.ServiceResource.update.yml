@@ -41,4 +41,4 @@ implements:
 - "<xref href=\"com.azure.resourcemanager.servicefabric.models.ServiceResource.UpdateStages.WithSystemData?alt=com.azure.resourcemanager.servicefabric.models.ServiceResource.UpdateStages.WithSystemData&text=WithSystemData\" data-throw-if-not-resolved=\"False\" />"
 metadata: {}
 package: "com.azure.resourcemanager.servicefabric.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-servicefabric:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-servicefabric:1.1.0-alpha.20261214.1

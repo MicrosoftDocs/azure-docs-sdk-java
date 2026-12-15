@@ -79,6 +79,16 @@ methods:
   returns:
     description: "the logsExporterStorageAccountResourceId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspacePatchProperties.publicNetworkAccess()"
+  fullName: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspacePatchProperties.publicNetworkAccess()"
+  name: "publicNetworkAccess()"
+  nameWithType: "OnlineExperimentationWorkspacePatchProperties.publicNetworkAccess()"
+  summary: "Get the public<wbr>Network<wbr>Access property: Public Network Access Control for the online experimentation resource."
+  syntax: "public PublicNetworkAccessType publicNetworkAccess()"
+  desc: "Get the publicNetworkAccess property: Public Network Access Control for the online experimentation resource. Defaults to Enabled if set to null. - Enabled: The resource can be accessed from the public internet. - Disabled: The resource can only be accessed from a private endpoint."
+  returns:
+    description: "the publicNetworkAccess value."
+    type: "<xref href=\"com.azure.resourcemanager.onlineexperimentation.models.PublicNetworkAccessType?alt=com.azure.resourcemanager.onlineexperimentation.models.PublicNetworkAccessType&text=PublicNetworkAccessType\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspacePatchProperties.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspacePatchProperties.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -91,13 +101,6 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspacePatchProperties.validate()"
-  fullName: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspacePatchProperties.validate()"
-  name: "validate()"
-  nameWithType: "OnlineExperimentationWorkspacePatchProperties.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspacePatchProperties.withEncryption(com.azure.resourcemanager.onlineexperimentation.models.ResourceEncryptionConfiguration)"
   fullName: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspacePatchProperties.withEncryption(ResourceEncryptionConfiguration encryption)"
   name: "withEncryption(ResourceEncryptionConfiguration encryption)"
@@ -140,10 +143,24 @@ methods:
   returns:
     description: "the OnlineExperimentationWorkspacePatchProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspacePatchProperties?alt=com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspacePatchProperties&text=OnlineExperimentationWorkspacePatchProperties\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspacePatchProperties.withPublicNetworkAccess(com.azure.resourcemanager.onlineexperimentation.models.PublicNetworkAccessType)"
+  fullName: "com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspacePatchProperties.withPublicNetworkAccess(PublicNetworkAccessType publicNetworkAccess)"
+  name: "withPublicNetworkAccess(PublicNetworkAccessType publicNetworkAccess)"
+  nameWithType: "OnlineExperimentationWorkspacePatchProperties.withPublicNetworkAccess(PublicNetworkAccessType publicNetworkAccess)"
+  summary: "Set the public<wbr>Network<wbr>Access property: Public Network Access Control for the online experimentation resource."
+  parameters:
+  - description: "the publicNetworkAccess value to set."
+    name: "publicNetworkAccess"
+    type: "<xref href=\"com.azure.resourcemanager.onlineexperimentation.models.PublicNetworkAccessType?alt=com.azure.resourcemanager.onlineexperimentation.models.PublicNetworkAccessType&text=PublicNetworkAccessType\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public OnlineExperimentationWorkspacePatchProperties withPublicNetworkAccess(PublicNetworkAccessType publicNetworkAccess)"
+  desc: "Set the publicNetworkAccess property: Public Network Access Control for the online experimentation resource. Defaults to Enabled if set to null. - Enabled: The resource can be accessed from the public internet. - Disabled: The resource can only be accessed from a private endpoint."
+  returns:
+    description: "the OnlineExperimentationWorkspacePatchProperties object itself."
+    type: "<xref href=\"com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspacePatchProperties?alt=com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspacePatchProperties&text=OnlineExperimentationWorkspacePatchProperties\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "The OnlineExperimentationWorkspacePatchProperties model."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspacePatchProperties?alt=com.azure.resourcemanager.onlineexperimentation.models.OnlineExperimentationWorkspacePatchProperties&text=OnlineExperimentationWorkspacePatchProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.onlineexperimentation.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-onlineexperimentation:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-onlineexperimentation:1.0.0-alpha.20261214.1

@@ -1,0 +1,51 @@
+### YamlMime:JavaType
+uid: "com.azure.messaging.servicebus.models.DeleteMessagesResult"
+fullName: "com.azure.messaging.servicebus.models.DeleteMessagesResult"
+name: "DeleteMessagesResult"
+nameWithType: "DeleteMessagesResult"
+summary: "The result of deleting a batch of messages from a Service Bus entity."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **DeleteMessagesResult**"
+constructors:
+- uid: "com.azure.messaging.servicebus.models.DeleteMessagesResult.DeleteMessagesResult(long)"
+  fullName: "com.azure.messaging.servicebus.models.DeleteMessagesResult.DeleteMessagesResult(long deletedCount)"
+  name: "DeleteMessagesResult(long deletedCount)"
+  nameWithType: "DeleteMessagesResult.DeleteMessagesResult(long deletedCount)"
+  summary: "Creates an instance of <xref uid=\"com.azure.messaging.servicebus.models.DeleteMessagesResult\" data-throw-if-not-resolved=\"false\" data-raw-source=\"DeleteMessagesResult\"></xref>."
+  parameters:
+  - description: "The number of messages deleted by the service."
+    name: "deletedCount"
+    type: "<xref href=\"long?alt=long&text=long\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public DeleteMessagesResult(long deletedCount)"
+  desc: "Creates an instance of <xref uid=\"com.azure.messaging.servicebus.models.DeleteMessagesResult\" data-throw-if-not-resolved=\"false\" data-raw-source=\"DeleteMessagesResult\"></xref>."
+methods:
+- uid: "com.azure.messaging.servicebus.models.DeleteMessagesResult.getDeletedCount()"
+  fullName: "com.azure.messaging.servicebus.models.DeleteMessagesResult.getDeletedCount()"
+  name: "getDeletedCount()"
+  nameWithType: "DeleteMessagesResult.getDeletedCount()"
+  summary: "Gets the number of messages deleted by the service."
+  syntax: "public long getDeletedCount()"
+  desc: "Gets the number of messages deleted by the service."
+  returns:
+    description: "The number of deleted messages."
+    type: "<xref href=\"long?alt=long&text=long\" data-throw-if-not-resolved=\"False\" />"
+type: "class"
+desc: "The result of deleting a batch of messages from a Service Bus entity."
+metadata: {}
+package: "com.azure.messaging.servicebus.models"
+artifact: com.azure:azure-messaging-servicebus:7.20.0-alpha.20261214.1

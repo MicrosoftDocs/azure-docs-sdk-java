@@ -42,50 +42,50 @@ fields:
   fullName: "com.azure.resourcemanager.resourcehealth.models.EventLevelValues.CRITICAL"
   name: "CRITICAL"
   nameWithType: "EventLevelValues.CRITICAL"
-  summary: "Static value Critical for Event<wbr>Level<wbr>Values."
+  summary: "Critical."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventLevelValues?alt=com.azure.resourcemanager.resourcehealth.models.EventLevelValues&text=EventLevelValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final EventLevelValues CRITICAL"
-  desc: "Static value Critical for EventLevelValues."
+  desc: "Critical."
 - uid: "com.azure.resourcemanager.resourcehealth.models.EventLevelValues.ERROR"
   fullName: "com.azure.resourcemanager.resourcehealth.models.EventLevelValues.ERROR"
   name: "ERROR"
   nameWithType: "EventLevelValues.ERROR"
-  summary: "Static value Error for Event<wbr>Level<wbr>Values."
+  summary: "Error."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventLevelValues?alt=com.azure.resourcemanager.resourcehealth.models.EventLevelValues&text=EventLevelValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final EventLevelValues ERROR"
-  desc: "Static value Error for EventLevelValues."
+  desc: "Error."
 - uid: "com.azure.resourcemanager.resourcehealth.models.EventLevelValues.INFORMATIONAL"
   fullName: "com.azure.resourcemanager.resourcehealth.models.EventLevelValues.INFORMATIONAL"
   name: "INFORMATIONAL"
   nameWithType: "EventLevelValues.INFORMATIONAL"
-  summary: "Static value Informational for Event<wbr>Level<wbr>Values."
+  summary: "Informational."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventLevelValues?alt=com.azure.resourcemanager.resourcehealth.models.EventLevelValues&text=EventLevelValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final EventLevelValues INFORMATIONAL"
-  desc: "Static value Informational for EventLevelValues."
+  desc: "Informational."
 - uid: "com.azure.resourcemanager.resourcehealth.models.EventLevelValues.WARNING"
   fullName: "com.azure.resourcemanager.resourcehealth.models.EventLevelValues.WARNING"
   name: "WARNING"
   nameWithType: "EventLevelValues.WARNING"
-  summary: "Static value Warning for Event<wbr>Level<wbr>Values."
+  summary: "Warning."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.EventLevelValues?alt=com.azure.resourcemanager.resourcehealth.models.EventLevelValues&text=EventLevelValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final EventLevelValues WARNING"
-  desc: "Static value Warning for EventLevelValues."
+  desc: "Warning."
 methods:
 - uid: "com.azure.resourcemanager.resourcehealth.models.EventLevelValues.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.resourcehealth.models.EventLevelValues.fromString(String name)"
@@ -119,4 +119,4 @@ type: "class"
 desc: "Level of event."
 metadata: {}
 package: "com.azure.resourcemanager.resourcehealth.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.2.0-alpha.20261214.1

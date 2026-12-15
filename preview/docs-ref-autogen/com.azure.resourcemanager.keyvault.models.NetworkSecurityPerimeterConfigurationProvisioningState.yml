@@ -155,4 +155,4 @@ type: "class"
 desc: "Provisioning state of a network security perimeter configuration that is being created or updated."
 metadata: {}
 package: "com.azure.resourcemanager.keyvault.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-keyvault:2.58.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-keyvault:2.58.0-alpha.20261214.1

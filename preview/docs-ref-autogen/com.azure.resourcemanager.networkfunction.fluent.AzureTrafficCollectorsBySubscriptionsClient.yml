@@ -16,7 +16,7 @@ methods:
   syntax: "public abstract PagedIterable<AzureTrafficCollectorInner> list()"
   desc: "Return list of Azure Traffic Collectors in a subscription."
   returns:
-    description: "response for the ListTrafficCollectors API service call as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "the response of a AzureTrafficCollector list operation as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.networkfunction.fluent.models.AzureTrafficCollectorInner?alt=com.azure.resourcemanager.networkfunction.fluent.models.AzureTrafficCollectorInner&text=AzureTrafficCollectorInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.networkfunction.fluent.AzureTrafficCollectorsBySubscriptionsClient.list(com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.networkfunction.fluent.AzureTrafficCollectorsBySubscriptionsClient.list(Context context)"
@@ -32,10 +32,10 @@ methods:
   syntax: "public abstract PagedIterable<AzureTrafficCollectorInner> list(Context context)"
   desc: "Return list of Azure Traffic Collectors in a subscription."
   returns:
-    description: "response for the ListTrafficCollectors API service call as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "the response of a AzureTrafficCollector list operation as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.networkfunction.fluent.models.AzureTrafficCollectorInner?alt=com.azure.resourcemanager.networkfunction.fluent.models.AzureTrafficCollectorInner&text=AzureTrafficCollectorInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 type: "interface"
 desc: "An instance of this class provides access to all the operations defined in AzureTrafficCollectorsBySubscriptionsClient."
 metadata: {}
 package: "com.azure.resourcemanager.networkfunction.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-networkfunction:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-networkfunction:1.1.0-alpha.20261214.1

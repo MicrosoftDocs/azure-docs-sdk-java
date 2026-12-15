@@ -121,13 +121,6 @@ methods:
   returns:
     description: "the tokenStore value."
     type: "<xref href=\"com.azure.resourcemanager.appcontainers.models.TokenStore?alt=com.azure.resourcemanager.appcontainers.models.TokenStore&text=TokenStore\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.Login.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.Login.validate()"
-  name: "validate()"
-  nameWithType: "Login.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.appcontainers.models.Login.withAllowedExternalRedirectUrls(java.util.List<java.lang.String>)"
   fullName: "com.azure.resourcemanager.appcontainers.models.Login.withAllowedExternalRedirectUrls(List<String> allowedExternalRedirectUrls)"
   name: "withAllowedExternalRedirectUrls(List<String> allowedExternalRedirectUrls)"
@@ -218,4 +211,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.Login?alt=com.azure.resourcemanager.appcontainers.models.Login&text=Login\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

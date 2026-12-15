@@ -198,4 +198,4 @@ type: "class"
 desc: "Defines the PUT rollout request body."
 metadata: {}
 package: "com.azure.resourcemanager.deploymentmanager.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-deploymentmanager:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-deploymentmanager:1.0.0-alpha.20261214.1

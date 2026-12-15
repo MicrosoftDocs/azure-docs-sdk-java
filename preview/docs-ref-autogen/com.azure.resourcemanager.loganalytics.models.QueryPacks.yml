@@ -6,6 +6,47 @@ nameWithType: "QueryPacks"
 summary: "Resource collection API of Query<wbr>Packs."
 syntax: "public interface **QueryPacks**"
 methods:
+- uid: "com.azure.resourcemanager.loganalytics.models.QueryPacks.createOrUpdateWithoutName(java.lang.String,com.azure.resourcemanager.loganalytics.fluent.models.LogAnalyticsQueryPackInner)"
+  fullName: "com.azure.resourcemanager.loganalytics.models.QueryPacks.createOrUpdateWithoutName(String resourceGroupName, LogAnalyticsQueryPackInner logAnalyticsQueryPackPayload)"
+  name: "createOrUpdateWithoutName(String resourceGroupName, LogAnalyticsQueryPackInner logAnalyticsQueryPackPayload)"
+  nameWithType: "QueryPacks.createOrUpdateWithoutName(String resourceGroupName, LogAnalyticsQueryPackInner logAnalyticsQueryPackPayload)"
+  summary: "Creates a Log Analytics Query<wbr>Pack."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the resource group. The name is case insensitive."
+    name: "resourceGroupName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The request body."
+    name: "logAnalyticsQueryPackPayload"
+    type: "<xref href=\"com.azure.resourcemanager.loganalytics.fluent.models.LogAnalyticsQueryPackInner?alt=com.azure.resourcemanager.loganalytics.fluent.models.LogAnalyticsQueryPackInner&text=LogAnalyticsQueryPackInner\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract LogAnalyticsQueryPack createOrUpdateWithoutName(String resourceGroupName, LogAnalyticsQueryPackInner logAnalyticsQueryPackPayload)"
+  desc: "Creates a Log Analytics QueryPack. Note: You cannot specify a different value for InstrumentationKey nor AppId in the Put operation."
+  returns:
+    description: "an Log Analytics QueryPack definition."
+    type: "<xref href=\"com.azure.resourcemanager.loganalytics.models.LogAnalyticsQueryPack?alt=com.azure.resourcemanager.loganalytics.models.LogAnalyticsQueryPack&text=LogAnalyticsQueryPack\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.loganalytics.models.QueryPacks.createOrUpdateWithoutNameWithResponse(java.lang.String,com.azure.resourcemanager.loganalytics.fluent.models.LogAnalyticsQueryPackInner,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.loganalytics.models.QueryPacks.createOrUpdateWithoutNameWithResponse(String resourceGroupName, LogAnalyticsQueryPackInner logAnalyticsQueryPackPayload, Context context)"
+  name: "createOrUpdateWithoutNameWithResponse(String resourceGroupName, LogAnalyticsQueryPackInner logAnalyticsQueryPackPayload, Context context)"
+  nameWithType: "QueryPacks.createOrUpdateWithoutNameWithResponse(String resourceGroupName, LogAnalyticsQueryPackInner logAnalyticsQueryPackPayload, Context context)"
+  summary: "Creates a Log Analytics Query<wbr>Pack."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the resource group. The name is case insensitive."
+    name: "resourceGroupName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The request body."
+    name: "logAnalyticsQueryPackPayload"
+    type: "<xref href=\"com.azure.resourcemanager.loganalytics.fluent.models.LogAnalyticsQueryPackInner?alt=com.azure.resourcemanager.loganalytics.fluent.models.LogAnalyticsQueryPackInner&text=LogAnalyticsQueryPackInner\" data-throw-if-not-resolved=\"False\" />"
+  - description: "The context to associate with this operation."
+    name: "context"
+    type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract Response<LogAnalyticsQueryPack> createOrUpdateWithoutNameWithResponse(String resourceGroupName, LogAnalyticsQueryPackInner logAnalyticsQueryPackPayload, Context context)"
+  desc: "Creates a Log Analytics QueryPack. Note: You cannot specify a different value for InstrumentationKey nor AppId in the Put operation."
+  returns:
+    description: "an Log Analytics QueryPack definition along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
+    type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.loganalytics.models.LogAnalyticsQueryPack?alt=com.azure.resourcemanager.loganalytics.models.LogAnalyticsQueryPack&text=LogAnalyticsQueryPack\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.loganalytics.models.QueryPacks.define(java.lang.String)"
   fullName: "com.azure.resourcemanager.loganalytics.models.QueryPacks.define(String name)"
   name: "define(String name)"
@@ -70,10 +111,10 @@ methods:
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract void deleteByResourceGroup(String resourceGroupName, String queryPackName)"
   desc: "Deletes a Log Analytics QueryPack."
-- uid: "com.azure.resourcemanager.loganalytics.models.QueryPacks.deleteWithResponse(java.lang.String,java.lang.String,com.azure.core.util.Context)"
-  fullName: "com.azure.resourcemanager.loganalytics.models.QueryPacks.deleteWithResponse(String resourceGroupName, String queryPackName, Context context)"
-  name: "deleteWithResponse(String resourceGroupName, String queryPackName, Context context)"
-  nameWithType: "QueryPacks.deleteWithResponse(String resourceGroupName, String queryPackName, Context context)"
+- uid: "com.azure.resourcemanager.loganalytics.models.QueryPacks.deleteByResourceGroupWithResponse(java.lang.String,java.lang.String,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.loganalytics.models.QueryPacks.deleteByResourceGroupWithResponse(String resourceGroupName, String queryPackName, Context context)"
+  name: "deleteByResourceGroupWithResponse(String resourceGroupName, String queryPackName, Context context)"
+  nameWithType: "QueryPacks.deleteByResourceGroupWithResponse(String resourceGroupName, String queryPackName, Context context)"
   summary: "Deletes a Log Analytics Query<wbr>Pack."
   modifiers:
   - "abstract"
@@ -87,7 +128,7 @@ methods:
   - description: "The context to associate with this operation."
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract Response<Void> deleteWithResponse(String resourceGroupName, String queryPackName, Context context)"
+  syntax: "public abstract Response<Void> deleteByResourceGroupWithResponse(String resourceGroupName, String queryPackName, Context context)"
   desc: "Deletes a Log Analytics QueryPack."
   returns:
     description: "the <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
@@ -178,7 +219,7 @@ methods:
   syntax: "public abstract PagedIterable<LogAnalyticsQueryPack> list()"
   desc: "Gets a list of all Log Analytics QueryPacks within a subscription."
   returns:
-    description: "a list of all Log Analytics QueryPacks within a subscription as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "a list of all Log Analytics QueryPacks within a subscription as paginated response with\n <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.loganalytics.models.LogAnalyticsQueryPack?alt=com.azure.resourcemanager.loganalytics.models.LogAnalyticsQueryPack&text=LogAnalyticsQueryPack\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.loganalytics.models.QueryPacks.list(com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.loganalytics.models.QueryPacks.list(Context context)"
@@ -194,7 +235,7 @@ methods:
   syntax: "public abstract PagedIterable<LogAnalyticsQueryPack> list(Context context)"
   desc: "Gets a list of all Log Analytics QueryPacks within a subscription."
   returns:
-    description: "a list of all Log Analytics QueryPacks within a subscription as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "a list of all Log Analytics QueryPacks within a subscription as paginated response with\n <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.loganalytics.models.LogAnalyticsQueryPack?alt=com.azure.resourcemanager.loganalytics.models.LogAnalyticsQueryPack&text=LogAnalyticsQueryPack\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.loganalytics.models.QueryPacks.listByResourceGroup(java.lang.String)"
   fullName: "com.azure.resourcemanager.loganalytics.models.QueryPacks.listByResourceGroup(String resourceGroupName)"
@@ -210,7 +251,7 @@ methods:
   syntax: "public abstract PagedIterable<LogAnalyticsQueryPack> listByResourceGroup(String resourceGroupName)"
   desc: "Gets a list of Log Analytics QueryPacks within a resource group."
   returns:
-    description: "a list of Log Analytics QueryPacks within a resource group as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "a list of Log Analytics QueryPacks within a resource group as paginated response with\n <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.loganalytics.models.LogAnalyticsQueryPack?alt=com.azure.resourcemanager.loganalytics.models.LogAnalyticsQueryPack&text=LogAnalyticsQueryPack\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.loganalytics.models.QueryPacks.listByResourceGroup(java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.loganalytics.models.QueryPacks.listByResourceGroup(String resourceGroupName, Context context)"
@@ -229,10 +270,10 @@ methods:
   syntax: "public abstract PagedIterable<LogAnalyticsQueryPack> listByResourceGroup(String resourceGroupName, Context context)"
   desc: "Gets a list of Log Analytics QueryPacks within a resource group."
   returns:
-    description: "a list of Log Analytics QueryPacks within a resource group as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "a list of Log Analytics QueryPacks within a resource group as paginated response with\n <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.loganalytics.models.LogAnalyticsQueryPack?alt=com.azure.resourcemanager.loganalytics.models.LogAnalyticsQueryPack&text=LogAnalyticsQueryPack\" data-throw-if-not-resolved=\"False\" />&gt;"
 type: "interface"
 desc: "Resource collection API of QueryPacks."
 metadata: {}
 package: "com.azure.resourcemanager.loganalytics.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-loganalytics:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-loganalytics:2.4.0-alpha.20261214.1

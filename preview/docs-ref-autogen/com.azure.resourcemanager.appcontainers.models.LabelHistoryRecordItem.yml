@@ -21,14 +21,6 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **LabelHistoryRecordItem**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.LabelHistoryRecordItem?alt=com.azure.resourcemanager.appcontainers.models.LabelHistoryRecordItem&text=LabelHistoryRecordItem\" data-throw-if-not-resolved=\"False\" />&gt;"
-constructors:
-- uid: "com.azure.resourcemanager.appcontainers.models.LabelHistoryRecordItem.LabelHistoryRecordItem()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.LabelHistoryRecordItem.LabelHistoryRecordItem()"
-  name: "LabelHistoryRecordItem()"
-  nameWithType: "LabelHistoryRecordItem.LabelHistoryRecordItem()"
-  summary: "Creates an instance of Label<wbr>History<wbr>Record<wbr>Item class."
-  syntax: "public LabelHistoryRecordItem()"
-  desc: "Creates an instance of LabelHistoryRecordItem class."
 methods:
 - uid: "com.azure.resourcemanager.appcontainers.models.LabelHistoryRecordItem.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.appcontainers.models.LabelHistoryRecordItem.fromJson(JsonReader jsonReader)"
@@ -101,17 +93,10 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.appcontainers.models.LabelHistoryRecordItem.validate()"
-  fullName: "com.azure.resourcemanager.appcontainers.models.LabelHistoryRecordItem.validate()"
-  name: "validate()"
-  nameWithType: "LabelHistoryRecordItem.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 type: "class"
 desc: "Container App Label History Item resource specific properties."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.appcontainers.models.LabelHistoryRecordItem?alt=com.azure.resourcemanager.appcontainers.models.LabelHistoryRecordItem&text=LabelHistoryRecordItem\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.appcontainers.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-appcontainers:1.4.0-alpha.20261214.1

@@ -42,50 +42,50 @@ fields:
   fullName: "com.azure.resourcemanager.resourcehealth.models.AvailabilityStateValues.AVAILABLE"
   name: "AVAILABLE"
   nameWithType: "AvailabilityStateValues.AVAILABLE"
-  summary: "Static value Available for Availability<wbr>State<wbr>Values."
+  summary: "Available."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.AvailabilityStateValues?alt=com.azure.resourcemanager.resourcehealth.models.AvailabilityStateValues&text=AvailabilityStateValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final AvailabilityStateValues AVAILABLE"
-  desc: "Static value Available for AvailabilityStateValues."
+  desc: "Available."
 - uid: "com.azure.resourcemanager.resourcehealth.models.AvailabilityStateValues.DEGRADED"
   fullName: "com.azure.resourcemanager.resourcehealth.models.AvailabilityStateValues.DEGRADED"
   name: "DEGRADED"
   nameWithType: "AvailabilityStateValues.DEGRADED"
-  summary: "Static value Degraded for Availability<wbr>State<wbr>Values."
+  summary: "Degraded."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.AvailabilityStateValues?alt=com.azure.resourcemanager.resourcehealth.models.AvailabilityStateValues&text=AvailabilityStateValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final AvailabilityStateValues DEGRADED"
-  desc: "Static value Degraded for AvailabilityStateValues."
+  desc: "Degraded."
 - uid: "com.azure.resourcemanager.resourcehealth.models.AvailabilityStateValues.UNAVAILABLE"
   fullName: "com.azure.resourcemanager.resourcehealth.models.AvailabilityStateValues.UNAVAILABLE"
   name: "UNAVAILABLE"
   nameWithType: "AvailabilityStateValues.UNAVAILABLE"
-  summary: "Static value Unavailable for Availability<wbr>State<wbr>Values."
+  summary: "Unavailable."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.AvailabilityStateValues?alt=com.azure.resourcemanager.resourcehealth.models.AvailabilityStateValues&text=AvailabilityStateValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final AvailabilityStateValues UNAVAILABLE"
-  desc: "Static value Unavailable for AvailabilityStateValues."
+  desc: "Unavailable."
 - uid: "com.azure.resourcemanager.resourcehealth.models.AvailabilityStateValues.UNKNOWN"
   fullName: "com.azure.resourcemanager.resourcehealth.models.AvailabilityStateValues.UNKNOWN"
   name: "UNKNOWN"
   nameWithType: "AvailabilityStateValues.UNKNOWN"
-  summary: "Static value Unknown for Availability<wbr>State<wbr>Values."
+  summary: "Unknown."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.AvailabilityStateValues?alt=com.azure.resourcemanager.resourcehealth.models.AvailabilityStateValues&text=AvailabilityStateValues\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final AvailabilityStateValues UNKNOWN"
-  desc: "Static value Unknown for AvailabilityStateValues."
+  desc: "Unknown."
 methods:
 - uid: "com.azure.resourcemanager.resourcehealth.models.AvailabilityStateValues.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.resourcehealth.models.AvailabilityStateValues.fromString(String name)"
@@ -119,4 +119,4 @@ type: "class"
 desc: "Impacted resource status of the resource."
 metadata: {}
 package: "com.azure.resourcemanager.resourcehealth.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.2.0-alpha.20261214.1

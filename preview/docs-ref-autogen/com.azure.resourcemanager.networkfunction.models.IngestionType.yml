@@ -42,14 +42,14 @@ fields:
   fullName: "com.azure.resourcemanager.networkfunction.models.IngestionType.IPFIX"
   name: "IPFIX"
   nameWithType: "IngestionType.IPFIX"
-  summary: "Static value IPFIX for Ingestion<wbr>Type."
+  summary: "IPFIX."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.networkfunction.models.IngestionType?alt=com.azure.resourcemanager.networkfunction.models.IngestionType&text=IngestionType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final IngestionType IPFIX"
-  desc: "Static value IPFIX for IngestionType."
+  desc: "IPFIX."
 methods:
 - uid: "com.azure.resourcemanager.networkfunction.models.IngestionType.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.networkfunction.models.IngestionType.fromString(String name)"
@@ -83,4 +83,4 @@ type: "class"
 desc: "The ingestion type."
 metadata: {}
 package: "com.azure.resourcemanager.networkfunction.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-networkfunction:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-networkfunction:1.1.0-alpha.20261214.1

@@ -158,4 +158,4 @@ type: "class"
 desc: "Configuration profile assignment is an association between a VM and automanage profile configuration."
 metadata: {}
 package: "com.azure.resourcemanager.automanage.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-automanage:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-automanage:1.1.0-alpha.20261214.1

@@ -106,4 +106,4 @@ type: "class"
 desc: "Entry point to MarketplaceOrderingManager. REST API for MarketplaceOrdering Agreements."
 metadata: {}
 package: "com.azure.resourcemanager.marketplaceordering"
-artifact: com.azure.resourcemanager:azure-resourcemanager-marketplaceordering:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-marketplaceordering:1.1.0-alpha.20261214.1

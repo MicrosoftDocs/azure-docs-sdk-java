@@ -1,0 +1,29 @@
+### YamlMime:JavaType
+uid: "com.microsoft.azure.eventhubs.impl.IOObject"
+fullName: "com.microsoft.azure.eventhubs.impl.IOObject"
+name: "IOObject"
+nameWithType: "IOObject"
+syntax: "public interface **IOObject**"
+methods:
+- uid: "com.microsoft.azure.eventhubs.impl.IOObject.getId()"
+  fullName: "com.microsoft.azure.eventhubs.impl.IOObject.getId()"
+  name: "getId()"
+  nameWithType: "IOObject.getId()"
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String getId()"
+  returns:
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.microsoft.azure.eventhubs.impl.IOObject.getState()"
+  fullName: "com.microsoft.azure.eventhubs.impl.IOObject.getState()"
+  name: "getState()"
+  nameWithType: "IOObject.getState()"
+  modifiers:
+  - "abstract"
+  syntax: "public abstract IOObject.IOObjectState getState()"
+  returns:
+    type: "<xref href=\"com.microsoft.azure.eventhubs.impl.IOObject.IOObjectState?alt=com.microsoft.azure.eventhubs.impl.IOObject.IOObjectState&text=IOObjectState\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+metadata: {}
+package: "com.microsoft.azure.eventhubs.impl"
+artifact: com.microsoft.azure:azure-eventhubs:3.4.0-alpha.20261214.1
