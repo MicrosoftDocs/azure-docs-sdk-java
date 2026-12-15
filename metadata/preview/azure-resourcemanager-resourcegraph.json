@@ -1,0 +1,35 @@
+{
+  "Name": "azure-resourcemanager-resourcegraph",
+  "Version": "1.2.0-alpha.20261214.1",
+  "DevVersion": "1.2.0-alpha.20261214.1",
+  "DirectoryPath": "sdk/resourcegraph/azure-resourcemanager-resourcegraph",
+  "ServiceDirectory": "resourcegraph",
+  "ReadMePath": "sdk/resourcegraph/azure-resourcemanager-resourcegraph/README.md",
+  "ChangeLogPath": "sdk/resourcegraph/azure-resourcemanager-resourcegraph/CHANGELOG.md",
+  "Group": "com.azure.resourcemanager",
+  "SdkType": "mgmt",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-resourcemanager-resourcegraph",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "groupId": "com.azure.resourcemanager",
+    "name": "azure-resourcemanager-resourcegraph",
+    "safeName": "azureresourcemanagerresourcegraph",
+    "triggeringPaths": [
+      "/sdk/resourcegraph/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "b1d20d0feee396f7b15c8f00047996521e9595f77ef9a712d8756a88d02ab4d9",
+  "Namespaces": [
+    "com.azure.resourcemanager.resourcegraph",
+    "com.azure.resourcemanager.resourcegraph.fluent",
+    "com.azure.resourcemanager.resourcegraph.fluent.models",
+    "com.azure.resourcemanager.resourcegraph.models"
+  ]
+}
