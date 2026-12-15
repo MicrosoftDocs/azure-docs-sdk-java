@@ -1,0 +1,35 @@
+{
+  "Name": "azure-resourcemanager-desktopvirtualization",
+  "Version": "1.3.0-alpha.20261215.1",
+  "DevVersion": "1.3.0-alpha.20261215.1",
+  "DirectoryPath": "sdk/desktopvirtualization/azure-resourcemanager-desktopvirtualization",
+  "ServiceDirectory": "desktopvirtualization",
+  "ReadMePath": "sdk/desktopvirtualization/azure-resourcemanager-desktopvirtualization/README.md",
+  "ChangeLogPath": "sdk/desktopvirtualization/azure-resourcemanager-desktopvirtualization/CHANGELOG.md",
+  "Group": "com.azure.resourcemanager",
+  "SdkType": "mgmt",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-resourcemanager-desktopvirtualization",
+  "ReleaseStatus": "2026-12-11",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "triggeringPaths": [
+      "/sdk/desktopvirtualization/ci.yml"
+    ],
+    "safeName": "azureresourcemanagerdesktopvirtualization",
+    "name": "azure-resourcemanager-desktopvirtualization",
+    "groupId": "com.azure.resourcemanager"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/desktopvirtualization/resource-manager/Microsoft.DesktopVirtualization/DesktopVirtualization",
+  "ApiHash": "ed3da9f53d73da36fe2953c7347394320e849c7d520efc2c0d4f93428a6a13d6",
+  "Namespaces": [
+    "com.azure.resourcemanager.desktopvirtualization",
+    "com.azure.resourcemanager.desktopvirtualization.fluent",
+    "com.azure.resourcemanager.desktopvirtualization.fluent.models",
+    "com.azure.resourcemanager.desktopvirtualization.models"
+  ]
+}
