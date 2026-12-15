@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-securityinsights",
-  "Version": "1.1.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261215.1",
+  "DevVersion": "1.1.0-alpha.20261215.1",
   "DirectoryPath": "sdk/securityinsights/azure-resourcemanager-securityinsights",
   "ServiceDirectory": "securityinsights",
   "ReadMePath": "sdk/securityinsights/azure-resourcemanager-securityinsights/README.md",
@@ -10,21 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-securityinsights",
-  "ReleaseStatus": "2026-08-19",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
+    "groupId": "com.azure.resourcemanager",
+    "safeName": "azureresourcemanagersecurityinsights",
     "triggeringPaths": [
       "/sdk/securityinsights/ci.yml"
     ],
-    "safeName": "azureresourcemanagersecurityinsights",
-    "groupId": "com.azure.resourcemanager",
     "name": "azure-resourcemanager-securityinsights"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/securityinsights/resource-manager/Microsoft.SecurityInsights/SecurityInsights",
+  "ApiHash": "355648e5ab630b70d47a5b56cd63e0d8fa61e7ca53fa15b8e8b3dee7022fcaad",
   "Namespaces": [
     "com.azure.resourcemanager.securityinsights",
     "com.azure.resourcemanager.securityinsights.fluent",
