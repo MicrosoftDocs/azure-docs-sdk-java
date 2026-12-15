@@ -1,7 +1,7 @@
 {
   "Name": "azure-identity-broker",
-  "Version": "1.0.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.2.0-alpha.20261215.1",
+  "DevVersion": "1.2.0-alpha.20261215.1",
   "DirectoryPath": "sdk/identity/azure-identity-broker",
   "ServiceDirectory": "identity",
   "ReadMePath": "sdk/identity/azure-identity-broker/README.md",
@@ -10,7 +10,27 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-identity-broker",
-  "ReleaseStatus": "2023-10-27",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": [
+    "com.azure:azure-identity-broker-samples",
+    "com.azure:azure-identity-perf",
+    "com.azure:perf-test-core"
+  ],
+  "ArtifactDetails": {
+    "name": "azure-identity-broker",
+    "releaseInBatch": "${{ parameters.release_azureidentitybroker }}",
+    "safeName": "azureidentitybroker",
+    "groupId": "com.azure",
+    "triggeringPaths": [
+      "/sdk/identity/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "ec439c6d1e89db07804a76eb612611925a2cf5b9e04e86854c56b65695b29801",
   "Namespaces": [
     "com.azure.identity.broker"
   ]
