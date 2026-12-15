@@ -1,0 +1,38 @@
+{
+  "Name": "azure-monitor-query-metrics",
+  "Version": "1.2.0-alpha.20261214.1",
+  "DevVersion": "1.2.0-alpha.20261214.1",
+  "DirectoryPath": "sdk/monitor/azure-monitor-query-metrics",
+  "ServiceDirectory": "monitor",
+  "ReadMePath": "sdk/monitor/azure-monitor-query-metrics/README.md",
+  "ChangeLogPath": "sdk/monitor/azure-monitor-query-metrics/CHANGELOG.md",
+  "Group": "com.azure",
+  "SdkType": "client",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-monitor-query-metrics",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": [
+    "com.azure:azure-monitor-query-perf",
+    "com.azure:azure-monitor-ingestion-perf",
+    "com.azure:perf-test-core"
+  ],
+  "ArtifactDetails": {
+    "releaseInBatch": "${{ parameters.release_azuremonitorquerymetrics }}",
+    "name": "azure-monitor-query-metrics",
+    "triggeringPaths": [
+      "/sdk/monitor/ci.yml"
+    ],
+    "safeName": "azuremonitorquerymetrics",
+    "groupId": "com.azure"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/monitor/Monitor.Query.Metrics",
+  "ApiHash": "480ce09129b79b61f1d1a1363e37412e9480b8c465c908a467591f103250cab3",
+  "Namespaces": [
+    "com.azure.monitor.query.metrics",
+    "com.azure.monitor.query.metrics.models"
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "Name": "azure-monitor-opentelemetry-autoconfigure",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.9.0-alpha.20261214.1",
+  "DevVersion": "1.9.0-alpha.20261214.1",
   "DirectoryPath": "sdk/monitor/azure-monitor-opentelemetry-autoconfigure",
   "ServiceDirectory": "monitor",
   "ReadMePath": "sdk/monitor/azure-monitor-opentelemetry-autoconfigure/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-monitor-opentelemetry-autoconfigure",
-  "ReleaseStatus": "2025-02-24",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-monitor-query-perf",
@@ -18,14 +18,19 @@
     "com.azure:perf-test-core"
   ],
   "ArtifactDetails": {
-    "safeName": "azuremonitoropentelemetryautoconfigure",
     "releaseInBatch": "${{ parameters.release_azuremonitoropentelemetryautoconfigure }}",
     "name": "azure-monitor-opentelemetry-autoconfigure",
+    "triggeringPaths": [
+      "/sdk/monitor/ci.yml"
+    ],
+    "safeName": "azuremonitoropentelemetryautoconfigure",
     "groupId": "com.azure"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
+  "SpecProjectPath": null,
+  "ApiHash": "f09980b3d99670f296aca0f61952e1ed3eaeba773483f275ecd60e8791d69734",
   "Namespaces": [
     "com.azure.monitor.opentelemetry.autoconfigure"
   ],
