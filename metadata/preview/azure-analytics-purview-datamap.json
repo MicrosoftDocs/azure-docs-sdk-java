@@ -1,7 +1,7 @@
 {
   "Name": "azure-analytics-purview-datamap",
-  "Version": "1.0.0-beta.2",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261216.1",
+  "DevVersion": "1.0.0-alpha.20261216.1",
   "DirectoryPath": "sdk/purview/azure-analytics-purview-datamap",
   "ServiceDirectory": "purview",
   "ReadMePath": "sdk/purview/azure-analytics-purview-datamap/README.md",
@@ -10,21 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-analytics-purview-datamap",
-  "ReleaseStatus": "2025-04-08",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-analytics-purview-datamap",
-    "groupId": "com.azure",
-    "safeName": "azureanalyticspurviewdatamap",
     "triggeringPaths": [
       "/sdk/purview/ci.yml"
     ],
-    "releaseInBatch": "${{ parameters.release_azureanalyticspurviewdatamap }}"
+    "name": "azure-analytics-purview-datamap",
+    "groupId": "com.azure",
+    "releaseInBatch": "${{ parameters.release_azureanalyticspurviewdatamap }}",
+    "safeName": "azureanalyticspurviewdatamap"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
+  "SpecProjectPath": "specification/purview/Azure.Analytics.Purview.DataMap",
+  "ApiHash": "de3b575b41ece67e5617705682d6d84b558fae612e771e08c1509abee3b3c33a",
   "Namespaces": [
     "com.azure.analytics.purview.datamap",
     "com.azure.analytics.purview.datamap.models"
