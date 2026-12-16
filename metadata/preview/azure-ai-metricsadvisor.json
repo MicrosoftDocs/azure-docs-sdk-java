@@ -1,0 +1,38 @@
+{
+  "Name": "azure-ai-metricsadvisor",
+  "Version": "1.4.0-alpha.20261215.2",
+  "DevVersion": "1.4.0-alpha.20261215.2",
+  "DirectoryPath": "sdk/metricsadvisor/azure-ai-metricsadvisor",
+  "ServiceDirectory": "metricsadvisor",
+  "ReadMePath": "sdk/metricsadvisor/azure-ai-metricsadvisor/README.md",
+  "ChangeLogPath": "sdk/metricsadvisor/azure-ai-metricsadvisor/CHANGELOG.md",
+  "Group": "com.azure",
+  "SdkType": "client",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-ai-metricsadvisor",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": [
+    "com.azure:azure-ai-metricsadvisor-perf",
+    "com.azure:perf-test-core"
+  ],
+  "ArtifactDetails": {
+    "name": "azure-ai-metricsadvisor",
+    "safeName": "azureaimetricsadvisor",
+    "groupId": "com.azure",
+    "triggeringPaths": [
+      "/sdk/metricsadvisor/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "de0253447ff9849689bdb5fc2b3ce1fed27201c6345bc5eef53e01f548ec11a2",
+  "Namespaces": [
+    "com.azure.ai.metricsadvisor",
+    "com.azure.ai.metricsadvisor.administration",
+    "com.azure.ai.metricsadvisor.administration.models",
+    "com.azure.ai.metricsadvisor.models"
+  ]
+}
