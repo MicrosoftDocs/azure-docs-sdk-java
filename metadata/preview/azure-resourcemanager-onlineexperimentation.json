@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-onlineexperimentation",
-  "Version": "1.0.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261216.1",
+  "DevVersion": "1.0.0-alpha.20261216.1",
   "DirectoryPath": "sdk/onlineexperimentation/azure-resourcemanager-onlineexperimentation",
   "ServiceDirectory": "onlineexperimentation/azure-resourcemanager-onlineexperimentation",
   "ReadMePath": "sdk/onlineexperimentation/azure-resourcemanager-onlineexperimentation/README.md",
@@ -10,20 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-onlineexperimentation",
-  "ReleaseStatus": "2025-06-10",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
     "groupId": "com.azure.resourcemanager",
-    "name": "azure-resourcemanager-onlineexperimentation",
-    "safeName": "azureresourcemanageronlineexperimentation",
     "triggeringPaths": [
       "/sdk/onlineexperimentation/azure-resourcemanager-onlineexperimentation/ci.yml"
-    ]
+    ],
+    "safeName": "azureresourcemanageronlineexperimentation",
+    "name": "azure-resourcemanager-onlineexperimentation"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
+  "SpecProjectPath": "specification/onlineexperimentation/OnlineExperimentation.Management",
+  "ApiHash": "1e1e99bc7444c5ec44bb2f03f8ddda9fd0e21d975b25c476c1715bf6452ad664",
   "Namespaces": [
     "com.azure.resourcemanager.onlineexperimentation",
     "com.azure.resourcemanager.onlineexperimentation.fluent",
