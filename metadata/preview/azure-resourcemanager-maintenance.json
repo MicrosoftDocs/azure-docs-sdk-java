@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-maintenance",
-  "Version": "1.1.0-beta.4",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261216.1",
+  "DevVersion": "1.1.0-alpha.20261216.1",
   "DirectoryPath": "sdk/maintenance/azure-resourcemanager-maintenance",
   "ServiceDirectory": "maintenance",
   "ReadMePath": "sdk/maintenance/azure-resourcemanager-maintenance/README.md",
@@ -10,21 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-maintenance",
-  "ReleaseStatus": "2026-10-19",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
+    "name": "azure-resourcemanager-maintenance",
+    "groupId": "com.azure.resourcemanager",
     "triggeringPaths": [
       "/sdk/maintenance/ci.yml"
     ],
-    "groupId": "com.azure.resourcemanager",
-    "name": "azure-resourcemanager-maintenance",
     "safeName": "azureresourcemanagermaintenance"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/maintenance/resource-manager/Microsoft.Maintenance/Maintenance",
+  "ApiHash": "188fd59791682060dafe7fb6ffa9734af50cce7cd9ba0ec2d64216be1c92db1e",
   "Namespaces": [
     "com.azure.resourcemanager.maintenance",
     "com.azure.resourcemanager.maintenance.fluent",
