@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-mysqlflexibleserver",
-  "Version": "1.0.0-beta.6",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261215.1",
+  "DevVersion": "1.1.0-alpha.20261215.1",
   "DirectoryPath": "sdk/mysqlflexibleserver/azure-resourcemanager-mysqlflexibleserver",
   "ServiceDirectory": "mysqlflexibleserver",
   "ReadMePath": "sdk/mysqlflexibleserver/azure-resourcemanager-mysqlflexibleserver/README.md",
@@ -10,19 +10,27 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-mysqlflexibleserver",
-  "ReleaseStatus": "2024-12-04",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-resourcemanager-mysqlflexibleserver",
+    "safeName": "azureresourcemanagermysqlflexibleserver",
     "groupId": "com.azure.resourcemanager",
-    "safeName": "azureresourcemanagermysqlflexibleserver"
+    "triggeringPaths": [
+      "/sdk/mysqlflexibleserver/ci.yml"
+    ],
+    "name": "azure-resourcemanager-mysqlflexibleserver"
   },
-  "CIMatrixConfigs": [],
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "9d92af4286fbf5d4f2669bcfa8f2a839ca8599d14db8c1511f1e8d2f24631199",
   "Namespaces": [
     "com.azure.resourcemanager.mysqlflexibleserver",
     "com.azure.resourcemanager.mysqlflexibleserver.fluent",
     "com.azure.resourcemanager.mysqlflexibleserver.fluent.models",
     "com.azure.resourcemanager.mysqlflexibleserver.models"
-  ]
+  ],
+  "CIMatrixConfigs": []
 }
