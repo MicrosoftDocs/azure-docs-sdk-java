@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-servicefabric",
-  "Version": "1.1.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261217.1",
+  "DevVersion": "1.1.0-alpha.20261217.1",
   "DirectoryPath": "sdk/servicefabric/azure-resourcemanager-servicefabric",
   "ServiceDirectory": "servicefabric",
   "ReadMePath": "sdk/servicefabric/azure-resourcemanager-servicefabric/README.md",
@@ -10,21 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-servicefabric",
-  "ReleaseStatus": "2026-05-06",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
+    "groupId": "com.azure.resourcemanager",
+    "safeName": "azureresourcemanagerservicefabric",
     "name": "azure-resourcemanager-servicefabric",
     "triggeringPaths": [
       "/sdk/servicefabric/ci.yml"
-    ],
-    "safeName": "azureresourcemanagerservicefabric",
-    "groupId": "com.azure.resourcemanager"
+    ]
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/servicefabric/resource-manager/Microsoft.ServiceFabric/ServiceFabric",
+  "ApiHash": "1bf4aba8cd51118e7d4662002e05b3837714a19c5bcea83ae0d47de2eaabed95",
   "Namespaces": [
     "com.azure.resourcemanager.servicefabric",
     "com.azure.resourcemanager.servicefabric.fluent",
