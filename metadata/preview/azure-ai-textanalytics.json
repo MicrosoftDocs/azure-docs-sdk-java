@@ -1,0 +1,37 @@
+{
+  "Name": "azure-ai-textanalytics",
+  "Version": "5.7.0-alpha.20261217.1",
+  "DevVersion": "5.7.0-alpha.20261217.1",
+  "DirectoryPath": "sdk/textanalytics/azure-ai-textanalytics",
+  "ServiceDirectory": "textanalytics",
+  "ReadMePath": "sdk/textanalytics/azure-ai-textanalytics/README.md",
+  "ChangeLogPath": "sdk/textanalytics/azure-ai-textanalytics/CHANGELOG.md",
+  "Group": "com.azure",
+  "SdkType": "client",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-ai-textanalytics",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": [
+    "com.azure:azure-ai-textanalytics-perf",
+    "com.azure:perf-test-core"
+  ],
+  "ArtifactDetails": {
+    "name": "azure-ai-textanalytics",
+    "groupId": "com.azure",
+    "safeName": "azureaitextanalytics",
+    "triggeringPaths": [
+      "/sdk/textanalytics/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "cc0be66f0fdf0e8b86870e6f67b6600941fae8e64535068bb352d436da5a4631",
+  "Namespaces": [
+    "com.azure.ai.textanalytics",
+    "com.azure.ai.textanalytics.models",
+    "com.azure.ai.textanalytics.util"
+  ]
+}
