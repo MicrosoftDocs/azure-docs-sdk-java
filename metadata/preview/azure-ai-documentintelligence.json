@@ -1,7 +1,7 @@
 {
   "Name": "azure-ai-documentintelligence",
-  "Version": "1.0.0-beta.4",
-  "DevVersion": null,
+  "Version": "1.2.0-alpha.20261216.1",
+  "DevVersion": "1.2.0-alpha.20261216.1",
   "DirectoryPath": "sdk/documentintelligence/azure-ai-documentintelligence",
   "ServiceDirectory": "documentintelligence",
   "ReadMePath": "sdk/documentintelligence/azure-ai-documentintelligence/README.md",
@@ -10,10 +10,25 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-ai-documentintelligence",
-  "ReleaseStatus": "2024-08-14",
-  "DependentPackages": null,
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "name": "azure-ai-documentintelligence",
+    "safeName": "azureaidocumentintelligence",
+    "triggeringPaths": [
+      "/sdk/documentintelligence/ci.yml"
+    ],
+    "groupId": "com.azure"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/ai/DocumentIntelligence",
+  "ApiHash": "ea5bdeec45d3c530104dea21cc1d4f4e89a105cf8dcf593cf523459c3e0c7556",
   "Namespaces": [
     "com.azure.ai.documentintelligence",
     "com.azure.ai.documentintelligence.models"
-  ]
+  ],
+  "DependentPackages": null
 }
