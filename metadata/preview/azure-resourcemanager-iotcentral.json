@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-iotcentral",
-  "Version": "1.1.0-beta.2",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261217.1",
+  "DevVersion": "1.1.0-alpha.20261217.1",
   "DirectoryPath": "sdk/iotcentral/azure-resourcemanager-iotcentral",
   "ServiceDirectory": "iotcentral",
   "ReadMePath": "sdk/iotcentral/azure-resourcemanager-iotcentral/README.md",
@@ -10,9 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-iotcentral",
-  "ReleaseStatus": "2024-10-09",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "name": "azure-resourcemanager-iotcentral",
+    "triggeringPaths": [
+      "/sdk/iotcentral/ci.yml"
+    ],
+    "groupId": "com.azure.resourcemanager",
+    "safeName": "azureresourcemanageriotcentral"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "cebb081cfbe6bd3197939241c969c39cd3f751dd7e285b5fe53c35b6db338dd9",
   "Namespaces": [
     "com.azure.resourcemanager.iotcentral",
     "com.azure.resourcemanager.iotcentral.fluent",
