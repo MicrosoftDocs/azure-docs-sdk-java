@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-sqlvirtualmachine",
-  "Version": "1.0.0-beta.5",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261216.1",
+  "DevVersion": "1.0.0-alpha.20261216.1",
   "DirectoryPath": "sdk/sqlvirtualmachine/azure-resourcemanager-sqlvirtualmachine",
   "ServiceDirectory": "sqlvirtualmachine",
   "ReadMePath": "sdk/sqlvirtualmachine/azure-resourcemanager-sqlvirtualmachine/README.md",
@@ -10,19 +10,27 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-sqlvirtualmachine",
-  "ReleaseStatus": "2024-10-31",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-resourcemanager-sqlvirtualmachine",
     "groupId": "com.azure.resourcemanager",
+    "name": "azure-resourcemanager-sqlvirtualmachine",
+    "triggeringPaths": [
+      "/sdk/sqlvirtualmachine/ci.yml"
+    ],
     "safeName": "azureresourcemanagersqlvirtualmachine"
   },
-  "CIMatrixConfigs": [],
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "c0472ed992128c7153d6d82d13ebcec6453e88c9a0481c09b11f7f06118b0f58",
   "Namespaces": [
     "com.azure.resourcemanager.sqlvirtualmachine",
     "com.azure.resourcemanager.sqlvirtualmachine.fluent",
     "com.azure.resourcemanager.sqlvirtualmachine.fluent.models",
     "com.azure.resourcemanager.sqlvirtualmachine.models"
-  ]
+  ],
+  "CIMatrixConfigs": []
 }
