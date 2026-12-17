@@ -1,7 +1,7 @@
 {
   "Name": "azure-data-appconfiguration",
-  "Version": "1.13.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.13.0-alpha.20261217.1",
+  "DevVersion": "1.13.0-alpha.20261217.1",
   "DirectoryPath": "sdk/appconfiguration/azure-data-appconfiguration",
   "ServiceDirectory": "appconfiguration",
   "ReadMePath": "sdk/appconfiguration/azure-data-appconfiguration/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-data-appconfiguration",
-  "ReleaseStatus": "2026-11-25",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:perf-test-core"
@@ -19,15 +19,16 @@
     "safeName": "azuredataappconfiguration",
     "groupId": "com.azure",
     "name": "azure-data-appconfiguration",
+    "releaseInBatch": "${{ parameters.release_azuredataappconfiguration }}",
     "triggeringPaths": [
       "/sdk/appconfiguration/ci.yml"
-    ],
-    "releaseInBatch": "${{ parameters.release_azuredataappconfiguration }}"
+    ]
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/appconfiguration/data-plane/AppConfiguration",
+  "ApiHash": "7f8ea733032e6bd0f96f4c7988e6925d3cda7db74edcb8738455c46e48d6c006",
   "Namespaces": [
     "com.azure.data.appconfiguration",
     "com.azure.data.appconfiguration.models"
