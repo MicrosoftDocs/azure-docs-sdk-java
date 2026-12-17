@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-loganalytics",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "2.4.0-alpha.20261217.1",
+  "DevVersion": "2.4.0-alpha.20261217.1",
   "DirectoryPath": "sdk/loganalytics/azure-resourcemanager-loganalytics",
   "ServiceDirectory": "loganalytics",
   "ReadMePath": "sdk/loganalytics/azure-resourcemanager-loganalytics/README.md",
@@ -10,7 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-loganalytics",
-  "ReleaseStatus": "2022-07-07",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "groupId": "com.azure.resourcemanager",
+    "safeName": "azureresourcemanagerloganalytics",
+    "triggeringPaths": [
+      "/sdk/loganalytics/ci.yml"
+    ],
+    "name": "azure-resourcemanager-loganalytics"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights",
+  "ApiHash": "198cf426ef68c9d8264439677ee23cefed14bbbc27cfc3c4fb02ec4c6ed404b4",
   "Namespaces": [
     "com.azure.resourcemanager.loganalytics",
     "com.azure.resourcemanager.loganalytics.fluent",
