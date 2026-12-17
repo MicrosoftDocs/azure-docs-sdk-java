@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-elastic",
-  "Version": "1.3.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.3.0-alpha.20261217.1",
+  "DevVersion": "1.3.0-alpha.20261217.1",
   "DirectoryPath": "sdk/elastic/azure-resourcemanager-elastic",
   "ServiceDirectory": "elastic",
   "ReadMePath": "sdk/elastic/azure-resourcemanager-elastic/README.md",
@@ -10,22 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-elastic",
-  "ReleaseStatus": "2026-11-19",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "groupId": "com.azure.resourcemanager",
+    "safeName": "azureresourcemanagerelastic",
+    "name": "azure-resourcemanager-elastic",
     "triggeringPaths": [
       "/sdk/elastic/ci.yml"
     ],
-    "name": "azure-resourcemanager-elastic",
-    "safeName": "azureresourcemanagerelastic"
+    "groupId": "com.azure.resourcemanager"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/elastic/resource-manager/Microsoft.Elastic/Elastic",
-  "ApiHash": "a5388d348254681baaea7d067cdcb92e6974f3f4d37be36234a36131725e4d65",
+  "ApiHash": "570bbc0aa7fafc68d04fb2954298a75d59eb1c06475f005fa8989300410b9be3",
   "Namespaces": [
     "com.azure.resourcemanager.elastic",
     "com.azure.resourcemanager.elastic.fluent",
