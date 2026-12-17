@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-eventgrid",
-  "Version": "1.3.0-beta.2",
-  "DevVersion": null,
+  "Version": "1.3.0-alpha.20261216.1",
+  "DevVersion": "1.3.0-alpha.20261216.1",
   "DirectoryPath": "sdk/eventgrid/azure-resourcemanager-eventgrid",
   "ServiceDirectory": "eventgrid/azure-resourcemanager-eventgrid",
   "ReadMePath": "sdk/eventgrid/azure-resourcemanager-eventgrid/README.md",
@@ -10,23 +10,23 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-eventgrid",
-  "ReleaseStatus": "2026-10-09",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
     "groupId": "com.azure.resourcemanager",
-    "releaseInBatch": "${{ parameters.release_azureresourcemanagereventgrid }}",
-    "safeName": "azureresourcemanagereventgrid",
     "name": "azure-resourcemanager-eventgrid",
+    "safeName": "azureresourcemanagereventgrid",
     "triggeringPaths": [
       "/sdk/eventgrid/azure-resourcemanager-eventgrid/ci.yml"
-    ]
+    ],
+    "releaseInBatch": "${{ parameters.release_azureresourcemanagereventgrid }}"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/eventgrid/resource-manager/Microsoft.EventGrid/EventGrid",
-  "ApiHash": "6faf1e3ca4b7cdf1e7ac9347c343292f647c79f933057c47a99f0406191f5989",
+  "ApiHash": "151f90f3cb25d01bcbd94099dd19618689dee85f833fbcd4197f96e4a322dbc7",
   "Namespaces": [
     "com.azure.resourcemanager.eventgrid",
     "com.azure.resourcemanager.eventgrid.fluent",
