@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-recoveryservicesbackup",
-  "Version": "1.7.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.10.0-alpha.20261216.1",
+  "DevVersion": "1.10.0-alpha.20261216.1",
   "DirectoryPath": "sdk/recoveryservicesbackup/azure-resourcemanager-recoveryservicesbackup",
   "ServiceDirectory": "recoveryservicesbackup",
   "ReadMePath": "sdk/recoveryservicesbackup/azure-resourcemanager-recoveryservicesbackup/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-recoveryservicesbackup",
-  "ReleaseStatus": "2026-04-24",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
@@ -25,6 +25,7 @@
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/recoveryservicesbackup/resource-manager/Microsoft.RecoveryServices/RecoveryServicesBackup",
+  "ApiHash": "fd927c46b121dd614ab6ef57099481d15946cb92865ed01364ce74920a4579fb",
   "Namespaces": [
     "com.azure.resourcemanager.recoveryservicesbackup",
     "com.azure.resourcemanager.recoveryservicesbackup.fluent",
