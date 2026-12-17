@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-frontdoor",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.3.0-alpha.20261217.1",
+  "DevVersion": "1.3.0-alpha.20261217.1",
   "DirectoryPath": "sdk/frontdoor/azure-resourcemanager-frontdoor",
   "ServiceDirectory": "frontdoor",
   "ReadMePath": "sdk/frontdoor/azure-resourcemanager-frontdoor/README.md",
@@ -10,7 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-frontdoor",
-  "ReleaseStatus": "2023-05-22",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "triggeringPaths": [
+      "/sdk/frontdoor/ci.yml"
+    ],
+    "safeName": "azureresourcemanagerfrontdoor",
+    "groupId": "com.azure.resourcemanager",
+    "name": "azure-resourcemanager-frontdoor"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/frontdoor/resource-manager/Microsoft.Network/FrontDoor",
+  "ApiHash": "39a36177a9f9b6f2977aaa966ef52bc804e860d8b51449f84767b05b3deabc80",
   "Namespaces": [
     "com.azure.resourcemanager.frontdoor",
     "com.azure.resourcemanager.frontdoor.fluent",
