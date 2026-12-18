@@ -1,7 +1,7 @@
 {
   "Name": "azure-storage-file-datalake",
-  "Version": "12.31.0-beta.1",
-  "DevVersion": null,
+  "Version": "12.31.0-alpha.20261218.1",
+  "DevVersion": "12.31.0-alpha.20261218.1",
   "DirectoryPath": "sdk/storage/azure-storage-file-datalake",
   "ServiceDirectory": "storage",
   "ReadMePath": "sdk/storage/azure-storage-file-datalake/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-storage-file-datalake",
-  "ReleaseStatus": "2026-11-05",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-storage-perf",
@@ -18,25 +18,26 @@
   ],
   "ArtifactDetails": {
     "groupId": "com.azure",
-    "safeName": "azurestoragefiledatalake",
     "triggeringPaths": [
       "/sdk/storage/ci.yml"
     ],
     "name": "azure-storage-file-datalake",
+    "safeName": "azurestoragefiledatalake",
     "releaseInBatch": "${{ parameters.release_azurestoragefiledatalake }}"
   },
   "CIParameters": {
     "CIMatrixConfigs": [
       {
-        "Path": "sdk/storage/platform-matrix-ci.json",
-        "Name": "Storage_ci",
-        "NonSparseParameters": "Agent",
+        "GenerateVMJobs": true,
         "Selection": "sparse",
-        "GenerateVMJobs": true
+        "NonSparseParameters": "Agent",
+        "Path": "sdk/storage/platform-matrix-ci.json",
+        "Name": "Storage_ci"
       }
     ]
   },
   "SpecProjectPath": null,
+  "ApiHash": "c1937f98a5e41e388e5e934014f61f192bbfedfbf83a9e793487688022d6386c",
   "Namespaces": [
     "com.azure.storage.file.datalake",
     "com.azure.storage.file.datalake.models",
