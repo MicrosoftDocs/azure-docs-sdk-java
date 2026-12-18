@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-appcontainers",
-  "Version": "1.2.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.4.0-alpha.20261218.1",
+  "DevVersion": "1.4.0-alpha.20261218.1",
   "DirectoryPath": "sdk/appcontainers/azure-resourcemanager-appcontainers",
   "ServiceDirectory": "appcontainers",
   "ReadMePath": "sdk/appcontainers/azure-resourcemanager-appcontainers/README.md",
@@ -10,20 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-appcontainers",
-  "ReleaseStatus": "2025-09-16",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "safeName": "azureresourcemanagerappcontainers",
     "triggeringPaths": [
       "/sdk/appcontainers/ci.yml"
     ],
+    "name": "azure-resourcemanager-appcontainers",
     "groupId": "com.azure.resourcemanager",
-    "name": "azure-resourcemanager-appcontainers"
+    "safeName": "azureresourcemanagerappcontainers"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
+  "SpecProjectPath": "specification/app/resource-manager/Microsoft.App/ContainerApps",
+  "ApiHash": "2e0180ecc14e562602a0566ccc38c52928e488ff9a088ae244bff8a56898add2",
   "Namespaces": [
     "com.azure.resourcemanager.appcontainers",
     "com.azure.resourcemanager.appcontainers.fluent",
