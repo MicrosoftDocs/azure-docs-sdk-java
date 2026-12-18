@@ -1,0 +1,37 @@
+{
+  "Name": "azure-servicebus",
+  "Version": "3.7.0-alpha.20261217.1",
+  "DevVersion": "3.7.0-alpha.20261217.1",
+  "DirectoryPath": "sdk/servicebus/microsoft-azure-servicebus",
+  "ServiceDirectory": "servicebus",
+  "ReadMePath": "sdk/servicebus/microsoft-azure-servicebus/README.md",
+  "ChangeLogPath": "",
+  "Group": "com.microsoft.azure",
+  "SdkType": "client",
+  "IsNewSdk": false,
+  "ArtifactName": "azure-servicebus",
+  "ReleaseStatus": null,
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "triggeringPaths": [
+      "/sdk/servicebus/ci.data.yml"
+    ],
+    "safeName": "azuremicrosoftservicebus",
+    "name": "azure-servicebus",
+    "groupId": "com.microsoft.azure"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "1275146befb579bfa97318ac37822d6b7e4d63797262675cb2caee5761c36c8f",
+  "Namespaces": [
+    "com.microsoft.azure.servicebus",
+    "com.microsoft.azure.servicebus.amqp",
+    "com.microsoft.azure.servicebus.management",
+    "com.microsoft.azure.servicebus.primitives",
+    "com.microsoft.azure.servicebus.rules",
+    "com.microsoft.azure.servicebus.security"
+  ]
+}
