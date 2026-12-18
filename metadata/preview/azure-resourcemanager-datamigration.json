@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-datamigration",
-  "Version": "1.1.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.3.0-alpha.20261217.1",
+  "DevVersion": "1.3.0-alpha.20261217.1",
   "DirectoryPath": "sdk/datamigration/azure-resourcemanager-datamigration",
   "ServiceDirectory": "datamigration",
   "ReadMePath": "sdk/datamigration/azure-resourcemanager-datamigration/README.md",
@@ -10,20 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-datamigration",
-  "ReleaseStatus": "2025-07-28",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
+    "name": "azure-resourcemanager-datamigration",
     "triggeringPaths": [
       "/sdk/datamigration/ci.yml"
     ],
-    "groupId": "com.azure.resourcemanager",
-    "name": "azure-resourcemanager-datamigration",
-    "safeName": "azureresourcemanagerdatamigration"
+    "safeName": "azureresourcemanagerdatamigration",
+    "groupId": "com.azure.resourcemanager"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
+  "SpecProjectPath": null,
+  "ApiHash": "5f40788419b63f8067a6477d1efb8f98d826c869cb7be7042971f553b19b6ff5",
   "Namespaces": [
     "com.azure.resourcemanager.datamigration",
     "com.azure.resourcemanager.datamigration.fluent",
