@@ -1,0 +1,35 @@
+{
+  "Name": "azure-resourcemanager-resourcemover",
+  "Version": "1.3.0-alpha.20261218.1",
+  "DevVersion": "1.3.0-alpha.20261218.1",
+  "DirectoryPath": "sdk/resourcemover/azure-resourcemanager-resourcemover",
+  "ServiceDirectory": "resourcemover",
+  "ReadMePath": "sdk/resourcemover/azure-resourcemanager-resourcemover/README.md",
+  "ChangeLogPath": "sdk/resourcemover/azure-resourcemanager-resourcemover/CHANGELOG.md",
+  "Group": "com.azure.resourcemanager",
+  "SdkType": "mgmt",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-resourcemanager-resourcemover",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "triggeringPaths": [
+      "/sdk/resourcemover/ci.yml"
+    ],
+    "groupId": "com.azure.resourcemanager",
+    "safeName": "azureresourcemanagerresourcemover",
+    "name": "azure-resourcemanager-resourcemover"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "6e9e47b91034857bb6c9b8bbb217f619265fcf912fa8e277490b43520b0ecfc8",
+  "Namespaces": [
+    "com.azure.resourcemanager.resourcemover",
+    "com.azure.resourcemanager.resourcemover.fluent",
+    "com.azure.resourcemanager.resourcemover.fluent.models",
+    "com.azure.resourcemanager.resourcemover.models"
+  ]
+}
