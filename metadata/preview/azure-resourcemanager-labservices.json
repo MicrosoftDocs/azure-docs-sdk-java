@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-labservices",
-  "Version": "1.0.0-beta.4",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261221.1",
+  "DevVersion": "1.1.0-alpha.20261221.1",
   "DirectoryPath": "sdk/labservices/azure-resourcemanager-labservices",
   "ServiceDirectory": "labservices",
   "ReadMePath": "sdk/labservices/azure-resourcemanager-labservices/README.md",
@@ -10,9 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-labservices",
-  "ReleaseStatus": "2024-10-10",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "name": "azure-resourcemanager-labservices",
+    "groupId": "com.azure.resourcemanager",
+    "safeName": "azureresourcemanagerlabservices",
+    "triggeringPaths": [
+      "/sdk/labservices/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "d7dfbba83761a1649ebcb59f9849cf957def977c45f4291f7ddd0e909a6ba42d",
   "Namespaces": [
     "com.azure.resourcemanager.labservices",
     "com.azure.resourcemanager.labservices.fluent",
