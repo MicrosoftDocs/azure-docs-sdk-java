@@ -1,7 +1,7 @@
 {
   "Name": "azure-storage-common",
-  "Version": "12.37.0-beta.1",
-  "DevVersion": null,
+  "Version": "12.37.0-alpha.20261221.1",
+  "DevVersion": "12.37.0-alpha.20261221.1",
   "DirectoryPath": "sdk/storage/azure-storage-common",
   "ServiceDirectory": "storage",
   "ReadMePath": "sdk/storage/azure-storage-common/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-storage-common",
-  "ReleaseStatus": "2026-11-05",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-storage-perf",
@@ -18,25 +18,26 @@
   ],
   "ArtifactDetails": {
     "groupId": "com.azure",
-    "safeName": "azurestoragecommon",
+    "name": "azure-storage-common",
     "triggeringPaths": [
       "/sdk/storage/ci.yml"
     ],
-    "name": "azure-storage-common",
-    "releaseInBatch": "${{ parameters.release_azurestoragecommon }}"
+    "releaseInBatch": "${{ parameters.release_azurestoragecommon }}",
+    "safeName": "azurestoragecommon"
   },
   "CIParameters": {
     "CIMatrixConfigs": [
       {
-        "Path": "sdk/storage/platform-matrix-ci.json",
         "Name": "Storage_ci",
+        "GenerateVMJobs": true,
+        "Path": "sdk/storage/platform-matrix-ci.json",
         "NonSparseParameters": "Agent",
-        "Selection": "sparse",
-        "GenerateVMJobs": true
+        "Selection": "sparse"
       }
     ]
   },
   "SpecProjectPath": null,
+  "ApiHash": "fb7854efcdd8e8e714b912af8997a56703d5878b398a2cc42643bffcc3c9454f",
   "Namespaces": [
     "com.azure.storage.common",
     "com.azure.storage.common.policy",
