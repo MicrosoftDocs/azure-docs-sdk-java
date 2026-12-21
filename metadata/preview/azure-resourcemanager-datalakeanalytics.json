@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-datalakeanalytics",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261221.1",
+  "DevVersion": "1.1.0-alpha.20261221.1",
   "DirectoryPath": "sdk/datalakeanalytics/azure-resourcemanager-datalakeanalytics",
   "ServiceDirectory": "datalakeanalytics",
   "ReadMePath": "sdk/datalakeanalytics/azure-resourcemanager-datalakeanalytics/README.md",
@@ -10,14 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-datalakeanalytics",
-  "ReleaseStatus": "2024-10-17",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-resourcemanager-datalakeanalytics",
     "groupId": "com.azure.resourcemanager",
+    "triggeringPaths": [
+      "/sdk/datalakeanalytics/ci.yml"
+    ],
+    "name": "azure-resourcemanager-datalakeanalytics",
     "safeName": "azureresourcemanagerdatalakeanalytics"
   },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "ce7c629d3e23b2ea0f9f14a8d9eb99c1b1d70ef8abe4b7cd10cd2dc18ca0045a",
   "Namespaces": [
     "com.azure.resourcemanager.datalakeanalytics",
     "com.azure.resourcemanager.datalakeanalytics.fluent",
