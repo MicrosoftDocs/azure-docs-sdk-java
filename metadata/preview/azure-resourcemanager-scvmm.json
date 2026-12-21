@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-scvmm",
-  "Version": "1.0.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261221.1",
+  "DevVersion": "1.1.0-alpha.20261221.1",
   "DirectoryPath": "sdk/scvmm/azure-resourcemanager-scvmm",
   "ServiceDirectory": "scvmm",
   "ReadMePath": "sdk/scvmm/azure-resourcemanager-scvmm/README.md",
@@ -10,7 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-scvmm",
-  "ReleaseStatus": "2022-05-09",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "name": "azure-resourcemanager-scvmm",
+    "triggeringPaths": [
+      "/sdk/scvmm/ci.yml"
+    ],
+    "safeName": "azureresourcemanagerscvmm",
+    "groupId": "com.azure.resourcemanager"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "dccf59dc3856be2b789f6122bcb8df62513bcac0af5d519a26107ebdd3cb8cec",
   "Namespaces": [
     "com.azure.resourcemanager.scvmm",
     "com.azure.resourcemanager.scvmm.fluent",
