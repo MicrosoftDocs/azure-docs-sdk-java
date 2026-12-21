@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-peering",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261221.1",
+  "DevVersion": "1.1.0-alpha.20261221.1",
   "DirectoryPath": "sdk/peering/azure-resourcemanager-peering",
   "ServiceDirectory": "peering",
   "ReadMePath": "sdk/peering/azure-resourcemanager-peering/README.md",
@@ -10,14 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-peering",
-  "ReleaseStatus": "2024-10-17",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
+    "safeName": "azureresourcemanagerpeering",
     "name": "azure-resourcemanager-peering",
-    "groupId": "com.azure.resourcemanager",
-    "safeName": "azureresourcemanagerpeering"
+    "triggeringPaths": [
+      "/sdk/peering/ci.yml"
+    ],
+    "groupId": "com.azure.resourcemanager"
   },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "159deea894058b674b130843f088ecc2109b34cf8a7a4e74ac022564a80d26ba",
   "Namespaces": [
     "com.azure.resourcemanager.peering",
     "com.azure.resourcemanager.peering.fluent",
