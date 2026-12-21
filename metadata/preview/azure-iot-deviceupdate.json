@@ -1,0 +1,33 @@
+{
+  "Name": "azure-iot-deviceupdate",
+  "Version": "1.3.0-alpha.20261221.1",
+  "DevVersion": "1.3.0-alpha.20261221.1",
+  "DirectoryPath": "sdk/deviceupdate/azure-iot-deviceupdate",
+  "ServiceDirectory": "deviceupdate",
+  "ReadMePath": "sdk/deviceupdate/azure-iot-deviceupdate/README.md",
+  "ChangeLogPath": "sdk/deviceupdate/azure-iot-deviceupdate/CHANGELOG.md",
+  "Group": "com.azure",
+  "SdkType": "client",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-iot-deviceupdate",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "releaseInBatch": "${{ parameters.release_azureiotdeviceupdate }}",
+    "safeName": "azureiotdeviceupdate",
+    "groupId": "com.azure",
+    "name": "azure-iot-deviceupdate",
+    "triggeringPaths": [
+      "/sdk/deviceupdate/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/deviceupdate/data-plane/duiothub",
+  "ApiHash": "d712d6f7f0059d197e7bba46b38c867721c5798ac7e824182418c318b8d766a9",
+  "Namespaces": [
+    "com.azure.iot.deviceupdate"
+  ]
+}
