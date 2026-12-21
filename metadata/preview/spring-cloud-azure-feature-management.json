@@ -1,7 +1,7 @@
 {
   "Name": "spring-cloud-azure-feature-management",
-  "Version": "7.0.0-beta.1",
-  "DevVersion": null,
+  "Version": "7.6.0-alpha.20261220.1",
+  "DevVersion": "7.6.0-alpha.20261220.1",
   "DirectoryPath": "sdk/spring/spring-cloud-azure-feature-management",
   "ServiceDirectory": "spring",
   "ReadMePath": "sdk/spring/spring-cloud-azure-feature-management/README.md",
@@ -10,25 +10,26 @@
   "SdkType": "spring",
   "IsNewSdk": true,
   "ArtifactName": "spring-cloud-azure-feature-management",
-  "ReleaseStatus": "2025-12-23",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "skipPublishDocMs": false,
     "skipVerifyChangeLog": true,
-    "skipPublishDocGithubIo": false,
-    "name": "spring-cloud-azure-feature-management",
+    "groupId": "com.azure.spring",
+    "skipPublishDocMs": false,
     "releaseInBatch": "${{ parameters.release_springcloudazurefeaturemanagement }}",
     "triggeringPaths": [
       "/sdk/spring/ci.yml"
     ],
-    "safeName": "springcloudazurefeaturemanagement",
-    "groupId": "com.azure.spring"
+    "name": "spring-cloud-azure-feature-management",
+    "skipPublishDocGithubIo": false,
+    "safeName": "springcloudazurefeaturemanagement"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": null,
+  "ApiHash": "0dce7848bdec0c72b889c14d878936837f3b88f2ff28f566a013c9e9ec8111d9",
   "Namespaces": [
     "com.azure.spring.cloud.feature.management",
     "com.azure.spring.cloud.feature.management.filters",
