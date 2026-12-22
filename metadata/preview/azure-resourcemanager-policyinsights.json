@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-policyinsights",
-  "Version": "1.1.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261222.1",
+  "DevVersion": "1.1.0-alpha.20261222.1",
   "DirectoryPath": "sdk/policyinsights/azure-resourcemanager-policyinsights",
   "ServiceDirectory": "policyinsights",
   "ReadMePath": "sdk/policyinsights/azure-resourcemanager-policyinsights/README.md",
@@ -10,20 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-policyinsights",
-  "ReleaseStatus": "2025-07-29",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
     "groupId": "com.azure.resourcemanager",
+    "safeName": "azureresourcemanagerpolicyinsights",
     "name": "azure-resourcemanager-policyinsights",
     "triggeringPaths": [
       "/sdk/policyinsights/ci.yml"
-    ],
-    "safeName": "azureresourcemanagerpolicyinsights"
+    ]
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
+  "SpecProjectPath": null,
+  "ApiHash": "532cffea3d2df12e4f199a3f10fd2e2a4601fd34bb55a28c1a0661900e0f04a7",
   "Namespaces": [
     "com.azure.resourcemanager.policyinsights",
     "com.azure.resourcemanager.policyinsights.fluent",
