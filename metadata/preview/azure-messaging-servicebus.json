@@ -1,7 +1,7 @@
 {
   "Name": "azure-messaging-servicebus",
-  "Version": "7.18.0-beta.3",
-  "DevVersion": null,
+  "Version": "7.20.0-alpha.20261222.1",
+  "DevVersion": "7.20.0-alpha.20261222.1",
   "DirectoryPath": "sdk/servicebus/azure-messaging-servicebus",
   "ServiceDirectory": "servicebus",
   "ReadMePath": "sdk/servicebus/azure-messaging-servicebus/README.md",
@@ -10,17 +10,17 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-messaging-servicebus",
-  "ReleaseStatus": "2026-08-21",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-messaging-servicebus-track2-perf",
     "com.azure:perf-test-core"
   ],
   "ArtifactDetails": {
-    "groupId": "com.azure",
     "triggeringPaths": [
       "/sdk/servicebus/ci.yml"
     ],
+    "groupId": "com.azure",
     "name": "azure-messaging-servicebus",
     "safeName": "azuremessagingservicebus"
   },
@@ -28,6 +28,7 @@
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": null,
+  "ApiHash": "50d20f10e883a284f5dfcf99ef4184ef6832836d18ce2817f8455e76b1b5e94f",
   "Namespaces": [
     "com.azure.messaging.servicebus",
     "com.azure.messaging.servicebus.administration",
