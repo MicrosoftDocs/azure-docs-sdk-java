@@ -1,7 +1,7 @@
 {
   "Name": "azure-communication-email",
-  "Version": "1.2.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.3.0-alpha.20261221.1",
+  "DevVersion": "1.3.0-alpha.20261221.1",
   "DirectoryPath": "sdk/communication/azure-communication-email",
   "ServiceDirectory": "communication/azure-communication-email",
   "ReadMePath": "sdk/communication/azure-communication-email/README.md",
@@ -10,20 +10,22 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-communication-email",
-  "ReleaseStatus": "2025-07-16",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
+    "groupId": "com.azure",
     "triggeringPaths": [
       "/sdk/communication/azure-communication-email/ci.yml"
     ],
-    "groupId": "com.azure",
-    "safeName": "azurecommunicationemail",
-    "name": "azure-communication-email"
+    "name": "azure-communication-email",
+    "safeName": "azurecommunicationemail"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
+  "SpecProjectPath": null,
+  "ApiHash": "91f54ec08f1d289321e2a8d7b58a309f33a668eac985e740ad67b89b0e1d9cc2",
   "Namespaces": [
     "com.azure.communication.email",
     "com.azure.communication.email.models"
