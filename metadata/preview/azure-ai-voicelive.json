@@ -1,7 +1,7 @@
 {
   "Name": "azure-ai-voicelive",
-  "Version": "1.1.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.2.0-alpha.20261222.1",
+  "DevVersion": "1.2.0-alpha.20261222.1",
   "DirectoryPath": "sdk/voicelive/azure-ai-voicelive",
   "ServiceDirectory": "voicelive",
   "ReadMePath": "sdk/voicelive/azure-ai-voicelive/README.md",
@@ -10,22 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-ai-voicelive",
-  "ReleaseStatus": "2026-06-02",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "safeName": "azureaivoicelive",
     "name": "azure-ai-voicelive",
+    "safeName": "azureaivoicelive",
+    "groupId": "com.azure",
     "releaseInBatch": "${{ parameters.release_azureaivoicelive }}",
     "triggeringPaths": [
       "/sdk/voicelive/ci.yml"
-    ],
-    "groupId": "com.azure"
+    ]
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/ai/data-plane/VoiceLive",
+  "ApiHash": "ff07265f3d902dc99c70520b1498d0421c724fb0c428f96009633c5691537d9c",
   "Namespaces": [
     "com.azure.ai.voicelive",
     "com.azure.ai.voicelive.models"
