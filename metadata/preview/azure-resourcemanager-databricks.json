@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-databricks",
-  "Version": "1.0.0-beta.5",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261222.1",
+  "DevVersion": "1.1.0-alpha.20261222.1",
   "DirectoryPath": "sdk/databricks/azure-resourcemanager-databricks",
   "ServiceDirectory": "databricks",
   "ReadMePath": "sdk/databricks/azure-resourcemanager-databricks/README.md",
@@ -10,14 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-databricks",
-  "ReleaseStatus": "2024-10-28",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
+    "safeName": "azureresourcemanagerdatabricks",
     "name": "azure-resourcemanager-databricks",
     "groupId": "com.azure.resourcemanager",
-    "safeName": "azureresourcemanagerdatabricks"
+    "triggeringPaths": [
+      "/sdk/databricks/ci.yml"
+    ]
   },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/databricks/resource-manager/Microsoft.Databricks/Databricks",
+  "ApiHash": "1b994ce0fe22e99151e3cece32e733351cde8e91d8d2bd2a30303037cc66691b",
   "Namespaces": [
     "com.azure.resourcemanager.databricks",
     "com.azure.resourcemanager.databricks.fluent",
