@@ -1,7 +1,7 @@
 {
   "Name": "azure-messaging-eventhubs-checkpointstore-jedis",
-  "Version": "1.0.0-beta.4",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261222.1",
+  "DevVersion": "1.0.0-alpha.20261222.1",
   "DirectoryPath": "sdk/eventhubs/azure-messaging-eventhubs-checkpointstore-jedis",
   "ServiceDirectory": "eventhubs",
   "ReadMePath": "sdk/eventhubs/azure-messaging-eventhubs-checkpointstore-jedis/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-messaging-eventhubs-checkpointstore-jedis",
-  "ReleaseStatus": "2025-07-24",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-messaging-eventhubs-track2-perf",
@@ -20,14 +20,16 @@
     "triggeringPaths": [
       "/sdk/eventhubs/ci.yml"
     ],
-    "safeName": "azuremessagingeventhubscheckpointstorejedis",
     "name": "azure-messaging-eventhubs-checkpointstore-jedis",
     "groupId": "com.azure",
+    "safeName": "azuremessagingeventhubscheckpointstorejedis",
     "releaseInBatch": "${{ parameters.release_azuremessagingeventhubscheckpointstorejedis }}"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
+  "SpecProjectPath": null,
+  "ApiHash": "2d5c43504831cb485642f0aa0efacd63aa29e0aaedc1febf6172f70c075384e2",
   "Namespaces": [
     "com.azure.messaging.eventhubs.checkpointstore.jedis"
   ]
