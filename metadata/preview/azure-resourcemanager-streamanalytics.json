@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-streamanalytics",
-  "Version": "1.0.0-beta.4",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261222.1",
+  "DevVersion": "1.1.0-alpha.20261222.1",
   "DirectoryPath": "sdk/streamanalytics/azure-resourcemanager-streamanalytics",
   "ServiceDirectory": "streamanalytics",
   "ReadMePath": "sdk/streamanalytics/azure-resourcemanager-streamanalytics/README.md",
@@ -10,19 +10,27 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-streamanalytics",
-  "ReleaseStatus": "2024-10-31",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
+    "triggeringPaths": [
+      "/sdk/streamanalytics/ci.yml"
+    ],
+    "safeName": "azureresourcemanagerstreamanalytics",
     "name": "azure-resourcemanager-streamanalytics",
-    "groupId": "com.azure.resourcemanager",
-    "safeName": "azureresourcemanagerstreamanalytics"
+    "groupId": "com.azure.resourcemanager"
   },
-  "CIMatrixConfigs": [],
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "0a3a007784f6a5da6c06b07d7a33ca93b0b5ba28adbc401cab7cb65584aadef1",
   "Namespaces": [
     "com.azure.resourcemanager.streamanalytics",
     "com.azure.resourcemanager.streamanalytics.fluent",
     "com.azure.resourcemanager.streamanalytics.fluent.models",
     "com.azure.resourcemanager.streamanalytics.models"
-  ]
+  ],
+  "CIMatrixConfigs": []
 }
