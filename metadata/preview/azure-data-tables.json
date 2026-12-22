@@ -1,7 +1,7 @@
 {
   "Name": "azure-data-tables",
-  "Version": "12.4.0-beta.1",
-  "DevVersion": null,
+  "Version": "12.7.0-alpha.20261222.1",
+  "DevVersion": "12.7.0-alpha.20261222.1",
   "DirectoryPath": "sdk/tables/azure-data-tables",
   "ServiceDirectory": "tables",
   "ReadMePath": "sdk/tables/azure-data-tables/README.md",
@@ -10,7 +10,25 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-data-tables",
-  "ReleaseStatus": "2024-03-13",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": [
+    "com.azure:azure-data-tables-perf",
+    "com.azure:perf-test-core"
+  ],
+  "ArtifactDetails": {
+    "groupId": "com.azure",
+    "name": "azure-data-tables",
+    "safeName": "azuredatatables",
+    "triggeringPaths": [
+      "/sdk/tables/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "543f0eba1e26243f410d26e49a04118ea95fc51720c11bac601ff82e5f343c41",
   "Namespaces": [
     "com.azure.data.tables",
     "com.azure.data.tables.models",
