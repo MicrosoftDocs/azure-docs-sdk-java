@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-datalakestore",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261222.1",
+  "DevVersion": "1.1.0-alpha.20261222.1",
   "DirectoryPath": "sdk/datalakestore/azure-resourcemanager-datalakestore",
   "ServiceDirectory": "datalakestore",
   "ReadMePath": "sdk/datalakestore/azure-resourcemanager-datalakestore/README.md",
@@ -10,14 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-datalakestore",
-  "ReleaseStatus": "2024-10-17",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-resourcemanager-datalakestore",
     "groupId": "com.azure.resourcemanager",
+    "triggeringPaths": [
+      "/sdk/datalakestore/ci.yml"
+    ],
+    "name": "azure-resourcemanager-datalakestore",
     "safeName": "azureresourcemanagerdatalakestore"
   },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "b1dc165844f80f791cd66e0d09250eec72b84a5cc7ecc9e9adb713513137936a",
   "Namespaces": [
     "com.azure.resourcemanager.datalakestore",
     "com.azure.resourcemanager.datalakestore.fluent",
