@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-hybridnetwork",
-  "Version": "1.0.0-beta.2",
-  "DevVersion": null,
+  "Version": "1.2.0-alpha.20261223.1",
+  "DevVersion": "1.2.0-alpha.20261223.1",
   "DirectoryPath": "sdk/hybridnetwork/azure-resourcemanager-hybridnetwork",
   "ServiceDirectory": "hybridnetwork",
   "ReadMePath": "sdk/hybridnetwork/azure-resourcemanager-hybridnetwork/README.md",
@@ -10,7 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-hybridnetwork",
-  "ReleaseStatus": "2022-09-30",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "triggeringPaths": [
+      "/sdk/hybridnetwork/ci.yml"
+    ],
+    "groupId": "com.azure.resourcemanager",
+    "safeName": "azureresourcemanagerhybridnetwork",
+    "name": "azure-resourcemanager-hybridnetwork"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "4d3aeae8cd77174d98a3db4fd8df6c1f8a111a1d136d4f5106e0791b1d8f38cc",
   "Namespaces": [
     "com.azure.resourcemanager.hybridnetwork",
     "com.azure.resourcemanager.hybridnetwork.fluent",
