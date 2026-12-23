@@ -1,7 +1,7 @@
 {
   "Name": "azure-health-insights-radiologyinsights",
-  "Version": "1.0.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.3.0-alpha.20261223.1",
+  "DevVersion": "1.3.0-alpha.20261223.1",
   "DirectoryPath": "sdk/healthinsights/azure-health-insights-radiologyinsights",
   "ServiceDirectory": "healthinsights",
   "ReadMePath": "sdk/healthinsights/azure-health-insights-radiologyinsights/README.md",
@@ -10,7 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-health-insights-radiologyinsights",
-  "ReleaseStatus": "2024-02-15",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "triggeringPaths": [
+      "/sdk/healthinsights/ci.yml"
+    ],
+    "name": "azure-health-insights-radiologyinsights",
+    "safeName": "azurehealthinsightsradiologyinsights",
+    "groupId": "com.azure",
+    "releaseInBatch": "${{ parameters.release_azurehealthinsightsradiologyinsights }}"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/ai/data-plane/HealthInsights/RadiologyInsights",
+  "ApiHash": "a8dc73e8a729ea02606d5f421210ec6e9bdf0c14d68e0c0a5c42acbcf6df4b4e",
   "Namespaces": [
     "com.azure.health.insights.radiologyinsights",
     "com.azure.health.insights.radiologyinsights.models"
