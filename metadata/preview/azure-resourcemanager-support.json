@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-support",
-  "Version": "1.0.0-beta.4",
-  "DevVersion": null,
+  "Version": "1.2.0-alpha.20261223.1",
+  "DevVersion": "1.2.0-alpha.20261223.1",
   "DirectoryPath": "sdk/support/azure-resourcemanager-support",
   "ServiceDirectory": "support",
   "ReadMePath": "sdk/support/azure-resourcemanager-support/README.md",
@@ -10,7 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-support",
-  "ReleaseStatus": "2024-03-20",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "name": "azure-resourcemanager-support",
+    "groupId": "com.azure.resourcemanager",
+    "triggeringPaths": [
+      "/sdk/support/ci.yml"
+    ],
+    "safeName": "azureresourcemanagersupport"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "c5edc405c05d1c4b8106d2407b3e74e40eaa2d99f9e99590dacd305d6a883d8e",
   "Namespaces": [
     "com.azure.resourcemanager.support",
     "com.azure.resourcemanager.support.fluent",
