@@ -1,7 +1,7 @@
 {
   "Name": "azure-cosmos-test",
-  "Version": "1.0.0-beta.21",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261222.1",
+  "DevVersion": "1.0.0-alpha.20261222.1",
   "DirectoryPath": "sdk/cosmos/azure-cosmos-test",
   "ServiceDirectory": "cosmos",
   "ReadMePath": "sdk/cosmos/azure-cosmos-test/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-cosmos-test",
-  "ReleaseStatus": "2026-09-22",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-cosmos-tests",
@@ -23,15 +23,16 @@
     "triggeringPaths": [
       "/sdk/cosmos/ci.yml"
     ],
-    "name": "azure-cosmos-test",
-    "groupId": "com.azure",
+    "safeName": "azurecosmostest",
     "releaseInBatch": "${{ parameters.release_azurecosmostest }}",
-    "safeName": "azurecosmostest"
+    "groupId": "com.azure",
+    "name": "azure-cosmos-test"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": null,
+  "ApiHash": "79e8b5959f35fbd8a365066c9ef4dc7c1ef5a62d24b5a75ac270d9cee8e3225a",
   "Namespaces": [
     "com.azure.cosmos.test.faultinjection"
   ],
