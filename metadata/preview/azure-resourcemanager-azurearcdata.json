@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-azurearcdata",
-  "Version": "1.0.0-beta.4",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261223.1",
+  "DevVersion": "1.1.0-alpha.20261223.1",
   "DirectoryPath": "sdk/azurearcdata/azure-resourcemanager-azurearcdata",
   "ServiceDirectory": "azurearcdata",
   "ReadMePath": "sdk/azurearcdata/azure-resourcemanager-azurearcdata/README.md",
@@ -10,14 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-azurearcdata",
-  "ReleaseStatus": "2024-10-14",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
     "name": "azure-resourcemanager-azurearcdata",
+    "triggeringPaths": [
+      "/sdk/azurearcdata/ci.yml"
+    ],
     "groupId": "com.azure.resourcemanager",
     "safeName": "azureresourcemanagerazurearcdata"
   },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "24f198986ad4b6106e2618b2d3827edc2476c7345b4286a035b598675e92b9f4",
   "Namespaces": [
     "com.azure.resourcemanager.azurearcdata",
     "com.azure.resourcemanager.azurearcdata.fluent",
