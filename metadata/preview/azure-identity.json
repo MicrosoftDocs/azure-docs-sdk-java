@@ -1,7 +1,7 @@
 {
   "Name": "azure-identity",
-  "Version": "1.19.0-beta.2",
-  "DevVersion": null,
+  "Version": "1.20.0-alpha.20261223.1",
+  "DevVersion": "1.20.0-alpha.20261223.1",
   "DirectoryPath": "sdk/identity/azure-identity",
   "ServiceDirectory": "identity",
   "ReadMePath": "sdk/identity/azure-identity/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-identity",
-  "ReleaseStatus": "2026-02-25",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-identity-broker-samples",
@@ -18,18 +18,19 @@
     "com.azure:perf-test-core"
   ],
   "ArtifactDetails": {
-    "safeName": "azureidentity",
     "groupId": "com.azure",
-    "name": "azure-identity",
+    "safeName": "azureidentity",
     "triggeringPaths": [
       "/sdk/identity/ci.yml"
     ],
+    "name": "azure-identity",
     "releaseInBatch": "${{ parameters.release_azureidentity }}"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": null,
+  "ApiHash": "8b8f5fe9f18e20a1ec07f7c7e921d04b5a5ed2e6cbed66b8e110e56bf5175fa6",
   "Namespaces": [
     "com.azure.identity"
   ]
