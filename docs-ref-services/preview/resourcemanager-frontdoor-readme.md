@@ -1,17 +1,17 @@
 ---
-title: Azure Resource Manager FrontDoor client library for Java
+title: Azure Resource Manager Front Door client library for Java
 keywords: Azure, java, SDK, API, azure-resourcemanager-frontdoor, frontdoor
-ms.date: 05/22/2023
+ms.date: 12/23/2026
 ms.topic: reference
 ms.devlang: java
 ms.service: frontdoor
 ---
-# Azure Resource Manager FrontDoor client library for Java - version 1.0.0-beta.3 
+# Azure Resource Manager Front Door client library for Java - version 1.3.0-alpha.20261223.1 
 
 
-Azure Resource Manager FrontDoor client library for Java.
+Azure Resource Manager Front Door client library for Java.
 
-This package contains Microsoft Azure SDK for FrontDoor Management SDK. FrontDoor Client. Package tag package-2022-05. For documentation on how to use this package, please see [Azure Management Libraries for Java](https://aka.ms/azsdk/java/mgmt).
+This package contains Microsoft Azure SDK for Front Door Management SDK. APIs to manage web application firewall rules. Package api-version 2026-04-01. For documentation on how to use this package, please see [Azure Management Libraries for Java](https://aka.ms/azsdk/java/mgmt).
 
 ## We'd love to hear your feedback
 
@@ -41,7 +41,7 @@ Various documentation is available to help you get started
 <dependency>
     <groupId>com.azure.resourcemanager</groupId>
     <artifactId>azure-resourcemanager-frontdoor</artifactId>
-    <version>1.0.0-beta.3</version>
+    <version>1.2.0</version>
 </dependency>
 ```
 [//]: # ({x-version-update-end})
@@ -54,18 +54,14 @@ Azure Management Libraries require a `TokenCredential` implementation for authen
 
 ### Authentication
 
-By default, Azure Active Directory token authentication depends on correct configuration of the following environment variables.
+Microsoft Entra ID token authentication relies on the [credential class][azure_identity_credentials] from [Azure Identity][azure_identity] package.
 
-- `AZURE_CLIENT_ID` for Azure client ID.
-- `AZURE_TENANT_ID` for Azure tenant ID.
-- `AZURE_CLIENT_SECRET` or `AZURE_CLIENT_CERTIFICATE_PATH` for client secret or client certificate.
+Azure subscription ID can be configured via `AZURE_SUBSCRIPTION_ID` environment variable.
 
-In addition, Azure subscription ID can be configured via `AZURE_SUBSCRIPTION_ID` environment variable.
-
-With above configuration, `azure` client can be authenticated using the following code:
+Assuming the use of the `DefaultAzureCredential` credential class, the client can be authenticated using the following code:
 
 ```java
-AzureProfile profile = new AzureProfile(AzureEnvironment.AZURE);
+AzureProfile profile = new AzureProfile(AzureCloud.AZURE_PUBLIC_CLOUD);
 TokenCredential credential = new DefaultAzureCredentialBuilder()
     .authorityHost(profile.getEnvironment().getActiveDirectoryEndpoint())
     .build();
@@ -73,7 +69,7 @@ FrontDoorManager manager = FrontDoorManager
     .authenticate(credential, profile);
 ```
 
-The sample code assumes global Azure. Please change `AzureEnvironment.AZURE` variable if otherwise.
+The sample code assumes global Azure. Please change the `AzureCloud.AZURE_PUBLIC_CLOUD` variable if otherwise.
 
 See [Authentication][authenticate] for more options.
 
@@ -83,78 +79,7 @@ See [API design][design] for general introduction on design and key concepts on 
 
 ## Examples
 
-```java
-StorageAccount storageAccount = storageManager.storageAccounts()
-    .define(saName)
-    .withRegion(REGION)
-    .withExistingResourceGroup(resourceGroupName)
-    .create();
-
-String backendAddress = fdName + ".blob.core.windows.net";
-String frontendName = "frontend1";
-String loadBalancingName = "loadbalancing1";
-String healthProbeName = "healthprobe1";
-String routingRuleName = "rule1";
-String backendPoolName = "backend1";
-subscriptionId = ResourceId.fromString(storageAccount.id()).subscriptionId();
-String frontendEndpointsId = getResourceId("frontendEndpoints", frontendName);
-String loadBalancingSettingsId = getResourceId("loadBalancingSettings", loadBalancingName);
-String healthProbeSettingsId = getResourceId("healthProbeSettings", healthProbeName);
-String backendPoolsId = getResourceId("backendPools", backendPoolName);
-
-FrontDoor frontDoor = manager.frontDoors().define(fdName)
-    .withRegion("global")
-    .withExistingResourceGroup(resourceGroupName)
-    .withFrontendEndpoints(Collections.singletonList(
-        new FrontendEndpointInner()
-            .withName(frontendName)
-            .withHostname(fdName + ".azurefd.net")
-            .withSessionAffinityEnabledState(SessionAffinityEnabledState.DISABLED)
-    ))
-    .withBackendPools(Collections.singletonList(
-        new BackendPool().withName(backendPoolName).withBackends(Collections.singletonList(
-                new Backend()
-                    .withAddress(backendAddress)
-                    .withEnabledState(BackendEnabledState.ENABLED)
-                    .withBackendHostHeader(backendAddress)
-                    .withHttpPort(80)
-                    .withHttpsPort(443)
-                    .withPriority(1)
-                    .withWeight(50)
-            ))
-            .withLoadBalancingSettings(new SubResource().withId(loadBalancingSettingsId))
-            .withHealthProbeSettings(new SubResource().withId(healthProbeSettingsId))
-    ))
-    .withLoadBalancingSettings(Collections.singletonList(
-        new LoadBalancingSettingsModel()
-            .withName(loadBalancingName)
-            .withSampleSize(4)
-            .withSuccessfulSamplesRequired(2)
-            .withAdditionalLatencyMilliseconds(0)
-    ))
-    .withHealthProbeSettings(Collections.singletonList(
-        new HealthProbeSettingsModel()
-            .withName(healthProbeName)
-            .withEnabledState(HealthProbeEnabled.ENABLED)
-            .withPath("/")
-            .withProtocol(FrontDoorProtocol.HTTPS)
-            .withHealthProbeMethod(FrontDoorHealthProbeMethod.HEAD)
-            .withIntervalInSeconds(30)
-    ))
-    .withRoutingRules(Collections.singletonList(
-        new RoutingRule()
-            .withName(routingRuleName)
-            .withEnabledState(RoutingRuleEnabledState.ENABLED)
-            .withFrontendEndpoints(Collections.singletonList(new SubResource().withId(frontendEndpointsId)))
-            .withAcceptedProtocols(Arrays.asList(FrontDoorProtocol.HTTP, FrontDoorProtocol.HTTPS))
-            .withPatternsToMatch(Collections.singletonList("/*"))
-            .withRouteConfiguration(new ForwardingConfiguration()
-                .withForwardingProtocol(FrontDoorForwardingProtocol.HTTPS_ONLY)
-                .withBackendPool(new SubResource().withId(backendPoolsId)))
-    ))
-    .create();
-```
-[Code snippets and samples](https://github.com/Azure/azure-sdk-for-java/blob/azure-resourcemanager-frontdoor_1.0.0-beta.3/sdk/frontdoor/azure-resourcemanager-frontdoor/SAMPLE.md)
+[Code snippets and samples](https://github.com/Azure/azure-sdk-for-java/blob/main/sdk/frontdoor/azure-resourcemanager-frontdoor/SAMPLE.md)
 
 
 ## Troubleshooting
@@ -174,13 +99,14 @@ This project has adopted the [Microsoft Open Source Code of Conduct][coc]. For m
 <!-- LINKS -->
 [survey]: https://microsoft.qualtrics.com/jfe/form/SV_ehN0lIk2FKEBkwd?Q_CHL=DOCS
 [docs]: https://azure.github.io/azure-sdk-for-java/
-[jdk]: /java/azure/jdk/
+[jdk]: https://learn.microsoft.com/azure/developer/java/fundamentals/
 [azure_subscription]: https://azure.microsoft.com/free/
-[azure_identity]: https://github.com/Azure/azure-sdk-for-java/blob/azure-resourcemanager-frontdoor_1.0.0-beta.3/sdk/identity/azure-identity
-[azure_core_http_netty]: https://github.com/Azure/azure-sdk-for-java/blob/azure-resourcemanager-frontdoor_1.0.0-beta.3/sdk/core/azure-core-http-netty
-[authenticate]: https://github.com/Azure/azure-sdk-for-java/blob/azure-resourcemanager-frontdoor_1.0.0-beta.3/sdk/resourcemanager/docs/AUTH.md
-[design]: https://github.com/Azure/azure-sdk-for-java/blob/azure-resourcemanager-frontdoor_1.0.0-beta.3/sdk/resourcemanager/docs/DESIGN.md
-[cg]: https://github.com/Azure/azure-sdk-for-java/blob/azure-resourcemanager-frontdoor_1.0.0-beta.3/CONTRIBUTING.md
+[azure_identity]: https://github.com/Azure/azure-sdk-for-java/blob/main/sdk/identity/azure-identity
+[azure_identity_credentials]: https://github.com/Azure/azure-sdk-for-java/tree/main/sdk/identity/azure-identity#credentials
+[azure_core_http_netty]: https://github.com/Azure/azure-sdk-for-java/blob/main/sdk/core/azure-core-http-netty
+[authenticate]: https://github.com/Azure/azure-sdk-for-java/blob/main/sdk/resourcemanager/docs/AUTH.md
+[design]: https://github.com/Azure/azure-sdk-for-java/blob/main/sdk/resourcemanager/docs/DESIGN.md
+[cg]: https://github.com/Azure/azure-sdk-for-java/blob/main/CONTRIBUTING.md
 [coc]: https://opensource.microsoft.com/codeofconduct/
 [coc_faq]: https://opensource.microsoft.com/codeofconduct/faq/
 
