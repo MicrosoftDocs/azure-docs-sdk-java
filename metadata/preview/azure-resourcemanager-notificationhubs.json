@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-notificationhubs",
-  "Version": "1.0.0-beta.5",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261223.1",
+  "DevVersion": "1.1.0-alpha.20261223.1",
   "DirectoryPath": "sdk/notificationhubs/azure-resourcemanager-notificationhubs",
   "ServiceDirectory": "notificationhubs",
   "ReadMePath": "sdk/notificationhubs/azure-resourcemanager-notificationhubs/README.md",
@@ -10,19 +10,27 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-notificationhubs",
-  "ReleaseStatus": "2024-12-03",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-resourcemanager-notificationhubs",
+    "triggeringPaths": [
+      "/sdk/notificationhubs/ci.yml"
+    ],
     "groupId": "com.azure.resourcemanager",
-    "safeName": "azureresourcemanagernotificationhubs"
+    "safeName": "azureresourcemanagernotificationhubs",
+    "name": "azure-resourcemanager-notificationhubs"
   },
-  "CIMatrixConfigs": [],
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "07b48a175d129d27e11f14989d8f7748a903a9905187d01d16a5f85e5abe1895",
   "Namespaces": [
     "com.azure.resourcemanager.notificationhubs",
     "com.azure.resourcemanager.notificationhubs.fluent",
     "com.azure.resourcemanager.notificationhubs.fluent.models",
     "com.azure.resourcemanager.notificationhubs.models"
-  ]
+  ],
+  "CIMatrixConfigs": []
 }
