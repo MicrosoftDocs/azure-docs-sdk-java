@@ -1,0 +1,38 @@
+{
+  "Name": "azure-monitor-query-logs",
+  "Version": "1.2.0-alpha.20261222.1",
+  "DevVersion": "1.2.0-alpha.20261222.1",
+  "DirectoryPath": "sdk/monitor/azure-monitor-query-logs",
+  "ServiceDirectory": "monitor",
+  "ReadMePath": "sdk/monitor/azure-monitor-query-logs/README.md",
+  "ChangeLogPath": "sdk/monitor/azure-monitor-query-logs/CHANGELOG.md",
+  "Group": "com.azure",
+  "SdkType": "client",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-monitor-query-logs",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": [
+    "com.azure:azure-monitor-query-perf",
+    "com.azure:azure-monitor-ingestion-perf",
+    "com.azure:perf-test-core"
+  ],
+  "ArtifactDetails": {
+    "releaseInBatch": "${{ parameters.release_azuremonitorquerylogs }}",
+    "triggeringPaths": [
+      "/sdk/monitor/ci.yml"
+    ],
+    "name": "azure-monitor-query-logs",
+    "safeName": "azuremonitorquerylogs",
+    "groupId": "com.azure"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/monitor/Monitor.Query.Logs",
+  "ApiHash": "3f85ffa2a4290ae6ac56cdac6e5a20d58cdc3781119936524ae17692b5e4ec65",
+  "Namespaces": [
+    "com.azure.monitor.query.logs",
+    "com.azure.monitor.query.logs.models"
+  ]
+}
