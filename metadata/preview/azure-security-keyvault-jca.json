@@ -1,0 +1,36 @@
+{
+  "Name": "azure-security-keyvault-jca",
+  "Version": "2.15.0-alpha.20261224.1",
+  "DevVersion": "2.15.0-alpha.20261224.1",
+  "DirectoryPath": "sdk/keyvault/azure-security-keyvault-jca",
+  "ServiceDirectory": "keyvault",
+  "ReadMePath": "sdk/keyvault/azure-security-keyvault-jca/README.md",
+  "ChangeLogPath": "sdk/keyvault/azure-security-keyvault-jca/CHANGELOG.md",
+  "Group": "com.azure",
+  "SdkType": "client",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-security-keyvault-jca",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": [
+    "com.azure:azure-security-keyvault-perf",
+    "com.azure:perf-test-core"
+  ],
+  "ArtifactDetails": {
+    "groupId": "com.azure",
+    "releaseInBatch": "${{ parameters.release_azuresecuritykeyvaultjca }}",
+    "safeName": "azuresecuritykeyvaultjca",
+    "triggeringPaths": [
+      "/sdk/keyvault/ci.yml"
+    ],
+    "name": "azure-security-keyvault-jca"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "7cadc6a214dfb2379d0137239083b747d25a093965fecc5cdf7e6bff94717a90",
+  "Namespaces": [
+    "com.azure.security.keyvault.jca"
+  ]
+}
