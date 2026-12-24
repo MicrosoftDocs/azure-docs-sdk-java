@@ -1,7 +1,7 @@
 {
   "Name": "azure-storage-blob",
-  "Version": "12.38.0-beta.1",
-  "DevVersion": null,
+  "Version": "12.38.0-alpha.20261224.1",
+  "DevVersion": "12.38.0-alpha.20261224.1",
   "DirectoryPath": "sdk/storage/azure-storage-blob",
   "ServiceDirectory": "storage",
   "ReadMePath": "sdk/storage/azure-storage-blob/README.md",
@@ -10,19 +10,19 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-storage-blob",
-  "ReleaseStatus": "2026-11-05",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-storage-perf",
     "com.azure:perf-test-core"
   ],
   "ArtifactDetails": {
-    "groupId": "com.azure",
+    "name": "azure-storage-blob",
     "safeName": "azurestorageblob",
     "triggeringPaths": [
       "/sdk/storage/ci.yml"
     ],
-    "name": "azure-storage-blob",
+    "groupId": "com.azure",
     "releaseInBatch": "${{ parameters.release_azurestorageblob }}"
   },
   "CIParameters": {
@@ -30,13 +30,14 @@
       {
         "Path": "sdk/storage/platform-matrix-ci.json",
         "Name": "Storage_ci",
+        "GenerateVMJobs": true,
         "NonSparseParameters": "Agent",
-        "Selection": "sparse",
-        "GenerateVMJobs": true
+        "Selection": "sparse"
       }
     ]
   },
   "SpecProjectPath": null,
+  "ApiHash": "5aca69beaee72aa6089f60a18bcd5f3d1ea55acf54eae31a4e9f304ad6c82fd8",
   "Namespaces": [
     "com.azure.storage.blob",
     "com.azure.storage.blob.models",

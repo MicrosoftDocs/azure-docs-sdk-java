@@ -1,7 +1,7 @@
 {
   "Name": "azure-storage-blob-batch",
-  "Version": "12.34.0-beta.1",
-  "DevVersion": null,
+  "Version": "12.34.0-alpha.20261224.1",
+  "DevVersion": "12.34.0-alpha.20261224.1",
   "DirectoryPath": "sdk/storage/azure-storage-blob-batch",
   "ServiceDirectory": "storage",
   "ReadMePath": "sdk/storage/azure-storage-blob-batch/README.md",
@@ -10,19 +10,19 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-storage-blob-batch",
-  "ReleaseStatus": "2026-11-05",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-storage-perf",
     "com.azure:perf-test-core"
   ],
   "ArtifactDetails": {
-    "groupId": "com.azure",
+    "name": "azure-storage-blob-batch",
     "safeName": "azurestorageblobbatch",
     "triggeringPaths": [
       "/sdk/storage/ci.yml"
     ],
-    "name": "azure-storage-blob-batch",
+    "groupId": "com.azure",
     "releaseInBatch": "${{ parameters.release_azurestorageblobbatch }}"
   },
   "CIParameters": {
@@ -30,13 +30,14 @@
       {
         "Path": "sdk/storage/platform-matrix-ci.json",
         "Name": "Storage_ci",
+        "GenerateVMJobs": true,
         "NonSparseParameters": "Agent",
-        "Selection": "sparse",
-        "GenerateVMJobs": true
+        "Selection": "sparse"
       }
     ]
   },
   "SpecProjectPath": null,
+  "ApiHash": "9f1742e7f7a3b9665c1ccc0d916dc460e0bca79a6971c5032fed355a27c77598",
   "Namespaces": [
     "com.azure.storage.blob.batch",
     "com.azure.storage.blob.batch.options"

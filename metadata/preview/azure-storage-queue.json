@@ -1,7 +1,7 @@
 {
   "Name": "azure-storage-queue",
-  "Version": "12.33.0-beta.1",
-  "DevVersion": null,
+  "Version": "12.33.0-alpha.20261224.1",
+  "DevVersion": "12.33.0-alpha.20261224.1",
   "DirectoryPath": "sdk/storage/azure-storage-queue",
   "ServiceDirectory": "storage",
   "ReadMePath": "sdk/storage/azure-storage-queue/README.md",
@@ -10,19 +10,19 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-storage-queue",
-  "ReleaseStatus": "2026-11-05",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-storage-perf",
     "com.azure:perf-test-core"
   ],
   "ArtifactDetails": {
-    "groupId": "com.azure",
+    "name": "azure-storage-queue",
     "safeName": "azurestoragequeue",
     "triggeringPaths": [
       "/sdk/storage/ci.yml"
     ],
-    "name": "azure-storage-queue",
+    "groupId": "com.azure",
     "releaseInBatch": "${{ parameters.release_azurestoragequeue }}"
   },
   "CIParameters": {
@@ -30,13 +30,14 @@
       {
         "Path": "sdk/storage/platform-matrix-ci.json",
         "Name": "Storage_ci",
+        "GenerateVMJobs": true,
         "NonSparseParameters": "Agent",
-        "Selection": "sparse",
-        "GenerateVMJobs": true
+        "Selection": "sparse"
       }
     ]
   },
   "SpecProjectPath": null,
+  "ApiHash": "8dbf00c84552f35ff1ac0ba1e4ea6af8d4cde46a194e999ba60d5dd057c5019f",
   "Namespaces": [
     "com.azure.storage.queue",
     "com.azure.storage.queue.models",
