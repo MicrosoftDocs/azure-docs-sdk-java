@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-dataprotection",
-  "Version": "1.8.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.8.0-alpha.20261223.1",
+  "DevVersion": "1.8.0-alpha.20261223.1",
   "DirectoryPath": "sdk/dataprotection/azure-resourcemanager-dataprotection",
   "ServiceDirectory": "dataprotection",
   "ReadMePath": "sdk/dataprotection/azure-resourcemanager-dataprotection/README.md",
@@ -10,22 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-dataprotection",
-  "ReleaseStatus": "2026-12-16",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
+    "groupId": "com.azure.resourcemanager",
     "triggeringPaths": [
       "/sdk/dataprotection/ci.yml"
     ],
-    "name": "azure-resourcemanager-dataprotection",
     "safeName": "azureresourcemanagerdataprotection",
-    "groupId": "com.azure.resourcemanager"
+    "name": "azure-resourcemanager-dataprotection"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection",
-  "ApiHash": "8659005ee7895b74660d7a5622a1a9b06317ac166a7ff6cd1fad8b7437de2908",
+  "ApiHash": "c0f17849740e97ba0caaec7fccc23ffdc6add9f30e1caf980588e91c3dd9924f",
   "Namespaces": [
     "com.azure.resourcemanager.dataprotection",
     "com.azure.resourcemanager.dataprotection.fluent",
