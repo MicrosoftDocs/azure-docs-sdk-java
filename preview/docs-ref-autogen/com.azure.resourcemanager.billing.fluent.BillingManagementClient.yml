@@ -30,6 +30,30 @@ methods:
   returns:
     description: "the AgreementsClient object."
     type: "<xref href=\"com.azure.resourcemanager.billing.fluent.AgreementsClient?alt=com.azure.resourcemanager.billing.fluent.AgreementsClient&text=AgreementsClient\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getApiVersion()"
+  fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getApiVersion()"
+  name: "getApiVersion()"
+  nameWithType: "BillingManagementClient.getApiVersion()"
+  summary: "Gets Api Version."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String getApiVersion()"
+  desc: "Gets Api Version."
+  returns:
+    description: "the apiVersion value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getAssociatedTenants()"
+  fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getAssociatedTenants()"
+  name: "getAssociatedTenants()"
+  nameWithType: "BillingManagementClient.getAssociatedTenants()"
+  summary: "Gets the Associated<wbr>Tenants<wbr>Client object to access its operations."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract AssociatedTenantsClient getAssociatedTenants()"
+  desc: "Gets the AssociatedTenantsClient object to access its operations."
+  returns:
+    description: "the AssociatedTenantsClient object."
+    type: "<xref href=\"com.azure.resourcemanager.billing.fluent.AssociatedTenantsClient?alt=com.azure.resourcemanager.billing.fluent.AssociatedTenantsClient&text=AssociatedTenantsClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getAvailableBalances()"
   fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getAvailableBalances()"
   name: "getAvailableBalances()"
@@ -54,18 +78,6 @@ methods:
   returns:
     description: "the BillingAccountsClient object."
     type: "<xref href=\"com.azure.resourcemanager.billing.fluent.BillingAccountsClient?alt=com.azure.resourcemanager.billing.fluent.BillingAccountsClient&text=BillingAccountsClient\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getBillingPeriods()"
-  fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getBillingPeriods()"
-  name: "getBillingPeriods()"
-  nameWithType: "BillingManagementClient.getBillingPeriods()"
-  summary: "Gets the Billing<wbr>Periods<wbr>Client object to access its operations."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract BillingPeriodsClient getBillingPeriods()"
-  desc: "Gets the BillingPeriodsClient object to access its operations."
-  returns:
-    description: "the BillingPeriodsClient object."
-    type: "<xref href=\"com.azure.resourcemanager.billing.fluent.BillingPeriodsClient?alt=com.azure.resourcemanager.billing.fluent.BillingPeriodsClient&text=BillingPeriodsClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getBillingPermissions()"
   fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getBillingPermissions()"
   name: "getBillingPermissions()"
@@ -102,6 +114,18 @@ methods:
   returns:
     description: "the BillingPropertiesClient object."
     type: "<xref href=\"com.azure.resourcemanager.billing.fluent.BillingPropertiesClient?alt=com.azure.resourcemanager.billing.fluent.BillingPropertiesClient&text=BillingPropertiesClient\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getBillingRequests()"
+  fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getBillingRequests()"
+  name: "getBillingRequests()"
+  nameWithType: "BillingManagementClient.getBillingRequests()"
+  summary: "Gets the Billing<wbr>Requests<wbr>Client object to access its operations."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract BillingRequestsClient getBillingRequests()"
+  desc: "Gets the BillingRequestsClient object to access its operations."
+  returns:
+    description: "the BillingRequestsClient object."
+    type: "<xref href=\"com.azure.resourcemanager.billing.fluent.BillingRequestsClient?alt=com.azure.resourcemanager.billing.fluent.BillingRequestsClient&text=BillingRequestsClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getBillingRoleAssignments()"
   fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getBillingRoleAssignments()"
   name: "getBillingRoleAssignments()"
@@ -138,6 +162,18 @@ methods:
   returns:
     description: "the BillingSubscriptionsClient object."
     type: "<xref href=\"com.azure.resourcemanager.billing.fluent.BillingSubscriptionsClient?alt=com.azure.resourcemanager.billing.fluent.BillingSubscriptionsClient&text=BillingSubscriptionsClient\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getBillingSubscriptionsAliases()"
+  fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getBillingSubscriptionsAliases()"
+  name: "getBillingSubscriptionsAliases()"
+  nameWithType: "BillingManagementClient.getBillingSubscriptionsAliases()"
+  summary: "Gets the Billing<wbr>Subscriptions<wbr>Aliases<wbr>Client object to access its operations."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract BillingSubscriptionsAliasesClient getBillingSubscriptionsAliases()"
+  desc: "Gets the BillingSubscriptionsAliasesClient object to access its operations."
+  returns:
+    description: "the BillingSubscriptionsAliasesClient object."
+    type: "<xref href=\"com.azure.resourcemanager.billing.fluent.BillingSubscriptionsAliasesClient?alt=com.azure.resourcemanager.billing.fluent.BillingSubscriptionsAliasesClient&text=BillingSubscriptionsAliasesClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getCustomers()"
   fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getCustomers()"
   name: "getCustomers()"
@@ -162,6 +198,18 @@ methods:
   returns:
     description: "the defaultPollInterval value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/time/Duration.html\">Duration</a>"
+- uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getDepartments()"
+  fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getDepartments()"
+  name: "getDepartments()"
+  nameWithType: "BillingManagementClient.getDepartments()"
+  summary: "Gets the Departments<wbr>Client object to access its operations."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract DepartmentsClient getDepartments()"
+  desc: "Gets the DepartmentsClient object to access its operations."
+  returns:
+    description: "the DepartmentsClient object."
+    type: "<xref href=\"com.azure.resourcemanager.billing.fluent.DepartmentsClient?alt=com.azure.resourcemanager.billing.fluent.DepartmentsClient&text=DepartmentsClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getEndpoint()"
   fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getEndpoint()"
   name: "getEndpoint()"
@@ -198,18 +246,6 @@ methods:
   returns:
     description: "the httpPipeline value."
     type: "<xref href=\"com.azure.core.http.HttpPipeline?alt=com.azure.core.http.HttpPipeline&text=HttpPipeline\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getInstructions()"
-  fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getInstructions()"
-  name: "getInstructions()"
-  nameWithType: "BillingManagementClient.getInstructions()"
-  summary: "Gets the Instructions<wbr>Client object to access its operations."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract InstructionsClient getInstructions()"
-  desc: "Gets the InstructionsClient object to access its operations."
-  returns:
-    description: "the InstructionsClient object."
-    type: "<xref href=\"com.azure.resourcemanager.billing.fluent.InstructionsClient?alt=com.azure.resourcemanager.billing.fluent.InstructionsClient&text=InstructionsClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getInvoices()"
   fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getInvoices()"
   name: "getInvoices()"
@@ -246,6 +282,30 @@ methods:
   returns:
     description: "the OperationsClient object."
     type: "<xref href=\"com.azure.resourcemanager.billing.fluent.OperationsClient?alt=com.azure.resourcemanager.billing.fluent.OperationsClient&text=OperationsClient\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getPartnerTransfers()"
+  fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getPartnerTransfers()"
+  name: "getPartnerTransfers()"
+  nameWithType: "BillingManagementClient.getPartnerTransfers()"
+  summary: "Gets the Partner<wbr>Transfers<wbr>Client object to access its operations."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract PartnerTransfersClient getPartnerTransfers()"
+  desc: "Gets the PartnerTransfersClient object to access its operations."
+  returns:
+    description: "the PartnerTransfersClient object."
+    type: "<xref href=\"com.azure.resourcemanager.billing.fluent.PartnerTransfersClient?alt=com.azure.resourcemanager.billing.fluent.PartnerTransfersClient&text=PartnerTransfersClient\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getPaymentMethods()"
+  fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getPaymentMethods()"
+  name: "getPaymentMethods()"
+  nameWithType: "BillingManagementClient.getPaymentMethods()"
+  summary: "Gets the Payment<wbr>Methods<wbr>Client object to access its operations."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract PaymentMethodsClient getPaymentMethods()"
+  desc: "Gets the PaymentMethodsClient object to access its operations."
+  returns:
+    description: "the PaymentMethodsClient object."
+    type: "<xref href=\"com.azure.resourcemanager.billing.fluent.PaymentMethodsClient?alt=com.azure.resourcemanager.billing.fluent.PaymentMethodsClient&text=PaymentMethodsClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getPolicies()"
   fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getPolicies()"
   name: "getPolicies()"
@@ -270,6 +330,30 @@ methods:
   returns:
     description: "the ProductsClient object."
     type: "<xref href=\"com.azure.resourcemanager.billing.fluent.ProductsClient?alt=com.azure.resourcemanager.billing.fluent.ProductsClient&text=ProductsClient\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getRecipientTransfers()"
+  fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getRecipientTransfers()"
+  name: "getRecipientTransfers()"
+  nameWithType: "BillingManagementClient.getRecipientTransfers()"
+  summary: "Gets the Recipient<wbr>Transfers<wbr>Client object to access its operations."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract RecipientTransfersClient getRecipientTransfers()"
+  desc: "Gets the RecipientTransfersClient object to access its operations."
+  returns:
+    description: "the RecipientTransfersClient object."
+    type: "<xref href=\"com.azure.resourcemanager.billing.fluent.RecipientTransfersClient?alt=com.azure.resourcemanager.billing.fluent.RecipientTransfersClient&text=RecipientTransfersClient\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getReservationOrders()"
+  fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getReservationOrders()"
+  name: "getReservationOrders()"
+  nameWithType: "BillingManagementClient.getReservationOrders()"
+  summary: "Gets the Reservation<wbr>Orders<wbr>Client object to access its operations."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract ReservationOrdersClient getReservationOrders()"
+  desc: "Gets the ReservationOrdersClient object to access its operations."
+  returns:
+    description: "the ReservationOrdersClient object."
+    type: "<xref href=\"com.azure.resourcemanager.billing.fluent.ReservationOrdersClient?alt=com.azure.resourcemanager.billing.fluent.ReservationOrdersClient&text=ReservationOrdersClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getReservations()"
   fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getReservations()"
   name: "getReservations()"
@@ -282,15 +366,39 @@ methods:
   returns:
     description: "the ReservationsClient object."
     type: "<xref href=\"com.azure.resourcemanager.billing.fluent.ReservationsClient?alt=com.azure.resourcemanager.billing.fluent.ReservationsClient&text=ReservationsClient\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getSavingsPlanOrders()"
+  fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getSavingsPlanOrders()"
+  name: "getSavingsPlanOrders()"
+  nameWithType: "BillingManagementClient.getSavingsPlanOrders()"
+  summary: "Gets the Savings<wbr>Plan<wbr>Orders<wbr>Client object to access its operations."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract SavingsPlanOrdersClient getSavingsPlanOrders()"
+  desc: "Gets the SavingsPlanOrdersClient object to access its operations."
+  returns:
+    description: "the SavingsPlanOrdersClient object."
+    type: "<xref href=\"com.azure.resourcemanager.billing.fluent.SavingsPlanOrdersClient?alt=com.azure.resourcemanager.billing.fluent.SavingsPlanOrdersClient&text=SavingsPlanOrdersClient\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getSavingsPlans()"
+  fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getSavingsPlans()"
+  name: "getSavingsPlans()"
+  nameWithType: "BillingManagementClient.getSavingsPlans()"
+  summary: "Gets the Savings<wbr>Plans<wbr>Client object to access its operations."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract SavingsPlansClient getSavingsPlans()"
+  desc: "Gets the SavingsPlansClient object to access its operations."
+  returns:
+    description: "the SavingsPlansClient object."
+    type: "<xref href=\"com.azure.resourcemanager.billing.fluent.SavingsPlansClient?alt=com.azure.resourcemanager.billing.fluent.SavingsPlansClient&text=SavingsPlansClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getSubscriptionId()"
   fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getSubscriptionId()"
   name: "getSubscriptionId()"
   nameWithType: "BillingManagementClient.getSubscriptionId()"
-  summary: "Gets The ID that uniquely identifies an Azure subscription."
+  summary: "Gets The ID that uniquely identifies a billing subscription."
   modifiers:
   - "abstract"
   syntax: "public abstract String getSubscriptionId()"
-  desc: "Gets The ID that uniquely identifies an Azure subscription."
+  desc: "Gets The ID that uniquely identifies a billing subscription."
   returns:
     description: "the subscriptionId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -306,8 +414,20 @@ methods:
   returns:
     description: "the TransactionsClient object."
     type: "<xref href=\"com.azure.resourcemanager.billing.fluent.TransactionsClient?alt=com.azure.resourcemanager.billing.fluent.TransactionsClient&text=TransactionsClient\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getTransfers()"
+  fullName: "com.azure.resourcemanager.billing.fluent.BillingManagementClient.getTransfers()"
+  name: "getTransfers()"
+  nameWithType: "BillingManagementClient.getTransfers()"
+  summary: "Gets the Transfers<wbr>Client object to access its operations."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract TransfersClient getTransfers()"
+  desc: "Gets the TransfersClient object to access its operations."
+  returns:
+    description: "the TransfersClient object."
+    type: "<xref href=\"com.azure.resourcemanager.billing.fluent.TransfersClient?alt=com.azure.resourcemanager.billing.fluent.TransfersClient&text=TransfersClient\" data-throw-if-not-resolved=\"False\" />"
 type: "interface"
 desc: "The interface for BillingManagementClient class."
 metadata: {}
 package: "com.azure.resourcemanager.billing.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-billing:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-billing:1.1.0-alpha.20261222.1

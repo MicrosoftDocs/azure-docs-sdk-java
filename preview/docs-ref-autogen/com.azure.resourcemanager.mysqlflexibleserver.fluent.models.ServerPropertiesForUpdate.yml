@@ -99,16 +99,6 @@ methods:
   returns:
     description: "the maintenanceWindow value."
     type: "<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.models.MaintenanceWindow?alt=com.azure.resourcemanager.mysqlflexibleserver.models.MaintenanceWindow&text=MaintenanceWindow\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate.network()"
-  fullName: "com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate.network()"
-  name: "network()"
-  nameWithType: "ServerPropertiesForUpdate.network()"
-  summary: "Get the network property: Network related properties of a server."
-  syntax: "public Network network()"
-  desc: "Get the network property: Network related properties of a server."
-  returns:
-    description: "the network value."
-    type: "<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.models.Network?alt=com.azure.resourcemanager.mysqlflexibleserver.models.Network&text=Network\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate.replicationRole()"
   fullName: "com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate.replicationRole()"
   name: "replicationRole()"
@@ -148,16 +138,6 @@ methods:
   summary: "Validates the instance."
   syntax: "public void validate()"
   desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate.version()"
-  fullName: "com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate.version()"
-  name: "version()"
-  nameWithType: "ServerPropertiesForUpdate.version()"
-  summary: "Get the version property: Server version."
-  syntax: "public ServerVersion version()"
-  desc: "Get the version property: Server version."
-  returns:
-    description: "the version value."
-    type: "<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.models.ServerVersion?alt=com.azure.resourcemanager.mysqlflexibleserver.models.ServerVersion&text=ServerVersion\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate.withAdministratorLoginPassword(java.lang.String)"
   fullName: "com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate.withAdministratorLoginPassword(String administratorLoginPassword)"
   name: "withAdministratorLoginPassword(String administratorLoginPassword)"
@@ -228,20 +208,6 @@ methods:
   returns:
     description: "the ServerPropertiesForUpdate object itself."
     type: "<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate?alt=com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate&text=ServerPropertiesForUpdate\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate.withNetwork(com.azure.resourcemanager.mysqlflexibleserver.models.Network)"
-  fullName: "com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate.withNetwork(Network network)"
-  name: "withNetwork(Network network)"
-  nameWithType: "ServerPropertiesForUpdate.withNetwork(Network network)"
-  summary: "Set the network property: Network related properties of a server."
-  parameters:
-  - description: "the network value to set."
-    name: "network"
-    type: "<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.models.Network?alt=com.azure.resourcemanager.mysqlflexibleserver.models.Network&text=Network\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public ServerPropertiesForUpdate withNetwork(Network network)"
-  desc: "Set the network property: Network related properties of a server."
-  returns:
-    description: "the ServerPropertiesForUpdate object itself."
-    type: "<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate?alt=com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate&text=ServerPropertiesForUpdate\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate.withReplicationRole(com.azure.resourcemanager.mysqlflexibleserver.models.ReplicationRole)"
   fullName: "com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate.withReplicationRole(ReplicationRole replicationRole)"
   name: "withReplicationRole(ReplicationRole replicationRole)"
@@ -270,24 +236,10 @@ methods:
   returns:
     description: "the ServerPropertiesForUpdate object itself."
     type: "<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate?alt=com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate&text=ServerPropertiesForUpdate\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate.withVersion(com.azure.resourcemanager.mysqlflexibleserver.models.ServerVersion)"
-  fullName: "com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate.withVersion(ServerVersion version)"
-  name: "withVersion(ServerVersion version)"
-  nameWithType: "ServerPropertiesForUpdate.withVersion(ServerVersion version)"
-  summary: "Set the version property: Server version."
-  parameters:
-  - description: "the version value to set."
-    name: "version"
-    type: "<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.models.ServerVersion?alt=com.azure.resourcemanager.mysqlflexibleserver.models.ServerVersion&text=ServerVersion\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public ServerPropertiesForUpdate withVersion(ServerVersion version)"
-  desc: "Set the version property: Server version."
-  returns:
-    description: "the ServerPropertiesForUpdate object itself."
-    type: "<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate?alt=com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate&text=ServerPropertiesForUpdate\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "The properties that can be updated for a server."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate?alt=com.azure.resourcemanager.mysqlflexibleserver.fluent.models.ServerPropertiesForUpdate&text=ServerPropertiesForUpdate\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.mysqlflexibleserver.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-mysqlflexibleserver:1.0.0-beta.6
+artifact: com.azure.resourcemanager:azure-resourcemanager-mysqlflexibleserver:1.1.0-alpha.20261222.1

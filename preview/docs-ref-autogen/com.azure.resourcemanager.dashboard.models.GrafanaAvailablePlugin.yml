@@ -22,6 +22,16 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **GrafanaAvailablePlugin**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.dashboard.models.GrafanaAvailablePlugin?alt=com.azure.resourcemanager.dashboard.models.GrafanaAvailablePlugin&text=GrafanaAvailablePlugin\" data-throw-if-not-resolved=\"False\" />&gt;"
 methods:
+- uid: "com.azure.resourcemanager.dashboard.models.GrafanaAvailablePlugin.author()"
+  fullName: "com.azure.resourcemanager.dashboard.models.GrafanaAvailablePlugin.author()"
+  name: "author()"
+  nameWithType: "GrafanaAvailablePlugin.author()"
+  summary: "Get the author property: Grafana plugin author/publisher name."
+  syntax: "public String author()"
+  desc: "Get the author property: Grafana plugin author/publisher name."
+  returns:
+    description: "the author value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.dashboard.models.GrafanaAvailablePlugin.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.dashboard.models.GrafanaAvailablePlugin.fromJson(JsonReader jsonReader)"
   name: "fromJson(JsonReader jsonReader)"
@@ -73,17 +83,20 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.dashboard.models.GrafanaAvailablePlugin.validate()"
-  fullName: "com.azure.resourcemanager.dashboard.models.GrafanaAvailablePlugin.validate()"
-  name: "validate()"
-  nameWithType: "GrafanaAvailablePlugin.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
+- uid: "com.azure.resourcemanager.dashboard.models.GrafanaAvailablePlugin.type()"
+  fullName: "com.azure.resourcemanager.dashboard.models.GrafanaAvailablePlugin.type()"
+  name: "type()"
+  nameWithType: "GrafanaAvailablePlugin.type()"
+  summary: "Get the type property: Grafana plugin type."
+  syntax: "public String type()"
+  desc: "Get the type property: Grafana plugin type."
+  returns:
+    description: "the type value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 type: "class"
 desc: "Available plugins of grafana."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.dashboard.models.GrafanaAvailablePlugin?alt=com.azure.resourcemanager.dashboard.models.GrafanaAvailablePlugin&text=GrafanaAvailablePlugin\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.dashboard.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-dashboard:1.2.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-dashboard:1.3.0-alpha.20261222.1

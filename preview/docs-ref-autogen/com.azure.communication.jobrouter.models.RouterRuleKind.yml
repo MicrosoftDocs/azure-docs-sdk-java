@@ -1,0 +1,134 @@
+### YamlMime:JavaType
+uid: "com.azure.communication.jobrouter.models.RouterRuleKind"
+fullName: "com.azure.communication.jobrouter.models.RouterRuleKind"
+name: "RouterRuleKind"
+nameWithType: "RouterRuleKind"
+summary: "Discriminators for supported router rule types."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"com.azure.core.util.ExpandableStringEnum?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "<xref href=\"com.azure.core.util.ExpandableStringEnum?alt=com.azure.core.util.ExpandableStringEnum&text=ExpandableStringEnum\" data-throw-if-not-resolved=\"False\" />"
+  methodsRef:
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>fromString(java.lang.String,java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>fromString&text=<T>fromString\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>values(java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>values&text=<T>values\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.equals(java.lang.Object)?alt=com.azure.core.util.ExpandableStringEnum.equals&text=equals\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.getValue()?alt=com.azure.core.util.ExpandableStringEnum.getValue&text=getValue\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.hashCode()?alt=com.azure.core.util.ExpandableStringEnum.hashCode&text=hashCode\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.toString()?alt=com.azure.core.util.ExpandableStringEnum.toString&text=toString\" data-throw-if-not-resolved=\"False\" />"
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **RouterRuleKind**</br> extends <xref href=\"com.azure.core.util.ExpandableStringEnum?alt=com.azure.core.util.ExpandableStringEnum&text=ExpandableStringEnum\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.communication.jobrouter.models.RouterRuleKind?alt=com.azure.communication.jobrouter.models.RouterRuleKind&text=RouterRuleKind\" data-throw-if-not-resolved=\"False\" />&gt;"
+constructors:
+- uid: "com.azure.communication.jobrouter.models.RouterRuleKind.RouterRuleKind()"
+  fullName: "com.azure.communication.jobrouter.models.RouterRuleKind.RouterRuleKind()"
+  name: "RouterRuleKind()"
+  nameWithType: "RouterRuleKind.RouterRuleKind()"
+  summary: "Creates a new instance of Router<wbr>Rule<wbr>Kind value."
+  deprecatedTag: "Use the <xref uid=\"com.azure.communication.jobrouter.models.RouterRuleKind.fromString(java.lang.String)\" data-throw-if-not-resolved=\"false\" data-raw-source=\"#fromString(String)\"></xref> factory method."
+  syntax: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Deprecated.html\">@Deprecated</a></br>public RouterRuleKind()"
+  desc: "Creates a new instance of RouterRuleKind value."
+  hasDeprecatedTag: true
+fields:
+- uid: "com.azure.communication.jobrouter.models.RouterRuleKind.DIRECT_MAP"
+  fullName: "com.azure.communication.jobrouter.models.RouterRuleKind.DIRECT_MAP"
+  name: "DIRECT_MAP"
+  nameWithType: "RouterRuleKind.DIRECT_MAP"
+  summary: "Discriminator value for Direct<wbr>Map<wbr>Router<wbr>Rule."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.communication.jobrouter.models.RouterRuleKind?alt=com.azure.communication.jobrouter.models.RouterRuleKind&text=RouterRuleKind\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final RouterRuleKind DIRECT_MAP"
+  desc: "Discriminator value for DirectMapRouterRule."
+- uid: "com.azure.communication.jobrouter.models.RouterRuleKind.EXPRESSION"
+  fullName: "com.azure.communication.jobrouter.models.RouterRuleKind.EXPRESSION"
+  name: "EXPRESSION"
+  nameWithType: "RouterRuleKind.EXPRESSION"
+  summary: "Discriminator value for Expression<wbr>Router<wbr>Rule."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.communication.jobrouter.models.RouterRuleKind?alt=com.azure.communication.jobrouter.models.RouterRuleKind&text=RouterRuleKind\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final RouterRuleKind EXPRESSION"
+  desc: "Discriminator value for ExpressionRouterRule."
+- uid: "com.azure.communication.jobrouter.models.RouterRuleKind.FUNCTION"
+  fullName: "com.azure.communication.jobrouter.models.RouterRuleKind.FUNCTION"
+  name: "FUNCTION"
+  nameWithType: "RouterRuleKind.FUNCTION"
+  summary: "Discriminator value for Function<wbr>Router<wbr>Rule."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.communication.jobrouter.models.RouterRuleKind?alt=com.azure.communication.jobrouter.models.RouterRuleKind&text=RouterRuleKind\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final RouterRuleKind FUNCTION"
+  desc: "Discriminator value for FunctionRouterRule."
+- uid: "com.azure.communication.jobrouter.models.RouterRuleKind.STATIC"
+  fullName: "com.azure.communication.jobrouter.models.RouterRuleKind.STATIC"
+  name: "STATIC"
+  nameWithType: "RouterRuleKind.STATIC"
+  summary: "Discriminator value for Static<wbr>Router<wbr>Rule."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.communication.jobrouter.models.RouterRuleKind?alt=com.azure.communication.jobrouter.models.RouterRuleKind&text=RouterRuleKind\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final RouterRuleKind STATIC"
+  desc: "Discriminator value for StaticRouterRule."
+- uid: "com.azure.communication.jobrouter.models.RouterRuleKind.WEBHOOK"
+  fullName: "com.azure.communication.jobrouter.models.RouterRuleKind.WEBHOOK"
+  name: "WEBHOOK"
+  nameWithType: "RouterRuleKind.WEBHOOK"
+  summary: "Discriminator value for Webhook<wbr>Router<wbr>Rule."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.communication.jobrouter.models.RouterRuleKind?alt=com.azure.communication.jobrouter.models.RouterRuleKind&text=RouterRuleKind\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final RouterRuleKind WEBHOOK"
+  desc: "Discriminator value for WebhookRouterRule."
+methods:
+- uid: "com.azure.communication.jobrouter.models.RouterRuleKind.fromString(java.lang.String)"
+  fullName: "com.azure.communication.jobrouter.models.RouterRuleKind.fromString(String name)"
+  name: "fromString(String name)"
+  nameWithType: "RouterRuleKind.fromString(String name)"
+  summary: "Creates or finds a Router<wbr>Rule<wbr>Kind from its string representation."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "a name to look for."
+    name: "name"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public static RouterRuleKind fromString(String name)"
+  desc: "Creates or finds a RouterRuleKind from its string representation."
+  returns:
+    description: "the corresponding RouterRuleKind."
+    type: "<xref href=\"com.azure.communication.jobrouter.models.RouterRuleKind?alt=com.azure.communication.jobrouter.models.RouterRuleKind&text=RouterRuleKind\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.communication.jobrouter.models.RouterRuleKind.values()"
+  fullName: "com.azure.communication.jobrouter.models.RouterRuleKind.values()"
+  name: "values()"
+  nameWithType: "RouterRuleKind.values()"
+  summary: "Gets known Router<wbr>Rule<wbr>Kind values."
+  modifiers:
+  - "static"
+  syntax: "public static Collection<RouterRuleKind> values()"
+  desc: "Gets known RouterRuleKind values."
+  returns:
+    description: "known RouterRuleKind values."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html\">Collection</a>&lt;<xref href=\"com.azure.communication.jobrouter.models.RouterRuleKind?alt=com.azure.communication.jobrouter.models.RouterRuleKind&text=RouterRuleKind\" data-throw-if-not-resolved=\"False\" />&gt;"
+type: "class"
+desc: "Discriminators for supported router rule types."
+metadata: {}
+package: "com.azure.communication.jobrouter.models"
+artifact: com.azure:azure-communication-jobrouter:2.0.0-alpha.20261222.1

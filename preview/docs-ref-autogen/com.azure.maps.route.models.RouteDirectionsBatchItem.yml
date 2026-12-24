@@ -75,6 +75,17 @@ methods:
   returns:
     description: "the route directions as a <code>RouteDirections</code>"
     type: "<xref href=\"com.azure.maps.route.models.RouteDirections?alt=com.azure.maps.route.models.RouteDirections&text=RouteDirections\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.maps.route.models.RouteDirectionsBatchItem.getStatusCode()"
+  fullName: "com.azure.maps.route.models.RouteDirectionsBatchItem.getStatusCode()"
+  name: "getStatusCode()"
+  nameWithType: "RouteDirectionsBatchItem.getStatusCode()"
+  summary: "Get the status<wbr>Code property: HTTP request status code."
+  overridden: "com.azure.maps.route.models.BatchResultItem.getStatusCode()"
+  syntax: "public Integer getStatusCode()"
+  desc: "Get the statusCode property: HTTP request status code."
+  returns:
+    description: "the statusCode value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
 - uid: "com.azure.maps.route.models.RouteDirectionsBatchItem.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.maps.route.models.RouteDirectionsBatchItem.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -92,4 +103,4 @@ type: "class"
 desc: "An item returned from Route Directions Batch service call."
 metadata: {}
 package: "com.azure.maps.route.models"
-artifact: com.azure:azure-maps-route:1.0.0-beta.3
+artifact: com.azure:azure-maps-route:1.0.0-alpha.20261222.1

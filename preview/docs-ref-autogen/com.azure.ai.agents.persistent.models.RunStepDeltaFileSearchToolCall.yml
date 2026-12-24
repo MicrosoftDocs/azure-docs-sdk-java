@@ -87,4 +87,4 @@ type: "class"
 desc: "Represents a file search tool call within a streaming run step's tool call details."
 metadata: {}
 package: "com.azure.ai.agents.persistent.models"
-artifact: com.azure:azure-ai-agents-persistent:1.0.0-beta.2
+artifact: com.azure:azure-ai-agents-persistent:1.0.0-alpha.20261223.1

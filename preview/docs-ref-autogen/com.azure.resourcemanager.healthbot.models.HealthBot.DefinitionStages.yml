@@ -9,4 +9,4 @@ type: "interface"
 desc: "The HealthBot definition stages."
 metadata: {}
 package: "com.azure.resourcemanager.healthbot.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-healthbot:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-healthbot:1.3.0-alpha.20261222.1

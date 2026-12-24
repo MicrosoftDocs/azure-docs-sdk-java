@@ -90,6 +90,26 @@ methods:
   returns:
     description: "the StorageCache service API instance."
     type: "<xref href=\"com.azure.resourcemanager.storagecache.StorageCacheManager?alt=com.azure.resourcemanager.storagecache.StorageCacheManager&text=StorageCacheManager\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.storagecache.StorageCacheManager.autoExportJobs()"
+  fullName: "com.azure.resourcemanager.storagecache.StorageCacheManager.autoExportJobs()"
+  name: "autoExportJobs()"
+  nameWithType: "StorageCacheManager.autoExportJobs()"
+  summary: "Gets the resource collection API of Auto<wbr>Export<wbr>Jobs."
+  syntax: "public AutoExportJobs autoExportJobs()"
+  desc: "Gets the resource collection API of AutoExportJobs. It manages AutoExportJob."
+  returns:
+    description: "Resource collection API of AutoExportJobs."
+    type: "<xref href=\"com.azure.resourcemanager.storagecache.models.AutoExportJobs?alt=com.azure.resourcemanager.storagecache.models.AutoExportJobs&text=AutoExportJobs\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.storagecache.StorageCacheManager.autoImportJobs()"
+  fullName: "com.azure.resourcemanager.storagecache.StorageCacheManager.autoImportJobs()"
+  name: "autoImportJobs()"
+  nameWithType: "StorageCacheManager.autoImportJobs()"
+  summary: "Gets the resource collection API of Auto<wbr>Import<wbr>Jobs."
+  syntax: "public AutoImportJobs autoImportJobs()"
+  desc: "Gets the resource collection API of AutoImportJobs. It manages AutoImportJob."
+  returns:
+    description: "Resource collection API of AutoImportJobs."
+    type: "<xref href=\"com.azure.resourcemanager.storagecache.models.AutoImportJobs?alt=com.azure.resourcemanager.storagecache.models.AutoImportJobs&text=AutoImportJobs\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.storagecache.StorageCacheManager.caches()"
   fullName: "com.azure.resourcemanager.storagecache.StorageCacheManager.caches()"
   name: "caches()"
@@ -112,6 +132,16 @@ methods:
   returns:
     description: "the Configurable instance allowing configurations."
     type: "<xref href=\"com.azure.resourcemanager.storagecache.StorageCacheManager.Configurable?alt=com.azure.resourcemanager.storagecache.StorageCacheManager.Configurable&text=Configurable\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.storagecache.StorageCacheManager.expansionJobs()"
+  fullName: "com.azure.resourcemanager.storagecache.StorageCacheManager.expansionJobs()"
+  name: "expansionJobs()"
+  nameWithType: "StorageCacheManager.expansionJobs()"
+  summary: "Gets the resource collection API of Expansion<wbr>Jobs."
+  syntax: "public ExpansionJobs expansionJobs()"
+  desc: "Gets the resource collection API of ExpansionJobs. It manages ExpansionJob."
+  returns:
+    description: "Resource collection API of ExpansionJobs."
+    type: "<xref href=\"com.azure.resourcemanager.storagecache.models.ExpansionJobs?alt=com.azure.resourcemanager.storagecache.models.ExpansionJobs&text=ExpansionJobs\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.storagecache.StorageCacheManager.importJobs()"
   fullName: "com.azure.resourcemanager.storagecache.StorageCacheManager.importJobs()"
   name: "importJobs()"
@@ -132,6 +162,16 @@ methods:
   returns:
     description: "Resource collection API of Operations."
     type: "<xref href=\"com.azure.resourcemanager.storagecache.models.Operations?alt=com.azure.resourcemanager.storagecache.models.Operations&text=Operations\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.storagecache.StorageCacheManager.rebalanceJobs()"
+  fullName: "com.azure.resourcemanager.storagecache.StorageCacheManager.rebalanceJobs()"
+  name: "rebalanceJobs()"
+  nameWithType: "StorageCacheManager.rebalanceJobs()"
+  summary: "Gets the resource collection API of Rebalance<wbr>Jobs."
+  syntax: "public RebalanceJobs rebalanceJobs()"
+  desc: "Gets the resource collection API of RebalanceJobs."
+  returns:
+    description: "Resource collection API of RebalanceJobs."
+    type: "<xref href=\"com.azure.resourcemanager.storagecache.models.RebalanceJobs?alt=com.azure.resourcemanager.storagecache.models.RebalanceJobs&text=RebalanceJobs\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.storagecache.StorageCacheManager.resourceProviders()"
   fullName: "com.azure.resourcemanager.storagecache.StorageCacheManager.resourceProviders()"
   name: "resourceProviders()"
@@ -193,7 +233,7 @@ methods:
     description: "Resource collection API of UsageModels."
     type: "<xref href=\"com.azure.resourcemanager.storagecache.models.UsageModels?alt=com.azure.resourcemanager.storagecache.models.UsageModels&text=UsageModels\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
-desc: "Entry point to StorageCacheManager. Azure Managed Lustre provides a fully managed Lustre® file system, integrated with Blob storage, for use on demand. These operations create and manage Azure Managed Lustre file systems."
+desc: "Entry point to StorageCacheManager. A Storage Cache provides scalable caching service for NAS clients, serving data from either NFSv3 or Blob at-rest storage (referred to as \"Storage Targets\"). These operations allow you to manage Caches."
 metadata: {}
 package: "com.azure.resourcemanager.storagecache"
-artifact: com.azure.resourcemanager:azure-resourcemanager-storagecache:1.0.0-beta.12
+artifact: com.azure.resourcemanager:azure-resourcemanager-storagecache:1.4.0-alpha.20261223.1

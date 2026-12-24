@@ -242,14 +242,14 @@ fields:
   fullName: "com.azure.cosmos.models.CosmosMetricTagName.SERVICE_ENDPOINT"
   name: "SERVICE_ENDPOINT"
   nameWithType: "CosmosMetricTagName.SERVICE_ENDPOINT"
-  summary: "The service endpoint (hostname + port) Applicable to requests, direct channel, direct endpoint and direct requests"
+  summary: "The service endpoint (hostname + port) Applicable to requests, direct channel, direct endpoint and direct requests For Gateway requests, the value is the HTTPS destination hostname and port, excluding the resource path."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.cosmos.models.CosmosMetricTagName?alt=com.azure.cosmos.models.CosmosMetricTagName&text=CosmosMetricTagName\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final CosmosMetricTagName SERVICE_ENDPOINT"
-  desc: "The service endpoint (hostname + port) Applicable to requests, direct channel, direct endpoint and direct requests"
+  desc: "The service endpoint (hostname + port) Applicable to requests, direct channel, direct endpoint and direct requests For Gateway requests, the value is the HTTPS destination hostname and port, excluding the resource path."
 methods:
 - uid: "com.azure.cosmos.models.CosmosMetricTagName.equals(java.lang.Object)"
   fullName: "com.azure.cosmos.models.CosmosMetricTagName.equals(Object obj)"
@@ -298,4 +298,4 @@ type: "class"
 desc: "The tag names that can be used for Cosmos client-side meters. Not all tag names are applicable for all meters, but this identifier can be used to tune which tags to use for individual meters or also define the default tags that should be used when no meter-specific suppression exists."
 metadata: {}
 package: "com.azure.cosmos.models"
-artifact: com.azure:azure-cosmos:4.71.0-beta.1
+artifact: com.azure:azure-cosmos:4.84.0-alpha.20261222.1

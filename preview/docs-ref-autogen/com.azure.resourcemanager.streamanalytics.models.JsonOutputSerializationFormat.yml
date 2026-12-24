@@ -95,4 +95,4 @@ type: "class"
 desc: "Specifies the format of the JSON the output will be written in. The currently supported values are 'lineSeparated' indicating the output will be formatted by having each JSON object separated by a new line and 'array' indicating the output will be formatted as an array of JSON objects."
 metadata: {}
 package: "com.azure.resourcemanager.streamanalytics.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.1.0-alpha.20261223.1

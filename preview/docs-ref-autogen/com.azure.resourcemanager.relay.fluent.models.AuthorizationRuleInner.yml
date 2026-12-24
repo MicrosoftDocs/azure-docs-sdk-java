@@ -151,4 +151,4 @@ type: "class"
 desc: "Single item in a List or Get AuthorizationRule operation."
 metadata: {}
 package: "com.azure.resourcemanager.relay.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-relay:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-relay:1.2.0-alpha.20261222.1

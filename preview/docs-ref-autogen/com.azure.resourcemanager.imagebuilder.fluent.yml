@@ -2,13 +2,13 @@
 uid: "com.azure.resourcemanager.imagebuilder.fluent"
 fullName: "com.azure.resourcemanager.imagebuilder.fluent"
 name: "com.azure.resourcemanager.imagebuilder.fluent"
-summary: "Package containing the service clients for Image<wbr>Builder<wbr>Client."
+summary: "Package containing the service clients for Image<wbr>Builder."
 interfaces:
 - "com.azure.resourcemanager.imagebuilder.fluent.ImageBuilderClient"
 - "com.azure.resourcemanager.imagebuilder.fluent.OperationsClient"
 - "com.azure.resourcemanager.imagebuilder.fluent.TriggersClient"
 - "com.azure.resourcemanager.imagebuilder.fluent.VirtualMachineImageTemplatesClient"
-desc: "Package containing the service clients for ImageBuilderClient. Azure Virtual Machine Image Builder Client."
+desc: "Package containing the service clients for ImageBuilder. Virtual Machine Image Template."
 metadata: {}
 package: "com.azure.resourcemanager.imagebuilder.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-imagebuilder:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-imagebuilder:1.4.0-alpha.20261223.1

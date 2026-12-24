@@ -6,18 +6,6 @@ nameWithType: "FhirService"
 summary: "An immutable client-side representation of Fhir<wbr>Service."
 syntax: "public interface **FhirService**"
 methods:
-- uid: "com.azure.resourcemanager.healthcareapis.models.FhirService.accessPolicies()"
-  fullName: "com.azure.resourcemanager.healthcareapis.models.FhirService.accessPolicies()"
-  name: "accessPolicies()"
-  nameWithType: "FhirService.accessPolicies()"
-  summary: "Gets the access<wbr>Policies property: Fhir Service access policies."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract List<FhirServiceAccessPolicyEntry> accessPolicies()"
-  desc: "Gets the accessPolicies property: Fhir Service access policies."
-  returns:
-    description: "the accessPolicies value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.healthcareapis.models.FhirServiceAccessPolicyEntry?alt=com.azure.resourcemanager.healthcareapis.models.FhirServiceAccessPolicyEntry&text=FhirServiceAccessPolicyEntry\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.healthcareapis.models.FhirService.acrConfiguration()"
   fullName: "com.azure.resourcemanager.healthcareapis.models.FhirService.acrConfiguration()"
   name: "acrConfiguration()"
@@ -54,6 +42,18 @@ methods:
   returns:
     description: "the corsConfiguration value."
     type: "<xref href=\"com.azure.resourcemanager.healthcareapis.models.FhirServiceCorsConfiguration?alt=com.azure.resourcemanager.healthcareapis.models.FhirServiceCorsConfiguration&text=FhirServiceCorsConfiguration\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.healthcareapis.models.FhirService.encryption()"
+  fullName: "com.azure.resourcemanager.healthcareapis.models.FhirService.encryption()"
+  name: "encryption()"
+  nameWithType: "FhirService.encryption()"
+  summary: "Gets the encryption property: The encryption settings of the FHIR service."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract Encryption encryption()"
+  desc: "Gets the encryption property: The encryption settings of the FHIR service."
+  returns:
+    description: "the encryption value."
+    type: "<xref href=\"com.azure.resourcemanager.healthcareapis.models.Encryption?alt=com.azure.resourcemanager.healthcareapis.models.Encryption&text=Encryption\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.healthcareapis.models.FhirService.etag()"
   fullName: "com.azure.resourcemanager.healthcareapis.models.FhirService.etag()"
   name: "etag()"
@@ -114,6 +114,30 @@ methods:
   returns:
     description: "the identity value."
     type: "<xref href=\"com.azure.resourcemanager.healthcareapis.models.ServiceManagedIdentityIdentity?alt=com.azure.resourcemanager.healthcareapis.models.ServiceManagedIdentityIdentity&text=ServiceManagedIdentityIdentity\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.healthcareapis.models.FhirService.implementationGuidesConfiguration()"
+  fullName: "com.azure.resourcemanager.healthcareapis.models.FhirService.implementationGuidesConfiguration()"
+  name: "implementationGuidesConfiguration()"
+  nameWithType: "FhirService.implementationGuidesConfiguration()"
+  summary: "Gets the implementation<wbr>Guides<wbr>Configuration property: Implementation Guides configuration."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract ImplementationGuidesConfiguration implementationGuidesConfiguration()"
+  desc: "Gets the implementationGuidesConfiguration property: Implementation Guides configuration."
+  returns:
+    description: "the implementationGuidesConfiguration value."
+    type: "<xref href=\"com.azure.resourcemanager.healthcareapis.models.ImplementationGuidesConfiguration?alt=com.azure.resourcemanager.healthcareapis.models.ImplementationGuidesConfiguration&text=ImplementationGuidesConfiguration\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.healthcareapis.models.FhirService.importConfiguration()"
+  fullName: "com.azure.resourcemanager.healthcareapis.models.FhirService.importConfiguration()"
+  name: "importConfiguration()"
+  nameWithType: "FhirService.importConfiguration()"
+  summary: "Gets the import<wbr>Configuration property: Fhir Service import configuration."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract FhirServiceImportConfiguration importConfiguration()"
+  desc: "Gets the importConfiguration property: Fhir Service import configuration."
+  returns:
+    description: "the importConfiguration value."
+    type: "<xref href=\"com.azure.resourcemanager.healthcareapis.models.FhirServiceImportConfiguration?alt=com.azure.resourcemanager.healthcareapis.models.FhirServiceImportConfiguration&text=FhirServiceImportConfiguration\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.healthcareapis.models.FhirService.innerModel()"
   fullName: "com.azure.resourcemanager.healthcareapis.models.FhirService.innerModel()"
   name: "innerModel()"
@@ -250,6 +274,18 @@ methods:
   returns:
     description: "the name of the resource region."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.healthcareapis.models.FhirService.resourceGroupName()"
+  fullName: "com.azure.resourcemanager.healthcareapis.models.FhirService.resourceGroupName()"
+  name: "resourceGroupName()"
+  nameWithType: "FhirService.resourceGroupName()"
+  summary: "Gets the name of the resource group."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String resourceGroupName()"
+  desc: "Gets the name of the resource group."
+  returns:
+    description: "the name of the resource group."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.healthcareapis.models.FhirService.resourceVersionPolicyConfiguration()"
   fullName: "com.azure.resourcemanager.healthcareapis.models.FhirService.resourceVersionPolicyConfiguration()"
   name: "resourceVersionPolicyConfiguration()"
@@ -314,4 +350,4 @@ type: "interface"
 desc: "An immutable client-side representation of FhirService."
 metadata: {}
 package: "com.azure.resourcemanager.healthcareapis.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-healthcareapis:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-healthcareapis:1.3.0-alpha.20261222.1

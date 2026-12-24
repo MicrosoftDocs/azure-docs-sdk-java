@@ -31,12 +31,12 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public enum **DocumentIntelligenceServiceVersion**</br> extends <a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html\">Enum</a>&lt;<xref href=\"com.azure.ai.documentintelligence.DocumentIntelligenceServiceVersion?alt=com.azure.ai.documentintelligence.DocumentIntelligenceServiceVersion&text=DocumentIntelligenceServiceVersion\" data-throw-if-not-resolved=\"False\" />&gt;</br> implements <xref href=\"com.azure.core.util.ServiceVersion?alt=com.azure.core.util.ServiceVersion&text=ServiceVersion\" data-throw-if-not-resolved=\"False\" />"
 fields:
-- uid: "com.azure.ai.documentintelligence.DocumentIntelligenceServiceVersion.V2024_07_31_PREVIEW"
-  fullName: "com.azure.ai.documentintelligence.DocumentIntelligenceServiceVersion.V2024_07_31_PREVIEW"
-  name: "V2024_07_31_PREVIEW"
-  nameWithType: "DocumentIntelligenceServiceVersion.V2024_07_31_PREVIEW"
-  summary: "Enum value 2024-07-31-preview."
-  desc: "Enum value 2024-07-31-preview."
+- uid: "com.azure.ai.documentintelligence.DocumentIntelligenceServiceVersion.V2024_11_30"
+  fullName: "com.azure.ai.documentintelligence.DocumentIntelligenceServiceVersion.V2024_11_30"
+  name: "V2024_11_30"
+  nameWithType: "DocumentIntelligenceServiceVersion.V2024_11_30"
+  summary: "Enum value 2024-11-30."
+  desc: "Enum value 2024-11-30."
 methods:
 - uid: "com.azure.ai.documentintelligence.DocumentIntelligenceServiceVersion.getLatest()"
   fullName: "com.azure.ai.documentintelligence.DocumentIntelligenceServiceVersion.getLatest()"
@@ -83,4 +83,4 @@ implements:
 - "<xref href=\"com.azure.core.util.ServiceVersion?alt=com.azure.core.util.ServiceVersion&text=ServiceVersion\" data-throw-if-not-resolved=\"False\" />"
 metadata: {}
 package: "com.azure.ai.documentintelligence"
-artifact: com.azure:azure-ai-documentintelligence:1.0.0-beta.4
+artifact: com.azure:azure-ai-documentintelligence:1.2.0-alpha.20261222.1

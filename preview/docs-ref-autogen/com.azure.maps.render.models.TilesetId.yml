@@ -3,7 +3,7 @@ uid: "com.azure.maps.render.models.TilesetId"
 fullName: "com.azure.maps.render.models.TilesetId"
 name: "TilesetId"
 nameWithType: "TilesetId"
-summary: "Defines values for TilesetID."
+summary: "Defines values for Tileset<wbr>Id."
 inheritances:
 - "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
 - "<xref href=\"com.azure.core.util.ExpandableStringEnum?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
@@ -32,10 +32,10 @@ constructors:
   fullName: "com.azure.maps.render.models.TilesetId.TilesetId()"
   name: "TilesetId()"
   nameWithType: "TilesetId.TilesetId()"
-  summary: "Creates a new instance of TilesetID value."
+  summary: "Creates a new instance of Tileset<wbr>Id value."
   deprecatedTag: "Use the <xref uid=\"com.azure.maps.render.models.TilesetId.fromString(java.lang.String)\" data-throw-if-not-resolved=\"false\" data-raw-source=\"#fromString(String)\"></xref> factory method."
   syntax: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Deprecated.html\">@Deprecated</a></br>public TilesetId()"
-  desc: "Creates a new instance of TilesetID value."
+  desc: "Creates a new instance of TilesetId value."
   hasDeprecatedTag: true
 fields:
 - uid: "com.azure.maps.render.models.TilesetId.MICROSOFT_BASE"
@@ -307,7 +307,7 @@ methods:
   fullName: "com.azure.maps.render.models.TilesetId.fromString(String name)"
   name: "fromString(String name)"
   nameWithType: "TilesetId.fromString(String name)"
-  summary: "Creates or finds a TilesetID from its string representation."
+  summary: "Creates or finds a Tileset<wbr>Id from its string representation."
   modifiers:
   - "static"
   parameters:
@@ -315,24 +315,24 @@ methods:
     name: "name"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public static TilesetId fromString(String name)"
-  desc: "Creates or finds a TilesetID from its string representation."
+  desc: "Creates or finds a TilesetId from its string representation."
   returns:
-    description: "the corresponding TilesetID."
+    description: "the corresponding TilesetId."
     type: "<xref href=\"com.azure.maps.render.models.TilesetId?alt=com.azure.maps.render.models.TilesetId&text=TilesetId\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.maps.render.models.TilesetId.values()"
   fullName: "com.azure.maps.render.models.TilesetId.values()"
   name: "values()"
   nameWithType: "TilesetId.values()"
-  summary: "Gets known TilesetID values."
+  summary: "Gets known Tileset<wbr>Id values."
   modifiers:
   - "static"
   syntax: "public static Collection<TilesetId> values()"
-  desc: "Gets known TilesetID values."
+  desc: "Gets known TilesetId values."
   returns:
-    description: "known TilesetID values."
+    description: "known TilesetId values."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html\">Collection</a>&lt;<xref href=\"com.azure.maps.render.models.TilesetId?alt=com.azure.maps.render.models.TilesetId&text=TilesetId\" data-throw-if-not-resolved=\"False\" />&gt;"
 type: "class"
-desc: "Defines values for TilesetID."
+desc: "Defines values for TilesetId."
 metadata: {}
 package: "com.azure.maps.render.models"
-artifact: com.azure:azure-maps-render:2.0.0-beta.2
+artifact: com.azure:azure-maps-render:2.0.0-alpha.20261222.1

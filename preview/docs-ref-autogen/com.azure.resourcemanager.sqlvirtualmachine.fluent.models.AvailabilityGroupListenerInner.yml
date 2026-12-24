@@ -278,4 +278,4 @@ type: "class"
 desc: "A SQL Server availability group listener."
 metadata: {}
 package: "com.azure.resourcemanager.sqlvirtualmachine.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-sqlvirtualmachine:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-sqlvirtualmachine:1.0.0-alpha.20261222.1

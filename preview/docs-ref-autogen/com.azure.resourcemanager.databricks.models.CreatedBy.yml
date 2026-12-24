@@ -35,11 +35,11 @@ methods:
   name: "applicationId()"
   nameWithType: "CreatedBy.applicationId()"
   summary: "Get the application<wbr>Id property: The application ID of the application that initiated the creation of the workspace."
-  syntax: "public UUID applicationId()"
+  syntax: "public String applicationId()"
   desc: "Get the applicationId property: The application ID of the application that initiated the creation of the workspace. For example, Azure Portal."
   returns:
     description: "the applicationId value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/UUID.html\">UUID</a>"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.databricks.models.CreatedBy.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.databricks.models.CreatedBy.fromJson(JsonReader jsonReader)"
   name: "fromJson(JsonReader jsonReader)"
@@ -64,11 +64,11 @@ methods:
   name: "oid()"
   nameWithType: "CreatedBy.oid()"
   summary: "Get the oid property: The Object ID that created the workspace."
-  syntax: "public UUID oid()"
+  syntax: "public String oid()"
   desc: "Get the oid property: The Object ID that created the workspace."
   returns:
     description: "the oid value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/UUID.html\">UUID</a>"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.databricks.models.CreatedBy.puid()"
   fullName: "com.azure.resourcemanager.databricks.models.CreatedBy.puid()"
   name: "puid()"
@@ -91,17 +91,10 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.databricks.models.CreatedBy.validate()"
-  fullName: "com.azure.resourcemanager.databricks.models.CreatedBy.validate()"
-  name: "validate()"
-  nameWithType: "CreatedBy.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 type: "class"
 desc: "Provides details of the entity that created/updated the workspace."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.databricks.models.CreatedBy?alt=com.azure.resourcemanager.databricks.models.CreatedBy&text=CreatedBy\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.databricks.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

@@ -20,7 +20,7 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public class **MoveParticipantsResult**"
+syntax: "public final class **MoveParticipantsResult**"
 constructors:
 - uid: "com.azure.communication.callautomation.models.MoveParticipantsResult.MoveParticipantsResult()"
   fullName: "com.azure.communication.callautomation.models.MoveParticipantsResult.MoveParticipantsResult()"
@@ -64,4 +64,4 @@ type: "class"
 desc: "The MoveParticipantsResult model."
 metadata: {}
 package: "com.azure.communication.callautomation.models"
-artifact: com.azure:azure-communication-callautomation:1.6.0-beta.2
+artifact: com.azure:azure-communication-callautomation:1.9.0-alpha.20261222.1

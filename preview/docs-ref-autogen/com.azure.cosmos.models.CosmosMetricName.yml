@@ -298,6 +298,18 @@ fields:
     type: "<xref href=\"com.azure.cosmos.models.CosmosMetricName?alt=com.azure.cosmos.models.CosmosMetricName&text=CosmosMetricName\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final CosmosMetricName OPERATION_SUMMARY_REQUEST_CHARGE"
   desc: "Request charge for the operation (DistributionSummary)"
+- uid: "com.azure.cosmos.models.CosmosMetricName.PPCB_FAILED_OVER_PARTITIONS"
+  fullName: "com.azure.cosmos.models.CosmosMetricName.PPCB_FAILED_OVER_PARTITIONS"
+  name: "PPCB_FAILED_OVER_PARTITIONS"
+  nameWithType: "CosmosMetricName.PPCB_FAILED_OVER_PARTITIONS"
+  summary: "Number of partition range entries the client's per-partition circuit breaker observed as unavailable in at least one region, by client and container (Gauge)."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.cosmos.models.CosmosMetricName?alt=com.azure.cosmos.models.CosmosMetricName&text=CosmosMetricName\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final CosmosMetricName PPCB_FAILED_OVER_PARTITIONS"
+  desc: "Number of partition range entries the client's per-partition circuit breaker observed as unavailable in at least one region, by client and container (Gauge)."
 - uid: "com.azure.cosmos.models.CosmosMetricName.REQUEST_DETAILS_DIRECT_TIMELINE"
   fullName: "com.azure.cosmos.models.CosmosMetricName.REQUEST_DETAILS_DIRECT_TIMELINE"
   name: "REQUEST_DETAILS_DIRECT_TIMELINE"
@@ -632,4 +644,4 @@ type: "class"
 desc: "Names of Cosmos DB client-side meters"
 metadata: {}
 package: "com.azure.cosmos.models"
-artifact: com.azure:azure-cosmos:4.71.0-beta.1
+artifact: com.azure:azure-cosmos:4.84.0-alpha.20261222.1

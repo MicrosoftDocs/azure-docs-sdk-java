@@ -119,4 +119,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.advisor.fluent.models.ResiliencyReviewProperties?alt=com.azure.resourcemanager.advisor.fluent.models.ResiliencyReviewProperties&text=ResiliencyReviewProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.advisor.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-advisor:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-advisor:1.1.0-alpha.20261223.1

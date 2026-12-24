@@ -1,0 +1,18 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.Definition"
+fullName: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.Definition"
+name: "B2CTenantResource.Definition"
+nameWithType: "B2CTenantResource.Definition"
+summary: "The entirety of the B2CTenant<wbr>Resource definition."
+syntax: "public static interface **B2CTenantResource.Definition**</br> extends <xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.Blank?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.Blank&text=Blank\" data-throw-if-not-resolved=\"False\" />, <xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithLocation?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithLocation&text=WithLocation\" data-throw-if-not-resolved=\"False\" />, <xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithResourceGroup?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithResourceGroup&text=WithResourceGroup\" data-throw-if-not-resolved=\"False\" />, <xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithSku?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithSku&text=WithSku\" data-throw-if-not-resolved=\"False\" />, <xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The entirety of the B2CTenantResource definition."
+implements:
+- "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.Blank?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.Blank&text=Blank\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithLocation?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithLocation&text=WithLocation\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithResourceGroup?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithResourceGroup&text=WithResourceGroup\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithSku?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithSku&text=WithSku\" data-throw-if-not-resolved=\"False\" />"
+metadata: {}
+package: "com.azure.resourcemanager.azureadexternalidentities.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-azureadexternalidentities:1.0.0-alpha.20261222.1

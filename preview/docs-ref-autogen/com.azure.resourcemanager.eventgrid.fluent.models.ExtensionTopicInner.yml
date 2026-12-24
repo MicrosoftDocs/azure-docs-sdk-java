@@ -129,4 +129,4 @@ type: "class"
 desc: "Event grid Extension Topic. This is used for getting Event Grid related metrics for Azure resources."
 metadata: {}
 package: "com.azure.resourcemanager.eventgrid.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-alpha.20261222.1

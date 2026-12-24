@@ -7,12 +7,9 @@ classes:
 - "com.azure.data.appconfiguration.ConfigurationAsyncClient"
 - "com.azure.data.appconfiguration.ConfigurationClient"
 - "com.azure.data.appconfiguration.ConfigurationClientBuilder"
-- "com.azure.data.appconfiguration.FeatureFlagAsyncClient"
-- "com.azure.data.appconfiguration.FeatureFlagClient"
-- "com.azure.data.appconfiguration.FeatureFlagClientBuilder"
 enums:
 - "com.azure.data.appconfiguration.ConfigurationServiceVersion"
 desc: "Package containing the classes for AzureAppConfiguration. Azure App Configuration REST API."
 metadata: {}
 package: "com.azure.data.appconfiguration"
-artifact: com.azure:azure-data-appconfiguration:1.13.0-beta.1
+artifact: com.azure:azure-data-appconfiguration:1.13.0-alpha.20261223.1

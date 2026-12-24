@@ -48,16 +48,6 @@ methods:
   returns:
     description: "the correlationId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.communication.callautomation.models.TranscriptionMetadata.getEnableSentimentAnalysis()"
-  fullName: "com.azure.communication.callautomation.models.TranscriptionMetadata.getEnableSentimentAnalysis()"
-  name: "getEnableSentimentAnalysis()"
-  nameWithType: "TranscriptionMetadata.getEnableSentimentAnalysis()"
-  summary: "Get the enable<wbr>Sentiment<wbr>Analysis property: Gets or sets a value indicating if sentiment analysis should be used."
-  syntax: "public Boolean getEnableSentimentAnalysis()"
-  desc: "Get the enableSentimentAnalysis property: Gets or sets a value indicating if sentiment analysis should be used."
-  returns:
-    description: "the enableSentimentAnalysis value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
 - uid: "com.azure.communication.callautomation.models.TranscriptionMetadata.getLocale()"
   fullName: "com.azure.communication.callautomation.models.TranscriptionMetadata.getLocale()"
   name: "getLocale()"
@@ -68,26 +58,6 @@ methods:
   returns:
     description: "the locale value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.communication.callautomation.models.TranscriptionMetadata.getLocales()"
-  fullName: "com.azure.communication.callautomation.models.TranscriptionMetadata.getLocales()"
-  name: "getLocales()"
-  nameWithType: "TranscriptionMetadata.getLocales()"
-  summary: "The target locales in which the translated text needs to be Get the locale property."
-  syntax: "public List<String> getLocales()"
-  desc: "The target locales in which the translated text needs to be Get the locale property."
-  returns:
-    description: "the locale value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
-- uid: "com.azure.communication.callautomation.models.TranscriptionMetadata.getPiiRedactionOptions()"
-  fullName: "com.azure.communication.callautomation.models.TranscriptionMetadata.getPiiRedactionOptions()"
-  name: "getPiiRedactionOptions()"
-  nameWithType: "TranscriptionMetadata.getPiiRedactionOptions()"
-  summary: "Get the pii<wbr>Redaction<wbr>Options property: PII redaction configuration options."
-  syntax: "public PiiRedactionOptions getPiiRedactionOptions()"
-  desc: "Get the piiRedactionOptions property: PII redaction configuration options."
-  returns:
-    description: "the piiRedactionOptions value."
-    type: "<xref href=\"com.azure.communication.callautomation.models.PiiRedactionOptions?alt=com.azure.communication.callautomation.models.PiiRedactionOptions&text=PiiRedactionOptions\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.communication.callautomation.models.TranscriptionMetadata.getSpeechRecognitionModelEndpointId()"
   fullName: "com.azure.communication.callautomation.models.TranscriptionMetadata.getSpeechRecognitionModelEndpointId()"
   name: "getSpeechRecognitionModelEndpointId()"
@@ -112,4 +82,4 @@ type: "class"
 desc: "The metadata of transcription which contains the information such as subscriptionId, locale ..."
 metadata: {}
 package: "com.azure.communication.callautomation.models"
-artifact: com.azure:azure-communication-callautomation:1.6.0-beta.2
+artifact: com.azure:azure-communication-callautomation:1.9.0-alpha.20261222.1

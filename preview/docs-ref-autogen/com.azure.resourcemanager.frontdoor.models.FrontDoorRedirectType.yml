@@ -13,6 +13,7 @@ inheritedClassMethods:
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>fromString(java.lang.String,java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>fromString&text=<T>fromString\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>values(java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>values&text=<T>values\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.equals(java.lang.Object)?alt=com.azure.core.util.ExpandableStringEnum.equals&text=equals\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.getValue()?alt=com.azure.core.util.ExpandableStringEnum.getValue&text=getValue\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.hashCode()?alt=com.azure.core.util.ExpandableStringEnum.hashCode&text=hashCode\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.toString()?alt=com.azure.core.util.ExpandableStringEnum.toString&text=toString\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
@@ -41,50 +42,50 @@ fields:
   fullName: "com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectType.FOUND"
   name: "FOUND"
   nameWithType: "FrontDoorRedirectType.FOUND"
-  summary: "Static value Found for Front<wbr>Door<wbr>Redirect<wbr>Type."
+  summary: "Found."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectType?alt=com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectType&text=FrontDoorRedirectType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final FrontDoorRedirectType FOUND"
-  desc: "Static value Found for FrontDoorRedirectType."
+  desc: "Found."
 - uid: "com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectType.MOVED"
   fullName: "com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectType.MOVED"
   name: "MOVED"
   nameWithType: "FrontDoorRedirectType.MOVED"
-  summary: "Static value Moved for Front<wbr>Door<wbr>Redirect<wbr>Type."
+  summary: "Moved."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectType?alt=com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectType&text=FrontDoorRedirectType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final FrontDoorRedirectType MOVED"
-  desc: "Static value Moved for FrontDoorRedirectType."
+  desc: "Moved."
 - uid: "com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectType.PERMANENT_REDIRECT"
   fullName: "com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectType.PERMANENT_REDIRECT"
   name: "PERMANENT_REDIRECT"
   nameWithType: "FrontDoorRedirectType.PERMANENT_REDIRECT"
-  summary: "Static value Permanent<wbr>Redirect for Front<wbr>Door<wbr>Redirect<wbr>Type."
+  summary: "Permanent<wbr>Redirect."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectType?alt=com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectType&text=FrontDoorRedirectType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final FrontDoorRedirectType PERMANENT_REDIRECT"
-  desc: "Static value PermanentRedirect for FrontDoorRedirectType."
+  desc: "PermanentRedirect."
 - uid: "com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectType.TEMPORARY_REDIRECT"
   fullName: "com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectType.TEMPORARY_REDIRECT"
   name: "TEMPORARY_REDIRECT"
   nameWithType: "FrontDoorRedirectType.TEMPORARY_REDIRECT"
-  summary: "Static value Temporary<wbr>Redirect for Front<wbr>Door<wbr>Redirect<wbr>Type."
+  summary: "Temporary<wbr>Redirect."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectType?alt=com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectType&text=FrontDoorRedirectType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final FrontDoorRedirectType TEMPORARY_REDIRECT"
-  desc: "Static value TemporaryRedirect for FrontDoorRedirectType."
+  desc: "TemporaryRedirect."
 methods:
 - uid: "com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectType.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectType.fromString(String name)"
@@ -118,4 +119,4 @@ type: "class"
 desc: "The redirect type the rule will use when redirecting traffic."
 metadata: {}
 package: "com.azure.resourcemanager.frontdoor.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.3.0-alpha.20261223.1

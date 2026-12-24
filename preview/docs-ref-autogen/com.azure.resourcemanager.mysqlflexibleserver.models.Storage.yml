@@ -40,16 +40,6 @@ methods:
   returns:
     description: "the autoGrow value."
     type: "<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.models.EnableStatusEnum?alt=com.azure.resourcemanager.mysqlflexibleserver.models.EnableStatusEnum&text=EnableStatusEnum\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.mysqlflexibleserver.models.Storage.autoIoScaling()"
-  fullName: "com.azure.resourcemanager.mysqlflexibleserver.models.Storage.autoIoScaling()"
-  name: "autoIoScaling()"
-  nameWithType: "Storage.autoIoScaling()"
-  summary: "Get the auto<wbr>IoScaling property: Enable IO Auto Scaling or not."
-  syntax: "public EnableStatusEnum autoIoScaling()"
-  desc: "Get the autoIoScaling property: Enable IO Auto Scaling or not."
-  returns:
-    description: "the autoIoScaling value."
-    type: "<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.models.EnableStatusEnum?alt=com.azure.resourcemanager.mysqlflexibleserver.models.EnableStatusEnum&text=EnableStatusEnum\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.mysqlflexibleserver.models.Storage.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.mysqlflexibleserver.models.Storage.fromJson(JsonReader jsonReader)"
   name: "fromJson(JsonReader jsonReader)"
@@ -79,16 +69,6 @@ methods:
   returns:
     description: "the iops value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
-- uid: "com.azure.resourcemanager.mysqlflexibleserver.models.Storage.logOnDisk()"
-  fullName: "com.azure.resourcemanager.mysqlflexibleserver.models.Storage.logOnDisk()"
-  name: "logOnDisk()"
-  nameWithType: "Storage.logOnDisk()"
-  summary: "Get the log<wbr>OnDisk property: Enable Log On Disk or not."
-  syntax: "public EnableStatusEnum logOnDisk()"
-  desc: "Get the logOnDisk property: Enable Log On Disk or not."
-  returns:
-    description: "the logOnDisk value."
-    type: "<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.models.EnableStatusEnum?alt=com.azure.resourcemanager.mysqlflexibleserver.models.EnableStatusEnum&text=EnableStatusEnum\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.mysqlflexibleserver.models.Storage.storageSizeGB()"
   fullName: "com.azure.resourcemanager.mysqlflexibleserver.models.Storage.storageSizeGB()"
   name: "storageSizeGB()"
@@ -142,20 +122,6 @@ methods:
   returns:
     description: "the Storage object itself."
     type: "<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.models.Storage?alt=com.azure.resourcemanager.mysqlflexibleserver.models.Storage&text=Storage\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.mysqlflexibleserver.models.Storage.withAutoIoScaling(com.azure.resourcemanager.mysqlflexibleserver.models.EnableStatusEnum)"
-  fullName: "com.azure.resourcemanager.mysqlflexibleserver.models.Storage.withAutoIoScaling(EnableStatusEnum autoIoScaling)"
-  name: "withAutoIoScaling(EnableStatusEnum autoIoScaling)"
-  nameWithType: "Storage.withAutoIoScaling(EnableStatusEnum autoIoScaling)"
-  summary: "Set the auto<wbr>IoScaling property: Enable IO Auto Scaling or not."
-  parameters:
-  - description: "the autoIoScaling value to set."
-    name: "autoIoScaling"
-    type: "<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.models.EnableStatusEnum?alt=com.azure.resourcemanager.mysqlflexibleserver.models.EnableStatusEnum&text=EnableStatusEnum\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public Storage withAutoIoScaling(EnableStatusEnum autoIoScaling)"
-  desc: "Set the autoIoScaling property: Enable IO Auto Scaling or not."
-  returns:
-    description: "the Storage object itself."
-    type: "<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.models.Storage?alt=com.azure.resourcemanager.mysqlflexibleserver.models.Storage&text=Storage\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.mysqlflexibleserver.models.Storage.withIops(java.lang.Integer)"
   fullName: "com.azure.resourcemanager.mysqlflexibleserver.models.Storage.withIops(Integer iops)"
   name: "withIops(Integer iops)"
@@ -167,20 +133,6 @@ methods:
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
   syntax: "public Storage withIops(Integer iops)"
   desc: "Set the iops property: Storage IOPS for a server."
-  returns:
-    description: "the Storage object itself."
-    type: "<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.models.Storage?alt=com.azure.resourcemanager.mysqlflexibleserver.models.Storage&text=Storage\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.mysqlflexibleserver.models.Storage.withLogOnDisk(com.azure.resourcemanager.mysqlflexibleserver.models.EnableStatusEnum)"
-  fullName: "com.azure.resourcemanager.mysqlflexibleserver.models.Storage.withLogOnDisk(EnableStatusEnum logOnDisk)"
-  name: "withLogOnDisk(EnableStatusEnum logOnDisk)"
-  nameWithType: "Storage.withLogOnDisk(EnableStatusEnum logOnDisk)"
-  summary: "Set the log<wbr>OnDisk property: Enable Log On Disk or not."
-  parameters:
-  - description: "the logOnDisk value to set."
-    name: "logOnDisk"
-    type: "<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.models.EnableStatusEnum?alt=com.azure.resourcemanager.mysqlflexibleserver.models.EnableStatusEnum&text=EnableStatusEnum\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public Storage withLogOnDisk(EnableStatusEnum logOnDisk)"
-  desc: "Set the logOnDisk property: Enable Log On Disk or not."
   returns:
     description: "the Storage object itself."
     type: "<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.models.Storage?alt=com.azure.resourcemanager.mysqlflexibleserver.models.Storage&text=Storage\" data-throw-if-not-resolved=\"False\" />"
@@ -204,4 +156,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.models.Storage?alt=com.azure.resourcemanager.mysqlflexibleserver.models.Storage&text=Storage\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.mysqlflexibleserver.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-mysqlflexibleserver:1.0.0-beta.6
+artifact: com.azure.resourcemanager:azure-resourcemanager-mysqlflexibleserver:1.1.0-alpha.20261222.1

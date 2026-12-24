@@ -1,0 +1,29 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithTenantId"
+fullName: "com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithTenantId"
+name: "GuestUsagesResource.DefinitionStages.WithTenantId"
+nameWithType: "GuestUsagesResource.DefinitionStages.WithTenantId"
+summary: "The stage of the Guest<wbr>Usages<wbr>Resource definition allowing to specify tenant<wbr>Id."
+syntax: "public static interface **GuestUsagesResource.DefinitionStages.WithTenantId**"
+methods:
+- uid: "com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithTenantId.withTenantId(java.lang.String)"
+  fullName: "com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithTenantId.withTenantId(String tenantId)"
+  name: "withTenantId(String tenantId)"
+  nameWithType: "GuestUsagesResource.DefinitionStages.WithTenantId.withTenantId(String tenantId)"
+  summary: "Specifies the tenant<wbr>Id property: An identifier for the tenant for which the resource is being created."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "An identifier for the tenant for which the resource is being created."
+    name: "tenantId"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public abstract GuestUsagesResource.DefinitionStages.WithCreate withTenantId(String tenantId)"
+  desc: "Specifies the tenantId property: An identifier for the tenant for which the resource is being created."
+  returns:
+    description: "the next definition stage."
+    type: "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The stage of the GuestUsagesResource definition allowing to specify tenantId."
+metadata: {}
+package: "com.azure.resourcemanager.azureadexternalidentities.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-azureadexternalidentities:1.0.0-alpha.20261222.1

@@ -1154,4 +1154,4 @@ type: "class"
 desc: "Parameters to create and update Cosmos DB database accounts."
 metadata: {}
 package: "com.azure.resourcemanager.cosmos.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-cosmos:2.56.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-cosmos:2.57.0-alpha.20261223.1

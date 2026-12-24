@@ -1,0 +1,80 @@
+### YamlMime:JavaType
+uid: "com.azure.communication.jobrouter.models.WorkerSelectorAttachment"
+fullName: "com.azure.communication.jobrouter.models.WorkerSelectorAttachment"
+name: "WorkerSelectorAttachment"
+nameWithType: "WorkerSelectorAttachment"
+summary: "An attachment which attaches worker selectors to a job."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public class **WorkerSelectorAttachment**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.communication.jobrouter.models.WorkerSelectorAttachment?alt=com.azure.communication.jobrouter.models.WorkerSelectorAttachment&text=WorkerSelectorAttachment\" data-throw-if-not-resolved=\"False\" />&gt;"
+constructors:
+- uid: "com.azure.communication.jobrouter.models.WorkerSelectorAttachment.WorkerSelectorAttachment()"
+  fullName: "com.azure.communication.jobrouter.models.WorkerSelectorAttachment.WorkerSelectorAttachment()"
+  name: "WorkerSelectorAttachment()"
+  nameWithType: "WorkerSelectorAttachment.WorkerSelectorAttachment()"
+  summary: "Creates an instance of Worker<wbr>Selector<wbr>Attachment class."
+  syntax: "public WorkerSelectorAttachment()"
+  desc: "Creates an instance of WorkerSelectorAttachment class."
+methods:
+- uid: "com.azure.communication.jobrouter.models.WorkerSelectorAttachment.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.communication.jobrouter.models.WorkerSelectorAttachment.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "WorkerSelectorAttachment.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Worker<wbr>Selector<wbr>Attachment from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static WorkerSelectorAttachment fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the WorkerSelectorAttachment."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of WorkerSelectorAttachment from the JsonReader."
+  returns:
+    description: "An instance of WorkerSelectorAttachment if the JsonReader was pointing to an instance of it, or null if\n it was pointing to JSON null."
+    type: "<xref href=\"com.azure.communication.jobrouter.models.WorkerSelectorAttachment?alt=com.azure.communication.jobrouter.models.WorkerSelectorAttachment&text=WorkerSelectorAttachment\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.communication.jobrouter.models.WorkerSelectorAttachment.getKind()"
+  fullName: "com.azure.communication.jobrouter.models.WorkerSelectorAttachment.getKind()"
+  name: "getKind()"
+  nameWithType: "WorkerSelectorAttachment.getKind()"
+  summary: "Get the kind property: The type discriminator describing a sub-type of Worker<wbr>Selector<wbr>Attachment."
+  syntax: "public WorkerSelectorAttachmentKind getKind()"
+  desc: "Get the kind property: The type discriminator describing a sub-type of WorkerSelectorAttachment."
+  returns:
+    description: "the kind value."
+    type: "<xref href=\"com.azure.communication.jobrouter.models.WorkerSelectorAttachmentKind?alt=com.azure.communication.jobrouter.models.WorkerSelectorAttachmentKind&text=WorkerSelectorAttachmentKind\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.communication.jobrouter.models.WorkerSelectorAttachment.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.communication.jobrouter.models.WorkerSelectorAttachment.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "WorkerSelectorAttachment.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+type: "class"
+desc: "An attachment which attaches worker selectors to a job."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.communication.jobrouter.models.WorkerSelectorAttachment?alt=com.azure.communication.jobrouter.models.WorkerSelectorAttachment&text=WorkerSelectorAttachment\" data-throw-if-not-resolved=\"False\" />&gt;"
+metadata: {}
+package: "com.azure.communication.jobrouter.models"
+artifact: com.azure:azure-communication-jobrouter:2.0.0-alpha.20261222.1

@@ -13,6 +13,7 @@ inheritedClassMethods:
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>fromString(java.lang.String,java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>fromString&text=<T>fromString\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>values(java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>values&text=<T>values\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.equals(java.lang.Object)?alt=com.azure.core.util.ExpandableStringEnum.equals&text=equals\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.getValue()?alt=com.azure.core.util.ExpandableStringEnum.getValue&text=getValue\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.hashCode()?alt=com.azure.core.util.ExpandableStringEnum.hashCode&text=hashCode\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.toString()?alt=com.azure.core.util.ExpandableStringEnum.toString&text=toString\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
@@ -41,26 +42,26 @@ fields:
   fullName: "com.azure.resourcemanager.frontdoor.models.PolicyRequestBodyCheck.DISABLED"
   name: "DISABLED"
   nameWithType: "PolicyRequestBodyCheck.DISABLED"
-  summary: "Static value Disabled for Policy<wbr>Request<wbr>Body<wbr>Check."
+  summary: "Disabled."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.PolicyRequestBodyCheck?alt=com.azure.resourcemanager.frontdoor.models.PolicyRequestBodyCheck&text=PolicyRequestBodyCheck\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final PolicyRequestBodyCheck DISABLED"
-  desc: "Static value Disabled for PolicyRequestBodyCheck."
+  desc: "Disabled."
 - uid: "com.azure.resourcemanager.frontdoor.models.PolicyRequestBodyCheck.ENABLED"
   fullName: "com.azure.resourcemanager.frontdoor.models.PolicyRequestBodyCheck.ENABLED"
   name: "ENABLED"
   nameWithType: "PolicyRequestBodyCheck.ENABLED"
-  summary: "Static value Enabled for Policy<wbr>Request<wbr>Body<wbr>Check."
+  summary: "Enabled."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.PolicyRequestBodyCheck?alt=com.azure.resourcemanager.frontdoor.models.PolicyRequestBodyCheck&text=PolicyRequestBodyCheck\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final PolicyRequestBodyCheck ENABLED"
-  desc: "Static value Enabled for PolicyRequestBodyCheck."
+  desc: "Enabled."
 methods:
 - uid: "com.azure.resourcemanager.frontdoor.models.PolicyRequestBodyCheck.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.frontdoor.models.PolicyRequestBodyCheck.fromString(String name)"
@@ -94,4 +95,4 @@ type: "class"
 desc: "Describes if policy managed rules will inspect the request body content."
 metadata: {}
 package: "com.azure.resourcemanager.frontdoor.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.3.0-alpha.20261223.1

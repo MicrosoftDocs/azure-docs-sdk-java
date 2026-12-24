@@ -241,6 +241,18 @@ methods:
   returns:
     description: "the status value."
     type: "<xref href=\"com.azure.resourcemanager.devtestlabs.models.EnableStatus?alt=com.azure.resourcemanager.devtestlabs.models.EnableStatus&text=EnableStatus\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.devtestlabs.models.Schedule.systemData()"
+  fullName: "com.azure.resourcemanager.devtestlabs.models.Schedule.systemData()"
+  name: "systemData()"
+  nameWithType: "Schedule.systemData()"
+  summary: "Gets the system<wbr>Data property: Azure Resource Manager metadata containing created<wbr>By and modified<wbr>By information."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract SystemData systemData()"
+  desc: "Gets the systemData property: Azure Resource Manager metadata containing createdBy and modifiedBy information."
+  returns:
+    description: "the systemData value."
+    type: "<xref href=\"com.azure.core.management.SystemData?alt=com.azure.core.management.SystemData&text=SystemData\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.devtestlabs.models.Schedule.tags()"
   fullName: "com.azure.resourcemanager.devtestlabs.models.Schedule.tags()"
   name: "tags()"
@@ -285,7 +297,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract String timeZoneId()"
-  desc: "Gets the timeZoneId property: The time zone ID (e.g. Pacific Standard time)."
+  desc: "Gets the timeZoneId property: The time zone ID (e.g. China Standard Time, Greenland Standard Time, Pacific Standard time, etc.). The possible values for this property can be found in \\`IReadOnlyCollection<string> TimeZoneConverter.TZConvert.KnownWindowsTimeZoneIds\\` (https://github.com/mattjohnsonpint/TimeZoneConverter/blob/main/README.md)."
   returns:
     description: "the timeZoneId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -341,4 +353,4 @@ type: "interface"
 desc: "An immutable client-side representation of Schedule."
 metadata: {}
 package: "com.azure.resourcemanager.devtestlabs.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-devtestlabs:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-devtestlabs:1.3.0-alpha.20261222.1

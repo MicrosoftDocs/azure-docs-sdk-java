@@ -29,4 +29,4 @@ classes:
 desc: "Package containing the inner data models for Relay. Use these API to manage Azure Relay resources through Azure Resource Manager."
 metadata: {}
 package: "com.azure.resourcemanager.relay.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-relay:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-relay:1.2.0-alpha.20261222.1

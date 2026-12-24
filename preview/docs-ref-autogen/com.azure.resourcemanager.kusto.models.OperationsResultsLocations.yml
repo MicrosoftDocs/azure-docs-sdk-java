@@ -14,10 +14,10 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Azure location (region) name."
+  - description: "The name of Azure region."
     name: "location"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "The Guid of the operation ID."
+  - description: "The ID of an ongoing async operation."
     name: "operationId"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract void get(String location, String operationId)"
@@ -30,22 +30,22 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Azure location (region) name."
+  - description: "The name of Azure region."
     name: "location"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "The Guid of the operation ID."
+  - description: "The ID of an ongoing async operation."
     name: "operationId"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The context to associate with this operation."
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract Response<Void> getWithResponse(String location, String operationId, Context context)"
+  syntax: "public abstract OperationsResultsLocationsGetResponse getWithResponse(String location, String operationId, Context context)"
   desc: "Returns operation results."
   returns:
-    description: "the <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
-    type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Void.html\">Void</a>&gt;"
+    description: "the response."
+    type: "<xref href=\"com.azure.resourcemanager.kusto.models.OperationsResultsLocationsGetResponse?alt=com.azure.resourcemanager.kusto.models.OperationsResultsLocationsGetResponse&text=OperationsResultsLocationsGetResponse\" data-throw-if-not-resolved=\"False\" />"
 type: "interface"
 desc: "Resource collection API of OperationsResultsLocations."
 metadata: {}
 package: "com.azure.resourcemanager.kusto.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-kusto:1.0.0-beta.6
+artifact: com.azure.resourcemanager:azure-resourcemanager-kusto:1.3.0-alpha.20261222.1

@@ -82,16 +82,6 @@ methods:
   returns:
     description: "Resource collection API of CustomLocations."
     type: "<xref href=\"com.azure.resourcemanager.extendedlocation.models.CustomLocations?alt=com.azure.resourcemanager.extendedlocation.models.CustomLocations&text=CustomLocations\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.extendedlocation.CustomLocationsManager.resourceSyncRules()"
-  fullName: "com.azure.resourcemanager.extendedlocation.CustomLocationsManager.resourceSyncRules()"
-  name: "resourceSyncRules()"
-  nameWithType: "CustomLocationsManager.resourceSyncRules()"
-  summary: "Gets the resource collection API of Resource<wbr>Sync<wbr>Rules."
-  syntax: "public ResourceSyncRules resourceSyncRules()"
-  desc: "Gets the resource collection API of ResourceSyncRules. It manages ResourceSyncRule."
-  returns:
-    description: "Resource collection API of ResourceSyncRules."
-    type: "<xref href=\"com.azure.resourcemanager.extendedlocation.models.ResourceSyncRules?alt=com.azure.resourcemanager.extendedlocation.models.ResourceSyncRules&text=ResourceSyncRules\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.extendedlocation.CustomLocationsManager.serviceClient()"
   fullName: "com.azure.resourcemanager.extendedlocation.CustomLocationsManager.serviceClient()"
   name: "serviceClient()"
@@ -106,4 +96,4 @@ type: "class"
 desc: "Entry point to CustomLocationsManager. The customLocations Rest API spec."
 metadata: {}
 package: "com.azure.resourcemanager.extendedlocation"
-artifact: com.azure.resourcemanager:azure-resourcemanager-extendedlocation:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-extendedlocation:1.1.0-alpha.20261222.1

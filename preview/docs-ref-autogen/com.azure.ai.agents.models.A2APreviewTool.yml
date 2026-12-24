@@ -96,6 +96,16 @@ methods:
   returns:
     description: "the type value."
     type: "<xref href=\"com.azure.ai.agents.models.ToolType?alt=com.azure.ai.agents.models.ToolType&text=ToolType\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.ai.agents.models.A2APreviewTool.isSendCredentialsForAgentCard()"
+  fullName: "com.azure.ai.agents.models.A2APreviewTool.isSendCredentialsForAgentCard()"
+  name: "isSendCredentialsForAgentCard()"
+  nameWithType: "A2APreviewTool.isSendCredentialsForAgentCard()"
+  summary: "Get the send<wbr>Credentials<wbr>For<wbr>Agent<wbr>Card property: When \\`true\\`, Foundry sends its credentials when fetching the remote agent's Agent Card."
+  syntax: "public Boolean isSendCredentialsForAgentCard()"
+  desc: "Get the sendCredentialsForAgentCard property: When \\`true\\`, Foundry sends its credentials when fetching the remote agent's Agent Card. The service defaults to \\`false\\` if a value is not specified by the caller (anonymous fetch)."
+  returns:
+    description: "the sendCredentialsForAgentCard value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
 - uid: "com.azure.ai.agents.models.A2APreviewTool.setAgentCardPath(java.lang.String)"
   fullName: "com.azure.ai.agents.models.A2APreviewTool.setAgentCardPath(String agentCardPath)"
   name: "setAgentCardPath(String agentCardPath)"
@@ -138,6 +148,20 @@ methods:
   returns:
     description: "the A2APreviewTool object itself."
     type: "<xref href=\"com.azure.ai.agents.models.A2APreviewTool?alt=com.azure.ai.agents.models.A2APreviewTool&text=A2APreviewTool\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.ai.agents.models.A2APreviewTool.setSendCredentialsForAgentCard(java.lang.Boolean)"
+  fullName: "com.azure.ai.agents.models.A2APreviewTool.setSendCredentialsForAgentCard(Boolean sendCredentialsForAgentCard)"
+  name: "setSendCredentialsForAgentCard(Boolean sendCredentialsForAgentCard)"
+  nameWithType: "A2APreviewTool.setSendCredentialsForAgentCard(Boolean sendCredentialsForAgentCard)"
+  summary: "Set the send<wbr>Credentials<wbr>For<wbr>Agent<wbr>Card property: When \\`true\\`, Foundry sends its credentials when fetching the remote agent's Agent Card."
+  parameters:
+  - description: "the sendCredentialsForAgentCard value to set."
+    name: "sendCredentialsForAgentCard"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
+  syntax: "public A2APreviewTool setSendCredentialsForAgentCard(Boolean sendCredentialsForAgentCard)"
+  desc: "Set the sendCredentialsForAgentCard property: When \\`true\\`, Foundry sends its credentials when fetching the remote agent's Agent Card. The service defaults to \\`false\\` if a value is not specified by the caller (anonymous fetch)."
+  returns:
+    description: "the A2APreviewTool object itself."
+    type: "<xref href=\"com.azure.ai.agents.models.A2APreviewTool?alt=com.azure.ai.agents.models.A2APreviewTool&text=A2APreviewTool\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.agents.models.A2APreviewTool.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.ai.agents.models.A2APreviewTool.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -155,4 +179,4 @@ type: "class"
 desc: "An agent implementing the A2A protocol."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.1.0-beta.1
+artifact: com.azure:azure-ai-agents:2.12.0-alpha.20261223.1

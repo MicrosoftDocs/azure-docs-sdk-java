@@ -18,6 +18,42 @@ methods:
   returns:
     description: "the authenticationConfiguration value."
     type: "<xref href=\"com.azure.resourcemanager.healthcareapis.models.DicomServiceAuthenticationConfiguration?alt=com.azure.resourcemanager.healthcareapis.models.DicomServiceAuthenticationConfiguration&text=DicomServiceAuthenticationConfiguration\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.healthcareapis.models.DicomService.corsConfiguration()"
+  fullName: "com.azure.resourcemanager.healthcareapis.models.DicomService.corsConfiguration()"
+  name: "corsConfiguration()"
+  nameWithType: "DicomService.corsConfiguration()"
+  summary: "Gets the cors<wbr>Configuration property: Dicom Service Cors configuration."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract CorsConfiguration corsConfiguration()"
+  desc: "Gets the corsConfiguration property: Dicom Service Cors configuration."
+  returns:
+    description: "the corsConfiguration value."
+    type: "<xref href=\"com.azure.resourcemanager.healthcareapis.models.CorsConfiguration?alt=com.azure.resourcemanager.healthcareapis.models.CorsConfiguration&text=CorsConfiguration\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.healthcareapis.models.DicomService.enableDataPartitions()"
+  fullName: "com.azure.resourcemanager.healthcareapis.models.DicomService.enableDataPartitions()"
+  name: "enableDataPartitions()"
+  nameWithType: "DicomService.enableDataPartitions()"
+  summary: "Gets the enable<wbr>Data<wbr>Partitions property: If data partitions is enabled or not."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract Boolean enableDataPartitions()"
+  desc: "Gets the enableDataPartitions property: If data partitions is enabled or not."
+  returns:
+    description: "the enableDataPartitions value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
+- uid: "com.azure.resourcemanager.healthcareapis.models.DicomService.encryption()"
+  fullName: "com.azure.resourcemanager.healthcareapis.models.DicomService.encryption()"
+  name: "encryption()"
+  nameWithType: "DicomService.encryption()"
+  summary: "Gets the encryption property: The encryption settings of the DICOM service."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract Encryption encryption()"
+  desc: "Gets the encryption property: The encryption settings of the DICOM service."
+  returns:
+    description: "the encryption value."
+    type: "<xref href=\"com.azure.resourcemanager.healthcareapis.models.Encryption?alt=com.azure.resourcemanager.healthcareapis.models.Encryption&text=Encryption\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.healthcareapis.models.DicomService.etag()"
   fullName: "com.azure.resourcemanager.healthcareapis.models.DicomService.etag()"
   name: "etag()"
@@ -30,6 +66,18 @@ methods:
   returns:
     description: "the etag value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.healthcareapis.models.DicomService.eventState()"
+  fullName: "com.azure.resourcemanager.healthcareapis.models.DicomService.eventState()"
+  name: "eventState()"
+  nameWithType: "DicomService.eventState()"
+  summary: "Gets the event<wbr>State property: DICOM Service event support status."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract ServiceEventState eventState()"
+  desc: "Gets the eventState property: DICOM Service event support status."
+  returns:
+    description: "the eventState value."
+    type: "<xref href=\"com.azure.resourcemanager.healthcareapis.models.ServiceEventState?alt=com.azure.resourcemanager.healthcareapis.models.ServiceEventState&text=ServiceEventState\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.healthcareapis.models.DicomService.id()"
   fullName: "com.azure.resourcemanager.healthcareapis.models.DicomService.id()"
   name: "id()"
@@ -178,6 +226,18 @@ methods:
   returns:
     description: "the name of the resource region."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.healthcareapis.models.DicomService.resourceGroupName()"
+  fullName: "com.azure.resourcemanager.healthcareapis.models.DicomService.resourceGroupName()"
+  name: "resourceGroupName()"
+  nameWithType: "DicomService.resourceGroupName()"
+  summary: "Gets the name of the resource group."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String resourceGroupName()"
+  desc: "Gets the name of the resource group."
+  returns:
+    description: "the name of the resource group."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.healthcareapis.models.DicomService.serviceUrl()"
   fullName: "com.azure.resourcemanager.healthcareapis.models.DicomService.serviceUrl()"
   name: "serviceUrl()"
@@ -190,6 +250,18 @@ methods:
   returns:
     description: "the serviceUrl value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.healthcareapis.models.DicomService.storageConfiguration()"
+  fullName: "com.azure.resourcemanager.healthcareapis.models.DicomService.storageConfiguration()"
+  name: "storageConfiguration()"
+  nameWithType: "DicomService.storageConfiguration()"
+  summary: "Gets the storage<wbr>Configuration property: The configuration of external storage account."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract StorageConfiguration storageConfiguration()"
+  desc: "Gets the storageConfiguration property: The configuration of external storage account."
+  returns:
+    description: "the storageConfiguration value."
+    type: "<xref href=\"com.azure.resourcemanager.healthcareapis.models.StorageConfiguration?alt=com.azure.resourcemanager.healthcareapis.models.StorageConfiguration&text=StorageConfiguration\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.healthcareapis.models.DicomService.systemData()"
   fullName: "com.azure.resourcemanager.healthcareapis.models.DicomService.systemData()"
   name: "systemData()"
@@ -242,4 +314,4 @@ type: "interface"
 desc: "An immutable client-side representation of DicomService."
 metadata: {}
 package: "com.azure.resourcemanager.healthcareapis.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-healthcareapis:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-healthcareapis:1.3.0-alpha.20261222.1

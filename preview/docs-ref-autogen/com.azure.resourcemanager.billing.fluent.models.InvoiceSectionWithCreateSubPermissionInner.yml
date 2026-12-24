@@ -20,7 +20,7 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **InvoiceSectionWithCreateSubPermissionInner**"
+syntax: "public final class **InvoiceSectionWithCreateSubPermissionInner**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner?alt=com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner&text=InvoiceSectionWithCreateSubPermissionInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
 - uid: "com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner.InvoiceSectionWithCreateSubPermissionInner()"
   fullName: "com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner.InvoiceSectionWithCreateSubPermissionInner()"
@@ -34,9 +34,9 @@ methods:
   fullName: "com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner.billingProfileDisplayName()"
   name: "billingProfileDisplayName()"
   nameWithType: "InvoiceSectionWithCreateSubPermissionInner.billingProfileDisplayName()"
-  summary: "Get the billing<wbr>Profile<wbr>Display<wbr>Name property: The name of the billing profile for the invoice section."
+  summary: "Get the billing<wbr>Profile<wbr>Display<wbr>Name property: The name of the billing profile."
   syntax: "public String billingProfileDisplayName()"
-  desc: "Get the billingProfileDisplayName property: The name of the billing profile for the invoice section."
+  desc: "Get the billingProfileDisplayName property: The name of the billing profile."
   returns:
     description: "the billingProfileDisplayName value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -44,9 +44,9 @@ methods:
   fullName: "com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner.billingProfileId()"
   name: "billingProfileId()"
   nameWithType: "InvoiceSectionWithCreateSubPermissionInner.billingProfileId()"
-  summary: "Get the billing<wbr>Profile<wbr>Id property: The ID of the billing profile for the invoice section."
+  summary: "Get the billing<wbr>Profile<wbr>Id property: The fully qualified ID that uniquely identifies a billing profile."
   syntax: "public String billingProfileId()"
-  desc: "Get the billingProfileId property: The ID of the billing profile for the invoice section."
+  desc: "Get the billingProfileId property: The fully qualified ID that uniquely identifies a billing profile."
   returns:
     description: "the billingProfileId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -55,11 +55,11 @@ methods:
   name: "billingProfileSpendingLimit()"
   nameWithType: "InvoiceSectionWithCreateSubPermissionInner.billingProfileSpendingLimit()"
   summary: "Get the billing<wbr>Profile<wbr>Spending<wbr>Limit property: The billing profile spending limit."
-  syntax: "public SpendingLimitForBillingProfile billingProfileSpendingLimit()"
+  syntax: "public SpendingLimit billingProfileSpendingLimit()"
   desc: "Get the billingProfileSpendingLimit property: The billing profile spending limit."
   returns:
     description: "the billingProfileSpendingLimit value."
-    type: "<xref href=\"com.azure.resourcemanager.billing.models.SpendingLimitForBillingProfile?alt=com.azure.resourcemanager.billing.models.SpendingLimitForBillingProfile&text=SpendingLimitForBillingProfile\" data-throw-if-not-resolved=\"False\" />"
+    type: "<xref href=\"com.azure.resourcemanager.billing.models.SpendingLimit?alt=com.azure.resourcemanager.billing.models.SpendingLimit&text=SpendingLimit\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner.billingProfileStatus()"
   fullName: "com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner.billingProfileStatus()"
   name: "billingProfileStatus()"
@@ -75,11 +75,11 @@ methods:
   name: "billingProfileStatusReasonCode()"
   nameWithType: "InvoiceSectionWithCreateSubPermissionInner.billingProfileStatusReasonCode()"
   summary: "Get the billing<wbr>Profile<wbr>Status<wbr>Reason<wbr>Code property: Reason for the specified billing profile status."
-  syntax: "public StatusReasonCodeForBillingProfile billingProfileStatusReasonCode()"
+  syntax: "public BillingProfileStatusReasonCode billingProfileStatusReasonCode()"
   desc: "Get the billingProfileStatusReasonCode property: Reason for the specified billing profile status."
   returns:
     description: "the billingProfileStatusReasonCode value."
-    type: "<xref href=\"com.azure.resourcemanager.billing.models.StatusReasonCodeForBillingProfile?alt=com.azure.resourcemanager.billing.models.StatusReasonCodeForBillingProfile&text=StatusReasonCodeForBillingProfile\" data-throw-if-not-resolved=\"False\" />"
+    type: "<xref href=\"com.azure.resourcemanager.billing.models.BillingProfileStatusReasonCode?alt=com.azure.resourcemanager.billing.models.BillingProfileStatusReasonCode&text=BillingProfileStatusReasonCode\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner.billingProfileSystemId()"
   fullName: "com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner.billingProfileSystemId()"
   name: "billingProfileSystemId()"
@@ -100,6 +100,25 @@ methods:
   returns:
     description: "the enabledAzurePlans value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.billing.models.AzurePlan?alt=com.azure.resourcemanager.billing.models.AzurePlan&text=AzurePlan\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "InvoiceSectionWithCreateSubPermissionInner.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Invoice<wbr>Section<wbr>With<wbr>Create<wbr>Sub<wbr>Permission<wbr>Inner from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static InvoiceSectionWithCreateSubPermissionInner fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the InvoiceSectionWithCreateSubPermissionInner."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of InvoiceSectionWithCreateSubPermissionInner from the JsonReader."
+  returns:
+    description: "An instance of InvoiceSectionWithCreateSubPermissionInner if the JsonReader was pointing to an instance\n of it, or null if it was pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner?alt=com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner&text=InvoiceSectionWithCreateSubPermissionInner\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner.invoiceSectionDisplayName()"
   fullName: "com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner.invoiceSectionDisplayName()"
   name: "invoiceSectionDisplayName()"
@@ -114,9 +133,9 @@ methods:
   fullName: "com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner.invoiceSectionId()"
   name: "invoiceSectionId()"
   nameWithType: "InvoiceSectionWithCreateSubPermissionInner.invoiceSectionId()"
-  summary: "Get the invoice<wbr>Section<wbr>Id property: The ID of the invoice section."
+  summary: "Get the invoice<wbr>Section<wbr>Id property: The fully qualified ID that uniquely identifies an invoice section."
   syntax: "public String invoiceSectionId()"
-  desc: "Get the invoiceSectionId property: The ID of the invoice section."
+  desc: "Get the invoiceSectionId property: The fully qualified ID that uniquely identifies an invoice section."
   returns:
     description: "the invoiceSectionId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -130,6 +149,18 @@ methods:
   returns:
     description: "the invoiceSectionSystemId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "InvoiceSectionWithCreateSubPermissionInner.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner.validate()"
   fullName: "com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner.validate()"
   name: "validate()"
@@ -137,22 +168,10 @@ methods:
   summary: "Validates the instance."
   syntax: "public void validate()"
   desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner.withEnabledAzurePlans(java.util.List<com.azure.resourcemanager.billing.models.AzurePlan>)"
-  fullName: "com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner.withEnabledAzurePlans(List<AzurePlan> enabledAzurePlans)"
-  name: "withEnabledAzurePlans(List<AzurePlan> enabledAzurePlans)"
-  nameWithType: "InvoiceSectionWithCreateSubPermissionInner.withEnabledAzurePlans(List<AzurePlan> enabledAzurePlans)"
-  summary: "Set the enabled<wbr>Azure<wbr>Plans property: Enabled azure plans for the associated billing profile."
-  parameters:
-  - description: "the enabledAzurePlans value to set."
-    name: "enabledAzurePlans"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.billing.models.AzurePlan?alt=com.azure.resourcemanager.billing.models.AzurePlan&text=AzurePlan\" data-throw-if-not-resolved=\"False\" />&gt;"
-  syntax: "public InvoiceSectionWithCreateSubPermissionInner withEnabledAzurePlans(List<AzurePlan> enabledAzurePlans)"
-  desc: "Set the enabledAzurePlans property: Enabled azure plans for the associated billing profile."
-  returns:
-    description: "the InvoiceSectionWithCreateSubPermissionInner object itself."
-    type: "<xref href=\"com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner?alt=com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner&text=InvoiceSectionWithCreateSubPermissionInner\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Invoice section properties with create subscription permission."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner?alt=com.azure.resourcemanager.billing.fluent.models.InvoiceSectionWithCreateSubPermissionInner&text=InvoiceSectionWithCreateSubPermissionInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.billing.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-billing:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-billing:1.1.0-alpha.20261222.1

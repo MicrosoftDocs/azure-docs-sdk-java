@@ -83,4 +83,4 @@ type: "class"
 desc: "Scope for dns deterministic name hash calculation."
 metadata: {}
 package: "com.azure.resourcemanager.dashboard.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-dashboard:1.2.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-dashboard:1.3.0-alpha.20261222.1

@@ -14,7 +14,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Maximum duration to wait while building the image template (includes all\n     customizations, optimization, validations, and distributions). Omit or specify 0 to use the default\n     (4 hours)."
+  - description: "Maximum duration to wait while building the image template (includes all\n customizations, optimization, validations, and distributions). Omit or specify 0 to use the default (4\n hours)."
     name: "buildTimeoutInMinutes"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
   syntax: "public abstract ImageTemplate.DefinitionStages.WithCreate withBuildTimeoutInMinutes(Integer buildTimeoutInMinutes)"
@@ -26,4 +26,4 @@ type: "interface"
 desc: "The stage of the ImageTemplate definition allowing to specify buildTimeoutInMinutes."
 metadata: {}
 package: "com.azure.resourcemanager.imagebuilder.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-imagebuilder:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-imagebuilder:1.4.0-alpha.20261223.1

@@ -20,15 +20,7 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **ArtifactProperties**"
-constructors:
-- uid: "com.azure.resourcemanager.devtestlabs.fluent.models.ArtifactProperties.ArtifactProperties()"
-  fullName: "com.azure.resourcemanager.devtestlabs.fluent.models.ArtifactProperties.ArtifactProperties()"
-  name: "ArtifactProperties()"
-  nameWithType: "ArtifactProperties.ArtifactProperties()"
-  summary: "Creates an instance of Artifact<wbr>Properties class."
-  syntax: "public ArtifactProperties()"
-  desc: "Creates an instance of ArtifactProperties class."
+syntax: "public final class **ArtifactProperties**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.devtestlabs.fluent.models.ArtifactProperties?alt=com.azure.resourcemanager.devtestlabs.fluent.models.ArtifactProperties&text=ArtifactProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 methods:
 - uid: "com.azure.resourcemanager.devtestlabs.fluent.models.ArtifactProperties.createdDate()"
   fullName: "com.azure.resourcemanager.devtestlabs.fluent.models.ArtifactProperties.createdDate()"
@@ -60,6 +52,25 @@ methods:
   returns:
     description: "the filePath value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.devtestlabs.fluent.models.ArtifactProperties.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.devtestlabs.fluent.models.ArtifactProperties.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "ArtifactProperties.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Artifact<wbr>Properties from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static ArtifactProperties fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the ArtifactProperties."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of ArtifactProperties from the JsonReader."
+  returns:
+    description: "An instance of ArtifactProperties if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.devtestlabs.fluent.models.ArtifactProperties?alt=com.azure.resourcemanager.devtestlabs.fluent.models.ArtifactProperties&text=ArtifactProperties\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.devtestlabs.fluent.models.ArtifactProperties.icon()"
   fullName: "com.azure.resourcemanager.devtestlabs.fluent.models.ArtifactProperties.icon()"
   name: "icon()"
@@ -110,15 +121,22 @@ methods:
   returns:
     description: "the title value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.devtestlabs.fluent.models.ArtifactProperties.validate()"
-  fullName: "com.azure.resourcemanager.devtestlabs.fluent.models.ArtifactProperties.validate()"
-  name: "validate()"
-  nameWithType: "ArtifactProperties.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
+- uid: "com.azure.resourcemanager.devtestlabs.fluent.models.ArtifactProperties.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.devtestlabs.fluent.models.ArtifactProperties.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "ArtifactProperties.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Properties of an artifact."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.devtestlabs.fluent.models.ArtifactProperties?alt=com.azure.resourcemanager.devtestlabs.fluent.models.ArtifactProperties&text=ArtifactProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.devtestlabs.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-devtestlabs:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-devtestlabs:1.3.0-alpha.20261222.1

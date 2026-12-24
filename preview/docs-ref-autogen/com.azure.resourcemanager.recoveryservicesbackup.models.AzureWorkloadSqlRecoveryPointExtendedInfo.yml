@@ -71,6 +71,16 @@ methods:
   returns:
     description: "the includedDatabases value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.DatabaseInRP?alt=com.azure.resourcemanager.recoveryservicesbackup.models.DatabaseInRP&text=DatabaseInRP\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.azure.resourcemanager.recoveryservicesbackup.models.AzureWorkloadSqlRecoveryPointExtendedInfo.snapshotRecoveryPointInfo()"
+  fullName: "com.azure.resourcemanager.recoveryservicesbackup.models.AzureWorkloadSqlRecoveryPointExtendedInfo.snapshotRecoveryPointInfo()"
+  name: "snapshotRecoveryPointInfo()"
+  nameWithType: "AzureWorkloadSqlRecoveryPointExtendedInfo.snapshotRecoveryPointInfo()"
+  summary: "Get the snapshot<wbr>Recovery<wbr>Point<wbr>Info property: Detailed info of snapshot restore point."
+  syntax: "public SnapshotRecoveryPointInfo snapshotRecoveryPointInfo()"
+  desc: "Get the snapshotRecoveryPointInfo property: Detailed info of snapshot restore point."
+  returns:
+    description: "the snapshotRecoveryPointInfo value."
+    type: "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.SnapshotRecoveryPointInfo?alt=com.azure.resourcemanager.recoveryservicesbackup.models.SnapshotRecoveryPointInfo&text=SnapshotRecoveryPointInfo\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.recoveryservicesbackup.models.AzureWorkloadSqlRecoveryPointExtendedInfo.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.recoveryservicesbackup.models.AzureWorkloadSqlRecoveryPointExtendedInfo.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -89,4 +99,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.AzureWorkloadSqlRecoveryPointExtendedInfo?alt=com.azure.resourcemanager.recoveryservicesbackup.models.AzureWorkloadSqlRecoveryPointExtendedInfo&text=AzureWorkloadSqlRecoveryPointExtendedInfo\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.recoveryservicesbackup.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-recoveryservicesbackup:1.7.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-recoveryservicesbackup:1.10.0-alpha.20261222.1

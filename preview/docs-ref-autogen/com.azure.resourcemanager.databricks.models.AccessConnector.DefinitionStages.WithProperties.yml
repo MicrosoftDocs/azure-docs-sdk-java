@@ -10,15 +10,15 @@ methods:
   fullName: "com.azure.resourcemanager.databricks.models.AccessConnector.DefinitionStages.WithProperties.withProperties(AccessConnectorProperties properties)"
   name: "withProperties(AccessConnectorProperties properties)"
   nameWithType: "AccessConnector.DefinitionStages.WithProperties.withProperties(AccessConnectorProperties properties)"
-  summary: "Specifies the properties property: Azure Databricks access<wbr>Connector properties."
+  summary: "Specifies the properties property: Azure Databricks Access Connector properties."
   modifiers:
   - "abstract"
   parameters:
-  - description: "Azure Databricks accessConnector properties."
+  - description: "Azure Databricks Access Connector properties."
     name: "properties"
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.AccessConnectorProperties?alt=com.azure.resourcemanager.databricks.models.AccessConnectorProperties&text=AccessConnectorProperties\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract AccessConnector.DefinitionStages.WithCreate withProperties(AccessConnectorProperties properties)"
-  desc: "Specifies the properties property: Azure Databricks accessConnector properties."
+  desc: "Specifies the properties property: Azure Databricks Access Connector properties."
   returns:
     description: "the next definition stage."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.AccessConnector.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.databricks.models.AccessConnector.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
@@ -26,4 +26,4 @@ type: "interface"
 desc: "The stage of the AccessConnector definition allowing to specify properties."
 metadata: {}
 package: "com.azure.resourcemanager.databricks.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

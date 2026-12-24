@@ -242,6 +242,18 @@ fields:
     type: "<xref href=\"com.azure.maps.render.models.LocalizedMapView?alt=com.azure.maps.render.models.LocalizedMapView&text=LocalizedMapView\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final LocalizedMapView UNIFIED"
   desc: "Unified View (Others)."
+- uid: "com.azure.maps.render.models.LocalizedMapView.US"
+  fullName: "com.azure.maps.render.models.LocalizedMapView.US"
+  name: "US"
+  nameWithType: "LocalizedMapView.US"
+  summary: "United States of America."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.maps.render.models.LocalizedMapView?alt=com.azure.maps.render.models.LocalizedMapView&text=LocalizedMapView\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final LocalizedMapView US"
+  desc: "United States of America."
 - uid: "com.azure.maps.render.models.LocalizedMapView.YE"
   fullName: "com.azure.maps.render.models.LocalizedMapView.YE"
   name: "YE"
@@ -287,4 +299,4 @@ type: "class"
 desc: "Defines values for LocalizedMapView."
 metadata: {}
 package: "com.azure.maps.render.models"
-artifact: com.azure:azure-maps-render:2.0.0-beta.2
+artifact: com.azure:azure-maps-render:2.0.0-alpha.20261222.1

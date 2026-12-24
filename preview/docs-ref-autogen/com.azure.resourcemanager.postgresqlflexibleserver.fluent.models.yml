@@ -21,7 +21,6 @@ classes:
 - "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.ConfigurationProperties"
 - "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.DatabaseInner"
 - "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.DatabaseProperties"
-- "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.DbAgentInner"
 - "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.FirewallRuleInner"
 - "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.FirewallRuleProperties"
 - "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.LtrBackupOperationResponseProperties"
@@ -54,4 +53,4 @@ classes:
 desc: "Package containing the inner data models for PostgreSql. The Azure Database for PostgreSQL management API provides create, read, update, and delete functionality for Azure PostgreSQL resources including servers, databases, firewall rules, network configuration, security alert policies, log files and configurations with new business model."
 metadata: {}
 package: "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-postgresqlflexibleserver:2.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-postgresqlflexibleserver:3.2.0-alpha.20261222.1

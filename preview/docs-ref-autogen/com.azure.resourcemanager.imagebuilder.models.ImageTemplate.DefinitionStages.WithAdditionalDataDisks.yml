@@ -1,0 +1,29 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.imagebuilder.models.ImageTemplate.DefinitionStages.WithAdditionalDataDisks"
+fullName: "com.azure.resourcemanager.imagebuilder.models.ImageTemplate.DefinitionStages.WithAdditionalDataDisks"
+name: "ImageTemplate.DefinitionStages.WithAdditionalDataDisks"
+nameWithType: "ImageTemplate.DefinitionStages.WithAdditionalDataDisks"
+summary: "The stage of the Image<wbr>Template definition allowing to specify additional<wbr>Data<wbr>Disks."
+syntax: "public static interface **ImageTemplate.DefinitionStages.WithAdditionalDataDisks**"
+methods:
+- uid: "com.azure.resourcemanager.imagebuilder.models.ImageTemplate.DefinitionStages.WithAdditionalDataDisks.withAdditionalDataDisks(java.util.List<com.azure.resourcemanager.imagebuilder.models.DataDisk>)"
+  fullName: "com.azure.resourcemanager.imagebuilder.models.ImageTemplate.DefinitionStages.WithAdditionalDataDisks.withAdditionalDataDisks(List<DataDisk> additionalDataDisks)"
+  name: "withAdditionalDataDisks(List<DataDisk> additionalDataDisks)"
+  nameWithType: "ImageTemplate.DefinitionStages.WithAdditionalDataDisks.withAdditionalDataDisks(List<DataDisk> additionalDataDisks)"
+  summary: "Specifies the additional<wbr>Data<wbr>Disks property: Optional array of additional data disks to be added to the image.."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "Optional array of additional data disks to be added to the image."
+    name: "additionalDataDisks"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.imagebuilder.models.DataDisk?alt=com.azure.resourcemanager.imagebuilder.models.DataDisk&text=DataDisk\" data-throw-if-not-resolved=\"False\" />&gt;"
+  syntax: "public abstract ImageTemplate.DefinitionStages.WithCreate withAdditionalDataDisks(List<DataDisk> additionalDataDisks)"
+  desc: "Specifies the additionalDataDisks property: Optional array of additional data disks to be added to the image.."
+  returns:
+    description: "the next definition stage."
+    type: "<xref href=\"com.azure.resourcemanager.imagebuilder.models.ImageTemplate.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.imagebuilder.models.ImageTemplate.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The stage of the ImageTemplate definition allowing to specify additionalDataDisks."
+metadata: {}
+package: "com.azure.resourcemanager.imagebuilder.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-imagebuilder:1.4.0-alpha.20261223.1

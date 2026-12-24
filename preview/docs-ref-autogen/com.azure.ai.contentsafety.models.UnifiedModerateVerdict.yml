@@ -95,4 +95,4 @@ type: "class"
 desc: "The caller-facing enforcement result returned by Unified Moderate."
 metadata: {}
 package: "com.azure.ai.contentsafety.models"
-artifact: com.azure:azure-ai-contentsafety:1.1.0-beta.1
+artifact: com.azure:azure-ai-contentsafety:1.2.0-alpha.20261222.1

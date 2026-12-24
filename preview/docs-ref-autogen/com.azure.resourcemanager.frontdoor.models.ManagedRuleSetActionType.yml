@@ -13,6 +13,7 @@ inheritedClassMethods:
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>fromString(java.lang.String,java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>fromString&text=<T>fromString\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>values(java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>values&text=<T>values\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.equals(java.lang.Object)?alt=com.azure.core.util.ExpandableStringEnum.equals&text=equals\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.getValue()?alt=com.azure.core.util.ExpandableStringEnum.getValue&text=getValue\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.hashCode()?alt=com.azure.core.util.ExpandableStringEnum.hashCode&text=hashCode\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.toString()?alt=com.azure.core.util.ExpandableStringEnum.toString&text=toString\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
@@ -41,38 +42,38 @@ fields:
   fullName: "com.azure.resourcemanager.frontdoor.models.ManagedRuleSetActionType.BLOCK"
   name: "BLOCK"
   nameWithType: "ManagedRuleSetActionType.BLOCK"
-  summary: "Static value Block for Managed<wbr>Rule<wbr>Set<wbr>Action<wbr>Type."
+  summary: "Block."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.ManagedRuleSetActionType?alt=com.azure.resourcemanager.frontdoor.models.ManagedRuleSetActionType&text=ManagedRuleSetActionType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ManagedRuleSetActionType BLOCK"
-  desc: "Static value Block for ManagedRuleSetActionType."
+  desc: "Block."
 - uid: "com.azure.resourcemanager.frontdoor.models.ManagedRuleSetActionType.LOG"
   fullName: "com.azure.resourcemanager.frontdoor.models.ManagedRuleSetActionType.LOG"
   name: "LOG"
   nameWithType: "ManagedRuleSetActionType.LOG"
-  summary: "Static value Log for Managed<wbr>Rule<wbr>Set<wbr>Action<wbr>Type."
+  summary: "Log."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.ManagedRuleSetActionType?alt=com.azure.resourcemanager.frontdoor.models.ManagedRuleSetActionType&text=ManagedRuleSetActionType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ManagedRuleSetActionType LOG"
-  desc: "Static value Log for ManagedRuleSetActionType."
+  desc: "Log."
 - uid: "com.azure.resourcemanager.frontdoor.models.ManagedRuleSetActionType.REDIRECT"
   fullName: "com.azure.resourcemanager.frontdoor.models.ManagedRuleSetActionType.REDIRECT"
   name: "REDIRECT"
   nameWithType: "ManagedRuleSetActionType.REDIRECT"
-  summary: "Static value Redirect for Managed<wbr>Rule<wbr>Set<wbr>Action<wbr>Type."
+  summary: "Redirect."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.ManagedRuleSetActionType?alt=com.azure.resourcemanager.frontdoor.models.ManagedRuleSetActionType&text=ManagedRuleSetActionType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ManagedRuleSetActionType REDIRECT"
-  desc: "Static value Redirect for ManagedRuleSetActionType."
+  desc: "Redirect."
 methods:
 - uid: "com.azure.resourcemanager.frontdoor.models.ManagedRuleSetActionType.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.frontdoor.models.ManagedRuleSetActionType.fromString(String name)"
@@ -106,4 +107,4 @@ type: "class"
 desc: "Defines the action to take when a managed rule set score threshold is met."
 metadata: {}
 package: "com.azure.resourcemanager.frontdoor.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.3.0-alpha.20261223.1

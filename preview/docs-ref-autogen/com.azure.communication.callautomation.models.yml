@@ -29,7 +29,6 @@ classes:
 - "com.azure.communication.callautomation.models.CallParticipant"
 - "com.azure.communication.callautomation.models.CallRejectReason"
 - "com.azure.communication.callautomation.models.CallResult"
-- "com.azure.communication.callautomation.models.CallSessionEndReasonInfo"
 - "com.azure.communication.callautomation.models.CallingOperationStatus"
 - "com.azure.communication.callautomation.models.CancelAddParticipantOperationOptions"
 - "com.azure.communication.callautomation.models.CancelAddParticipantOperationResult"
@@ -62,7 +61,6 @@ classes:
 - "com.azure.communication.callautomation.models.MuteParticipantResult"
 - "com.azure.communication.callautomation.models.OutStreamingData"
 - "com.azure.communication.callautomation.models.ParallelDownloadOptions"
-- "com.azure.communication.callautomation.models.PiiRedactionOptions"
 - "com.azure.communication.callautomation.models.PlayOptions"
 - "com.azure.communication.callautomation.models.PlaySource"
 - "com.azure.communication.callautomation.models.PlaySourceType"
@@ -78,7 +76,6 @@ classes:
 - "com.azure.communication.callautomation.models.RecordingStateResult"
 - "com.azure.communication.callautomation.models.RecordingStorage"
 - "com.azure.communication.callautomation.models.RecordingStorageType"
-- "com.azure.communication.callautomation.models.RedactionType"
 - "com.azure.communication.callautomation.models.RedirectCallOptions"
 - "com.azure.communication.callautomation.models.RejectCallOptions"
 - "com.azure.communication.callautomation.models.RemoveParticipantOptions"
@@ -86,7 +83,6 @@ classes:
 - "com.azure.communication.callautomation.models.RoomCallLocator"
 - "com.azure.communication.callautomation.models.SendDtmfTonesOptions"
 - "com.azure.communication.callautomation.models.SendDtmfTonesResult"
-- "com.azure.communication.callautomation.models.SentimentAnalysisResult"
 - "com.azure.communication.callautomation.models.ServerCallLocator"
 - "com.azure.communication.callautomation.models.SipHeaderPrefix"
 - "com.azure.communication.callautomation.models.SpeechResult"
@@ -99,8 +95,6 @@ classes:
 - "com.azure.communication.callautomation.models.StreamingData"
 - "com.azure.communication.callautomation.models.StreamingDataKind"
 - "com.azure.communication.callautomation.models.StreamingTransport"
-- "com.azure.communication.callautomation.models.SummarizationOptions"
-- "com.azure.communication.callautomation.models.SummarizeCallOptions"
 - "com.azure.communication.callautomation.models.TeamsPhoneCallDetails"
 - "com.azure.communication.callautomation.models.TeamsPhoneCallerDetails"
 - "com.azure.communication.callautomation.models.TeamsPhoneSourceDetails"
@@ -121,4 +115,4 @@ classes:
 desc: "Package containing the data models for AzureCommunicationCallAutomationService. Azure Communication Service Call Automation APIs."
 metadata: {}
 package: "com.azure.communication.callautomation.models"
-artifact: com.azure:azure-communication-callautomation:1.6.0-beta.2
+artifact: com.azure:azure-communication-callautomation:1.9.0-alpha.20261222.1

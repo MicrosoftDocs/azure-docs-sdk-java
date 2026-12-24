@@ -61,6 +61,16 @@ methods:
   returns:
     description: "An instance of PromptAgentDefinition if the JsonReader was pointing to an instance of it, or null if it\n was pointing to JSON null."
     type: "<xref href=\"com.azure.ai.agents.models.PromptAgentDefinition?alt=com.azure.ai.agents.models.PromptAgentDefinition&text=PromptAgentDefinition\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.ai.agents.models.PromptAgentDefinition.getHarness()"
+  fullName: "com.azure.ai.agents.models.PromptAgentDefinition.getHarness()"
+  name: "getHarness()"
+  nameWithType: "PromptAgentDefinition.getHarness()"
+  summary: "Get the harness property: The managed runtime and agent loop used to execute this prompt agent."
+  syntax: "public AgentHarness getHarness()"
+  desc: "Get the harness property: The managed runtime and agent loop used to execute this prompt agent."
+  returns:
+    description: "the harness value."
+    type: "<xref href=\"com.azure.ai.agents.models.AgentHarness?alt=com.azure.ai.agents.models.AgentHarness&text=AgentHarness\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.agents.models.PromptAgentDefinition.getInstructions()"
   fullName: "com.azure.ai.agents.models.PromptAgentDefinition.getInstructions()"
   name: "getInstructions()"
@@ -102,6 +112,16 @@ methods:
   returns:
     description: "the <xref uid=\"com.openai.models.Reasoning\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Reasoning\"></xref> configuration, or <code>null</code> if not set."
     type: "<xref href=\"com.openai.models.Reasoning?alt=com.openai.models.Reasoning&text=Reasoning\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.ai.agents.models.PromptAgentDefinition.getSkills()"
+  fullName: "com.azure.ai.agents.models.PromptAgentDefinition.getSkills()"
+  name: "getSkills()"
+  nameWithType: "PromptAgentDefinition.getSkills()"
+  summary: "Get the skills property: The Foundry skills available to this prompt agent."
+  syntax: "public List<SkillReference> getSkills()"
+  desc: "Get the skills property: The Foundry skills available to this prompt agent. An omitted skill version is resolved and pinned when the agent version is created."
+  returns:
+    description: "the skills value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.ai.agents.models.SkillReference?alt=com.azure.ai.agents.models.SkillReference&text=SkillReference\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.ai.agents.models.PromptAgentDefinition.getStructuredInputs()"
   fullName: "com.azure.ai.agents.models.PromptAgentDefinition.getStructuredInputs()"
   name: "getStructuredInputs()"
@@ -118,7 +138,7 @@ methods:
   nameWithType: "PromptAgentDefinition.getTemperature()"
   summary: "Get the temperature property: What sampling temperature to use, between 0 and 2."
   syntax: "public Double getTemperature()"
-  desc: "Get the temperature property: What sampling temperature to use, between 0 and 2. Higher values like 0.8 will make the output more random, while lower values like 0.2 will make it more focused and deterministic. We generally recommend altering this or \\`top\\_p\\` but not both."
+  desc: "Get the temperature property: What sampling temperature to use, between 0 and 2. Higher values like 0.8 will make the output more random, while lower values like 0.2 will make it more focused and deterministic. We generally recommend altering this or \\`top\\_p\\` but not both. Defaults to \\`1\\`."
   returns:
     description: "the temperature value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Double.html\">Double</a>"
@@ -168,10 +188,24 @@ methods:
   nameWithType: "PromptAgentDefinition.getTopP()"
   summary: "Get the topP property: An alternative to sampling with temperature, called nucleus sampling, where the model considers the results of the tokens with top\\_p probability mass."
   syntax: "public Double getTopP()"
-  desc: "Get the topP property: An alternative to sampling with temperature, called nucleus sampling, where the model considers the results of the tokens with top\\_p probability mass. So 0.1 means only the tokens comprising the top 10% probability mass are considered. We generally recommend altering this or \\`temperature\\` but not both."
+  desc: "Get the topP property: An alternative to sampling with temperature, called nucleus sampling, where the model considers the results of the tokens with top\\_p probability mass. So 0.1 means only the tokens comprising the top 10% probability mass are considered. We generally recommend altering this or \\`temperature\\` but not both. Defaults to \\`1\\`."
   returns:
     description: "the topP value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Double.html\">Double</a>"
+- uid: "com.azure.ai.agents.models.PromptAgentDefinition.setHarness(com.azure.ai.agents.models.AgentHarness)"
+  fullName: "com.azure.ai.agents.models.PromptAgentDefinition.setHarness(AgentHarness harness)"
+  name: "setHarness(AgentHarness harness)"
+  nameWithType: "PromptAgentDefinition.setHarness(AgentHarness harness)"
+  summary: "Set the harness property: The managed runtime and agent loop used to execute this prompt agent."
+  parameters:
+  - description: "the harness value to set."
+    name: "harness"
+    type: "<xref href=\"com.azure.ai.agents.models.AgentHarness?alt=com.azure.ai.agents.models.AgentHarness&text=AgentHarness\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public PromptAgentDefinition setHarness(AgentHarness harness)"
+  desc: "Set the harness property: The managed runtime and agent loop used to execute this prompt agent."
+  returns:
+    description: "the PromptAgentDefinition object itself."
+    type: "<xref href=\"com.azure.ai.agents.models.PromptAgentDefinition?alt=com.azure.ai.agents.models.PromptAgentDefinition&text=PromptAgentDefinition\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.agents.models.PromptAgentDefinition.setInstructions(java.lang.String)"
   fullName: "com.azure.ai.agents.models.PromptAgentDefinition.setInstructions(String instructions)"
   name: "setInstructions(String instructions)"
@@ -213,6 +247,20 @@ methods:
   returns:
     description: "the PromptAgentDefinition object itself."
     type: "<xref href=\"com.azure.ai.agents.models.PromptAgentDefinition?alt=com.azure.ai.agents.models.PromptAgentDefinition&text=PromptAgentDefinition\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.ai.agents.models.PromptAgentDefinition.setSkills(java.util.List<com.azure.ai.agents.models.SkillReference>)"
+  fullName: "com.azure.ai.agents.models.PromptAgentDefinition.setSkills(List<SkillReference> skills)"
+  name: "setSkills(List<SkillReference> skills)"
+  nameWithType: "PromptAgentDefinition.setSkills(List<SkillReference> skills)"
+  summary: "Set the skills property: The Foundry skills available to this prompt agent."
+  parameters:
+  - description: "the skills value to set."
+    name: "skills"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.ai.agents.models.SkillReference?alt=com.azure.ai.agents.models.SkillReference&text=SkillReference\" data-throw-if-not-resolved=\"False\" />&gt;"
+  syntax: "public PromptAgentDefinition setSkills(List<SkillReference> skills)"
+  desc: "Set the skills property: The Foundry skills available to this prompt agent. An omitted skill version is resolved and pinned when the agent version is created."
+  returns:
+    description: "the PromptAgentDefinition object itself."
+    type: "<xref href=\"com.azure.ai.agents.models.PromptAgentDefinition?alt=com.azure.ai.agents.models.PromptAgentDefinition&text=PromptAgentDefinition\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.agents.models.PromptAgentDefinition.setStructuredInputs(java.util.Map<java.lang.String,com.azure.ai.agents.models.StructuredInputDefinition>)"
   fullName: "com.azure.ai.agents.models.PromptAgentDefinition.setStructuredInputs(Map<String,StructuredInputDefinition> structuredInputs)"
   name: "setStructuredInputs(Map<String,StructuredInputDefinition> structuredInputs)"
@@ -237,7 +285,7 @@ methods:
     name: "temperature"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Double.html\">Double</a>"
   syntax: "public PromptAgentDefinition setTemperature(Double temperature)"
-  desc: "Set the temperature property: What sampling temperature to use, between 0 and 2. Higher values like 0.8 will make the output more random, while lower values like 0.2 will make it more focused and deterministic. We generally recommend altering this or \\`top\\_p\\` but not both."
+  desc: "Set the temperature property: What sampling temperature to use, between 0 and 2. Higher values like 0.8 will make the output more random, while lower values like 0.2 will make it more focused and deterministic. We generally recommend altering this or \\`top\\_p\\` but not both. Defaults to \\`1\\`."
   returns:
     description: "the PromptAgentDefinition object itself."
     type: "<xref href=\"com.azure.ai.agents.models.PromptAgentDefinition?alt=com.azure.ai.agents.models.PromptAgentDefinition&text=PromptAgentDefinition\" data-throw-if-not-resolved=\"False\" />"
@@ -307,7 +355,7 @@ methods:
     name: "topP"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Double.html\">Double</a>"
   syntax: "public PromptAgentDefinition setTopP(Double topP)"
-  desc: "Set the topP property: An alternative to sampling with temperature, called nucleus sampling, where the model considers the results of the tokens with top\\_p probability mass. So 0.1 means only the tokens comprising the top 10% probability mass are considered. We generally recommend altering this or \\`temperature\\` but not both."
+  desc: "Set the topP property: An alternative to sampling with temperature, called nucleus sampling, where the model considers the results of the tokens with top\\_p probability mass. So 0.1 means only the tokens comprising the top 10% probability mass are considered. We generally recommend altering this or \\`temperature\\` but not both. Defaults to \\`1\\`."
   returns:
     description: "the PromptAgentDefinition object itself."
     type: "<xref href=\"com.azure.ai.agents.models.PromptAgentDefinition?alt=com.azure.ai.agents.models.PromptAgentDefinition&text=PromptAgentDefinition\" data-throw-if-not-resolved=\"False\" />"
@@ -328,4 +376,4 @@ type: "class"
 desc: "The prompt agent definition."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.1.0-beta.1
+artifact: com.azure:azure-ai-agents:2.12.0-alpha.20261223.1

@@ -46,9 +46,8 @@ classes:
 - "com.azure.communication.callautomation.models.events.ResultInformation"
 - "com.azure.communication.callautomation.models.events.SendDtmfTonesCompleted"
 - "com.azure.communication.callautomation.models.events.SendDtmfTonesFailed"
-- "com.azure.communication.callautomation.models.events.SipDiagnosticInfo"
+- "com.azure.communication.callautomation.models.events.SipDiagnosticDetails"
 - "com.azure.communication.callautomation.models.events.StartRecordingFailed"
-- "com.azure.communication.callautomation.models.events.TranscriptionCallSummaryUpdated"
 - "com.azure.communication.callautomation.models.events.TranscriptionFailed"
 - "com.azure.communication.callautomation.models.events.TranscriptionResumed"
 - "com.azure.communication.callautomation.models.events.TranscriptionStarted"
@@ -60,4 +59,4 @@ classes:
 desc: "Package containing events for AzureCommunicationCallingServerService. null."
 metadata: {}
 package: "com.azure.communication.callautomation.models.events"
-artifact: com.azure:azure-communication-callautomation:1.6.0-beta.2
+artifact: com.azure:azure-communication-callautomation:1.9.0-alpha.20261222.1

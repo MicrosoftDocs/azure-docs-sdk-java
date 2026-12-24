@@ -36,9 +36,9 @@ methods:
   syntax: "public static void customize(AutoConfigurationCustomizer autoConfigurationCustomizer)"
   desc: "Customizes an <xref uid=\"io.opentelemetry.sdk.autoconfigure.spi.AutoConfigurationCustomizer\" data-throw-if-not-resolved=\"false\" data-raw-source=\"AutoConfigurationCustomizer\"></xref> for Azure Monitor. The connection string to the Application Insights resource is expected to be configured with the APPLICATIONINSIGHTS\\_CONNECTION\\_STRING environment variable."
 - uid: "com.azure.monitor.opentelemetry.autoconfigure.AzureMonitorAutoConfigure.customize(io.opentelemetry.sdk.autoconfigure.spi.AutoConfigurationCustomizer,com.azure.monitor.opentelemetry.autoconfigure.AzureMonitorAutoConfigureOptions)"
-  fullName: "com.azure.monitor.opentelemetry.autoconfigure.AzureMonitorAutoConfigure.customize(AutoConfigurationCustomizer autoConfigurationCustomizer, AzureMonitorAutoConfigureOptions exporterOptions)"
-  name: "customize(AutoConfigurationCustomizer autoConfigurationCustomizer, AzureMonitorAutoConfigureOptions exporterOptions)"
-  nameWithType: "AzureMonitorAutoConfigure.customize(AutoConfigurationCustomizer autoConfigurationCustomizer, AzureMonitorAutoConfigureOptions exporterOptions)"
+  fullName: "com.azure.monitor.opentelemetry.autoconfigure.AzureMonitorAutoConfigure.customize(AutoConfigurationCustomizer autoConfigurationCustomizer, AzureMonitorAutoConfigureOptions autoConfigureOptions)"
+  name: "customize(AutoConfigurationCustomizer autoConfigurationCustomizer, AzureMonitorAutoConfigureOptions autoConfigureOptions)"
+  nameWithType: "AzureMonitorAutoConfigure.customize(AutoConfigurationCustomizer autoConfigurationCustomizer, AzureMonitorAutoConfigureOptions autoConfigureOptions)"
   summary: "Customizes an <xref uid=\"io.opentelemetry.sdk.autoconfigure.spi.AutoConfigurationCustomizer\" data-throw-if-not-resolved=\"false\" data-raw-source=\"AutoConfigurationCustomizer\"></xref> for Azure Monitor."
   modifiers:
   - "static"
@@ -47,9 +47,9 @@ methods:
     name: "autoConfigurationCustomizer"
     type: "<xref href=\"io.opentelemetry.sdk.autoconfigure.spi.AutoConfigurationCustomizer?alt=io.opentelemetry.sdk.autoconfigure.spi.AutoConfigurationCustomizer&text=AutoConfigurationCustomizer\" data-throw-if-not-resolved=\"False\" />"
   - description: "Advanced configuration to send the data to Azure Monitor."
-    name: "exporterOptions"
+    name: "autoConfigureOptions"
     type: "<xref href=\"com.azure.monitor.opentelemetry.autoconfigure.AzureMonitorAutoConfigureOptions?alt=com.azure.monitor.opentelemetry.autoconfigure.AzureMonitorAutoConfigureOptions&text=AzureMonitorAutoConfigureOptions\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public static void customize(AutoConfigurationCustomizer autoConfigurationCustomizer, AzureMonitorAutoConfigureOptions exporterOptions)"
+  syntax: "public static void customize(AutoConfigurationCustomizer autoConfigurationCustomizer, AzureMonitorAutoConfigureOptions autoConfigureOptions)"
   desc: "Customizes an <xref uid=\"io.opentelemetry.sdk.autoconfigure.spi.AutoConfigurationCustomizer\" data-throw-if-not-resolved=\"false\" data-raw-source=\"AutoConfigurationCustomizer\"></xref> for Azure Monitor."
 - uid: "com.azure.monitor.opentelemetry.autoconfigure.AzureMonitorAutoConfigure.customize(io.opentelemetry.sdk.autoconfigure.spi.AutoConfigurationCustomizer,java.lang.String)"
   fullName: "com.azure.monitor.opentelemetry.autoconfigure.AzureMonitorAutoConfigure.customize(AutoConfigurationCustomizer autoConfigurationCustomizer, String connectionString)"
@@ -71,4 +71,4 @@ type: "class"
 desc: "Class to enable Azure Monitor for OpenTelemetry autoconfiguration."
 metadata: {}
 package: "com.azure.monitor.opentelemetry.autoconfigure"
-artifact: com.azure:azure-monitor-opentelemetry-autoconfigure:1.0.0-beta.3
+artifact: com.azure:azure-monitor-opentelemetry-autoconfigure:1.9.0-alpha.20261222.1

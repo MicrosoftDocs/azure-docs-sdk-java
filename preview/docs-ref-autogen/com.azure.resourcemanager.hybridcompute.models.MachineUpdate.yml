@@ -47,6 +47,16 @@ methods:
   returns:
     description: "the agentUpgrade value."
     type: "<xref href=\"com.azure.resourcemanager.hybridcompute.models.AgentUpgrade?alt=com.azure.resourcemanager.hybridcompute.models.AgentUpgrade&text=AgentUpgrade\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.hybridcompute.models.MachineUpdate.clientPublicKey()"
+  fullName: "com.azure.resourcemanager.hybridcompute.models.MachineUpdate.clientPublicKey()"
+  name: "clientPublicKey()"
+  nameWithType: "MachineUpdate.clientPublicKey()"
+  summary: "Get the client<wbr>Public<wbr>Key property: Public Key that the client provides to be used during initial resource onboarding."
+  syntax: "public String clientPublicKey()"
+  desc: "Get the clientPublicKey property: Public Key that the client provides to be used during initial resource onboarding."
+  returns:
+    description: "the clientPublicKey value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.hybridcompute.models.MachineUpdate.cloudMetadata()"
   fullName: "com.azure.resourcemanager.hybridcompute.models.MachineUpdate.cloudMetadata()"
   name: "cloudMetadata()"
@@ -81,11 +91,11 @@ methods:
   name: "identity()"
   nameWithType: "MachineUpdate.identity()"
   summary: "Get the identity property: Identity for the resource."
-  syntax: "public ManagedServiceIdentity identity()"
+  syntax: "public Identity identity()"
   desc: "Get the identity property: Identity for the resource."
   returns:
     description: "the identity value."
-    type: "<xref href=\"com.azure.resourcemanager.hybridcompute.models.ManagedServiceIdentity?alt=com.azure.resourcemanager.hybridcompute.models.ManagedServiceIdentity&text=ManagedServiceIdentity\" data-throw-if-not-resolved=\"False\" />"
+    type: "<xref href=\"com.azure.resourcemanager.hybridcompute.models.Identity?alt=com.azure.resourcemanager.hybridcompute.models.Identity&text=Identity\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.hybridcompute.models.MachineUpdate.identityKeyStore()"
   fullName: "com.azure.resourcemanager.hybridcompute.models.MachineUpdate.identityKeyStore()"
   name: "identityKeyStore()"
@@ -183,6 +193,20 @@ methods:
   returns:
     description: "the MachineUpdate object itself."
     type: "<xref href=\"com.azure.resourcemanager.hybridcompute.models.MachineUpdate?alt=com.azure.resourcemanager.hybridcompute.models.MachineUpdate&text=MachineUpdate\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.hybridcompute.models.MachineUpdate.withClientPublicKey(java.lang.String)"
+  fullName: "com.azure.resourcemanager.hybridcompute.models.MachineUpdate.withClientPublicKey(String clientPublicKey)"
+  name: "withClientPublicKey(String clientPublicKey)"
+  nameWithType: "MachineUpdate.withClientPublicKey(String clientPublicKey)"
+  summary: "Set the client<wbr>Public<wbr>Key property: Public Key that the client provides to be used during initial resource onboarding."
+  parameters:
+  - description: "the clientPublicKey value to set."
+    name: "clientPublicKey"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public MachineUpdate withClientPublicKey(String clientPublicKey)"
+  desc: "Set the clientPublicKey property: Public Key that the client provides to be used during initial resource onboarding."
+  returns:
+    description: "the MachineUpdate object itself."
+    type: "<xref href=\"com.azure.resourcemanager.hybridcompute.models.MachineUpdate?alt=com.azure.resourcemanager.hybridcompute.models.MachineUpdate&text=MachineUpdate\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.hybridcompute.models.MachineUpdate.withCloudMetadata(com.azure.resourcemanager.hybridcompute.models.CloudMetadata)"
   fullName: "com.azure.resourcemanager.hybridcompute.models.MachineUpdate.withCloudMetadata(CloudMetadata cloudMetadata)"
   name: "withCloudMetadata(CloudMetadata cloudMetadata)"
@@ -197,16 +221,16 @@ methods:
   returns:
     description: "the MachineUpdate object itself."
     type: "<xref href=\"com.azure.resourcemanager.hybridcompute.models.MachineUpdate?alt=com.azure.resourcemanager.hybridcompute.models.MachineUpdate&text=MachineUpdate\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.hybridcompute.models.MachineUpdate.withIdentity(com.azure.resourcemanager.hybridcompute.models.ManagedServiceIdentity)"
-  fullName: "com.azure.resourcemanager.hybridcompute.models.MachineUpdate.withIdentity(ManagedServiceIdentity identity)"
-  name: "withIdentity(ManagedServiceIdentity identity)"
-  nameWithType: "MachineUpdate.withIdentity(ManagedServiceIdentity identity)"
+- uid: "com.azure.resourcemanager.hybridcompute.models.MachineUpdate.withIdentity(com.azure.resourcemanager.hybridcompute.models.Identity)"
+  fullName: "com.azure.resourcemanager.hybridcompute.models.MachineUpdate.withIdentity(Identity identity)"
+  name: "withIdentity(Identity identity)"
+  nameWithType: "MachineUpdate.withIdentity(Identity identity)"
   summary: "Set the identity property: Identity for the resource."
   parameters:
   - description: "the identity value to set."
     name: "identity"
-    type: "<xref href=\"com.azure.resourcemanager.hybridcompute.models.ManagedServiceIdentity?alt=com.azure.resourcemanager.hybridcompute.models.ManagedServiceIdentity&text=ManagedServiceIdentity\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public MachineUpdate withIdentity(ManagedServiceIdentity identity)"
+    type: "<xref href=\"com.azure.resourcemanager.hybridcompute.models.Identity?alt=com.azure.resourcemanager.hybridcompute.models.Identity&text=Identity\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public MachineUpdate withIdentity(Identity identity)"
   desc: "Set the identity property: Identity for the resource."
   returns:
     description: "the MachineUpdate object itself."
@@ -326,4 +350,4 @@ type: "class"
 desc: "Describes a hybrid machine Update."
 metadata: {}
 package: "com.azure.resourcemanager.hybridcompute.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-hybridcompute:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-hybridcompute:1.3.0-alpha.20261222.1

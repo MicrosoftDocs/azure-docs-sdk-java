@@ -59,6 +59,16 @@ methods:
   returns:
     description: "the agentReference value."
     type: "<xref href=\"com.azure.ai.agents.models.AgentReference?alt=com.azure.ai.agents.models.AgentReference&text=AgentReference\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.ai.agents.models.AzureCreateResponseOptions.getRoutingConfig()"
+  fullName: "com.azure.ai.agents.models.AzureCreateResponseOptions.getRoutingConfig()"
+  name: "getRoutingConfig()"
+  nameWithType: "AzureCreateResponseOptions.getRoutingConfig()"
+  summary: "Get the routing<wbr>Config property: Per-request configuration for Model Router inference calls."
+  syntax: "public RoutingConfiguration getRoutingConfig()"
+  desc: "Get the routingConfig property: Per-request configuration for Model Router inference calls. Supported on Model Router endpoints (deployed or instant if supported). Returns a 400 (Bad Request) error when the target is not a Model Router endpoint."
+  returns:
+    description: "the routingConfig value."
+    type: "<xref href=\"com.azure.ai.agents.models.RoutingConfiguration?alt=com.azure.ai.agents.models.RoutingConfiguration&text=RoutingConfiguration\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.agents.models.AzureCreateResponseOptions.getStructuredInputs()"
   fullName: "com.azure.ai.agents.models.AzureCreateResponseOptions.getStructuredInputs()"
   name: "getStructuredInputs()"
@@ -69,6 +79,16 @@ methods:
   returns:
     description: "the structuredInputs value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Map.html\">Map</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>,<xref href=\"com.azure.core.util.BinaryData?alt=com.azure.core.util.BinaryData&text=BinaryData\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.azure.ai.agents.models.AzureCreateResponseOptions.getUserSecurityContext()"
+  fullName: "com.azure.ai.agents.models.AzureCreateResponseOptions.getUserSecurityContext()"
+  name: "getUserSecurityContext()"
+  nameWithType: "AzureCreateResponseOptions.getUserSecurityContext()"
+  summary: "Get the user<wbr>Security<wbr>Context property: User security context contains several parameters that describe the application itself, and the end user that interacts with the application."
+  syntax: "public AzureUserSecurityContext getUserSecurityContext()"
+  desc: "Get the userSecurityContext property: User security context contains several parameters that describe the application itself, and the end user that interacts with the application. These fields assist your security operations teams to investigate and mitigate security incidents by providing a comprehensive approach to protecting your AI applications. \\[Learn more\\](https://aka.ms/TP4AI/Documentation/EndUserContext) about protecting AI applications using Microsoft Defender for Cloud."
+  returns:
+    description: "the userSecurityContext value."
+    type: "<xref href=\"com.azure.ai.agents.models.AzureUserSecurityContext?alt=com.azure.ai.agents.models.AzureUserSecurityContext&text=AzureUserSecurityContext\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.agents.models.AzureCreateResponseOptions.setAgentReference(com.azure.ai.agents.models.AgentReference)"
   fullName: "com.azure.ai.agents.models.AzureCreateResponseOptions.setAgentReference(AgentReference agentReference)"
   name: "setAgentReference(AgentReference agentReference)"
@@ -83,6 +103,20 @@ methods:
   returns:
     description: "the AzureCreateResponseOptions object itself."
     type: "<xref href=\"com.azure.ai.agents.models.AzureCreateResponseOptions?alt=com.azure.ai.agents.models.AzureCreateResponseOptions&text=AzureCreateResponseOptions\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.ai.agents.models.AzureCreateResponseOptions.setRoutingConfig(com.azure.ai.agents.models.RoutingConfiguration)"
+  fullName: "com.azure.ai.agents.models.AzureCreateResponseOptions.setRoutingConfig(RoutingConfiguration routingConfig)"
+  name: "setRoutingConfig(RoutingConfiguration routingConfig)"
+  nameWithType: "AzureCreateResponseOptions.setRoutingConfig(RoutingConfiguration routingConfig)"
+  summary: "Set the routing<wbr>Config property: Per-request configuration for Model Router inference calls."
+  parameters:
+  - description: "the routingConfig value to set."
+    name: "routingConfig"
+    type: "<xref href=\"com.azure.ai.agents.models.RoutingConfiguration?alt=com.azure.ai.agents.models.RoutingConfiguration&text=RoutingConfiguration\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public AzureCreateResponseOptions setRoutingConfig(RoutingConfiguration routingConfig)"
+  desc: "Set the routingConfig property: Per-request configuration for Model Router inference calls. Supported on Model Router endpoints (deployed or instant if supported). Returns a 400 (Bad Request) error when the target is not a Model Router endpoint."
+  returns:
+    description: "the AzureCreateResponseOptions object itself."
+    type: "<xref href=\"com.azure.ai.agents.models.AzureCreateResponseOptions?alt=com.azure.ai.agents.models.AzureCreateResponseOptions&text=AzureCreateResponseOptions\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.agents.models.AzureCreateResponseOptions.setStructuredInputs(java.util.Map<java.lang.String,com.azure.core.util.BinaryData>)"
   fullName: "com.azure.ai.agents.models.AzureCreateResponseOptions.setStructuredInputs(Map<String,BinaryData> structuredInputs)"
   name: "setStructuredInputs(Map<String,BinaryData> structuredInputs)"
@@ -94,6 +128,20 @@ methods:
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Map.html\">Map</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>,<xref href=\"com.azure.core.util.BinaryData?alt=com.azure.core.util.BinaryData&text=BinaryData\" data-throw-if-not-resolved=\"False\" />&gt;"
   syntax: "public AzureCreateResponseOptions setStructuredInputs(Map<String,BinaryData> structuredInputs)"
   desc: "Set the structuredInputs property: The structured inputs to the response that can participate in prompt template substitution or tool argument bindings."
+  returns:
+    description: "the AzureCreateResponseOptions object itself."
+    type: "<xref href=\"com.azure.ai.agents.models.AzureCreateResponseOptions?alt=com.azure.ai.agents.models.AzureCreateResponseOptions&text=AzureCreateResponseOptions\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.ai.agents.models.AzureCreateResponseOptions.setUserSecurityContext(com.azure.ai.agents.models.AzureUserSecurityContext)"
+  fullName: "com.azure.ai.agents.models.AzureCreateResponseOptions.setUserSecurityContext(AzureUserSecurityContext userSecurityContext)"
+  name: "setUserSecurityContext(AzureUserSecurityContext userSecurityContext)"
+  nameWithType: "AzureCreateResponseOptions.setUserSecurityContext(AzureUserSecurityContext userSecurityContext)"
+  summary: "Set the user<wbr>Security<wbr>Context property: User security context contains several parameters that describe the application itself, and the end user that interacts with the application."
+  parameters:
+  - description: "the userSecurityContext value to set."
+    name: "userSecurityContext"
+    type: "<xref href=\"com.azure.ai.agents.models.AzureUserSecurityContext?alt=com.azure.ai.agents.models.AzureUserSecurityContext&text=AzureUserSecurityContext\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public AzureCreateResponseOptions setUserSecurityContext(AzureUserSecurityContext userSecurityContext)"
+  desc: "Set the userSecurityContext property: User security context contains several parameters that describe the application itself, and the end user that interacts with the application. These fields assist your security operations teams to investigate and mitigate security incidents by providing a comprehensive approach to protecting your AI applications. \\[Learn more\\](https://aka.ms/TP4AI/Documentation/EndUserContext) about protecting AI applications using Microsoft Defender for Cloud."
   returns:
     description: "the AzureCreateResponseOptions object itself."
     type: "<xref href=\"com.azure.ai.agents.models.AzureCreateResponseOptions?alt=com.azure.ai.agents.models.AzureCreateResponseOptions&text=AzureCreateResponseOptions\" data-throw-if-not-resolved=\"False\" />"
@@ -115,4 +163,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.agents.models.AzureCreateResponseOptions?alt=com.azure.ai.agents.models.AzureCreateResponseOptions&text=AzureCreateResponseOptions\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.1.0-beta.1
+artifact: com.azure:azure-ai-agents:2.12.0-alpha.20261223.1

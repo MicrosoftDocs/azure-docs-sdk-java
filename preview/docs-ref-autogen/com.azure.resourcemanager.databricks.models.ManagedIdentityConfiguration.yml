@@ -54,21 +54,21 @@ methods:
   name: "principalId()"
   nameWithType: "ManagedIdentityConfiguration.principalId()"
   summary: "Get the principal<wbr>Id property: The object<wbr>Id of the Managed Identity that is linked to the Managed Storage account."
-  syntax: "public UUID principalId()"
+  syntax: "public String principalId()"
   desc: "Get the principalId property: The objectId of the Managed Identity that is linked to the Managed Storage account."
   returns:
     description: "the principalId value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/UUID.html\">UUID</a>"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.databricks.models.ManagedIdentityConfiguration.tenantId()"
   fullName: "com.azure.resourcemanager.databricks.models.ManagedIdentityConfiguration.tenantId()"
   name: "tenantId()"
   nameWithType: "ManagedIdentityConfiguration.tenantId()"
   summary: "Get the tenant<wbr>Id property: The tenant Id where the Managed Identity is created."
-  syntax: "public UUID tenantId()"
+  syntax: "public String tenantId()"
   desc: "Get the tenantId property: The tenant Id where the Managed Identity is created."
   returns:
     description: "the tenantId value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/UUID.html\">UUID</a>"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.databricks.models.ManagedIdentityConfiguration.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.databricks.models.ManagedIdentityConfiguration.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -91,17 +91,10 @@ methods:
   returns:
     description: "the type value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.databricks.models.ManagedIdentityConfiguration.validate()"
-  fullName: "com.azure.resourcemanager.databricks.models.ManagedIdentityConfiguration.validate()"
-  name: "validate()"
-  nameWithType: "ManagedIdentityConfiguration.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 type: "class"
 desc: "The Managed Identity details for storage account."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.databricks.models.ManagedIdentityConfiguration?alt=com.azure.resourcemanager.databricks.models.ManagedIdentityConfiguration&text=ManagedIdentityConfiguration\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.databricks.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

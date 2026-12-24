@@ -73,16 +73,6 @@ methods:
   returns:
     description: "An instance of EventHubDataSourceProperties if the JsonReader was pointing to an instance of it, or null\n if it was pointing to JSON null."
     type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.EventHubDataSourceProperties?alt=com.azure.resourcemanager.streamanalytics.models.EventHubDataSourceProperties&text=EventHubDataSourceProperties\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.streamanalytics.models.EventHubDataSourceProperties.partitionCount()"
-  fullName: "com.azure.resourcemanager.streamanalytics.models.EventHubDataSourceProperties.partitionCount()"
-  name: "partitionCount()"
-  nameWithType: "EventHubDataSourceProperties.partitionCount()"
-  summary: "Get the partition<wbr>Count property: The partition count of the event hub data source."
-  syntax: "public Integer partitionCount()"
-  desc: "Get the partitionCount property: The partition count of the event hub data source. Range 1 - 256."
-  returns:
-    description: "the partitionCount value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
 - uid: "com.azure.resourcemanager.streamanalytics.models.EventHubDataSourceProperties.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.streamanalytics.models.EventHubDataSourceProperties.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -131,20 +121,6 @@ methods:
   returns:
     description: "the EventHubDataSourceProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.EventHubDataSourceProperties?alt=com.azure.resourcemanager.streamanalytics.models.EventHubDataSourceProperties&text=EventHubDataSourceProperties\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.streamanalytics.models.EventHubDataSourceProperties.withPartitionCount(java.lang.Integer)"
-  fullName: "com.azure.resourcemanager.streamanalytics.models.EventHubDataSourceProperties.withPartitionCount(Integer partitionCount)"
-  name: "withPartitionCount(Integer partitionCount)"
-  nameWithType: "EventHubDataSourceProperties.withPartitionCount(Integer partitionCount)"
-  summary: "Set the partition<wbr>Count property: The partition count of the event hub data source."
-  parameters:
-  - description: "the partitionCount value to set."
-    name: "partitionCount"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
-  syntax: "public EventHubDataSourceProperties withPartitionCount(Integer partitionCount)"
-  desc: "Set the partitionCount property: The partition count of the event hub data source. Range 1 - 256."
-  returns:
-    description: "the EventHubDataSourceProperties object itself."
-    type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.EventHubDataSourceProperties?alt=com.azure.resourcemanager.streamanalytics.models.EventHubDataSourceProperties&text=EventHubDataSourceProperties\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.streamanalytics.models.EventHubDataSourceProperties.withServiceBusNamespace(java.lang.String)"
   fullName: "com.azure.resourcemanager.streamanalytics.models.EventHubDataSourceProperties.withServiceBusNamespace(String serviceBusNamespace)"
   name: "withServiceBusNamespace(String serviceBusNamespace)"
@@ -188,4 +164,4 @@ type: "class"
 desc: "The common properties that are associated with Event Hub data sources."
 metadata: {}
 package: "com.azure.resourcemanager.streamanalytics.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.1.0-alpha.20261223.1

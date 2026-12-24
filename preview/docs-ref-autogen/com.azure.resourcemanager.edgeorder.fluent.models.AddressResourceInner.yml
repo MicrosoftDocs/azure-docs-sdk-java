@@ -211,4 +211,4 @@ type: "class"
 desc: "Address Resource."
 metadata: {}
 package: "com.azure.resourcemanager.edgeorder.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-edgeorder:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-edgeorder:1.1.0-alpha.20261222.1

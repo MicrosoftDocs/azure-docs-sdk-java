@@ -6,11 +6,8 @@ summary: "Package containing the inner data models for Bare<wbr>Metal<wbr>Infras
 classes:
 - "com.azure.resourcemanager.baremetalinfrastructure.fluent.models.AzureBareMetalInstanceInner"
 - "com.azure.resourcemanager.baremetalinfrastructure.fluent.models.AzureBareMetalInstanceProperties"
-- "com.azure.resourcemanager.baremetalinfrastructure.fluent.models.AzureBareMetalStorageInstanceInner"
-- "com.azure.resourcemanager.baremetalinfrastructure.fluent.models.AzureBareMetalStorageInstanceProperties"
 - "com.azure.resourcemanager.baremetalinfrastructure.fluent.models.OperationInner"
-- "com.azure.resourcemanager.baremetalinfrastructure.fluent.models.OperationStatusInner"
-desc: "Package containing the inner data models for BareMetalInfrastructureClient. The Bare Metal Infrastructure Management client."
+desc: "Package containing the inner data models for BareMetalInfrastructureClient. The BareMetalInfrastructure Management client."
 metadata: {}
 package: "com.azure.resourcemanager.baremetalinfrastructure.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-baremetalinfrastructure:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-baremetalinfrastructure:1.1.0-alpha.20261222.1

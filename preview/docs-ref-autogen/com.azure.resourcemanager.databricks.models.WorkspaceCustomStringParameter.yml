@@ -71,13 +71,6 @@ methods:
   returns:
     description: "the type value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.CustomParameterType?alt=com.azure.resourcemanager.databricks.models.CustomParameterType&text=CustomParameterType\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter.validate()"
-  fullName: "com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter.validate()"
-  name: "validate()"
-  nameWithType: "WorkspaceCustomStringParameter.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter.value()"
   fullName: "com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter.value()"
   name: "value()"
@@ -88,6 +81,20 @@ methods:
   returns:
     description: "the value value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter.withType(com.azure.resourcemanager.databricks.models.CustomParameterType)"
+  fullName: "com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter.withType(CustomParameterType type)"
+  name: "withType(CustomParameterType type)"
+  nameWithType: "WorkspaceCustomStringParameter.withType(CustomParameterType type)"
+  summary: "Set the type property: The type of variable that this is."
+  parameters:
+  - description: "the type value to set."
+    name: "type"
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.CustomParameterType?alt=com.azure.resourcemanager.databricks.models.CustomParameterType&text=CustomParameterType\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public WorkspaceCustomStringParameter withType(CustomParameterType type)"
+  desc: "Set the type property: The type of variable that this is."
+  returns:
+    description: "the WorkspaceCustomStringParameter object itself."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter.withValue(java.lang.String)"
   fullName: "com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter.withValue(String value)"
   name: "withValue(String value)"
@@ -108,4 +115,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.databricks.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

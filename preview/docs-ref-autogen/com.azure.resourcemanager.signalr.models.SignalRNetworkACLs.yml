@@ -59,16 +59,6 @@ methods:
   returns:
     description: "An instance of SignalRNetworkACLs if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
     type: "<xref href=\"com.azure.resourcemanager.signalr.models.SignalRNetworkACLs?alt=com.azure.resourcemanager.signalr.models.SignalRNetworkACLs&text=SignalRNetworkACLs\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.signalr.models.SignalRNetworkACLs.ipRules()"
-  fullName: "com.azure.resourcemanager.signalr.models.SignalRNetworkACLs.ipRules()"
-  name: "ipRules()"
-  nameWithType: "SignalRNetworkACLs.ipRules()"
-  summary: "Get the ip<wbr>Rules property: IP rules for filtering public traffic."
-  syntax: "public List<IpRule> ipRules()"
-  desc: "Get the ipRules property: IP rules for filtering public traffic."
-  returns:
-    description: "the ipRules value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.signalr.models.IpRule?alt=com.azure.resourcemanager.signalr.models.IpRule&text=IpRule\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.signalr.models.SignalRNetworkACLs.privateEndpoints()"
   fullName: "com.azure.resourcemanager.signalr.models.SignalRNetworkACLs.privateEndpoints()"
   name: "privateEndpoints()"
@@ -122,20 +112,6 @@ methods:
   returns:
     description: "the SignalRNetworkACLs object itself."
     type: "<xref href=\"com.azure.resourcemanager.signalr.models.SignalRNetworkACLs?alt=com.azure.resourcemanager.signalr.models.SignalRNetworkACLs&text=SignalRNetworkACLs\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.signalr.models.SignalRNetworkACLs.withIpRules(java.util.List<com.azure.resourcemanager.signalr.models.IpRule>)"
-  fullName: "com.azure.resourcemanager.signalr.models.SignalRNetworkACLs.withIpRules(List<IpRule> ipRules)"
-  name: "withIpRules(List<IpRule> ipRules)"
-  nameWithType: "SignalRNetworkACLs.withIpRules(List<IpRule> ipRules)"
-  summary: "Set the ip<wbr>Rules property: IP rules for filtering public traffic."
-  parameters:
-  - description: "the ipRules value to set."
-    name: "ipRules"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.signalr.models.IpRule?alt=com.azure.resourcemanager.signalr.models.IpRule&text=IpRule\" data-throw-if-not-resolved=\"False\" />&gt;"
-  syntax: "public SignalRNetworkACLs withIpRules(List<IpRule> ipRules)"
-  desc: "Set the ipRules property: IP rules for filtering public traffic."
-  returns:
-    description: "the SignalRNetworkACLs object itself."
-    type: "<xref href=\"com.azure.resourcemanager.signalr.models.SignalRNetworkACLs?alt=com.azure.resourcemanager.signalr.models.SignalRNetworkACLs&text=SignalRNetworkACLs\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.signalr.models.SignalRNetworkACLs.withPrivateEndpoints(java.util.List<com.azure.resourcemanager.signalr.models.PrivateEndpointAcl>)"
   fullName: "com.azure.resourcemanager.signalr.models.SignalRNetworkACLs.withPrivateEndpoints(List<PrivateEndpointAcl> privateEndpoints)"
   name: "withPrivateEndpoints(List<PrivateEndpointAcl> privateEndpoints)"
@@ -170,4 +146,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.signalr.models.SignalRNetworkACLs?alt=com.azure.resourcemanager.signalr.models.SignalRNetworkACLs&text=SignalRNetworkACLs\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.signalr.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-signalr:1.0.0-beta.9
+artifact: com.azure.resourcemanager:azure-resourcemanager-signalr:1.1.0-alpha.20261222.1

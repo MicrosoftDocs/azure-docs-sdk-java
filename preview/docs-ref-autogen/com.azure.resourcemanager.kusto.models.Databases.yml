@@ -14,7 +14,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -39,7 +39,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -67,7 +67,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -89,7 +89,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -114,7 +114,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -139,7 +139,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -151,7 +151,7 @@ methods:
   - description: "The database parameters supplied to the CreateOrUpdate operation."
     name: "parameters"
     type: "<xref href=\"com.azure.resourcemanager.kusto.fluent.models.DatabaseInner?alt=com.azure.resourcemanager.kusto.fluent.models.DatabaseInner&text=DatabaseInner\" data-throw-if-not-resolved=\"False\" />"
-  - description: "By default, any user who run operation on a database become an Admin on it. This property\n     allows the caller to exclude the caller from Admins list."
+  - description: "By default, any user who run operation on a database become an Admin on it. This property\n allows the caller to exclude the caller from Admins list."
     name: "callerRole"
     type: "<xref href=\"com.azure.resourcemanager.kusto.models.CallerRole?alt=com.azure.resourcemanager.kusto.models.CallerRole&text=CallerRole\" data-throw-if-not-resolved=\"False\" />"
   - description: "The context to associate with this operation."
@@ -170,7 +170,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -189,7 +189,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -211,7 +211,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -233,7 +233,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -258,7 +258,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -269,24 +269,30 @@ methods:
   returns:
     description: "the list Kusto databases operation response as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.kusto.models.Database?alt=com.azure.resourcemanager.kusto.models.Database&text=Database\" data-throw-if-not-resolved=\"False\" />&gt;"
-- uid: "com.azure.resourcemanager.kusto.models.Databases.listByCluster(java.lang.String,java.lang.String,com.azure.core.util.Context)"
-  fullName: "com.azure.resourcemanager.kusto.models.Databases.listByCluster(String resourceGroupName, String clusterName, Context context)"
-  name: "listByCluster(String resourceGroupName, String clusterName, Context context)"
-  nameWithType: "Databases.listByCluster(String resourceGroupName, String clusterName, Context context)"
+- uid: "com.azure.resourcemanager.kusto.models.Databases.listByCluster(java.lang.String,java.lang.String,java.lang.Integer,java.lang.String,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.kusto.models.Databases.listByCluster(String resourceGroupName, String clusterName, Integer top, String skiptoken, Context context)"
+  name: "listByCluster(String resourceGroupName, String clusterName, Integer top, String skiptoken, Context context)"
+  nameWithType: "Databases.listByCluster(String resourceGroupName, String clusterName, Integer top, String skiptoken, Context context)"
   summary: "Returns the list of databases of the given Kusto cluster."
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
     name: "clusterName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "limit the number of results."
+    name: "top"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
+  - description: "Skiptoken is only used if a previous operation returned a partial result. If a previous response\n contains a nextLink element, the value of the nextLink element will include a skiptoken parameter that specifies\n a starting point to use for subsequent calls."
+    name: "skiptoken"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The context to associate with this operation."
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract PagedIterable<Database> listByCluster(String resourceGroupName, String clusterName, Context context)"
+  syntax: "public abstract PagedIterable<Database> listByCluster(String resourceGroupName, String clusterName, Integer top, String skiptoken, Context context)"
   desc: "Returns the list of databases of the given Kusto cluster."
   returns:
     description: "the list Kusto databases operation response as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
@@ -299,7 +305,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -321,7 +327,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -346,7 +352,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -371,7 +377,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -399,7 +405,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -424,7 +430,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -436,7 +442,7 @@ methods:
   - description: "The database parameters supplied to the Update operation."
     name: "parameters"
     type: "<xref href=\"com.azure.resourcemanager.kusto.fluent.models.DatabaseInner?alt=com.azure.resourcemanager.kusto.fluent.models.DatabaseInner&text=DatabaseInner\" data-throw-if-not-resolved=\"False\" />"
-  - description: "By default, any user who run operation on a database become an Admin on it. This property\n     allows the caller to exclude the caller from Admins list."
+  - description: "By default, any user who run operation on a database become an Admin on it. This property\n allows the caller to exclude the caller from Admins list."
     name: "callerRole"
     type: "<xref href=\"com.azure.resourcemanager.kusto.models.CallerRole?alt=com.azure.resourcemanager.kusto.models.CallerRole&text=CallerRole\" data-throw-if-not-resolved=\"False\" />"
   - description: "The context to associate with this operation."
@@ -451,4 +457,4 @@ type: "interface"
 desc: "Resource collection API of Databases."
 metadata: {}
 package: "com.azure.resourcemanager.kusto.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-kusto:1.0.0-beta.6
+artifact: com.azure.resourcemanager:azure-resourcemanager-kusto:1.3.0-alpha.20261222.1

@@ -50,17 +50,6 @@ methods:
   returns:
     description: "the billingType value."
     type: "<xref href=\"com.azure.resourcemanager.edgeorder.models.BillingType?alt=com.azure.resourcemanager.edgeorder.models.BillingType&text=BillingType\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.edgeorder.models.PurchaseMeterDetails.chargingType()"
-  fullName: "com.azure.resourcemanager.edgeorder.models.PurchaseMeterDetails.chargingType()"
-  name: "chargingType()"
-  nameWithType: "PurchaseMeterDetails.chargingType()"
-  summary: "Get the charging<wbr>Type property: Charging type."
-  overridden: "com.azure.resourcemanager.edgeorder.models.MeterDetails.chargingType()"
-  syntax: "public ChargingType chargingType()"
-  desc: "Get the chargingType property: Charging type."
-  returns:
-    description: "the chargingType value."
-    type: "<xref href=\"com.azure.resourcemanager.edgeorder.models.ChargingType?alt=com.azure.resourcemanager.edgeorder.models.ChargingType&text=ChargingType\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.edgeorder.models.PurchaseMeterDetails.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.edgeorder.models.PurchaseMeterDetails.fromJson(JsonReader jsonReader)"
   name: "fromJson(JsonReader jsonReader)"
@@ -80,17 +69,6 @@ methods:
   returns:
     description: "An instance of PurchaseMeterDetails if the JsonReader was pointing to an instance of it, or null if it\n was pointing to JSON null."
     type: "<xref href=\"com.azure.resourcemanager.edgeorder.models.PurchaseMeterDetails?alt=com.azure.resourcemanager.edgeorder.models.PurchaseMeterDetails&text=PurchaseMeterDetails\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.edgeorder.models.PurchaseMeterDetails.multiplier()"
-  fullName: "com.azure.resourcemanager.edgeorder.models.PurchaseMeterDetails.multiplier()"
-  name: "multiplier()"
-  nameWithType: "PurchaseMeterDetails.multiplier()"
-  summary: "Get the multiplier property: Billing unit applicable for Pav2 billing."
-  overridden: "com.azure.resourcemanager.edgeorder.models.MeterDetails.multiplier()"
-  syntax: "public Double multiplier()"
-  desc: "Get the multiplier property: Billing unit applicable for Pav2 billing."
-  returns:
-    description: "the multiplier value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Double.html\">Double</a>"
 - uid: "com.azure.resourcemanager.edgeorder.models.PurchaseMeterDetails.productId()"
   fullName: "com.azure.resourcemanager.edgeorder.models.PurchaseMeterDetails.productId()"
   name: "productId()"
@@ -146,4 +124,4 @@ type: "class"
 desc: "Billing type Purchase meter details."
 metadata: {}
 package: "com.azure.resourcemanager.edgeorder.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-edgeorder:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-edgeorder:1.1.0-alpha.20261222.1

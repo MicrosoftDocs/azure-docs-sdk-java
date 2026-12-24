@@ -104,4 +104,4 @@ methods:
 desc: "Status of the capability."
 metadata: {}
 package: "com.azure.resourcemanager.postgresqlflexibleserver.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-postgresqlflexibleserver:2.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-postgresqlflexibleserver:3.2.0-alpha.20261222.1

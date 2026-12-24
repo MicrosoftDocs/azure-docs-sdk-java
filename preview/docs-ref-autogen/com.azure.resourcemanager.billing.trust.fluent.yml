@@ -11,4 +11,4 @@ interfaces:
 desc: "Package containing the service clients for BillingTrust. Microsoft.BillingTrust resource provider. Provides Assessment and Rule resources used to evaluate trust attributes (such as education-domain qualification and business verification) of a billing account."
 metadata: {}
 package: "com.azure.resourcemanager.billing.trust.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-alpha.20261222.1

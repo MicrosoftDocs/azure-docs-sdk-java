@@ -127,7 +127,7 @@ methods:
   nameWithType: "CallMediaAsync.playToAll(List<PlaySource> playSources)"
   summary: "Play to all participants"
   parameters:
-  - description: "A List of <xref uid=\"com.azure.communication.callautomation.models.PlaySource\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PlaySource\"></xref> representing the sources to\n                    play."
+  - description: "A List of <xref uid=\"com.azure.communication.callautomation.models.PlaySource\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PlaySource\"></xref> representing the sources to play."
     name: "playSources"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.communication.callautomation.models.PlaySource?alt=com.azure.communication.callautomation.models.PlaySource&text=PlaySource\" data-throw-if-not-resolved=\"False\" />&gt;"
   syntax: "public Mono<Void> playToAll(List<PlaySource> playSources)"
@@ -388,30 +388,6 @@ methods:
   returns:
     description: "Response for successful operation."
     type: "<xref href=\"reactor.core.publisher.Mono?alt=reactor.core.publisher.Mono&text=Mono\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Void.html\">Void</a>&gt;&gt;"
-- uid: "com.azure.communication.callautomation.CallMediaAsync.summarizeCall()"
-  fullName: "com.azure.communication.callautomation.CallMediaAsync.summarizeCall()"
-  name: "summarizeCall()"
-  nameWithType: "CallMediaAsync.summarizeCall()"
-  summary: "Summarize call details in the call."
-  syntax: "public Mono<Void> summarizeCall()"
-  desc: "Summarize call details in the call."
-  returns:
-    description: "Response for successful operation."
-    type: "<xref href=\"reactor.core.publisher.Mono?alt=reactor.core.publisher.Mono&text=Mono\" data-throw-if-not-resolved=\"False\" />&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Void.html\">Void</a>&gt;"
-- uid: "com.azure.communication.callautomation.CallMediaAsync.summarizeCallWithResponse(com.azure.communication.callautomation.models.SummarizeCallOptions)"
-  fullName: "com.azure.communication.callautomation.CallMediaAsync.summarizeCallWithResponse(SummarizeCallOptions options)"
-  name: "summarizeCallWithResponse(SummarizeCallOptions options)"
-  nameWithType: "CallMediaAsync.summarizeCallWithResponse(SummarizeCallOptions options)"
-  summary: "Summarize call details in the call with options."
-  parameters:
-  - description: "Options for the Summarize Call operation."
-    name: "options"
-    type: "<xref href=\"com.azure.communication.callautomation.models.SummarizeCallOptions?alt=com.azure.communication.callautomation.models.SummarizeCallOptions&text=SummarizeCallOptions\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public Mono<Response<Void>> summarizeCallWithResponse(SummarizeCallOptions options)"
-  desc: "Summarize call details in the call with options."
-  returns:
-    description: "Response for successful operation."
-    type: "<xref href=\"reactor.core.publisher.Mono?alt=reactor.core.publisher.Mono&text=Mono\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Void.html\">Void</a>&gt;&gt;"
 - uid: "com.azure.communication.callautomation.CallMediaAsync.unhold(com.azure.communication.common.CommunicationIdentifier)"
   fullName: "com.azure.communication.callautomation.CallMediaAsync.unhold(CommunicationIdentifier targetParticipant)"
   name: "unhold(CommunicationIdentifier targetParticipant)"
@@ -446,7 +422,7 @@ methods:
   nameWithType: "CallMediaAsync.updateTranscription(String locale)"
   summary: "API to change transcription language"
   parameters:
-  - description: "the locale to set for transcription."
+  - description: "Defines new locale for transcription."
     name: "locale"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public Mono<Void> updateTranscription(String locale)"
@@ -472,4 +448,4 @@ type: "class"
 desc: "CallContent."
 metadata: {}
 package: "com.azure.communication.callautomation"
-artifact: com.azure:azure-communication-callautomation:1.6.0-beta.2
+artifact: com.azure:azure-communication-callautomation:1.9.0-alpha.20261222.1

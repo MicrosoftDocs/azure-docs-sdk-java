@@ -62,6 +62,18 @@ fields:
     type: "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.SourceSideScanSummary?alt=com.azure.resourcemanager.recoveryservicesbackup.models.SourceSideScanSummary&text=SourceSideScanSummary\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final SourceSideScanSummary NOT_APPLICABLE"
   desc: "Scan summary is not applicable."
+- uid: "com.azure.resourcemanager.recoveryservicesbackup.models.SourceSideScanSummary.NO_THREATS_REPORTED"
+  fullName: "com.azure.resourcemanager.recoveryservicesbackup.models.SourceSideScanSummary.NO_THREATS_REPORTED"
+  name: "NO_THREATS_REPORTED"
+  nameWithType: "SourceSideScanSummary.NO_THREATS_REPORTED"
+  summary: "No threats reported."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.SourceSideScanSummary?alt=com.azure.resourcemanager.recoveryservicesbackup.models.SourceSideScanSummary&text=SourceSideScanSummary\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final SourceSideScanSummary NO_THREATS_REPORTED"
+  desc: "No threats reported."
 - uid: "com.azure.resourcemanager.recoveryservicesbackup.models.SourceSideScanSummary.SUSPICIOUS"
   fullName: "com.azure.resourcemanager.recoveryservicesbackup.models.SourceSideScanSummary.SUSPICIOUS"
   name: "SUSPICIOUS"
@@ -119,4 +131,4 @@ type: "class"
 desc: "Threat summary for the container."
 metadata: {}
 package: "com.azure.resourcemanager.recoveryservicesbackup.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-recoveryservicesbackup:1.7.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-recoveryservicesbackup:1.10.0-alpha.20261222.1

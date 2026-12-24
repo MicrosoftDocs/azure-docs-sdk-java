@@ -1,0 +1,29 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithDisplayName"
+fullName: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithDisplayName"
+name: "B2CTenantResource.DefinitionStages.WithDisplayName"
+nameWithType: "B2CTenantResource.DefinitionStages.WithDisplayName"
+summary: "The stage of the B2CTenant<wbr>Resource definition allowing to specify display<wbr>Name."
+syntax: "public static interface **B2CTenantResource.DefinitionStages.WithDisplayName**"
+methods:
+- uid: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithDisplayName.withDisplayName(java.lang.String)"
+  fullName: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithDisplayName.withDisplayName(String displayName)"
+  name: "withDisplayName(String displayName)"
+  nameWithType: "B2CTenantResource.DefinitionStages.WithDisplayName.withDisplayName(String displayName)"
+  summary: "Specifies the display<wbr>Name property: The display name of the Azure AD B2C tenant.."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The display name of the Azure AD B2C tenant."
+    name: "displayName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public abstract B2CTenantResource.DefinitionStages.WithCreate withDisplayName(String displayName)"
+  desc: "Specifies the displayName property: The display name of the Azure AD B2C tenant.."
+  returns:
+    description: "the next definition stage."
+    type: "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The stage of the B2CTenantResource definition allowing to specify displayName."
+metadata: {}
+package: "com.azure.resourcemanager.azureadexternalidentities.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-azureadexternalidentities:1.0.0-alpha.20261222.1

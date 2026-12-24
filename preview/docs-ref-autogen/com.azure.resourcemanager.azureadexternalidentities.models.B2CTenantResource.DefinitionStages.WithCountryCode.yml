@@ -1,0 +1,29 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithCountryCode"
+fullName: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithCountryCode"
+name: "B2CTenantResource.DefinitionStages.WithCountryCode"
+nameWithType: "B2CTenantResource.DefinitionStages.WithCountryCode"
+summary: "The stage of the B2CTenant<wbr>Resource definition allowing to specify country<wbr>Code."
+syntax: "public static interface **B2CTenantResource.DefinitionStages.WithCountryCode**"
+methods:
+- uid: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithCountryCode.withCountryCode(java.lang.String)"
+  fullName: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithCountryCode.withCountryCode(String countryCode)"
+  name: "withCountryCode(String countryCode)"
+  nameWithType: "B2CTenantResource.DefinitionStages.WithCountryCode.withCountryCode(String countryCode)"
+  summary: "Specifies the country<wbr>Code property: Country code of Azure tenant (e.<wbr>g."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "Country code of Azure tenant (e.g. 'US'). Refer to\n     [aka.ms/B2CDataResidency](https://aka.ms/B2CDataResidency) to see valid country codes and\n     corresponding data residency locations. If you do not see a country code in an valid data residency\n     location, choose one from the list."
+    name: "countryCode"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public abstract B2CTenantResource.DefinitionStages.WithCreate withCountryCode(String countryCode)"
+  desc: "Specifies the countryCode property: Country code of Azure tenant (e.g. 'US'). Refer to \\[aka.ms/B2CDataResidency\\](https://aka.ms/B2CDataResidency) to see valid country codes and corresponding data residency locations. If you do not see a country code in an valid data residency location, choose one from the list.."
+  returns:
+    description: "the next definition stage."
+    type: "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The stage of the B2CTenantResource definition allowing to specify countryCode."
+metadata: {}
+package: "com.azure.resourcemanager.azureadexternalidentities.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-azureadexternalidentities:1.0.0-alpha.20261222.1

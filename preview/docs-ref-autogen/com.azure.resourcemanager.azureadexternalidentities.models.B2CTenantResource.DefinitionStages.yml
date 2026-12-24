@@ -1,0 +1,12 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages"
+fullName: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages"
+name: "B2CTenantResource.DefinitionStages"
+nameWithType: "B2CTenantResource.DefinitionStages"
+summary: "The B2CTenant<wbr>Resource definition stages."
+syntax: "public static interface **B2CTenantResource.DefinitionStages**"
+type: "interface"
+desc: "The B2CTenantResource definition stages."
+metadata: {}
+package: "com.azure.resourcemanager.azureadexternalidentities.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-azureadexternalidentities:1.0.0-alpha.20261222.1

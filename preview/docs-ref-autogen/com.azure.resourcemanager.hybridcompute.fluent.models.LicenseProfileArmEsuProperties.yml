@@ -156,4 +156,4 @@ type: "class"
 desc: "Describes the properties of a License Profile ARM model."
 metadata: {}
 package: "com.azure.resourcemanager.hybridcompute.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-hybridcompute:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-hybridcompute:1.3.0-alpha.20261222.1

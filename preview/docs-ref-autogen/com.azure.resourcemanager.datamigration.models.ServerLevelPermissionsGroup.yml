@@ -110,4 +110,4 @@ methods:
 desc: "Permission group for validations. These groups will run a set of permissions for validating user activity. Select the permission group for the activity that you are performing."
 metadata: {}
 package: "com.azure.resourcemanager.datamigration.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datamigration:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-datamigration:1.3.0-alpha.20261222.1

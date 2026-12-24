@@ -95,4 +95,4 @@ type: "class"
 desc: "Indicates whether a monitor is currently sending Azure logs to its configured Confluent topic."
 metadata: {}
 package: "com.azure.resourcemanager.confluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-confluent:1.3.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-confluent:1.3.0-alpha.20261223.1

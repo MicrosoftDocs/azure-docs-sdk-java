@@ -167,4 +167,4 @@ type: "class"
 desc: "Possible states of the standby server created when high availability is set to SameZone or ZoneRedundant."
 metadata: {}
 package: "com.azure.resourcemanager.postgresqlflexibleserver.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-postgresqlflexibleserver:2.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-postgresqlflexibleserver:3.2.0-alpha.20261222.1

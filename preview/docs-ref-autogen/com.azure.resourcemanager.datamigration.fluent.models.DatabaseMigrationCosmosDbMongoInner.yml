@@ -148,4 +148,4 @@ type: "class"
 desc: "Database Migration Resource for Mongo to CosmosDb."
 metadata: {}
 package: "com.azure.resourcemanager.datamigration.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datamigration:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-datamigration:1.3.0-alpha.20261222.1

@@ -53,12 +53,22 @@ methods:
   fullName: "com.azure.resourcemanager.databricks.models.AccessConnectorProperties.provisioningState()"
   name: "provisioningState()"
   nameWithType: "AccessConnectorProperties.provisioningState()"
-  summary: "Get the provisioning<wbr>State property: Provisioning status of the access<wbr>Connector."
+  summary: "Get the provisioning<wbr>State property: Provisioning status of the Access Connector."
   syntax: "public ProvisioningState provisioningState()"
-  desc: "Get the provisioningState property: Provisioning status of the accessConnector."
+  desc: "Get the provisioningState property: Provisioning status of the Access Connector."
   returns:
     description: "the provisioningState value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.ProvisioningState?alt=com.azure.resourcemanager.databricks.models.ProvisioningState&text=ProvisioningState\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.databricks.models.AccessConnectorProperties.referedBy()"
+  fullName: "com.azure.resourcemanager.databricks.models.AccessConnectorProperties.referedBy()"
+  name: "referedBy()"
+  nameWithType: "AccessConnectorProperties.referedBy()"
+  summary: "Get the refered<wbr>By property: List of workspaces referring this Access Connector."
+  syntax: "public List<String> referedBy()"
+  desc: "Get the referedBy property: List of workspaces referring this Access Connector."
+  returns:
+    description: "the referedBy value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
 - uid: "com.azure.resourcemanager.databricks.models.AccessConnectorProperties.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.databricks.models.AccessConnectorProperties.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -71,17 +81,10 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.databricks.models.AccessConnectorProperties.validate()"
-  fullName: "com.azure.resourcemanager.databricks.models.AccessConnectorProperties.validate()"
-  name: "validate()"
-  nameWithType: "AccessConnectorProperties.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 type: "class"
 desc: "The AccessConnectorProperties model."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.databricks.models.AccessConnectorProperties?alt=com.azure.resourcemanager.databricks.models.AccessConnectorProperties&text=AccessConnectorProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.databricks.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

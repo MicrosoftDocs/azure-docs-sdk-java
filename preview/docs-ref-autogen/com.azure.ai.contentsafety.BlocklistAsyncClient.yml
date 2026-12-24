@@ -311,4 +311,4 @@ type: "class"
 desc: "Initializes a new instance of the asynchronous BlocklistClient type."
 metadata: {}
 package: "com.azure.ai.contentsafety"
-artifact: com.azure:azure-ai-contentsafety:1.1.0-beta.1
+artifact: com.azure:azure-ai-contentsafety:1.2.0-alpha.20261222.1

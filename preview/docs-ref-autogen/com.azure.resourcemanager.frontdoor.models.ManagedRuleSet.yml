@@ -20,7 +20,7 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **ManagedRuleSet**"
+syntax: "public final class **ManagedRuleSet**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.frontdoor.models.ManagedRuleSet?alt=com.azure.resourcemanager.frontdoor.models.ManagedRuleSet&text=ManagedRuleSet\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
 - uid: "com.azure.resourcemanager.frontdoor.models.ManagedRuleSet.ManagedRuleSet()"
   fullName: "com.azure.resourcemanager.frontdoor.models.ManagedRuleSet.ManagedRuleSet()"
@@ -40,6 +40,25 @@ methods:
   returns:
     description: "the exclusions value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.frontdoor.models.ManagedRuleExclusion?alt=com.azure.resourcemanager.frontdoor.models.ManagedRuleExclusion&text=ManagedRuleExclusion\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.azure.resourcemanager.frontdoor.models.ManagedRuleSet.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.frontdoor.models.ManagedRuleSet.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "ManagedRuleSet.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Managed<wbr>Rule<wbr>Set from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static ManagedRuleSet fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If the deserialized JSON object was missing any required properties."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of ManagedRuleSet from the JsonReader."
+  returns:
+    description: "An instance of ManagedRuleSet if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.ManagedRuleSet?alt=com.azure.resourcemanager.frontdoor.models.ManagedRuleSet&text=ManagedRuleSet\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.frontdoor.models.ManagedRuleSet.ruleGroupOverrides()"
   fullName: "com.azure.resourcemanager.frontdoor.models.ManagedRuleSet.ruleGroupOverrides()"
   name: "ruleGroupOverrides()"
@@ -54,9 +73,9 @@ methods:
   fullName: "com.azure.resourcemanager.frontdoor.models.ManagedRuleSet.ruleSetAction()"
   name: "ruleSetAction()"
   nameWithType: "ManagedRuleSet.ruleSetAction()"
-  summary: "Get the rule<wbr>Set<wbr>Action property: Defines the rule set action."
+  summary: "Get the rule<wbr>Set<wbr>Action property: rule<wbr>Set<wbr>Action Defines the rule set action."
   syntax: "public ManagedRuleSetActionType ruleSetAction()"
-  desc: "Get the ruleSetAction property: Defines the rule set action."
+  desc: "Get the ruleSetAction property: ruleSetAction Defines the rule set action."
   returns:
     description: "the ruleSetAction value."
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.ManagedRuleSetActionType?alt=com.azure.resourcemanager.frontdoor.models.ManagedRuleSetActionType&text=ManagedRuleSetActionType\" data-throw-if-not-resolved=\"False\" />"
@@ -80,13 +99,18 @@ methods:
   returns:
     description: "the ruleSetVersion value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.frontdoor.models.ManagedRuleSet.validate()"
-  fullName: "com.azure.resourcemanager.frontdoor.models.ManagedRuleSet.validate()"
-  name: "validate()"
-  nameWithType: "ManagedRuleSet.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
+- uid: "com.azure.resourcemanager.frontdoor.models.ManagedRuleSet.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.frontdoor.models.ManagedRuleSet.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "ManagedRuleSet.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.frontdoor.models.ManagedRuleSet.withExclusions(java.util.List<com.azure.resourcemanager.frontdoor.models.ManagedRuleExclusion>)"
   fullName: "com.azure.resourcemanager.frontdoor.models.ManagedRuleSet.withExclusions(List<ManagedRuleExclusion> exclusions)"
   name: "withExclusions(List<ManagedRuleExclusion> exclusions)"
@@ -119,13 +143,13 @@ methods:
   fullName: "com.azure.resourcemanager.frontdoor.models.ManagedRuleSet.withRuleSetAction(ManagedRuleSetActionType ruleSetAction)"
   name: "withRuleSetAction(ManagedRuleSetActionType ruleSetAction)"
   nameWithType: "ManagedRuleSet.withRuleSetAction(ManagedRuleSetActionType ruleSetAction)"
-  summary: "Set the rule<wbr>Set<wbr>Action property: Defines the rule set action."
+  summary: "Set the rule<wbr>Set<wbr>Action property: rule<wbr>Set<wbr>Action Defines the rule set action."
   parameters:
   - description: "the ruleSetAction value to set."
     name: "ruleSetAction"
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.ManagedRuleSetActionType?alt=com.azure.resourcemanager.frontdoor.models.ManagedRuleSetActionType&text=ManagedRuleSetActionType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public ManagedRuleSet withRuleSetAction(ManagedRuleSetActionType ruleSetAction)"
-  desc: "Set the ruleSetAction property: Defines the rule set action."
+  desc: "Set the ruleSetAction property: ruleSetAction Defines the rule set action."
   returns:
     description: "the ManagedRuleSet object itself."
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.ManagedRuleSet?alt=com.azure.resourcemanager.frontdoor.models.ManagedRuleSet&text=ManagedRuleSet\" data-throw-if-not-resolved=\"False\" />"
@@ -159,6 +183,8 @@ methods:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.ManagedRuleSet?alt=com.azure.resourcemanager.frontdoor.models.ManagedRuleSet&text=ManagedRuleSet\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Defines a managed rule set."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.frontdoor.models.ManagedRuleSet?alt=com.azure.resourcemanager.frontdoor.models.ManagedRuleSet&text=ManagedRuleSet\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.frontdoor.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.3.0-alpha.20261223.1

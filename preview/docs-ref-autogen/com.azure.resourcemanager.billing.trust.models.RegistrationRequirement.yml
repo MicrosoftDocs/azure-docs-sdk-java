@@ -107,4 +107,4 @@ type: "class"
 desc: "Whether a registration number is required for the sold-to country. Extensible — additional states may be introduced as country-specific tax requirements evolve."
 metadata: {}
 package: "com.azure.resourcemanager.billing.trust.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-alpha.20261222.1

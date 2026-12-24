@@ -79,16 +79,6 @@ methods:
   returns:
     description: "An instance of OutputProperties if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
     type: "<xref href=\"com.azure.resourcemanager.streamanalytics.fluent.models.OutputProperties?alt=com.azure.resourcemanager.streamanalytics.fluent.models.OutputProperties&text=OutputProperties\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.streamanalytics.fluent.models.OutputProperties.lastOutputEventTimestamps()"
-  fullName: "com.azure.resourcemanager.streamanalytics.fluent.models.OutputProperties.lastOutputEventTimestamps()"
-  name: "lastOutputEventTimestamps()"
-  nameWithType: "OutputProperties.lastOutputEventTimestamps()"
-  summary: "Get the last<wbr>Output<wbr>Event<wbr>Timestamps property: A list of the last output event times for each output partition."
-  syntax: "public List<LastOutputEventTimestamp> lastOutputEventTimestamps()"
-  desc: "Get the lastOutputEventTimestamps property: A list of the last output event times for each output partition. The index of the array corresponds to the partition number."
-  returns:
-    description: "the lastOutputEventTimestamps value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.streamanalytics.models.LastOutputEventTimestamp?alt=com.azure.resourcemanager.streamanalytics.models.LastOutputEventTimestamp&text=LastOutputEventTimestamp\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.streamanalytics.fluent.models.OutputProperties.serialization()"
   fullName: "com.azure.resourcemanager.streamanalytics.fluent.models.OutputProperties.serialization()"
   name: "serialization()"
@@ -138,16 +128,6 @@ methods:
   summary: "Validates the instance."
   syntax: "public void validate()"
   desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.streamanalytics.fluent.models.OutputProperties.watermarkSettings()"
-  fullName: "com.azure.resourcemanager.streamanalytics.fluent.models.OutputProperties.watermarkSettings()"
-  name: "watermarkSettings()"
-  nameWithType: "OutputProperties.watermarkSettings()"
-  summary: "Get the watermark<wbr>Settings property: Settings which determine whether to send watermarks to downstream."
-  syntax: "public OutputWatermarkProperties watermarkSettings()"
-  desc: "Get the watermarkSettings property: Settings which determine whether to send watermarks to downstream."
-  returns:
-    description: "the watermarkSettings value."
-    type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.OutputWatermarkProperties?alt=com.azure.resourcemanager.streamanalytics.models.OutputWatermarkProperties&text=OutputWatermarkProperties\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.streamanalytics.fluent.models.OutputProperties.withDatasource(com.azure.resourcemanager.streamanalytics.models.OutputDataSource)"
   fullName: "com.azure.resourcemanager.streamanalytics.fluent.models.OutputProperties.withDatasource(OutputDataSource datasource)"
   name: "withDatasource(OutputDataSource datasource)"
@@ -204,24 +184,10 @@ methods:
   returns:
     description: "the OutputProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.streamanalytics.fluent.models.OutputProperties?alt=com.azure.resourcemanager.streamanalytics.fluent.models.OutputProperties&text=OutputProperties\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.streamanalytics.fluent.models.OutputProperties.withWatermarkSettings(com.azure.resourcemanager.streamanalytics.models.OutputWatermarkProperties)"
-  fullName: "com.azure.resourcemanager.streamanalytics.fluent.models.OutputProperties.withWatermarkSettings(OutputWatermarkProperties watermarkSettings)"
-  name: "withWatermarkSettings(OutputWatermarkProperties watermarkSettings)"
-  nameWithType: "OutputProperties.withWatermarkSettings(OutputWatermarkProperties watermarkSettings)"
-  summary: "Set the watermark<wbr>Settings property: Settings which determine whether to send watermarks to downstream."
-  parameters:
-  - description: "the watermarkSettings value to set."
-    name: "watermarkSettings"
-    type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.OutputWatermarkProperties?alt=com.azure.resourcemanager.streamanalytics.models.OutputWatermarkProperties&text=OutputWatermarkProperties\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public OutputProperties withWatermarkSettings(OutputWatermarkProperties watermarkSettings)"
-  desc: "Set the watermarkSettings property: Settings which determine whether to send watermarks to downstream."
-  returns:
-    description: "the OutputProperties object itself."
-    type: "<xref href=\"com.azure.resourcemanager.streamanalytics.fluent.models.OutputProperties?alt=com.azure.resourcemanager.streamanalytics.fluent.models.OutputProperties&text=OutputProperties\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "The properties that are associated with an output."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.streamanalytics.fluent.models.OutputProperties?alt=com.azure.resourcemanager.streamanalytics.fluent.models.OutputProperties&text=OutputProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.streamanalytics.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.1.0-alpha.20261223.1

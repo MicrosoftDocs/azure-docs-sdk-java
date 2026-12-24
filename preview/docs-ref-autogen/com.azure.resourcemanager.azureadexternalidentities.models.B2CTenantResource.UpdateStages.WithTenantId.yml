@@ -1,0 +1,29 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.UpdateStages.WithTenantId"
+fullName: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.UpdateStages.WithTenantId"
+name: "B2CTenantResource.UpdateStages.WithTenantId"
+nameWithType: "B2CTenantResource.UpdateStages.WithTenantId"
+summary: "The stage of the B2CTenant<wbr>Resource update allowing to specify tenant<wbr>Id."
+syntax: "public static interface **B2CTenantResource.UpdateStages.WithTenantId**"
+methods:
+- uid: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.UpdateStages.WithTenantId.withTenantId(java.lang.String)"
+  fullName: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.UpdateStages.WithTenantId.withTenantId(String tenantId)"
+  name: "withTenantId(String tenantId)"
+  nameWithType: "B2CTenantResource.UpdateStages.WithTenantId.withTenantId(String tenantId)"
+  summary: "Specifies the tenant<wbr>Id property: An identifier of the Azure AD B2C tenant.."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "An identifier of the Azure AD B2C tenant."
+    name: "tenantId"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public abstract B2CTenantResource.Update withTenantId(String tenantId)"
+  desc: "Specifies the tenantId property: An identifier of the Azure AD B2C tenant.."
+  returns:
+    description: "the next definition stage."
+    type: "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.Update?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.Update&text=Update\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The stage of the B2CTenantResource update allowing to specify tenantId."
+metadata: {}
+package: "com.azure.resourcemanager.azureadexternalidentities.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-azureadexternalidentities:1.0.0-alpha.20261222.1

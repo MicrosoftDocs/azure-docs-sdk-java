@@ -3,7 +3,7 @@ uid: "com.azure.maps.route.models.MapsSearchRoute"
 fullName: "com.azure.maps.route.models.MapsSearchRoute"
 name: "MapsSearchRoute"
 nameWithType: "MapsSearchRoute"
-summary: "The Route model."
+summary: "The Maps<wbr>Search<wbr>Route model."
 inheritances:
 - "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
 inheritedClassMethods:
@@ -26,15 +26,15 @@ constructors:
   fullName: "com.azure.maps.route.models.MapsSearchRoute.MapsSearchRoute()"
   name: "MapsSearchRoute()"
   nameWithType: "MapsSearchRoute.MapsSearchRoute()"
-  summary: "Creates an instance of Route class."
+  summary: "Creates an instance of Maps<wbr>Search<wbr>Route class."
   syntax: "public MapsSearchRoute()"
-  desc: "Creates an instance of Route class."
+  desc: "Creates an instance of MapsSearchRoute class."
 methods:
 - uid: "com.azure.maps.route.models.MapsSearchRoute.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.maps.route.models.MapsSearchRoute.fromJson(JsonReader jsonReader)"
   name: "fromJson(JsonReader jsonReader)"
   nameWithType: "MapsSearchRoute.fromJson(JsonReader jsonReader)"
-  summary: "Reads an instance of Route from the Json<wbr>Reader."
+  summary: "Reads an instance of Maps<wbr>Search<wbr>Route from the Json<wbr>Reader."
   modifiers:
   - "static"
   parameters:
@@ -43,11 +43,11 @@ methods:
     type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static MapsSearchRoute fromJson(JsonReader jsonReader)"
   exceptions:
-  - description: "If an error occurs while reading the Route."
+  - description: "If an error occurs while reading the MapsSearchRoute."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
-  desc: "Reads an instance of Route from the JsonReader."
+  desc: "Reads an instance of MapsSearchRoute from the JsonReader."
   returns:
-    description: "An instance of Route if the JsonReader was pointing to an instance of it, or null if it was pointing to\n JSON null."
+    description: "An instance of MapsSearchRoute if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
     type: "<xref href=\"com.azure.maps.route.models.MapsSearchRoute?alt=com.azure.maps.route.models.MapsSearchRoute&text=MapsSearchRoute\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.maps.route.models.MapsSearchRoute.getGuidance()"
   fullName: "com.azure.maps.route.models.MapsSearchRoute.getGuidance()"
@@ -102,9 +102,9 @@ methods:
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
-desc: "The Route model."
+desc: "The MapsSearchRoute model."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.maps.route.models.MapsSearchRoute?alt=com.azure.maps.route.models.MapsSearchRoute&text=MapsSearchRoute\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.maps.route.models"
-artifact: com.azure:azure-maps-route:1.0.0-beta.3
+artifact: com.azure:azure-maps-route:1.0.0-alpha.20261222.1

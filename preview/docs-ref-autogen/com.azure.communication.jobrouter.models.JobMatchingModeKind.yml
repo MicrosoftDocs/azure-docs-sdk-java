@@ -1,0 +1,110 @@
+### YamlMime:JavaType
+uid: "com.azure.communication.jobrouter.models.JobMatchingModeKind"
+fullName: "com.azure.communication.jobrouter.models.JobMatchingModeKind"
+name: "JobMatchingModeKind"
+nameWithType: "JobMatchingModeKind"
+summary: "Discriminators for supported matching mode types."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"com.azure.core.util.ExpandableStringEnum?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "<xref href=\"com.azure.core.util.ExpandableStringEnum?alt=com.azure.core.util.ExpandableStringEnum&text=ExpandableStringEnum\" data-throw-if-not-resolved=\"False\" />"
+  methodsRef:
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>fromString(java.lang.String,java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>fromString&text=<T>fromString\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>values(java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>values&text=<T>values\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.equals(java.lang.Object)?alt=com.azure.core.util.ExpandableStringEnum.equals&text=equals\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.getValue()?alt=com.azure.core.util.ExpandableStringEnum.getValue&text=getValue\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.hashCode()?alt=com.azure.core.util.ExpandableStringEnum.hashCode&text=hashCode\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.toString()?alt=com.azure.core.util.ExpandableStringEnum.toString&text=toString\" data-throw-if-not-resolved=\"False\" />"
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **JobMatchingModeKind**</br> extends <xref href=\"com.azure.core.util.ExpandableStringEnum?alt=com.azure.core.util.ExpandableStringEnum&text=ExpandableStringEnum\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.communication.jobrouter.models.JobMatchingModeKind?alt=com.azure.communication.jobrouter.models.JobMatchingModeKind&text=JobMatchingModeKind\" data-throw-if-not-resolved=\"False\" />&gt;"
+constructors:
+- uid: "com.azure.communication.jobrouter.models.JobMatchingModeKind.JobMatchingModeKind()"
+  fullName: "com.azure.communication.jobrouter.models.JobMatchingModeKind.JobMatchingModeKind()"
+  name: "JobMatchingModeKind()"
+  nameWithType: "JobMatchingModeKind.JobMatchingModeKind()"
+  summary: "Creates a new instance of Job<wbr>Matching<wbr>Mode<wbr>Kind value."
+  deprecatedTag: "Use the <xref uid=\"com.azure.communication.jobrouter.models.JobMatchingModeKind.fromString(java.lang.String)\" data-throw-if-not-resolved=\"false\" data-raw-source=\"#fromString(String)\"></xref> factory method."
+  syntax: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Deprecated.html\">@Deprecated</a></br>public JobMatchingModeKind()"
+  desc: "Creates a new instance of JobMatchingModeKind value."
+  hasDeprecatedTag: true
+fields:
+- uid: "com.azure.communication.jobrouter.models.JobMatchingModeKind.QUEUE_AND_MATCH"
+  fullName: "com.azure.communication.jobrouter.models.JobMatchingModeKind.QUEUE_AND_MATCH"
+  name: "QUEUE_AND_MATCH"
+  nameWithType: "JobMatchingModeKind.QUEUE_AND_MATCH"
+  summary: "Discriminator value for Queue<wbr>And<wbr>Match<wbr>Mode."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.communication.jobrouter.models.JobMatchingModeKind?alt=com.azure.communication.jobrouter.models.JobMatchingModeKind&text=JobMatchingModeKind\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final JobMatchingModeKind QUEUE_AND_MATCH"
+  desc: "Discriminator value for QueueAndMatchMode."
+- uid: "com.azure.communication.jobrouter.models.JobMatchingModeKind.SCHEDULE_AND_SUSPEND"
+  fullName: "com.azure.communication.jobrouter.models.JobMatchingModeKind.SCHEDULE_AND_SUSPEND"
+  name: "SCHEDULE_AND_SUSPEND"
+  nameWithType: "JobMatchingModeKind.SCHEDULE_AND_SUSPEND"
+  summary: "Discriminator value for Schedule<wbr>And<wbr>Suspend<wbr>Mode."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.communication.jobrouter.models.JobMatchingModeKind?alt=com.azure.communication.jobrouter.models.JobMatchingModeKind&text=JobMatchingModeKind\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final JobMatchingModeKind SCHEDULE_AND_SUSPEND"
+  desc: "Discriminator value for ScheduleAndSuspendMode."
+- uid: "com.azure.communication.jobrouter.models.JobMatchingModeKind.SUSPEND"
+  fullName: "com.azure.communication.jobrouter.models.JobMatchingModeKind.SUSPEND"
+  name: "SUSPEND"
+  nameWithType: "JobMatchingModeKind.SUSPEND"
+  summary: "Discriminator value for Suspend<wbr>Mode."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.communication.jobrouter.models.JobMatchingModeKind?alt=com.azure.communication.jobrouter.models.JobMatchingModeKind&text=JobMatchingModeKind\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final JobMatchingModeKind SUSPEND"
+  desc: "Discriminator value for SuspendMode."
+methods:
+- uid: "com.azure.communication.jobrouter.models.JobMatchingModeKind.fromString(java.lang.String)"
+  fullName: "com.azure.communication.jobrouter.models.JobMatchingModeKind.fromString(String name)"
+  name: "fromString(String name)"
+  nameWithType: "JobMatchingModeKind.fromString(String name)"
+  summary: "Creates or finds a Job<wbr>Matching<wbr>Mode<wbr>Kind from its string representation."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "a name to look for."
+    name: "name"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public static JobMatchingModeKind fromString(String name)"
+  desc: "Creates or finds a JobMatchingModeKind from its string representation."
+  returns:
+    description: "the corresponding JobMatchingModeKind."
+    type: "<xref href=\"com.azure.communication.jobrouter.models.JobMatchingModeKind?alt=com.azure.communication.jobrouter.models.JobMatchingModeKind&text=JobMatchingModeKind\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.communication.jobrouter.models.JobMatchingModeKind.values()"
+  fullName: "com.azure.communication.jobrouter.models.JobMatchingModeKind.values()"
+  name: "values()"
+  nameWithType: "JobMatchingModeKind.values()"
+  summary: "Gets known Job<wbr>Matching<wbr>Mode<wbr>Kind values."
+  modifiers:
+  - "static"
+  syntax: "public static Collection<JobMatchingModeKind> values()"
+  desc: "Gets known JobMatchingModeKind values."
+  returns:
+    description: "known JobMatchingModeKind values."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html\">Collection</a>&lt;<xref href=\"com.azure.communication.jobrouter.models.JobMatchingModeKind?alt=com.azure.communication.jobrouter.models.JobMatchingModeKind&text=JobMatchingModeKind\" data-throw-if-not-resolved=\"False\" />&gt;"
+type: "class"
+desc: "Discriminators for supported matching mode types."
+metadata: {}
+package: "com.azure.communication.jobrouter.models"
+artifact: com.azure:azure-communication-jobrouter:2.0.0-alpha.20261222.1

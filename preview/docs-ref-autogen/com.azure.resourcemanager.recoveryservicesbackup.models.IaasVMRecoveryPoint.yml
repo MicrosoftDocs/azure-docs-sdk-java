@@ -30,6 +30,16 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **IaasVMRecoveryPoint**</br> extends <xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.RecoveryPoint?alt=com.azure.resourcemanager.recoveryservicesbackup.models.RecoveryPoint&text=RecoveryPoint\" data-throw-if-not-resolved=\"False\" />"
 methods:
+- uid: "com.azure.resourcemanager.recoveryservicesbackup.models.IaasVMRecoveryPoint.dataDiskMetadata()"
+  fullName: "com.azure.resourcemanager.recoveryservicesbackup.models.IaasVMRecoveryPoint.dataDiskMetadata()"
+  name: "dataDiskMetadata()"
+  nameWithType: "IaasVMRecoveryPoint.dataDiskMetadata()"
+  summary: "Get the data<wbr>Disk<wbr>Metadata property: Data disk metadata for the VM recovery point."
+  syntax: "public DataDiskDetails dataDiskMetadata()"
+  desc: "Get the dataDiskMetadata property: Data disk metadata for the VM recovery point."
+  returns:
+    description: "the dataDiskMetadata value."
+    type: "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.DataDiskDetails?alt=com.azure.resourcemanager.recoveryservicesbackup.models.DataDiskDetails&text=DataDiskDetails\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.recoveryservicesbackup.models.IaasVMRecoveryPoint.extendedLocation()"
   fullName: "com.azure.resourcemanager.recoveryservicesbackup.models.IaasVMRecoveryPoint.extendedLocation()"
   name: "extendedLocation()"
@@ -267,4 +277,4 @@ type: "class"
 desc: "IaaS VM workload specific backup copy."
 metadata: {}
 package: "com.azure.resourcemanager.recoveryservicesbackup.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-recoveryservicesbackup:1.7.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-recoveryservicesbackup:1.10.0-alpha.20261222.1

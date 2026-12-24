@@ -170,4 +170,4 @@ type: "class"
 desc: "The properties bag for this resource."
 metadata: {}
 package: "com.azure.resourcemanager.orbital.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-orbital:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-orbital:1.1.0-alpha.20261222.1

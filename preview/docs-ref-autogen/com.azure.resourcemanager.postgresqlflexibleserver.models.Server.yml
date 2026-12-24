@@ -593,13 +593,13 @@ methods:
   summary: "Gets the version property: Major version of PostgreSQL database engine."
   modifiers:
   - "abstract"
-  syntax: "public abstract PostgresMajorVersion version()"
+  syntax: "public abstract String version()"
   desc: "Gets the version property: Major version of PostgreSQL database engine."
   returns:
     description: "the version value."
-    type: "<xref href=\"com.azure.resourcemanager.postgresqlflexibleserver.models.PostgresMajorVersion?alt=com.azure.resourcemanager.postgresqlflexibleserver.models.PostgresMajorVersion&text=PostgresMajorVersion\" data-throw-if-not-resolved=\"False\" />"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 type: "interface"
 desc: "An immutable client-side representation of Server."
 metadata: {}
 package: "com.azure.resourcemanager.postgresqlflexibleserver.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-postgresqlflexibleserver:2.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-postgresqlflexibleserver:3.2.0-alpha.20261222.1

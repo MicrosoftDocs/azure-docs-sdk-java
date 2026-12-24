@@ -48,4 +48,4 @@ type: "class"
 desc: "Base for polymorphic events emitted by a streaming knowledge base retrieval. Known events expose typed payloads through their subtype's `getValue()` method. Unrecognized events expose only their names through <xref uid=\"com.azure.search.documents.knowledgebases.models.KnowledgeBaseRetrievalStreamEvent.getEventName()\" data-throw-if-not-resolved=\"false\" data-raw-source=\"#getEventName()\"></xref>; their payloads are not available and they are not terminal. Stream events are envelopes, not JSON payload models; serialize the typed payload instead."
 metadata: {}
 package: "com.azure.search.documents.knowledgebases.models"
-artifact: com.azure:azure-search-documents:12.3.0-beta.1
+artifact: com.azure:azure-search-documents:12.3.0-alpha.20261222.1

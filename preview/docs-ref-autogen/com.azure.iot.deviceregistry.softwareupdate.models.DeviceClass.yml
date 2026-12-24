@@ -1,0 +1,92 @@
+### YamlMime:JavaType
+uid: "com.azure.iot.deviceregistry.softwareupdate.models.DeviceClass"
+fullName: "com.azure.iot.deviceregistry.softwareupdate.models.DeviceClass"
+name: "DeviceClass"
+nameWithType: "DeviceClass"
+summary: "A device class groups devices that share compatibility properties and agent profile, allowing the service to determine the best compatible update for them."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **DeviceClass**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.iot.deviceregistry.softwareupdate.models.DeviceClass?alt=com.azure.iot.deviceregistry.softwareupdate.models.DeviceClass&text=DeviceClass\" data-throw-if-not-resolved=\"False\" />&gt;"
+methods:
+- uid: "com.azure.iot.deviceregistry.softwareupdate.models.DeviceClass.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.iot.deviceregistry.softwareupdate.models.DeviceClass.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "DeviceClass.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Device<wbr>Class from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static DeviceClass fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If the deserialized JSON object was missing any required properties."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of DeviceClass from the JsonReader."
+  returns:
+    description: "An instance of DeviceClass if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
+    type: "<xref href=\"com.azure.iot.deviceregistry.softwareupdate.models.DeviceClass?alt=com.azure.iot.deviceregistry.softwareupdate.models.DeviceClass&text=DeviceClass\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.iot.deviceregistry.softwareupdate.models.DeviceClass.getBestCompatibleUpdate()"
+  fullName: "com.azure.iot.deviceregistry.softwareupdate.models.DeviceClass.getBestCompatibleUpdate()"
+  name: "getBestCompatibleUpdate()"
+  nameWithType: "DeviceClass.getBestCompatibleUpdate()"
+  summary: "Get the best<wbr>Compatible<wbr>Update property: The best compatible update for the devices in this class, if any."
+  syntax: "public BestCompatibleUpdate getBestCompatibleUpdate()"
+  desc: "Get the bestCompatibleUpdate property: The best compatible update for the devices in this class, if any."
+  returns:
+    description: "the bestCompatibleUpdate value."
+    type: "<xref href=\"com.azure.iot.deviceregistry.softwareupdate.models.BestCompatibleUpdate?alt=com.azure.iot.deviceregistry.softwareupdate.models.BestCompatibleUpdate&text=BestCompatibleUpdate\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.iot.deviceregistry.softwareupdate.models.DeviceClass.getDeviceClassId()"
+  fullName: "com.azure.iot.deviceregistry.softwareupdate.models.DeviceClass.getDeviceClassId()"
+  name: "getDeviceClassId()"
+  nameWithType: "DeviceClass.getDeviceClassId()"
+  summary: "Get the device<wbr>Class<wbr>Id property: Identifier derived from device<wbr>Class<wbr>Properties encoded as a 16-character lowercase hexadecimal string."
+  syntax: "public String getDeviceClassId()"
+  desc: "Get the deviceClassId property: Identifier derived from deviceClassProperties encoded as a 16-character lowercase hexadecimal string."
+  returns:
+    description: "the deviceClassId value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.iot.deviceregistry.softwareupdate.models.DeviceClass.getDeviceClassProperties()"
+  fullName: "com.azure.iot.deviceregistry.softwareupdate.models.DeviceClass.getDeviceClassProperties()"
+  name: "getDeviceClassProperties()"
+  nameWithType: "DeviceClass.getDeviceClassProperties()"
+  summary: "Get the device<wbr>Class<wbr>Properties property: The properties that identify this device class."
+  syntax: "public DeviceClassProperties getDeviceClassProperties()"
+  desc: "Get the deviceClassProperties property: The properties that identify this device class."
+  returns:
+    description: "the deviceClassProperties value."
+    type: "<xref href=\"com.azure.iot.deviceregistry.softwareupdate.models.DeviceClassProperties?alt=com.azure.iot.deviceregistry.softwareupdate.models.DeviceClassProperties&text=DeviceClassProperties\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.iot.deviceregistry.softwareupdate.models.DeviceClass.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.iot.deviceregistry.softwareupdate.models.DeviceClass.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "DeviceClass.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+type: "class"
+desc: "A device class groups devices that share compatibility properties and agent profile, allowing the service to determine the best compatible update for them."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.iot.deviceregistry.softwareupdate.models.DeviceClass?alt=com.azure.iot.deviceregistry.softwareupdate.models.DeviceClass&text=DeviceClass\" data-throw-if-not-resolved=\"False\" />&gt;"
+metadata: {}
+package: "com.azure.iot.deviceregistry.softwareupdate.models"
+artifact: com.azure:azure-iot-deviceregistry-softwareupdate:1.0.0-alpha.20261223.1

@@ -1,0 +1,29 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithTags"
+fullName: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithTags"
+name: "B2CTenantResource.DefinitionStages.WithTags"
+nameWithType: "B2CTenantResource.DefinitionStages.WithTags"
+summary: "The stage of the B2CTenant<wbr>Resource definition allowing to specify tags."
+syntax: "public static interface **B2CTenantResource.DefinitionStages.WithTags**"
+methods:
+- uid: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithTags.withTags(java.util.Map<java.lang.String,java.lang.String>)"
+  fullName: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithTags.withTags(Map<String,String> tags)"
+  name: "withTags(Map<String,String> tags)"
+  nameWithType: "B2CTenantResource.DefinitionStages.WithTags.withTags(Map<String,String> tags)"
+  summary: "Specifies the tags property: Resource Tags."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "Resource Tags."
+    name: "tags"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Map.html\">Map</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>,<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
+  syntax: "public abstract B2CTenantResource.DefinitionStages.WithCreate withTags(Map<String,String> tags)"
+  desc: "Specifies the tags property: Resource Tags."
+  returns:
+    description: "the next definition stage."
+    type: "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The stage of the B2CTenantResource definition allowing to specify tags."
+metadata: {}
+package: "com.azure.resourcemanager.azureadexternalidentities.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-azureadexternalidentities:1.0.0-alpha.20261222.1

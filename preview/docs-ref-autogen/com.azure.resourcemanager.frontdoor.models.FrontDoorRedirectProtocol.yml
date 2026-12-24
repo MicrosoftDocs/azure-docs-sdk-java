@@ -13,6 +13,7 @@ inheritedClassMethods:
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>fromString(java.lang.String,java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>fromString&text=<T>fromString\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>values(java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>values&text=<T>values\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.equals(java.lang.Object)?alt=com.azure.core.util.ExpandableStringEnum.equals&text=equals\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.getValue()?alt=com.azure.core.util.ExpandableStringEnum.getValue&text=getValue\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.hashCode()?alt=com.azure.core.util.ExpandableStringEnum.hashCode&text=hashCode\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.toString()?alt=com.azure.core.util.ExpandableStringEnum.toString&text=toString\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
@@ -41,38 +42,38 @@ fields:
   fullName: "com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectProtocol.HTTPS_ONLY"
   name: "HTTPS_ONLY"
   nameWithType: "FrontDoorRedirectProtocol.HTTPS_ONLY"
-  summary: "Static value Https<wbr>Only for Front<wbr>Door<wbr>Redirect<wbr>Protocol."
+  summary: "Https<wbr>Only."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectProtocol?alt=com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectProtocol&text=FrontDoorRedirectProtocol\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final FrontDoorRedirectProtocol HTTPS_ONLY"
-  desc: "Static value HttpsOnly for FrontDoorRedirectProtocol."
+  desc: "HttpsOnly."
 - uid: "com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectProtocol.HTTP_ONLY"
   fullName: "com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectProtocol.HTTP_ONLY"
   name: "HTTP_ONLY"
   nameWithType: "FrontDoorRedirectProtocol.HTTP_ONLY"
-  summary: "Static value Http<wbr>Only for Front<wbr>Door<wbr>Redirect<wbr>Protocol."
+  summary: "Http<wbr>Only."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectProtocol?alt=com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectProtocol&text=FrontDoorRedirectProtocol\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final FrontDoorRedirectProtocol HTTP_ONLY"
-  desc: "Static value HttpOnly for FrontDoorRedirectProtocol."
+  desc: "HttpOnly."
 - uid: "com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectProtocol.MATCH_REQUEST"
   fullName: "com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectProtocol.MATCH_REQUEST"
   name: "MATCH_REQUEST"
   nameWithType: "FrontDoorRedirectProtocol.MATCH_REQUEST"
-  summary: "Static value Match<wbr>Request for Front<wbr>Door<wbr>Redirect<wbr>Protocol."
+  summary: "Match<wbr>Request."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectProtocol?alt=com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectProtocol&text=FrontDoorRedirectProtocol\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final FrontDoorRedirectProtocol MATCH_REQUEST"
-  desc: "Static value MatchRequest for FrontDoorRedirectProtocol."
+  desc: "MatchRequest."
 methods:
 - uid: "com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectProtocol.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.frontdoor.models.FrontDoorRedirectProtocol.fromString(String name)"
@@ -106,4 +107,4 @@ type: "class"
 desc: "The protocol of the destination to where the traffic is redirected."
 metadata: {}
 package: "com.azure.resourcemanager.frontdoor.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.3.0-alpha.20261223.1

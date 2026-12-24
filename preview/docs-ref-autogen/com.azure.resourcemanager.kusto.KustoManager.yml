@@ -102,6 +102,16 @@ methods:
   returns:
     description: "the Configurable instance allowing configurations."
     type: "<xref href=\"com.azure.resourcemanager.kusto.KustoManager.Configurable?alt=com.azure.resourcemanager.kusto.KustoManager.Configurable&text=Configurable\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.kusto.KustoManager.databaseOperations()"
+  fullName: "com.azure.resourcemanager.kusto.KustoManager.databaseOperations()"
+  name: "databaseOperations()"
+  nameWithType: "KustoManager.databaseOperations()"
+  summary: "Gets the resource collection API of Database<wbr>Operations."
+  syntax: "public DatabaseOperations databaseOperations()"
+  desc: "Gets the resource collection API of DatabaseOperations."
+  returns:
+    description: "Resource collection API of DatabaseOperations."
+    type: "<xref href=\"com.azure.resourcemanager.kusto.models.DatabaseOperations?alt=com.azure.resourcemanager.kusto.models.DatabaseOperations&text=DatabaseOperations\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.kusto.KustoManager.databasePrincipalAssignments()"
   fullName: "com.azure.resourcemanager.kusto.KustoManager.databasePrincipalAssignments()"
   name: "databasePrincipalAssignments()"
@@ -192,6 +202,16 @@ methods:
   returns:
     description: "Resource collection API of PrivateLinkResources."
     type: "<xref href=\"com.azure.resourcemanager.kusto.models.PrivateLinkResources?alt=com.azure.resourcemanager.kusto.models.PrivateLinkResources&text=PrivateLinkResources\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.kusto.KustoManager.sandboxCustomImages()"
+  fullName: "com.azure.resourcemanager.kusto.KustoManager.sandboxCustomImages()"
+  name: "sandboxCustomImages()"
+  nameWithType: "KustoManager.sandboxCustomImages()"
+  summary: "Gets the resource collection API of Sandbox<wbr>Custom<wbr>Images."
+  syntax: "public SandboxCustomImages sandboxCustomImages()"
+  desc: "Gets the resource collection API of SandboxCustomImages. It manages SandboxCustomImage."
+  returns:
+    description: "Resource collection API of SandboxCustomImages."
+    type: "<xref href=\"com.azure.resourcemanager.kusto.models.SandboxCustomImages?alt=com.azure.resourcemanager.kusto.models.SandboxCustomImages&text=SandboxCustomImages\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.kusto.KustoManager.scripts()"
   fullName: "com.azure.resourcemanager.kusto.KustoManager.scripts()"
   name: "scripts()"
@@ -206,9 +226,11 @@ methods:
   fullName: "com.azure.resourcemanager.kusto.KustoManager.serviceClient()"
   name: "serviceClient()"
   nameWithType: "KustoManager.serviceClient()"
+  summary: "Gets wrapped service client Kusto<wbr>Management<wbr>Client providing direct access to the underlying auto-generated API implementation, based on Azure REST API."
   syntax: "public KustoManagementClient serviceClient()"
+  desc: "Gets wrapped service client KustoManagementClient providing direct access to the underlying auto-generated API implementation, based on Azure REST API."
   returns:
-    description: "Wrapped service client KustoManagementClient providing direct access to the underlying auto-generated API\n     implementation, based on Azure REST API."
+    description: "Wrapped service client KustoManagementClient."
     type: "<xref href=\"com.azure.resourcemanager.kusto.fluent.KustoManagementClient?alt=com.azure.resourcemanager.kusto.fluent.KustoManagementClient&text=KustoManagementClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.kusto.KustoManager.skus()"
   fullName: "com.azure.resourcemanager.kusto.KustoManager.skus()"
@@ -224,4 +246,4 @@ type: "class"
 desc: "Entry point to KustoManager. The Azure Kusto management API provides a RESTful set of web services that interact with Azure Kusto services to manage your clusters and databases. The API enables you to create, update, and delete clusters and databases."
 metadata: {}
 package: "com.azure.resourcemanager.kusto"
-artifact: com.azure.resourcemanager:azure-resourcemanager-kusto:1.0.0-beta.6
+artifact: com.azure.resourcemanager:azure-resourcemanager-kusto:1.3.0-alpha.20261222.1

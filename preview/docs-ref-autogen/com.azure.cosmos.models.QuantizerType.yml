@@ -1,0 +1,79 @@
+### YamlMime:JavaEnum
+uid: "com.azure.cosmos.models.QuantizerType"
+fullName: "com.azure.cosmos.models.QuantizerType"
+name: "QuantizerType"
+nameWithType: "QuantizerType"
+summary: "Defines quantizer types for vector index specifications in the Azure Cosmos DB service."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"java.lang.Enum?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html\">Enum</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#valueOf-java.lang.Class-java.lang.String-\">valueOf</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#compareTo-E-\">compareTo</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#describeConstable--\">describeConstable</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#getDeclaringClass--\">getDeclaringClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#name--\">name</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#ordinal--\">ordinal</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#toString--\">toString</a>"
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public enum **QuantizerType**</br> extends <a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html\">Enum</a>&lt;<xref href=\"com.azure.cosmos.models.QuantizerType?alt=com.azure.cosmos.models.QuantizerType&text=QuantizerType\" data-throw-if-not-resolved=\"False\" />&gt;"
+fields:
+- uid: "com.azure.cosmos.models.QuantizerType.PRODUCT"
+  fullName: "com.azure.cosmos.models.QuantizerType.PRODUCT"
+  name: "PRODUCT"
+  nameWithType: "QuantizerType.PRODUCT"
+  summary: "Represents a product quantizer type."
+  desc: "Represents a product quantizer type."
+- uid: "com.azure.cosmos.models.QuantizerType.SPHERICAL"
+  fullName: "com.azure.cosmos.models.QuantizerType.SPHERICAL"
+  name: "SPHERICAL"
+  nameWithType: "QuantizerType.SPHERICAL"
+  summary: "Represents a spherical quantizer type."
+  desc: "Represents a spherical quantizer type."
+methods:
+- uid: "com.azure.cosmos.models.QuantizerType.toString()"
+  fullName: "com.azure.cosmos.models.QuantizerType.toString()"
+  name: "toString()"
+  nameWithType: "QuantizerType.toString()"
+  overridden: "java.lang.Enum.toString()"
+  syntax: "public String toString()"
+  returns:
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.cosmos.models.QuantizerType.valueOf(java.lang.String)"
+  fullName: "com.azure.cosmos.models.QuantizerType.valueOf(String name)"
+  name: "valueOf(String name)"
+  nameWithType: "QuantizerType.valueOf(String name)"
+  modifiers:
+  - "static"
+  parameters:
+  - name: "name"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public static QuantizerType valueOf(String name)"
+  returns:
+    type: "<xref href=\"com.azure.cosmos.models.QuantizerType?alt=com.azure.cosmos.models.QuantizerType&text=QuantizerType\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.cosmos.models.QuantizerType.values()"
+  fullName: "com.azure.cosmos.models.QuantizerType.values()"
+  name: "values()"
+  nameWithType: "QuantizerType.values()"
+  modifiers:
+  - "static"
+  syntax: "public static QuantizerType[] values()"
+  returns:
+    type: "<xref href=\"com.azure.cosmos.models.QuantizerType?alt=com.azure.cosmos.models.QuantizerType&text=QuantizerType\" data-throw-if-not-resolved=\"False\" />[]"
+desc: "Defines quantizer types for vector index specifications in the Azure Cosmos DB service."
+metadata: {}
+package: "com.azure.cosmos.models"
+artifact: com.azure:azure-cosmos:4.84.0-alpha.20261222.1

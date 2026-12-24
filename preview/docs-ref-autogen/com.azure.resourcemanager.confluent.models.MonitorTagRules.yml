@@ -243,4 +243,4 @@ type: "interface"
 desc: "Resource collection API of MonitorTagRules."
 metadata: {}
 package: "com.azure.resourcemanager.confluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-confluent:1.3.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-confluent:1.3.0-alpha.20261223.1

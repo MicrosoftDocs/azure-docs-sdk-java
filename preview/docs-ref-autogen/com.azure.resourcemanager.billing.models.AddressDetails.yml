@@ -20,7 +20,7 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **AddressDetails**"
+syntax: "public class **AddressDetails**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.billing.models.AddressDetails?alt=com.azure.resourcemanager.billing.models.AddressDetails&text=AddressDetails\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
 - uid: "com.azure.resourcemanager.billing.models.AddressDetails.AddressDetails()"
   fullName: "com.azure.resourcemanager.billing.models.AddressDetails.AddressDetails()"
@@ -76,7 +76,7 @@ methods:
   nameWithType: "AddressDetails.companyName()"
   summary: "Get the company<wbr>Name property: Company name."
   syntax: "public String companyName()"
-  desc: "Get the companyName property: Company name."
+  desc: "Get the companyName property: Company name. Optional for MCA Individual (Pay-as-you-go)."
   returns:
     description: "the companyName value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -84,9 +84,9 @@ methods:
   fullName: "com.azure.resourcemanager.billing.models.AddressDetails.country()"
   name: "country()"
   nameWithType: "AddressDetails.country()"
-  summary: "Get the country property: Country code uses ISO2, 2-digit format."
+  summary: "Get the country property: Country code uses ISO 3166-1 Alpha-2 format."
   syntax: "public String country()"
-  desc: "Get the country property: Country code uses ISO2, 2-digit format."
+  desc: "Get the country property: Country code uses ISO 3166-1 Alpha-2 format."
   returns:
     description: "the country value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -116,17 +116,46 @@ methods:
   nameWithType: "AddressDetails.firstName()"
   summary: "Get the first<wbr>Name property: First name."
   syntax: "public String firstName()"
-  desc: "Get the firstName property: First name."
+  desc: "Get the firstName property: First name. Optional for MCA Enterprise."
   returns:
     description: "the firstName value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.billing.models.AddressDetails.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.billing.models.AddressDetails.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "AddressDetails.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Address<wbr>Details from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static AddressDetails fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If the deserialized JSON object was missing any required properties."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of AddressDetails from the JsonReader."
+  returns:
+    description: "An instance of AddressDetails if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.billing.models.AddressDetails?alt=com.azure.resourcemanager.billing.models.AddressDetails&text=AddressDetails\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.billing.models.AddressDetails.isValidAddress()"
+  fullName: "com.azure.resourcemanager.billing.models.AddressDetails.isValidAddress()"
+  name: "isValidAddress()"
+  nameWithType: "AddressDetails.isValidAddress()"
+  summary: "Get the is<wbr>Valid<wbr>Address property: Indicates if the address is incomplete."
+  syntax: "public Boolean isValidAddress()"
+  desc: "Get the isValidAddress property: Indicates if the address is incomplete."
+  returns:
+    description: "the isValidAddress value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
 - uid: "com.azure.resourcemanager.billing.models.AddressDetails.lastName()"
   fullName: "com.azure.resourcemanager.billing.models.AddressDetails.lastName()"
   name: "lastName()"
   nameWithType: "AddressDetails.lastName()"
   summary: "Get the last<wbr>Name property: Last name."
   syntax: "public String lastName()"
-  desc: "Get the lastName property: Last name."
+  desc: "Get the lastName property: Last name. Optional for MCA Enterprise."
   returns:
     description: "the lastName value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -170,6 +199,18 @@ methods:
   returns:
     description: "the region value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.billing.models.AddressDetails.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.billing.models.AddressDetails.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "AddressDetails.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.billing.models.AddressDetails.validate()"
   fullName: "com.azure.resourcemanager.billing.models.AddressDetails.validate()"
   name: "validate()"
@@ -243,7 +284,7 @@ methods:
     name: "companyName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public AddressDetails withCompanyName(String companyName)"
-  desc: "Set the companyName property: Company name."
+  desc: "Set the companyName property: Company name. Optional for MCA Individual (Pay-as-you-go)."
   returns:
     description: "the AddressDetails object itself."
     type: "<xref href=\"com.azure.resourcemanager.billing.models.AddressDetails?alt=com.azure.resourcemanager.billing.models.AddressDetails&text=AddressDetails\" data-throw-if-not-resolved=\"False\" />"
@@ -251,13 +292,13 @@ methods:
   fullName: "com.azure.resourcemanager.billing.models.AddressDetails.withCountry(String country)"
   name: "withCountry(String country)"
   nameWithType: "AddressDetails.withCountry(String country)"
-  summary: "Set the country property: Country code uses ISO2, 2-digit format."
+  summary: "Set the country property: Country code uses ISO 3166-1 Alpha-2 format."
   parameters:
   - description: "the country value to set."
     name: "country"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public AddressDetails withCountry(String country)"
-  desc: "Set the country property: Country code uses ISO2, 2-digit format."
+  desc: "Set the country property: Country code uses ISO 3166-1 Alpha-2 format."
   returns:
     description: "the AddressDetails object itself."
     type: "<xref href=\"com.azure.resourcemanager.billing.models.AddressDetails?alt=com.azure.resourcemanager.billing.models.AddressDetails&text=AddressDetails\" data-throw-if-not-resolved=\"False\" />"
@@ -299,7 +340,21 @@ methods:
     name: "firstName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public AddressDetails withFirstName(String firstName)"
-  desc: "Set the firstName property: First name."
+  desc: "Set the firstName property: First name. Optional for MCA Enterprise."
+  returns:
+    description: "the AddressDetails object itself."
+    type: "<xref href=\"com.azure.resourcemanager.billing.models.AddressDetails?alt=com.azure.resourcemanager.billing.models.AddressDetails&text=AddressDetails\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.billing.models.AddressDetails.withIsValidAddress(java.lang.Boolean)"
+  fullName: "com.azure.resourcemanager.billing.models.AddressDetails.withIsValidAddress(Boolean isValidAddress)"
+  name: "withIsValidAddress(Boolean isValidAddress)"
+  nameWithType: "AddressDetails.withIsValidAddress(Boolean isValidAddress)"
+  summary: "Set the is<wbr>Valid<wbr>Address property: Indicates if the address is incomplete."
+  parameters:
+  - description: "the isValidAddress value to set."
+    name: "isValidAddress"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
+  syntax: "public AddressDetails withIsValidAddress(Boolean isValidAddress)"
+  desc: "Set the isValidAddress property: Indicates if the address is incomplete."
   returns:
     description: "the AddressDetails object itself."
     type: "<xref href=\"com.azure.resourcemanager.billing.models.AddressDetails?alt=com.azure.resourcemanager.billing.models.AddressDetails&text=AddressDetails\" data-throw-if-not-resolved=\"False\" />"
@@ -313,7 +368,7 @@ methods:
     name: "lastName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public AddressDetails withLastName(String lastName)"
-  desc: "Set the lastName property: Last name."
+  desc: "Set the lastName property: Last name. Optional for MCA Enterprise."
   returns:
     description: "the AddressDetails object itself."
     type: "<xref href=\"com.azure.resourcemanager.billing.models.AddressDetails?alt=com.azure.resourcemanager.billing.models.AddressDetails&text=AddressDetails\" data-throw-if-not-resolved=\"False\" />"
@@ -375,6 +430,8 @@ methods:
     type: "<xref href=\"com.azure.resourcemanager.billing.models.AddressDetails?alt=com.azure.resourcemanager.billing.models.AddressDetails&text=AddressDetails\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Address details."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.billing.models.AddressDetails?alt=com.azure.resourcemanager.billing.models.AddressDetails&text=AddressDetails\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.billing.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-billing:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-billing:1.1.0-alpha.20261222.1

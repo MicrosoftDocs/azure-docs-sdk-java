@@ -64,4 +64,4 @@ typeParameters:
 desc: "A page of indexes or index statistics, including the total count when returned by the service."
 metadata: {}
 package: "com.azure.search.documents.indexes.models"
-artifact: com.azure:azure-search-documents:12.3.0-beta.1
+artifact: com.azure:azure-search-documents:12.3.0-alpha.20261222.1

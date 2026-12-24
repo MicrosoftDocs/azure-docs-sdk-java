@@ -20,7 +20,7 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public class **TeamsPhoneCallerDetails**"
+syntax: "public final class **TeamsPhoneCallerDetails**"
 constructors:
 - uid: "com.azure.communication.callautomation.models.TeamsPhoneCallerDetails.TeamsPhoneCallerDetails()"
   fullName: "com.azure.communication.callautomation.models.TeamsPhoneCallerDetails.TeamsPhoneCallerDetails()"
@@ -114,6 +114,20 @@ methods:
   returns:
     description: "the TeamsPhoneCallerDetails object itself."
     type: "<xref href=\"com.azure.communication.callautomation.models.TeamsPhoneCallerDetails?alt=com.azure.communication.callautomation.models.TeamsPhoneCallerDetails&text=TeamsPhoneCallerDetails\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.communication.callautomation.models.TeamsPhoneCallerDetails.setAuthenticated(java.lang.Boolean)"
+  fullName: "com.azure.communication.callautomation.models.TeamsPhoneCallerDetails.setAuthenticated(Boolean isAuthenticated)"
+  name: "setAuthenticated(Boolean isAuthenticated)"
+  nameWithType: "TeamsPhoneCallerDetails.setAuthenticated(Boolean isAuthenticated)"
+  summary: "Set the is<wbr>Authenticated property: Flag indicating whether the caller was authenticated."
+  parameters:
+  - description: "the isAuthenticated value to set."
+    name: "isAuthenticated"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
+  syntax: "public TeamsPhoneCallerDetails setAuthenticated(Boolean isAuthenticated)"
+  desc: "Set the isAuthenticated property: Flag indicating whether the caller was authenticated."
+  returns:
+    description: "the TeamsPhoneCallerDetails object itself."
+    type: "<xref href=\"com.azure.communication.callautomation.models.TeamsPhoneCallerDetails?alt=com.azure.communication.callautomation.models.TeamsPhoneCallerDetails&text=TeamsPhoneCallerDetails\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.communication.callautomation.models.TeamsPhoneCallerDetails.setCaller(com.azure.communication.common.CommunicationIdentifier)"
   fullName: "com.azure.communication.callautomation.models.TeamsPhoneCallerDetails.setCaller(CommunicationIdentifier caller)"
   name: "setCaller(CommunicationIdentifier caller)"
@@ -125,20 +139,6 @@ methods:
     type: "<xref href=\"com.azure.communication.common.CommunicationIdentifier?alt=com.azure.communication.common.CommunicationIdentifier&text=CommunicationIdentifier\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public TeamsPhoneCallerDetails setCaller(CommunicationIdentifier caller)"
   desc: "Set the caller property: Caller's ID."
-  returns:
-    description: "the TeamsPhoneCallerDetails object itself."
-    type: "<xref href=\"com.azure.communication.callautomation.models.TeamsPhoneCallerDetails?alt=com.azure.communication.callautomation.models.TeamsPhoneCallerDetails&text=TeamsPhoneCallerDetails\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.communication.callautomation.models.TeamsPhoneCallerDetails.setIsAuthenticated(java.lang.Boolean)"
-  fullName: "com.azure.communication.callautomation.models.TeamsPhoneCallerDetails.setIsAuthenticated(Boolean isAuthenticated)"
-  name: "setIsAuthenticated(Boolean isAuthenticated)"
-  nameWithType: "TeamsPhoneCallerDetails.setIsAuthenticated(Boolean isAuthenticated)"
-  summary: "Set the is<wbr>Authenticated property: Flag indicating whether the caller was authenticated."
-  parameters:
-  - description: "the isAuthenticated value to set."
-    name: "isAuthenticated"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
-  syntax: "public TeamsPhoneCallerDetails setIsAuthenticated(Boolean isAuthenticated)"
-  desc: "Set the isAuthenticated property: Flag indicating whether the caller was authenticated."
   returns:
     description: "the TeamsPhoneCallerDetails object itself."
     type: "<xref href=\"com.azure.communication.callautomation.models.TeamsPhoneCallerDetails?alt=com.azure.communication.callautomation.models.TeamsPhoneCallerDetails&text=TeamsPhoneCallerDetails\" data-throw-if-not-resolved=\"False\" />"
@@ -202,4 +202,4 @@ type: "class"
 desc: "Container for details relating to the original caller of the call."
 metadata: {}
 package: "com.azure.communication.callautomation.models"
-artifact: com.azure:azure-communication-callautomation:1.6.0-beta.2
+artifact: com.azure:azure-communication-callautomation:1.9.0-alpha.20261222.1

@@ -95,4 +95,4 @@ type: "class"
 desc: "The state of the Customer Managed Key (CMK) encryption. This is a read-only property which determines if the associated key is active and valid and used actively by runtime as expected. When the associated CMK becomes invalid (e.g., if it is deleted, or if versioned CMK is not current anymore), Event Grid Service will set this state to disabled to indicate that this key is not valid anymore and requires action from user."
 metadata: {}
 package: "com.azure.resourcemanager.eventgrid.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-alpha.20261222.1

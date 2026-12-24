@@ -162,4 +162,4 @@ type: "class"
 desc: "Represents common properties across product hierarchy."
 metadata: {}
 package: "com.azure.resourcemanager.edgeorder.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-edgeorder:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-edgeorder:1.1.0-alpha.20261222.1

@@ -30,16 +30,6 @@ constructors:
   syntax: "public TranscriptionUpdateResult()"
   desc: "Creates an instance of TranscriptionUpdateResult class."
 methods:
-- uid: "com.azure.communication.callautomation.models.events.TranscriptionUpdateResult.getTranscriptionMessage()"
-  fullName: "com.azure.communication.callautomation.models.events.TranscriptionUpdateResult.getTranscriptionMessage()"
-  name: "getTranscriptionMessage()"
-  nameWithType: "TranscriptionUpdateResult.getTranscriptionMessage()"
-  summary: "Get the message property: The message property."
-  syntax: "public String getTranscriptionMessage()"
-  desc: "Get the message property: The message property."
-  returns:
-    description: "the message value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.communication.callautomation.models.events.TranscriptionUpdateResult.getTranscriptionStatus()"
   fullName: "com.azure.communication.callautomation.models.events.TranscriptionUpdateResult.getTranscriptionStatus()"
   name: "getTranscriptionStatus()"
@@ -78,4 +68,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.communication.callautomation.models.events.TranscriptionUpdateResult?alt=com.azure.communication.callautomation.models.events.TranscriptionUpdateResult&text=TranscriptionUpdateResult\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.communication.callautomation.models.events"
-artifact: com.azure:azure-communication-callautomation:1.6.0-beta.2
+artifact: com.azure:azure-communication-callautomation:1.9.0-alpha.20261222.1

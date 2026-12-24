@@ -54,9 +54,9 @@ methods:
   nameWithType: "ChangeFeedProcessorItem.getPrevious()"
   summary: "Gets the change feed previous item."
   syntax: "public JsonNode getPrevious()"
-  desc: "Gets the change feed previous item. For delete operations, previous image is always going to be provided. The previous image on replace operations is not going to be exposed by default and requires account-level or container-level opt-in."
+  desc: "Gets the change feed previous item. A previous image is available only when it was captured for the operation under the effective container or account-level retention settings and is still available in the change feed retention window. Replace operations include patch operations and upserts that update an existing item. Creating an item has no previous image. Delete operations do not always include a previous image."
   returns:
-    description: "change feed previous item."
+    description: "the change feed previous item, or <code>null</code> if no previous image is included."
     type: "<xref href=\"com.fasterxml.jackson.databind.JsonNode?alt=com.fasterxml.jackson.databind.JsonNode&text=JsonNode\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.cosmos.models.ChangeFeedProcessorItem.toJsonNode()"
   fullName: "com.azure.cosmos.models.ChangeFeedProcessorItem.toJsonNode()"
@@ -80,4 +80,4 @@ type: "class"
 desc: "Change Feed processor item. Supports current and previous items through <xref uid=\"com.fasterxml.jackson.databind.JsonNode\" data-throw-if-not-resolved=\"false\" data-raw-source=\"JsonNode\"></xref> structure. Caller is recommended to type cast <xref uid=\"com.fasterxml.jackson.databind.JsonNode\" data-throw-if-not-resolved=\"false\" data-raw-source=\"JsonNode\"></xref> to cosmos item structure."
 metadata: {}
 package: "com.azure.cosmos.models"
-artifact: com.azure:azure-cosmos:4.71.0-beta.1
+artifact: com.azure:azure-cosmos:4.84.0-alpha.20261222.1

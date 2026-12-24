@@ -6,18 +6,18 @@ nameWithType: "Machine.DefinitionStages.WithIdentity"
 summary: "The stage of the Machine definition allowing to specify identity."
 syntax: "public static interface **Machine.DefinitionStages.WithIdentity**"
 methods:
-- uid: "com.azure.resourcemanager.hybridcompute.models.Machine.DefinitionStages.WithIdentity.withIdentity(com.azure.resourcemanager.hybridcompute.models.ManagedServiceIdentity)"
-  fullName: "com.azure.resourcemanager.hybridcompute.models.Machine.DefinitionStages.WithIdentity.withIdentity(ManagedServiceIdentity identity)"
-  name: "withIdentity(ManagedServiceIdentity identity)"
-  nameWithType: "Machine.DefinitionStages.WithIdentity.withIdentity(ManagedServiceIdentity identity)"
+- uid: "com.azure.resourcemanager.hybridcompute.models.Machine.DefinitionStages.WithIdentity.withIdentity(com.azure.resourcemanager.hybridcompute.models.Identity)"
+  fullName: "com.azure.resourcemanager.hybridcompute.models.Machine.DefinitionStages.WithIdentity.withIdentity(Identity identity)"
+  name: "withIdentity(Identity identity)"
+  nameWithType: "Machine.DefinitionStages.WithIdentity.withIdentity(Identity identity)"
   summary: "Specifies the identity property: Identity for the resource.."
   modifiers:
   - "abstract"
   parameters:
   - description: "Identity for the resource."
     name: "identity"
-    type: "<xref href=\"com.azure.resourcemanager.hybridcompute.models.ManagedServiceIdentity?alt=com.azure.resourcemanager.hybridcompute.models.ManagedServiceIdentity&text=ManagedServiceIdentity\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract Machine.DefinitionStages.WithCreate withIdentity(ManagedServiceIdentity identity)"
+    type: "<xref href=\"com.azure.resourcemanager.hybridcompute.models.Identity?alt=com.azure.resourcemanager.hybridcompute.models.Identity&text=Identity\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract Machine.DefinitionStages.WithCreate withIdentity(Identity identity)"
   desc: "Specifies the identity property: Identity for the resource.."
   returns:
     description: "the next definition stage."
@@ -26,4 +26,4 @@ type: "interface"
 desc: "The stage of the Machine definition allowing to specify identity."
 metadata: {}
 package: "com.azure.resourcemanager.hybridcompute.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-hybridcompute:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-hybridcompute:1.3.0-alpha.20261222.1

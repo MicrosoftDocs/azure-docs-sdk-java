@@ -196,4 +196,4 @@ type: "class"
 desc: "EnabledResourceType definition."
 metadata: {}
 package: "com.azure.resourcemanager.extendedlocation.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-extendedlocation:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-extendedlocation:1.1.0-alpha.20261222.1

@@ -71,13 +71,6 @@ methods:
   returns:
     description: "the type value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.CustomParameterType?alt=com.azure.resourcemanager.databricks.models.CustomParameterType&text=CustomParameterType\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter.validate()"
-  fullName: "com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter.validate()"
-  name: "validate()"
-  nameWithType: "WorkspaceCustomBooleanParameter.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter.value()"
   fullName: "com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter.value()"
   name: "value()"
@@ -88,6 +81,20 @@ methods:
   returns:
     description: "the value value."
     type: "<xref href=\"boolean?alt=boolean&text=boolean\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter.withType(com.azure.resourcemanager.databricks.models.CustomParameterType)"
+  fullName: "com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter.withType(CustomParameterType type)"
+  name: "withType(CustomParameterType type)"
+  nameWithType: "WorkspaceCustomBooleanParameter.withType(CustomParameterType type)"
+  summary: "Set the type property: The type of variable that this is."
+  parameters:
+  - description: "the type value to set."
+    name: "type"
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.CustomParameterType?alt=com.azure.resourcemanager.databricks.models.CustomParameterType&text=CustomParameterType\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public WorkspaceCustomBooleanParameter withType(CustomParameterType type)"
+  desc: "Set the type property: The type of variable that this is."
+  returns:
+    description: "the WorkspaceCustomBooleanParameter object itself."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter&text=WorkspaceCustomBooleanParameter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter.withValue(boolean)"
   fullName: "com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter.withValue(boolean value)"
   name: "withValue(boolean value)"
@@ -108,4 +115,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter&text=WorkspaceCustomBooleanParameter\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.databricks.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

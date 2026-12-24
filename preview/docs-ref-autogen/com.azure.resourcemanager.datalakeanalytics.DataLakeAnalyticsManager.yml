@@ -156,4 +156,4 @@ type: "class"
 desc: "Entry point to DataLakeAnalyticsManager. Creates an Azure Data Lake Analytics account management client."
 metadata: {}
 package: "com.azure.resourcemanager.datalakeanalytics"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datalakeanalytics:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-datalakeanalytics:1.1.0-alpha.20261223.1

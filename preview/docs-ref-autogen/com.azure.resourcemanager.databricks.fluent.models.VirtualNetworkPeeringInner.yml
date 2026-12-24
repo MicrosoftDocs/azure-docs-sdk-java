@@ -169,6 +169,16 @@ methods:
   returns:
     description: "the remoteVirtualNetwork value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.VirtualNetworkPeeringPropertiesFormatRemoteVirtualNetwork?alt=com.azure.resourcemanager.databricks.models.VirtualNetworkPeeringPropertiesFormatRemoteVirtualNetwork&text=VirtualNetworkPeeringPropertiesFormatRemoteVirtualNetwork\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.databricks.fluent.models.VirtualNetworkPeeringInner.systemData()"
+  fullName: "com.azure.resourcemanager.databricks.fluent.models.VirtualNetworkPeeringInner.systemData()"
+  name: "systemData()"
+  nameWithType: "VirtualNetworkPeeringInner.systemData()"
+  summary: "Get the system<wbr>Data property: Azure Resource Manager metadata containing created<wbr>By and modified<wbr>By information."
+  syntax: "public SystemData systemData()"
+  desc: "Get the systemData property: Azure Resource Manager metadata containing createdBy and modifiedBy information."
+  returns:
+    description: "the systemData value."
+    type: "<xref href=\"com.azure.core.management.SystemData?alt=com.azure.core.management.SystemData&text=SystemData\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.databricks.fluent.models.VirtualNetworkPeeringInner.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.databricks.fluent.models.VirtualNetworkPeeringInner.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -203,13 +213,6 @@ methods:
   returns:
     description: "the useRemoteGateways value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
-- uid: "com.azure.resourcemanager.databricks.fluent.models.VirtualNetworkPeeringInner.validate()"
-  fullName: "com.azure.resourcemanager.databricks.fluent.models.VirtualNetworkPeeringInner.validate()"
-  name: "validate()"
-  nameWithType: "VirtualNetworkPeeringInner.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.databricks.fluent.models.VirtualNetworkPeeringInner.withAllowForwardedTraffic(java.lang.Boolean)"
   fullName: "com.azure.resourcemanager.databricks.fluent.models.VirtualNetworkPeeringInner.withAllowForwardedTraffic(Boolean allowForwardedTraffic)"
   name: "withAllowForwardedTraffic(Boolean allowForwardedTraffic)"
@@ -326,4 +329,4 @@ type: "class"
 desc: "Peerings in a VirtualNetwork resource."
 metadata: {}
 package: "com.azure.resourcemanager.databricks.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

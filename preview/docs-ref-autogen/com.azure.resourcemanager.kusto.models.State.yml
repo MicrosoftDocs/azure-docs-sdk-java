@@ -13,6 +13,7 @@ inheritedClassMethods:
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>fromString(java.lang.String,java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>fromString&text=<T>fromString\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>values(java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>values&text=<T>values\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.equals(java.lang.Object)?alt=com.azure.core.util.ExpandableStringEnum.equals&text=equals\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.getValue()?alt=com.azure.core.util.ExpandableStringEnum.getValue&text=getValue\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.hashCode()?alt=com.azure.core.util.ExpandableStringEnum.hashCode&text=hashCode\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.toString()?alt=com.azure.core.util.ExpandableStringEnum.toString&text=toString\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
@@ -73,6 +74,18 @@ fields:
     type: "<xref href=\"com.azure.resourcemanager.kusto.models.State?alt=com.azure.resourcemanager.kusto.models.State&text=State\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final State DELETING"
   desc: "Static value Deleting for State."
+- uid: "com.azure.resourcemanager.kusto.models.State.MIGRATED"
+  fullName: "com.azure.resourcemanager.kusto.models.State.MIGRATED"
+  name: "MIGRATED"
+  nameWithType: "State.MIGRATED"
+  summary: "Static value Migrated for State."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.kusto.models.State?alt=com.azure.resourcemanager.kusto.models.State&text=State\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final State MIGRATED"
+  desc: "Static value Migrated for State."
 - uid: "com.azure.resourcemanager.kusto.models.State.RUNNING"
   fullName: "com.azure.resourcemanager.kusto.models.State.RUNNING"
   name: "RUNNING"
@@ -178,4 +191,4 @@ type: "class"
 desc: "The state of the resource."
 metadata: {}
 package: "com.azure.resourcemanager.kusto.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-kusto:1.0.0-beta.6
+artifact: com.azure.resourcemanager:azure-resourcemanager-kusto:1.3.0-alpha.20261222.1

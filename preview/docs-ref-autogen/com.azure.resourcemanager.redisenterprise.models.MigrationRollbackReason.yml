@@ -128,4 +128,4 @@ methods:
 desc: "The reason a migration operation is being undone (rolled back)."
 metadata: {}
 package: "com.azure.resourcemanager.redisenterprise.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-redisenterprise:2.3.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-redisenterprise:2.3.0-alpha.20261222.1

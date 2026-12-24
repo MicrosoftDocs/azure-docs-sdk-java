@@ -69,4 +69,4 @@ type: "interface"
 desc: "Resource collection API of BackupInstanceOperationResultFromDppCrossTenantVaults."
 metadata: {}
 package: "com.azure.resourcemanager.dataprotection.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-dataprotection:1.8.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-dataprotection:1.8.0-alpha.20261222.1

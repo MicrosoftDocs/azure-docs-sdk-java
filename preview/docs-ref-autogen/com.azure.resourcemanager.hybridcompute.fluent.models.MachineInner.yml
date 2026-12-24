@@ -230,11 +230,11 @@ methods:
   name: "identity()"
   nameWithType: "MachineInner.identity()"
   summary: "Get the identity property: Identity for the resource."
-  syntax: "public ManagedServiceIdentity identity()"
+  syntax: "public Identity identity()"
   desc: "Get the identity property: Identity for the resource."
   returns:
     description: "the identity value."
-    type: "<xref href=\"com.azure.resourcemanager.hybridcompute.models.ManagedServiceIdentity?alt=com.azure.resourcemanager.hybridcompute.models.ManagedServiceIdentity&text=ManagedServiceIdentity\" data-throw-if-not-resolved=\"False\" />"
+    type: "<xref href=\"com.azure.resourcemanager.hybridcompute.models.Identity?alt=com.azure.resourcemanager.hybridcompute.models.Identity&text=Identity\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.hybridcompute.fluent.models.MachineInner.identityKeyStore()"
   fullName: "com.azure.resourcemanager.hybridcompute.fluent.models.MachineInner.identityKeyStore()"
   name: "identityKeyStore()"
@@ -600,16 +600,16 @@ methods:
   returns:
     description: "the MachineInner object itself."
     type: "<xref href=\"com.azure.resourcemanager.hybridcompute.fluent.models.MachineInner?alt=com.azure.resourcemanager.hybridcompute.fluent.models.MachineInner&text=MachineInner\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.hybridcompute.fluent.models.MachineInner.withIdentity(com.azure.resourcemanager.hybridcompute.models.ManagedServiceIdentity)"
-  fullName: "com.azure.resourcemanager.hybridcompute.fluent.models.MachineInner.withIdentity(ManagedServiceIdentity identity)"
-  name: "withIdentity(ManagedServiceIdentity identity)"
-  nameWithType: "MachineInner.withIdentity(ManagedServiceIdentity identity)"
+- uid: "com.azure.resourcemanager.hybridcompute.fluent.models.MachineInner.withIdentity(com.azure.resourcemanager.hybridcompute.models.Identity)"
+  fullName: "com.azure.resourcemanager.hybridcompute.fluent.models.MachineInner.withIdentity(Identity identity)"
+  name: "withIdentity(Identity identity)"
+  nameWithType: "MachineInner.withIdentity(Identity identity)"
   summary: "Set the identity property: Identity for the resource."
   parameters:
   - description: "the identity value to set."
     name: "identity"
-    type: "<xref href=\"com.azure.resourcemanager.hybridcompute.models.ManagedServiceIdentity?alt=com.azure.resourcemanager.hybridcompute.models.ManagedServiceIdentity&text=ManagedServiceIdentity\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public MachineInner withIdentity(ManagedServiceIdentity identity)"
+    type: "<xref href=\"com.azure.resourcemanager.hybridcompute.models.Identity?alt=com.azure.resourcemanager.hybridcompute.models.Identity&text=Identity\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public MachineInner withIdentity(Identity identity)"
   desc: "Set the identity property: Identity for the resource."
   returns:
     description: "the MachineInner object itself."
@@ -808,4 +808,4 @@ type: "class"
 desc: "Describes a hybrid machine."
 metadata: {}
 package: "com.azure.resourcemanager.hybridcompute.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-hybridcompute:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-hybridcompute:1.3.0-alpha.20261222.1

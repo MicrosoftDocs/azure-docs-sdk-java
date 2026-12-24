@@ -29,14 +29,6 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **GroupIdInformationInner**</br> extends <xref href=\"com.azure.core.management.ProxyResource?alt=com.azure.core.management.ProxyResource&text=ProxyResource\" data-throw-if-not-resolved=\"False\" />"
-constructors:
-- uid: "com.azure.resourcemanager.databricks.fluent.models.GroupIdInformationInner.GroupIdInformationInner()"
-  fullName: "com.azure.resourcemanager.databricks.fluent.models.GroupIdInformationInner.GroupIdInformationInner()"
-  name: "GroupIdInformationInner()"
-  nameWithType: "GroupIdInformationInner.GroupIdInformationInner()"
-  summary: "Creates an instance of Group<wbr>IdInformation<wbr>Inner class."
-  syntax: "public GroupIdInformationInner()"
-  desc: "Creates an instance of GroupIdInformationInner class."
 methods:
 - uid: "com.azure.resourcemanager.databricks.fluent.models.GroupIdInformationInner.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.databricks.fluent.models.GroupIdInformationInner.fromJson(JsonReader jsonReader)"
@@ -89,6 +81,16 @@ methods:
   returns:
     description: "the properties value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.GroupIdInformationProperties?alt=com.azure.resourcemanager.databricks.models.GroupIdInformationProperties&text=GroupIdInformationProperties\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.databricks.fluent.models.GroupIdInformationInner.systemData()"
+  fullName: "com.azure.resourcemanager.databricks.fluent.models.GroupIdInformationInner.systemData()"
+  name: "systemData()"
+  nameWithType: "GroupIdInformationInner.systemData()"
+  summary: "Get the system<wbr>Data property: Azure Resource Manager metadata containing created<wbr>By and modified<wbr>By information."
+  syntax: "public SystemData systemData()"
+  desc: "Get the systemData property: Azure Resource Manager metadata containing createdBy and modifiedBy information."
+  returns:
+    description: "the systemData value."
+    type: "<xref href=\"com.azure.core.management.SystemData?alt=com.azure.core.management.SystemData&text=SystemData\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.databricks.fluent.models.GroupIdInformationInner.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.databricks.fluent.models.GroupIdInformationInner.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -113,29 +115,8 @@ methods:
   returns:
     description: "the type value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.databricks.fluent.models.GroupIdInformationInner.validate()"
-  fullName: "com.azure.resourcemanager.databricks.fluent.models.GroupIdInformationInner.validate()"
-  name: "validate()"
-  nameWithType: "GroupIdInformationInner.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.databricks.fluent.models.GroupIdInformationInner.withProperties(com.azure.resourcemanager.databricks.models.GroupIdInformationProperties)"
-  fullName: "com.azure.resourcemanager.databricks.fluent.models.GroupIdInformationInner.withProperties(GroupIdInformationProperties properties)"
-  name: "withProperties(GroupIdInformationProperties properties)"
-  nameWithType: "GroupIdInformationInner.withProperties(GroupIdInformationProperties properties)"
-  summary: "Set the properties property: The group id properties."
-  parameters:
-  - description: "the properties value to set."
-    name: "properties"
-    type: "<xref href=\"com.azure.resourcemanager.databricks.models.GroupIdInformationProperties?alt=com.azure.resourcemanager.databricks.models.GroupIdInformationProperties&text=GroupIdInformationProperties\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public GroupIdInformationInner withProperties(GroupIdInformationProperties properties)"
-  desc: "Set the properties property: The group id properties."
-  returns:
-    description: "the GroupIdInformationInner object itself."
-    type: "<xref href=\"com.azure.resourcemanager.databricks.fluent.models.GroupIdInformationInner?alt=com.azure.resourcemanager.databricks.fluent.models.GroupIdInformationInner&text=GroupIdInformationInner\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "The group information for creating a private endpoint on a workspace."
 metadata: {}
 package: "com.azure.resourcemanager.databricks.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

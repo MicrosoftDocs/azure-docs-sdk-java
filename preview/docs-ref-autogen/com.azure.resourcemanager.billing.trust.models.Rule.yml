@@ -122,4 +122,4 @@ type: "interface"
 desc: "An immutable client-side representation of Rule."
 metadata: {}
 package: "com.azure.resourcemanager.billing.trust.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-alpha.20261222.1

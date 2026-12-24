@@ -94,4 +94,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.sqlvirtualmachine.models.SqlVirtualMachineGroupListResult?alt=com.azure.resourcemanager.sqlvirtualmachine.models.SqlVirtualMachineGroupListResult&text=SqlVirtualMachineGroupListResult\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.sqlvirtualmachine.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-sqlvirtualmachine:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-sqlvirtualmachine:1.0.0-alpha.20261222.1

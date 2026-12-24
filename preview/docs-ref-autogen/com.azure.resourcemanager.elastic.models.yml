@@ -139,4 +139,4 @@ interfaces:
 desc: "Package containing the data models for Elastic."
 metadata: {}
 package: "com.azure.resourcemanager.elastic.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-elastic:1.3.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-elastic:1.3.0-alpha.20261223.1

@@ -71,17 +71,10 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.dashboard.fluent.models.ManagedDashboardProperties.validate()"
-  fullName: "com.azure.resourcemanager.dashboard.fluent.models.ManagedDashboardProperties.validate()"
-  name: "validate()"
-  nameWithType: "ManagedDashboardProperties.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 type: "class"
 desc: "Properties specific to the grafana resource."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.dashboard.fluent.models.ManagedDashboardProperties?alt=com.azure.resourcemanager.dashboard.fluent.models.ManagedDashboardProperties&text=ManagedDashboardProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.dashboard.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-dashboard:1.2.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-dashboard:1.3.0-alpha.20261222.1

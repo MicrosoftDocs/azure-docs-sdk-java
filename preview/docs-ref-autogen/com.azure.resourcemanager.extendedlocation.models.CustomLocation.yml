@@ -42,41 +42,6 @@ methods:
   returns:
     description: "the displayName value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.extendedlocation.models.CustomLocation.findTargetResourceGroup(com.azure.resourcemanager.extendedlocation.models.CustomLocationFindTargetResourceGroupProperties)"
-  fullName: "com.azure.resourcemanager.extendedlocation.models.CustomLocation.findTargetResourceGroup(CustomLocationFindTargetResourceGroupProperties parameters)"
-  name: "findTargetResourceGroup(CustomLocationFindTargetResourceGroupProperties parameters)"
-  nameWithType: "CustomLocation.findTargetResourceGroup(CustomLocationFindTargetResourceGroupProperties parameters)"
-  summary: "Gets matching target resource group for resource sync."
-  modifiers:
-  - "abstract"
-  parameters:
-  - description: "Parameters of the find target resource group request."
-    name: "parameters"
-    type: "<xref href=\"com.azure.resourcemanager.extendedlocation.models.CustomLocationFindTargetResourceGroupProperties?alt=com.azure.resourcemanager.extendedlocation.models.CustomLocationFindTargetResourceGroupProperties&text=CustomLocationFindTargetResourceGroupProperties\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract CustomLocationFindTargetResourceGroupResult findTargetResourceGroup(CustomLocationFindTargetResourceGroupProperties parameters)"
-  desc: "Gets matching target resource group for resource sync. Returns the target resource group associated with the resource sync rules of the Custom Location that match the rules passed in with the Find Target Resource Group Request."
-  returns:
-    description: "the Find Target Resource Group operation response."
-    type: "<xref href=\"com.azure.resourcemanager.extendedlocation.models.CustomLocationFindTargetResourceGroupResult?alt=com.azure.resourcemanager.extendedlocation.models.CustomLocationFindTargetResourceGroupResult&text=CustomLocationFindTargetResourceGroupResult\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.extendedlocation.models.CustomLocation.findTargetResourceGroupWithResponse(com.azure.resourcemanager.extendedlocation.models.CustomLocationFindTargetResourceGroupProperties,com.azure.core.util.Context)"
-  fullName: "com.azure.resourcemanager.extendedlocation.models.CustomLocation.findTargetResourceGroupWithResponse(CustomLocationFindTargetResourceGroupProperties parameters, Context context)"
-  name: "findTargetResourceGroupWithResponse(CustomLocationFindTargetResourceGroupProperties parameters, Context context)"
-  nameWithType: "CustomLocation.findTargetResourceGroupWithResponse(CustomLocationFindTargetResourceGroupProperties parameters, Context context)"
-  summary: "Gets matching target resource group for resource sync."
-  modifiers:
-  - "abstract"
-  parameters:
-  - description: "Parameters of the find target resource group request."
-    name: "parameters"
-    type: "<xref href=\"com.azure.resourcemanager.extendedlocation.models.CustomLocationFindTargetResourceGroupProperties?alt=com.azure.resourcemanager.extendedlocation.models.CustomLocationFindTargetResourceGroupProperties&text=CustomLocationFindTargetResourceGroupProperties\" data-throw-if-not-resolved=\"False\" />"
-  - description: "The context to associate with this operation."
-    name: "context"
-    type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract Response<CustomLocationFindTargetResourceGroupResult> findTargetResourceGroupWithResponse(CustomLocationFindTargetResourceGroupProperties parameters, Context context)"
-  desc: "Gets matching target resource group for resource sync. Returns the target resource group associated with the resource sync rules of the Custom Location that match the rules passed in with the Find Target Resource Group Request."
-  returns:
-    description: "the Find Target Resource Group operation response along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
-    type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.extendedlocation.models.CustomLocationFindTargetResourceGroupResult?alt=com.azure.resourcemanager.extendedlocation.models.CustomLocationFindTargetResourceGroupResult&text=CustomLocationFindTargetResourceGroupResult\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.extendedlocation.models.CustomLocation.hostResourceId()"
   fullName: "com.azure.resourcemanager.extendedlocation.models.CustomLocation.hostResourceId()"
   name: "hostResourceId()"
@@ -301,4 +266,4 @@ type: "interface"
 desc: "An immutable client-side representation of CustomLocation."
 metadata: {}
 package: "com.azure.resourcemanager.extendedlocation.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-extendedlocation:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-extendedlocation:1.1.0-alpha.20261222.1

@@ -14,7 +14,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Set the name parameter in the CheckNameAvailabilityParameters structure to the\n     name of the service instance to check."
+  - description: "Set the name parameter in the CheckNameAvailabilityParameters structure to the\n name of the service instance to check."
     name: "checkNameAvailabilityInputs"
     type: "<xref href=\"com.azure.resourcemanager.healthcareapis.models.CheckNameAvailabilityParameters?alt=com.azure.resourcemanager.healthcareapis.models.CheckNameAvailabilityParameters&text=CheckNameAvailabilityParameters\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract ServicesNameAvailabilityInfo checkNameAvailability(CheckNameAvailabilityParameters checkNameAvailabilityInputs)"
@@ -30,7 +30,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Set the name parameter in the CheckNameAvailabilityParameters structure to the\n     name of the service instance to check."
+  - description: "Set the name parameter in the CheckNameAvailabilityParameters structure to the\n name of the service instance to check."
     name: "checkNameAvailabilityInputs"
     type: "<xref href=\"com.azure.resourcemanager.healthcareapis.models.CheckNameAvailabilityParameters?alt=com.azure.resourcemanager.healthcareapis.models.CheckNameAvailabilityParameters&text=CheckNameAvailabilityParameters\" data-throw-if-not-resolved=\"False\" />"
   - description: "The context to associate with this operation."
@@ -264,4 +264,4 @@ type: "interface"
 desc: "Resource collection API of Services."
 metadata: {}
 package: "com.azure.resourcemanager.healthcareapis.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-healthcareapis:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-healthcareapis:1.3.0-alpha.20261222.1

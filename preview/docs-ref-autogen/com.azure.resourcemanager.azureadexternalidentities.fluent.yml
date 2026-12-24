@@ -1,0 +1,14 @@
+### YamlMime:JavaPackage
+uid: "com.azure.resourcemanager.azureadexternalidentities.fluent"
+fullName: "com.azure.resourcemanager.azureadexternalidentities.fluent"
+name: "com.azure.resourcemanager.azureadexternalidentities.fluent"
+summary: "Package containing the service clients for External<wbr>Identities<wbr>Configuration<wbr>Client."
+interfaces:
+- "com.azure.resourcemanager.azureadexternalidentities.fluent.B2CTenantsClient"
+- "com.azure.resourcemanager.azureadexternalidentities.fluent.ExternalIdentitiesConfigurationClient"
+- "com.azure.resourcemanager.azureadexternalidentities.fluent.GuestUsagesClient"
+- "com.azure.resourcemanager.azureadexternalidentities.fluent.OperationsClient"
+desc: "Package containing the service clients for ExternalIdentitiesConfigurationClient. External Identities Configuration Client."
+metadata: {}
+package: "com.azure.resourcemanager.azureadexternalidentities.fluent"
+artifact: com.azure.resourcemanager:azure-resourcemanager-azureadexternalidentities:1.0.0-alpha.20261222.1

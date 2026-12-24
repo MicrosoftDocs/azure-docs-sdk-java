@@ -66,18 +66,6 @@ methods:
   returns:
     description: "the inner object."
     type: "<xref href=\"com.azure.resourcemanager.streamanalytics.fluent.models.OutputInner?alt=com.azure.resourcemanager.streamanalytics.fluent.models.OutputInner&text=OutputInner\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.streamanalytics.models.Output.lastOutputEventTimestamps()"
-  fullName: "com.azure.resourcemanager.streamanalytics.models.Output.lastOutputEventTimestamps()"
-  name: "lastOutputEventTimestamps()"
-  nameWithType: "Output.lastOutputEventTimestamps()"
-  summary: "Gets the last<wbr>Output<wbr>Event<wbr>Timestamps property: A list of the last output event times for each output partition."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract List<LastOutputEventTimestamp> lastOutputEventTimestamps()"
-  desc: "Gets the lastOutputEventTimestamps property: A list of the last output event times for each output partition. The index of the array corresponds to the partition number."
-  returns:
-    description: "the lastOutputEventTimestamps value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.streamanalytics.models.LastOutputEventTimestamp?alt=com.azure.resourcemanager.streamanalytics.models.LastOutputEventTimestamp&text=LastOutputEventTimestamp\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.streamanalytics.models.Output.name()"
   fullName: "com.azure.resourcemanager.streamanalytics.models.Output.name()"
   name: "name()"
@@ -221,20 +209,8 @@ methods:
   returns:
     description: "the stage of resource update."
     type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.Output.Update?alt=com.azure.resourcemanager.streamanalytics.models.Output.Update&text=Update\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.streamanalytics.models.Output.watermarkSettings()"
-  fullName: "com.azure.resourcemanager.streamanalytics.models.Output.watermarkSettings()"
-  name: "watermarkSettings()"
-  nameWithType: "Output.watermarkSettings()"
-  summary: "Gets the watermark<wbr>Settings property: Settings which determine whether to send watermarks to downstream."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract OutputWatermarkProperties watermarkSettings()"
-  desc: "Gets the watermarkSettings property: Settings which determine whether to send watermarks to downstream."
-  returns:
-    description: "the watermarkSettings value."
-    type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.OutputWatermarkProperties?alt=com.azure.resourcemanager.streamanalytics.models.OutputWatermarkProperties&text=OutputWatermarkProperties\" data-throw-if-not-resolved=\"False\" />"
 type: "interface"
 desc: "An immutable client-side representation of Output."
 metadata: {}
 package: "com.azure.resourcemanager.streamanalytics.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.1.0-alpha.20261223.1

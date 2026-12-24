@@ -66,18 +66,6 @@ methods:
   returns:
     description: "the httpPipeline value."
     type: "<xref href=\"com.azure.core.http.HttpPipeline?alt=com.azure.core.http.HttpPipeline&text=HttpPipeline\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.extendedlocation.fluent.CustomLocationsManagementClient.getResourceSyncRules()"
-  fullName: "com.azure.resourcemanager.extendedlocation.fluent.CustomLocationsManagementClient.getResourceSyncRules()"
-  name: "getResourceSyncRules()"
-  nameWithType: "CustomLocationsManagementClient.getResourceSyncRules()"
-  summary: "Gets the Resource<wbr>Sync<wbr>Rules<wbr>Client object to access its operations."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract ResourceSyncRulesClient getResourceSyncRules()"
-  desc: "Gets the ResourceSyncRulesClient object to access its operations."
-  returns:
-    description: "the ResourceSyncRulesClient object."
-    type: "<xref href=\"com.azure.resourcemanager.extendedlocation.fluent.ResourceSyncRulesClient?alt=com.azure.resourcemanager.extendedlocation.fluent.ResourceSyncRulesClient&text=ResourceSyncRulesClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.extendedlocation.fluent.CustomLocationsManagementClient.getSubscriptionId()"
   fullName: "com.azure.resourcemanager.extendedlocation.fluent.CustomLocationsManagementClient.getSubscriptionId()"
   name: "getSubscriptionId()"
@@ -94,4 +82,4 @@ type: "interface"
 desc: "The interface for CustomLocationsManagementClient class."
 metadata: {}
 package: "com.azure.resourcemanager.extendedlocation.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-extendedlocation:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-extendedlocation:1.1.0-alpha.20261222.1

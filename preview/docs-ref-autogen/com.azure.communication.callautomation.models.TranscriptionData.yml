@@ -72,16 +72,6 @@ methods:
   returns:
     description: "the format value."
     type: "<xref href=\"com.azure.communication.callautomation.models.TextFormat?alt=com.azure.communication.callautomation.models.TextFormat&text=TextFormat\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.communication.callautomation.models.TranscriptionData.getLanguageIdentified()"
-  fullName: "com.azure.communication.callautomation.models.TranscriptionData.getLanguageIdentified()"
-  name: "getLanguageIdentified()"
-  nameWithType: "TranscriptionData.getLanguageIdentified()"
-  summary: "Get the language<wbr>Identified property: The identified language for a spoken phrase."
-  syntax: "public String getLanguageIdentified()"
-  desc: "Get the languageIdentified property: The identified language for a spoken phrase."
-  returns:
-    description: "the languageIdentified value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.communication.callautomation.models.TranscriptionData.getOffset()"
   fullName: "com.azure.communication.callautomation.models.TranscriptionData.getOffset()"
   name: "getOffset()"
@@ -112,16 +102,6 @@ methods:
   returns:
     description: "the resultState value."
     type: "<xref href=\"com.azure.communication.callautomation.models.TranscriptionResultState?alt=com.azure.communication.callautomation.models.TranscriptionResultState&text=TranscriptionResultState\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.communication.callautomation.models.TranscriptionData.getSentimentAnalysisResult()"
-  fullName: "com.azure.communication.callautomation.models.TranscriptionData.getSentimentAnalysisResult()"
-  name: "getSentimentAnalysisResult()"
-  nameWithType: "TranscriptionData.getSentimentAnalysisResult()"
-  summary: "Get the sentiment<wbr>Analysis<wbr>Result property: Gets or sets the sentiment analysis result."
-  syntax: "public SentimentAnalysisResult getSentimentAnalysisResult()"
-  desc: "Get the sentimentAnalysisResult property: Gets or sets the sentiment analysis result."
-  returns:
-    description: "the sentimentAnalysisResult value."
-    type: "<xref href=\"com.azure.communication.callautomation.models.SentimentAnalysisResult?alt=com.azure.communication.callautomation.models.SentimentAnalysisResult&text=SentimentAnalysisResult\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.communication.callautomation.models.TranscriptionData.getText()"
   fullName: "com.azure.communication.callautomation.models.TranscriptionData.getText()"
   name: "getText()"
@@ -146,4 +126,4 @@ type: "class"
 desc: "The data which contains the transcription data stream information such as DisplayText.."
 metadata: {}
 package: "com.azure.communication.callautomation.models"
-artifact: com.azure:azure-communication-callautomation:1.6.0-beta.2
+artifact: com.azure:azure-communication-callautomation:1.9.0-alpha.20261222.1

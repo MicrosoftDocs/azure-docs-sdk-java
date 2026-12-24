@@ -46,21 +46,21 @@ methods:
   name: "sourceVersion()"
   nameWithType: "UpgradeSequence.sourceVersion()"
   summary: "Get the source<wbr>Version property: The source PostgreSQL version."
-  syntax: "public PostgresMajorVersion sourceVersion()"
+  syntax: "public String sourceVersion()"
   desc: "Get the sourceVersion property: The source PostgreSQL version."
   returns:
     description: "the sourceVersion value."
-    type: "<xref href=\"com.azure.resourcemanager.postgresqlflexibleserver.models.PostgresMajorVersion?alt=com.azure.resourcemanager.postgresqlflexibleserver.models.PostgresMajorVersion&text=PostgresMajorVersion\" data-throw-if-not-resolved=\"False\" />"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.postgresqlflexibleserver.models.UpgradeSequence.targetVersion()"
   fullName: "com.azure.resourcemanager.postgresqlflexibleserver.models.UpgradeSequence.targetVersion()"
   name: "targetVersion()"
   nameWithType: "UpgradeSequence.targetVersion()"
   summary: "Get the target<wbr>Version property: The target PostgreSQL version."
-  syntax: "public PostgresMajorVersion targetVersion()"
+  syntax: "public String targetVersion()"
   desc: "Get the targetVersion property: The target PostgreSQL version."
   returns:
     description: "the targetVersion value."
-    type: "<xref href=\"com.azure.resourcemanager.postgresqlflexibleserver.models.PostgresMajorVersion?alt=com.azure.resourcemanager.postgresqlflexibleserver.models.PostgresMajorVersion&text=PostgresMajorVersion\" data-throw-if-not-resolved=\"False\" />"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.postgresqlflexibleserver.models.UpgradeSequence.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.postgresqlflexibleserver.models.UpgradeSequence.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -79,4 +79,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.postgresqlflexibleserver.models.UpgradeSequence?alt=com.azure.resourcemanager.postgresqlflexibleserver.models.UpgradeSequence&text=UpgradeSequence\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.postgresqlflexibleserver.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-postgresqlflexibleserver:2.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-postgresqlflexibleserver:3.2.0-alpha.20261222.1

@@ -149,4 +149,4 @@ type: "class"
 desc: "Event Type for a subject under a topic."
 metadata: {}
 package: "com.azure.resourcemanager.eventgrid.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-alpha.20261222.1

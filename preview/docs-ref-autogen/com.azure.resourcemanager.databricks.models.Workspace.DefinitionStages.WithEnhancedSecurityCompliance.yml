@@ -1,0 +1,29 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithEnhancedSecurityCompliance"
+fullName: "com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithEnhancedSecurityCompliance"
+name: "Workspace.DefinitionStages.WithEnhancedSecurityCompliance"
+nameWithType: "Workspace.DefinitionStages.WithEnhancedSecurityCompliance"
+summary: "The stage of the Workspace definition allowing to specify enhanced<wbr>Security<wbr>Compliance."
+syntax: "public static interface **Workspace.DefinitionStages.WithEnhancedSecurityCompliance**"
+methods:
+- uid: "com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithEnhancedSecurityCompliance.withEnhancedSecurityCompliance(com.azure.resourcemanager.databricks.models.EnhancedSecurityComplianceDefinition)"
+  fullName: "com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithEnhancedSecurityCompliance.withEnhancedSecurityCompliance(EnhancedSecurityComplianceDefinition enhancedSecurityCompliance)"
+  name: "withEnhancedSecurityCompliance(EnhancedSecurityComplianceDefinition enhancedSecurityCompliance)"
+  nameWithType: "Workspace.DefinitionStages.WithEnhancedSecurityCompliance.withEnhancedSecurityCompliance(EnhancedSecurityComplianceDefinition enhancedSecurityCompliance)"
+  summary: "Specifies the enhanced<wbr>Security<wbr>Compliance property: Contains settings related to the Enhanced Security and Compliance Add-On."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "Contains settings related to the Enhanced Security and Compliance\n Add-On. Supported in both Serverless and Hybrid ComputeMode workspace."
+    name: "enhancedSecurityCompliance"
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.EnhancedSecurityComplianceDefinition?alt=com.azure.resourcemanager.databricks.models.EnhancedSecurityComplianceDefinition&text=EnhancedSecurityComplianceDefinition\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract Workspace.DefinitionStages.WithCreate withEnhancedSecurityCompliance(EnhancedSecurityComplianceDefinition enhancedSecurityCompliance)"
+  desc: "Specifies the enhancedSecurityCompliance property: Contains settings related to the Enhanced Security and Compliance Add-On. Supported in both Serverless and Hybrid ComputeMode workspace.."
+  returns:
+    description: "the next definition stage."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The stage of the Workspace definition allowing to specify enhancedSecurityCompliance."
+metadata: {}
+package: "com.azure.resourcemanager.databricks.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

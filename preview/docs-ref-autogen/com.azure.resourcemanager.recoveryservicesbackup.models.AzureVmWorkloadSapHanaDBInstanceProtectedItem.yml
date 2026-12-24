@@ -73,6 +73,7 @@ inheritedClassMethods:
   - "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.ProtectedItem.policyName()?alt=com.azure.resourcemanager.recoveryservicesbackup.models.ProtectedItem.policyName&text=policyName\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.ProtectedItem.resourceGuardOperationRequests()?alt=com.azure.resourcemanager.recoveryservicesbackup.models.ProtectedItem.resourceGuardOperationRequests&text=resourceGuardOperationRequests\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.ProtectedItem.softDeleteRetentionPeriodInDays()?alt=com.azure.resourcemanager.recoveryservicesbackup.models.ProtectedItem.softDeleteRetentionPeriodInDays&text=softDeleteRetentionPeriodInDays\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.ProtectedItem.sourceLocation()?alt=com.azure.resourcemanager.recoveryservicesbackup.models.ProtectedItem.sourceLocation&text=sourceLocation\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.ProtectedItem.sourceResourceId()?alt=com.azure.resourcemanager.recoveryservicesbackup.models.ProtectedItem.sourceResourceId&text=sourceResourceId\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.ProtectedItem.sourceSideScanInfo()?alt=com.azure.resourcemanager.recoveryservicesbackup.models.ProtectedItem.sourceSideScanInfo&text=sourceSideScanInfo\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.ProtectedItem.vaultId()?alt=com.azure.resourcemanager.recoveryservicesbackup.models.ProtectedItem.vaultId&text=vaultId\" data-throw-if-not-resolved=\"False\" />"
@@ -511,4 +512,4 @@ type: "class"
 desc: "Azure VM workload-specific protected item representing SAP HANA DBInstance."
 metadata: {}
 package: "com.azure.resourcemanager.recoveryservicesbackup.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-recoveryservicesbackup:1.7.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-recoveryservicesbackup:1.10.0-alpha.20261222.1

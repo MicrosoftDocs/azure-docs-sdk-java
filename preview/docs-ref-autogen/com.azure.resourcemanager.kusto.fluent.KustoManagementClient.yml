@@ -54,6 +54,18 @@ methods:
   returns:
     description: "the ClustersClient object."
     type: "<xref href=\"com.azure.resourcemanager.kusto.fluent.ClustersClient?alt=com.azure.resourcemanager.kusto.fluent.ClustersClient&text=ClustersClient\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.kusto.fluent.KustoManagementClient.getDatabaseOperations()"
+  fullName: "com.azure.resourcemanager.kusto.fluent.KustoManagementClient.getDatabaseOperations()"
+  name: "getDatabaseOperations()"
+  nameWithType: "KustoManagementClient.getDatabaseOperations()"
+  summary: "Gets the Database<wbr>Operations<wbr>Client object to access its operations."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract DatabaseOperationsClient getDatabaseOperations()"
+  desc: "Gets the DatabaseOperationsClient object to access its operations."
+  returns:
+    description: "the DatabaseOperationsClient object."
+    type: "<xref href=\"com.azure.resourcemanager.kusto.fluent.DatabaseOperationsClient?alt=com.azure.resourcemanager.kusto.fluent.DatabaseOperationsClient&text=DatabaseOperationsClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.kusto.fluent.KustoManagementClient.getDatabasePrincipalAssignments()"
   fullName: "com.azure.resourcemanager.kusto.fluent.KustoManagementClient.getDatabasePrincipalAssignments()"
   name: "getDatabasePrincipalAssignments()"
@@ -198,6 +210,18 @@ methods:
   returns:
     description: "the PrivateLinkResourcesClient object."
     type: "<xref href=\"com.azure.resourcemanager.kusto.fluent.PrivateLinkResourcesClient?alt=com.azure.resourcemanager.kusto.fluent.PrivateLinkResourcesClient&text=PrivateLinkResourcesClient\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.kusto.fluent.KustoManagementClient.getSandboxCustomImages()"
+  fullName: "com.azure.resourcemanager.kusto.fluent.KustoManagementClient.getSandboxCustomImages()"
+  name: "getSandboxCustomImages()"
+  nameWithType: "KustoManagementClient.getSandboxCustomImages()"
+  summary: "Gets the Sandbox<wbr>Custom<wbr>Images<wbr>Client object to access its operations."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract SandboxCustomImagesClient getSandboxCustomImages()"
+  desc: "Gets the SandboxCustomImagesClient object to access its operations."
+  returns:
+    description: "the SandboxCustomImagesClient object."
+    type: "<xref href=\"com.azure.resourcemanager.kusto.fluent.SandboxCustomImagesClient?alt=com.azure.resourcemanager.kusto.fluent.SandboxCustomImagesClient&text=SandboxCustomImagesClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.kusto.fluent.KustoManagementClient.getScripts()"
   fullName: "com.azure.resourcemanager.kusto.fluent.KustoManagementClient.getScripts()"
   name: "getScripts()"
@@ -226,11 +250,11 @@ methods:
   fullName: "com.azure.resourcemanager.kusto.fluent.KustoManagementClient.getSubscriptionId()"
   name: "getSubscriptionId()"
   nameWithType: "KustoManagementClient.getSubscriptionId()"
-  summary: "Gets Gets subscription credentials which uniquely identify Microsoft Azure subscription."
+  summary: "Gets The ID of the target subscription."
   modifiers:
   - "abstract"
   syntax: "public abstract String getSubscriptionId()"
-  desc: "Gets Gets subscription credentials which uniquely identify Microsoft Azure subscription. The subscription ID forms part of the URI for every service call."
+  desc: "Gets The ID of the target subscription."
   returns:
     description: "the subscriptionId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -238,4 +262,4 @@ type: "interface"
 desc: "The interface for KustoManagementClient class."
 metadata: {}
 package: "com.azure.resourcemanager.kusto.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-kusto:1.0.0-beta.6
+artifact: com.azure.resourcemanager:azure-resourcemanager-kusto:1.3.0-alpha.20261222.1

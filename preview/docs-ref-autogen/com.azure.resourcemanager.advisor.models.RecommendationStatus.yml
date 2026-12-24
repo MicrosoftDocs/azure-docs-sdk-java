@@ -119,4 +119,4 @@ type: "class"
 desc: "The state of the Recommendation applicable from v2026-02-01-preview."
 metadata: {}
 package: "com.azure.resourcemanager.advisor.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-advisor:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-advisor:1.1.0-alpha.20261223.1

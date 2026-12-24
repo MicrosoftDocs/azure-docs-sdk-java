@@ -95,4 +95,4 @@ type: "class"
 desc: "Type of storage accessed on the storage account."
 metadata: {}
 package: "com.azure.resourcemanager.databoxedge.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databoxedge:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-databoxedge:1.1.0-alpha.20261223.1

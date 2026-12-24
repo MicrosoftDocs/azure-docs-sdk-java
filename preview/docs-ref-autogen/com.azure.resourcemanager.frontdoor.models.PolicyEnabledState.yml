@@ -13,6 +13,7 @@ inheritedClassMethods:
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>fromString(java.lang.String,java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>fromString&text=<T>fromString\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>values(java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>values&text=<T>values\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.equals(java.lang.Object)?alt=com.azure.core.util.ExpandableStringEnum.equals&text=equals\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.getValue()?alt=com.azure.core.util.ExpandableStringEnum.getValue&text=getValue\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.hashCode()?alt=com.azure.core.util.ExpandableStringEnum.hashCode&text=hashCode\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.toString()?alt=com.azure.core.util.ExpandableStringEnum.toString&text=toString\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
@@ -41,26 +42,26 @@ fields:
   fullName: "com.azure.resourcemanager.frontdoor.models.PolicyEnabledState.DISABLED"
   name: "DISABLED"
   nameWithType: "PolicyEnabledState.DISABLED"
-  summary: "Static value Disabled for Policy<wbr>Enabled<wbr>State."
+  summary: "Disabled."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.PolicyEnabledState?alt=com.azure.resourcemanager.frontdoor.models.PolicyEnabledState&text=PolicyEnabledState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final PolicyEnabledState DISABLED"
-  desc: "Static value Disabled for PolicyEnabledState."
+  desc: "Disabled."
 - uid: "com.azure.resourcemanager.frontdoor.models.PolicyEnabledState.ENABLED"
   fullName: "com.azure.resourcemanager.frontdoor.models.PolicyEnabledState.ENABLED"
   name: "ENABLED"
   nameWithType: "PolicyEnabledState.ENABLED"
-  summary: "Static value Enabled for Policy<wbr>Enabled<wbr>State."
+  summary: "Enabled."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.PolicyEnabledState?alt=com.azure.resourcemanager.frontdoor.models.PolicyEnabledState&text=PolicyEnabledState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final PolicyEnabledState ENABLED"
-  desc: "Static value Enabled for PolicyEnabledState."
+  desc: "Enabled."
 methods:
 - uid: "com.azure.resourcemanager.frontdoor.models.PolicyEnabledState.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.frontdoor.models.PolicyEnabledState.fromString(String name)"
@@ -94,4 +95,4 @@ type: "class"
 desc: "Describes if the policy is in enabled or disabled state. Defaults to Enabled if not specified."
 metadata: {}
 package: "com.azure.resourcemanager.frontdoor.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.3.0-alpha.20261223.1

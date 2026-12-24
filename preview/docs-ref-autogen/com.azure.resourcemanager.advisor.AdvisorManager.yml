@@ -196,4 +196,4 @@ type: "class"
 desc: "Entry point to AdvisorManager. REST APIs for Azure Advisor Resiliency Reviews."
 metadata: {}
 package: "com.azure.resourcemanager.advisor"
-artifact: com.azure.resourcemanager:azure-resourcemanager-advisor:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-advisor:1.1.0-alpha.20261223.1

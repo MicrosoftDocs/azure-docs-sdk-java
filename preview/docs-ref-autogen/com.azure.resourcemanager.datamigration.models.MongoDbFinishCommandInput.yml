@@ -119,4 +119,4 @@ type: "class"
 desc: "Describes the input to the 'finish' MongoDB migration command."
 metadata: {}
 package: "com.azure.resourcemanager.datamigration.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datamigration:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-datamigration:1.3.0-alpha.20261222.1

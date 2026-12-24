@@ -14,7 +14,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Control permission for data plane traffic coming from public networks while\n     private endpoint is enabled."
+  - description: "Control permission for data plane traffic coming from public networks while\n private endpoint is enabled."
     name: "publicNetworkAccess"
     type: "<xref href=\"com.azure.resourcemanager.healthcareapis.models.PublicNetworkAccess?alt=com.azure.resourcemanager.healthcareapis.models.PublicNetworkAccess&text=PublicNetworkAccess\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract ServicesDescription.Update withPublicNetworkAccess(PublicNetworkAccess publicNetworkAccess)"
@@ -26,4 +26,4 @@ type: "interface"
 desc: "The stage of the ServicesDescription update allowing to specify publicNetworkAccess."
 metadata: {}
 package: "com.azure.resourcemanager.healthcareapis.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-healthcareapis:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-healthcareapis:1.3.0-alpha.20261222.1

@@ -1,0 +1,29 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.UpdateStages.WithSku"
+fullName: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.UpdateStages.WithSku"
+name: "B2CTenantResource.UpdateStages.WithSku"
+nameWithType: "B2CTenantResource.UpdateStages.WithSku"
+summary: "The stage of the B2CTenant<wbr>Resource update allowing to specify sku."
+syntax: "public static interface **B2CTenantResource.UpdateStages.WithSku**"
+methods:
+- uid: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.UpdateStages.WithSku.withSku(com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSku)"
+  fullName: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.UpdateStages.WithSku.withSku(B2CResourceSku sku)"
+  name: "withSku(B2CResourceSku sku)"
+  nameWithType: "B2CTenantResource.UpdateStages.WithSku.withSku(B2CResourceSku sku)"
+  summary: "Specifies the sku property: SKU properties of the Azure AD B2C tenant."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "SKU properties of the Azure AD B2C tenant. Learn more about Azure AD B2C billing at\n     [aka.ms/b2cBilling](https://aka.ms/b2cBilling)."
+    name: "sku"
+    type: "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSku?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSku&text=B2CResourceSku\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract B2CTenantResource.Update withSku(B2CResourceSku sku)"
+  desc: "Specifies the sku property: SKU properties of the Azure AD B2C tenant. Learn more about Azure AD B2C billing at \\[aka.ms/b2cBilling\\](https://aka.ms/b2cBilling).."
+  returns:
+    description: "the next definition stage."
+    type: "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.Update?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.Update&text=Update\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The stage of the B2CTenantResource update allowing to specify sku."
+metadata: {}
+package: "com.azure.resourcemanager.azureadexternalidentities.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-azureadexternalidentities:1.0.0-alpha.20261222.1

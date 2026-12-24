@@ -143,4 +143,4 @@ type: "class"
 desc: "The current state of the resource's creation, deletion, or modification."
 metadata: {}
 package: "com.azure.resourcemanager.orbital.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-orbital:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-orbital:1.1.0-alpha.20261222.1

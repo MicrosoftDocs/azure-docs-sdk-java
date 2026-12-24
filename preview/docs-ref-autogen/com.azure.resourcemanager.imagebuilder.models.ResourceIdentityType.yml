@@ -35,14 +35,14 @@ fields:
   fullName: "com.azure.resourcemanager.imagebuilder.models.ResourceIdentityType.NONE"
   name: "NONE"
   nameWithType: "ResourceIdentityType.NONE"
-  summary: "Enum value None."
-  desc: "Enum value None."
+  summary: "None."
+  desc: "None."
 - uid: "com.azure.resourcemanager.imagebuilder.models.ResourceIdentityType.USER_ASSIGNED"
   fullName: "com.azure.resourcemanager.imagebuilder.models.ResourceIdentityType.USER_ASSIGNED"
   name: "USER_ASSIGNED"
   nameWithType: "ResourceIdentityType.USER_ASSIGNED"
-  summary: "Enum value User<wbr>Assigned."
-  desc: "Enum value UserAssigned."
+  summary: "User<wbr>Assigned."
+  desc: "UserAssigned."
 methods:
 - uid: "com.azure.resourcemanager.imagebuilder.models.ResourceIdentityType.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.imagebuilder.models.ResourceIdentityType.fromString(String value)"
@@ -92,4 +92,4 @@ methods:
 desc: "The type of identity used for the image template. The type 'None' will remove any identities from the image template."
 metadata: {}
 package: "com.azure.resourcemanager.imagebuilder.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-imagebuilder:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-imagebuilder:1.4.0-alpha.20261223.1

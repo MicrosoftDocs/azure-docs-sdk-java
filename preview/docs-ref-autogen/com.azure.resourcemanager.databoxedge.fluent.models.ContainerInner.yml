@@ -171,4 +171,4 @@ type: "class"
 desc: "Represents a container on the Data Box Edge/Gateway device."
 metadata: {}
 package: "com.azure.resourcemanager.databoxedge.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databoxedge:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-databoxedge:1.1.0-alpha.20261223.1

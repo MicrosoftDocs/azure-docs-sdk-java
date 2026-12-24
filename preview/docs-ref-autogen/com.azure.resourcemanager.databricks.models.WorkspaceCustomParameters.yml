@@ -3,7 +3,7 @@ uid: "com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters"
 fullName: "com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters"
 name: "WorkspaceCustomParameters"
 nameWithType: "WorkspaceCustomParameters"
-summary: "Custom Parameters used for Cluster Creation."
+summary: "Custom Parameters used for Workspace Creation."
 inheritances:
 - "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
 inheritedClassMethods:
@@ -36,7 +36,7 @@ methods:
   nameWithType: "WorkspaceCustomParameters.amlWorkspaceId()"
   summary: "Get the aml<wbr>Workspace<wbr>Id property: The ID of a Azure Machine Learning workspace to link with Databricks workspace."
   syntax: "public WorkspaceCustomStringParameter amlWorkspaceId()"
-  desc: "Get the amlWorkspaceId property: The ID of a Azure Machine Learning workspace to link with Databricks workspace."
+  desc: "Get the amlWorkspaceId property: The ID of a Azure Machine Learning workspace to link with Databricks workspace. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the amlWorkspaceId value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
@@ -46,7 +46,7 @@ methods:
   nameWithType: "WorkspaceCustomParameters.customPrivateSubnetName()"
   summary: "Get the custom<wbr>Private<wbr>Subnet<wbr>Name property: The name of the Private Subnet within the Virtual Network."
   syntax: "public WorkspaceCustomStringParameter customPrivateSubnetName()"
-  desc: "Get the customPrivateSubnetName property: The name of the Private Subnet within the Virtual Network."
+  desc: "Get the customPrivateSubnetName property: The name of the Private Subnet within the Virtual Network. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the customPrivateSubnetName value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
@@ -56,7 +56,7 @@ methods:
   nameWithType: "WorkspaceCustomParameters.customPublicSubnetName()"
   summary: "Get the custom<wbr>Public<wbr>Subnet<wbr>Name property: The name of a Public Subnet within the Virtual Network."
   syntax: "public WorkspaceCustomStringParameter customPublicSubnetName()"
-  desc: "Get the customPublicSubnetName property: The name of a Public Subnet within the Virtual Network."
+  desc: "Get the customPublicSubnetName property: The name of a Public Subnet within the Virtual Network. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the customPublicSubnetName value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
@@ -66,7 +66,7 @@ methods:
   nameWithType: "WorkspaceCustomParameters.customVirtualNetworkId()"
   summary: "Get the custom<wbr>Virtual<wbr>Network<wbr>Id property: The ID of a Virtual Network where this Databricks Cluster should be created."
   syntax: "public WorkspaceCustomStringParameter customVirtualNetworkId()"
-  desc: "Get the customVirtualNetworkId property: The ID of a Virtual Network where this Databricks Cluster should be created."
+  desc: "Get the customVirtualNetworkId property: The ID of a Virtual Network where this Databricks Cluster should be created. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the customVirtualNetworkId value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
@@ -74,19 +74,19 @@ methods:
   fullName: "com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters.enableNoPublicIp()"
   name: "enableNoPublicIp()"
   nameWithType: "WorkspaceCustomParameters.enableNoPublicIp()"
-  summary: "Get the enable<wbr>NoPublic<wbr>Ip property: Should the Public IP be Disabled?."
-  syntax: "public WorkspaceCustomBooleanParameter enableNoPublicIp()"
-  desc: "Get the enableNoPublicIp property: Should the Public IP be Disabled?."
+  summary: "Get the enable<wbr>NoPublic<wbr>Ip property: Boolean indicating whether the public IP should be disabled."
+  syntax: "public WorkspaceNoPublicIpBooleanParameter enableNoPublicIp()"
+  desc: "Get the enableNoPublicIp property: Boolean indicating whether the public IP should be disabled. Default value is true. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the enableNoPublicIp value."
-    type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter&text=WorkspaceCustomBooleanParameter\" data-throw-if-not-resolved=\"False\" />"
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter&text=WorkspaceNoPublicIpBooleanParameter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters.encryption()"
   fullName: "com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters.encryption()"
   name: "encryption()"
   nameWithType: "WorkspaceCustomParameters.encryption()"
-  summary: "Get the encryption property: Contains the encryption details for Customer-Managed Key (CMK) enabled workspace."
+  summary: "Get the encryption property: Contains the encryption details for Customer-Managed Key (CMK) enabled workspace.<wbr>Not allowed in Serverless Compute<wbr>Mode workspace."
   syntax: "public WorkspaceEncryptionParameter encryption()"
-  desc: "Get the encryption property: Contains the encryption details for Customer-Managed Key (CMK) enabled workspace."
+  desc: "Get the encryption property: Contains the encryption details for Customer-Managed Key (CMK) enabled workspace.Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the encryption value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceEncryptionParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceEncryptionParameter&text=WorkspaceEncryptionParameter\" data-throw-if-not-resolved=\"False\" />"
@@ -115,7 +115,7 @@ methods:
   nameWithType: "WorkspaceCustomParameters.loadBalancerBackendPoolName()"
   summary: "Get the load<wbr>Balancer<wbr>Backend<wbr>Pool<wbr>Name property: Name of the outbound Load Balancer Backend Pool for Secure Cluster Connectivity (No Public IP)."
   syntax: "public WorkspaceCustomStringParameter loadBalancerBackendPoolName()"
-  desc: "Get the loadBalancerBackendPoolName property: Name of the outbound Load Balancer Backend Pool for Secure Cluster Connectivity (No Public IP)."
+  desc: "Get the loadBalancerBackendPoolName property: Name of the outbound Load Balancer Backend Pool for Secure Cluster Connectivity (No Public IP). Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the loadBalancerBackendPoolName value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
@@ -125,7 +125,7 @@ methods:
   nameWithType: "WorkspaceCustomParameters.loadBalancerId()"
   summary: "Get the load<wbr>Balancer<wbr>Id property: Resource URI of Outbound Load balancer for Secure Cluster Connectivity (No Public IP) workspace."
   syntax: "public WorkspaceCustomStringParameter loadBalancerId()"
-  desc: "Get the loadBalancerId property: Resource URI of Outbound Load balancer for Secure Cluster Connectivity (No Public IP) workspace."
+  desc: "Get the loadBalancerId property: Resource URI of Outbound Load balancer for Secure Cluster Connectivity (No Public IP) workspace. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the loadBalancerId value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
@@ -135,7 +135,7 @@ methods:
   nameWithType: "WorkspaceCustomParameters.natGatewayName()"
   summary: "Get the nat<wbr>Gateway<wbr>Name property: Name of the NAT gateway for Secure Cluster Connectivity (No Public IP) workspace subnets."
   syntax: "public WorkspaceCustomStringParameter natGatewayName()"
-  desc: "Get the natGatewayName property: Name of the NAT gateway for Secure Cluster Connectivity (No Public IP) workspace subnets."
+  desc: "Get the natGatewayName property: Name of the NAT gateway for Secure Cluster Connectivity (No Public IP) workspace subnets. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the natGatewayName value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
@@ -145,7 +145,7 @@ methods:
   nameWithType: "WorkspaceCustomParameters.prepareEncryption()"
   summary: "Get the prepare<wbr>Encryption property: Prepare the workspace for encryption."
   syntax: "public WorkspaceCustomBooleanParameter prepareEncryption()"
-  desc: "Get the prepareEncryption property: Prepare the workspace for encryption. Enables the Managed Identity for managed storage account."
+  desc: "Get the prepareEncryption property: Prepare the workspace for encryption. Enables the Managed Identity for managed storage account. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the prepareEncryption value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter&text=WorkspaceCustomBooleanParameter\" data-throw-if-not-resolved=\"False\" />"
@@ -155,7 +155,7 @@ methods:
   nameWithType: "WorkspaceCustomParameters.publicIpName()"
   summary: "Get the public<wbr>IpName property: Name of the Public IP for No Public IP workspace with managed v<wbr>Net."
   syntax: "public WorkspaceCustomStringParameter publicIpName()"
-  desc: "Get the publicIpName property: Name of the Public IP for No Public IP workspace with managed vNet."
+  desc: "Get the publicIpName property: Name of the Public IP for No Public IP workspace with managed vNet. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the publicIpName value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
@@ -165,7 +165,7 @@ methods:
   nameWithType: "WorkspaceCustomParameters.requireInfrastructureEncryption()"
   summary: "Get the require<wbr>Infrastructure<wbr>Encryption property: A boolean indicating whether or not the DBFS root file system will be enabled with secondary layer of encryption with platform managed keys for data at rest."
   syntax: "public WorkspaceCustomBooleanParameter requireInfrastructureEncryption()"
-  desc: "Get the requireInfrastructureEncryption property: A boolean indicating whether or not the DBFS root file system will be enabled with secondary layer of encryption with platform managed keys for data at rest."
+  desc: "Get the requireInfrastructureEncryption property: A boolean indicating whether or not the DBFS root file system will be enabled with secondary layer of encryption with platform managed keys for data at rest. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the requireInfrastructureEncryption value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter&text=WorkspaceCustomBooleanParameter\" data-throw-if-not-resolved=\"False\" />"
@@ -175,7 +175,7 @@ methods:
   nameWithType: "WorkspaceCustomParameters.resourceTags()"
   summary: "Get the resource<wbr>Tags property: Tags applied to resources under Managed resource group."
   syntax: "public WorkspaceCustomObjectParameter resourceTags()"
-  desc: "Get the resourceTags property: Tags applied to resources under Managed resource group. These can be updated by updating tags at workspace level."
+  desc: "Get the resourceTags property: Tags applied to resources under Managed resource group. These can be updated by updating tags at workspace level. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the resourceTags value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomObjectParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomObjectParameter&text=WorkspaceCustomObjectParameter\" data-throw-if-not-resolved=\"False\" />"
@@ -185,7 +185,7 @@ methods:
   nameWithType: "WorkspaceCustomParameters.storageAccountName()"
   summary: "Get the storage<wbr>Account<wbr>Name property: Default DBFS storage account name."
   syntax: "public WorkspaceCustomStringParameter storageAccountName()"
-  desc: "Get the storageAccountName property: Default DBFS storage account name."
+  desc: "Get the storageAccountName property: Default DBFS storage account name. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the storageAccountName value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
@@ -195,7 +195,7 @@ methods:
   nameWithType: "WorkspaceCustomParameters.storageAccountSkuName()"
   summary: "Get the storage<wbr>Account<wbr>Sku<wbr>Name property: Storage account SKU name, ex: Standard\\_GRS, Standard\\_LRS."
   syntax: "public WorkspaceCustomStringParameter storageAccountSkuName()"
-  desc: "Get the storageAccountSkuName property: Storage account SKU name, ex: Standard\\_GRS, Standard\\_LRS. Refer https://aka.ms/storageskus for valid inputs."
+  desc: "Get the storageAccountSkuName property: Storage account SKU name, ex: Standard\\_GRS, Standard\\_LRS. Refer https://aka.ms/storageskus for valid inputs. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the storageAccountSkuName value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
@@ -211,20 +211,13 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters.validate()"
-  fullName: "com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters.validate()"
-  name: "validate()"
-  nameWithType: "WorkspaceCustomParameters.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters.vnetAddressPrefix()"
   fullName: "com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters.vnetAddressPrefix()"
   name: "vnetAddressPrefix()"
   nameWithType: "WorkspaceCustomParameters.vnetAddressPrefix()"
   summary: "Get the vnet<wbr>Address<wbr>Prefix property: Address prefix for Managed virtual network."
   syntax: "public WorkspaceCustomStringParameter vnetAddressPrefix()"
-  desc: "Get the vnetAddressPrefix property: Address prefix for Managed virtual network. Default value for this input is 10.139."
+  desc: "Get the vnetAddressPrefix property: Address prefix for Managed virtual network. Default value for this input is 10.139. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the vnetAddressPrefix value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
@@ -238,7 +231,7 @@ methods:
     name: "amlWorkspaceId"
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public WorkspaceCustomParameters withAmlWorkspaceId(WorkspaceCustomStringParameter amlWorkspaceId)"
-  desc: "Set the amlWorkspaceId property: The ID of a Azure Machine Learning workspace to link with Databricks workspace."
+  desc: "Set the amlWorkspaceId property: The ID of a Azure Machine Learning workspace to link with Databricks workspace. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the WorkspaceCustomParameters object itself."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters&text=WorkspaceCustomParameters\" data-throw-if-not-resolved=\"False\" />"
@@ -252,7 +245,7 @@ methods:
     name: "customPrivateSubnetName"
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public WorkspaceCustomParameters withCustomPrivateSubnetName(WorkspaceCustomStringParameter customPrivateSubnetName)"
-  desc: "Set the customPrivateSubnetName property: The name of the Private Subnet within the Virtual Network."
+  desc: "Set the customPrivateSubnetName property: The name of the Private Subnet within the Virtual Network. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the WorkspaceCustomParameters object itself."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters&text=WorkspaceCustomParameters\" data-throw-if-not-resolved=\"False\" />"
@@ -266,7 +259,7 @@ methods:
     name: "customPublicSubnetName"
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public WorkspaceCustomParameters withCustomPublicSubnetName(WorkspaceCustomStringParameter customPublicSubnetName)"
-  desc: "Set the customPublicSubnetName property: The name of a Public Subnet within the Virtual Network."
+  desc: "Set the customPublicSubnetName property: The name of a Public Subnet within the Virtual Network. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the WorkspaceCustomParameters object itself."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters&text=WorkspaceCustomParameters\" data-throw-if-not-resolved=\"False\" />"
@@ -280,21 +273,21 @@ methods:
     name: "customVirtualNetworkId"
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public WorkspaceCustomParameters withCustomVirtualNetworkId(WorkspaceCustomStringParameter customVirtualNetworkId)"
-  desc: "Set the customVirtualNetworkId property: The ID of a Virtual Network where this Databricks Cluster should be created."
+  desc: "Set the customVirtualNetworkId property: The ID of a Virtual Network where this Databricks Cluster should be created. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the WorkspaceCustomParameters object itself."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters&text=WorkspaceCustomParameters\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters.withEnableNoPublicIp(com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter)"
-  fullName: "com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters.withEnableNoPublicIp(WorkspaceCustomBooleanParameter enableNoPublicIp)"
-  name: "withEnableNoPublicIp(WorkspaceCustomBooleanParameter enableNoPublicIp)"
-  nameWithType: "WorkspaceCustomParameters.withEnableNoPublicIp(WorkspaceCustomBooleanParameter enableNoPublicIp)"
-  summary: "Set the enable<wbr>NoPublic<wbr>Ip property: Should the Public IP be Disabled?."
+- uid: "com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters.withEnableNoPublicIp(com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter)"
+  fullName: "com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters.withEnableNoPublicIp(WorkspaceNoPublicIpBooleanParameter enableNoPublicIp)"
+  name: "withEnableNoPublicIp(WorkspaceNoPublicIpBooleanParameter enableNoPublicIp)"
+  nameWithType: "WorkspaceCustomParameters.withEnableNoPublicIp(WorkspaceNoPublicIpBooleanParameter enableNoPublicIp)"
+  summary: "Set the enable<wbr>NoPublic<wbr>Ip property: Boolean indicating whether the public IP should be disabled."
   parameters:
   - description: "the enableNoPublicIp value to set."
     name: "enableNoPublicIp"
-    type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter&text=WorkspaceCustomBooleanParameter\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public WorkspaceCustomParameters withEnableNoPublicIp(WorkspaceCustomBooleanParameter enableNoPublicIp)"
-  desc: "Set the enableNoPublicIp property: Should the Public IP be Disabled?."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter&text=WorkspaceNoPublicIpBooleanParameter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public WorkspaceCustomParameters withEnableNoPublicIp(WorkspaceNoPublicIpBooleanParameter enableNoPublicIp)"
+  desc: "Set the enableNoPublicIp property: Boolean indicating whether the public IP should be disabled. Default value is true. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the WorkspaceCustomParameters object itself."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters&text=WorkspaceCustomParameters\" data-throw-if-not-resolved=\"False\" />"
@@ -302,13 +295,13 @@ methods:
   fullName: "com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters.withEncryption(WorkspaceEncryptionParameter encryption)"
   name: "withEncryption(WorkspaceEncryptionParameter encryption)"
   nameWithType: "WorkspaceCustomParameters.withEncryption(WorkspaceEncryptionParameter encryption)"
-  summary: "Set the encryption property: Contains the encryption details for Customer-Managed Key (CMK) enabled workspace."
+  summary: "Set the encryption property: Contains the encryption details for Customer-Managed Key (CMK) enabled workspace.<wbr>Not allowed in Serverless Compute<wbr>Mode workspace."
   parameters:
   - description: "the encryption value to set."
     name: "encryption"
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceEncryptionParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceEncryptionParameter&text=WorkspaceEncryptionParameter\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public WorkspaceCustomParameters withEncryption(WorkspaceEncryptionParameter encryption)"
-  desc: "Set the encryption property: Contains the encryption details for Customer-Managed Key (CMK) enabled workspace."
+  desc: "Set the encryption property: Contains the encryption details for Customer-Managed Key (CMK) enabled workspace.Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the WorkspaceCustomParameters object itself."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters&text=WorkspaceCustomParameters\" data-throw-if-not-resolved=\"False\" />"
@@ -322,7 +315,7 @@ methods:
     name: "loadBalancerBackendPoolName"
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public WorkspaceCustomParameters withLoadBalancerBackendPoolName(WorkspaceCustomStringParameter loadBalancerBackendPoolName)"
-  desc: "Set the loadBalancerBackendPoolName property: Name of the outbound Load Balancer Backend Pool for Secure Cluster Connectivity (No Public IP)."
+  desc: "Set the loadBalancerBackendPoolName property: Name of the outbound Load Balancer Backend Pool for Secure Cluster Connectivity (No Public IP). Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the WorkspaceCustomParameters object itself."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters&text=WorkspaceCustomParameters\" data-throw-if-not-resolved=\"False\" />"
@@ -336,7 +329,7 @@ methods:
     name: "loadBalancerId"
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public WorkspaceCustomParameters withLoadBalancerId(WorkspaceCustomStringParameter loadBalancerId)"
-  desc: "Set the loadBalancerId property: Resource URI of Outbound Load balancer for Secure Cluster Connectivity (No Public IP) workspace."
+  desc: "Set the loadBalancerId property: Resource URI of Outbound Load balancer for Secure Cluster Connectivity (No Public IP) workspace. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the WorkspaceCustomParameters object itself."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters&text=WorkspaceCustomParameters\" data-throw-if-not-resolved=\"False\" />"
@@ -350,7 +343,7 @@ methods:
     name: "natGatewayName"
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public WorkspaceCustomParameters withNatGatewayName(WorkspaceCustomStringParameter natGatewayName)"
-  desc: "Set the natGatewayName property: Name of the NAT gateway for Secure Cluster Connectivity (No Public IP) workspace subnets."
+  desc: "Set the natGatewayName property: Name of the NAT gateway for Secure Cluster Connectivity (No Public IP) workspace subnets. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the WorkspaceCustomParameters object itself."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters&text=WorkspaceCustomParameters\" data-throw-if-not-resolved=\"False\" />"
@@ -364,7 +357,7 @@ methods:
     name: "prepareEncryption"
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter&text=WorkspaceCustomBooleanParameter\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public WorkspaceCustomParameters withPrepareEncryption(WorkspaceCustomBooleanParameter prepareEncryption)"
-  desc: "Set the prepareEncryption property: Prepare the workspace for encryption. Enables the Managed Identity for managed storage account."
+  desc: "Set the prepareEncryption property: Prepare the workspace for encryption. Enables the Managed Identity for managed storage account. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the WorkspaceCustomParameters object itself."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters&text=WorkspaceCustomParameters\" data-throw-if-not-resolved=\"False\" />"
@@ -378,7 +371,7 @@ methods:
     name: "publicIpName"
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public WorkspaceCustomParameters withPublicIpName(WorkspaceCustomStringParameter publicIpName)"
-  desc: "Set the publicIpName property: Name of the Public IP for No Public IP workspace with managed vNet."
+  desc: "Set the publicIpName property: Name of the Public IP for No Public IP workspace with managed vNet. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the WorkspaceCustomParameters object itself."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters&text=WorkspaceCustomParameters\" data-throw-if-not-resolved=\"False\" />"
@@ -392,7 +385,7 @@ methods:
     name: "requireInfrastructureEncryption"
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomBooleanParameter&text=WorkspaceCustomBooleanParameter\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public WorkspaceCustomParameters withRequireInfrastructureEncryption(WorkspaceCustomBooleanParameter requireInfrastructureEncryption)"
-  desc: "Set the requireInfrastructureEncryption property: A boolean indicating whether or not the DBFS root file system will be enabled with secondary layer of encryption with platform managed keys for data at rest."
+  desc: "Set the requireInfrastructureEncryption property: A boolean indicating whether or not the DBFS root file system will be enabled with secondary layer of encryption with platform managed keys for data at rest. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the WorkspaceCustomParameters object itself."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters&text=WorkspaceCustomParameters\" data-throw-if-not-resolved=\"False\" />"
@@ -406,7 +399,7 @@ methods:
     name: "storageAccountName"
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public WorkspaceCustomParameters withStorageAccountName(WorkspaceCustomStringParameter storageAccountName)"
-  desc: "Set the storageAccountName property: Default DBFS storage account name."
+  desc: "Set the storageAccountName property: Default DBFS storage account name. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the WorkspaceCustomParameters object itself."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters&text=WorkspaceCustomParameters\" data-throw-if-not-resolved=\"False\" />"
@@ -420,7 +413,7 @@ methods:
     name: "storageAccountSkuName"
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public WorkspaceCustomParameters withStorageAccountSkuName(WorkspaceCustomStringParameter storageAccountSkuName)"
-  desc: "Set the storageAccountSkuName property: Storage account SKU name, ex: Standard\\_GRS, Standard\\_LRS. Refer https://aka.ms/storageskus for valid inputs."
+  desc: "Set the storageAccountSkuName property: Storage account SKU name, ex: Standard\\_GRS, Standard\\_LRS. Refer https://aka.ms/storageskus for valid inputs. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the WorkspaceCustomParameters object itself."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters&text=WorkspaceCustomParameters\" data-throw-if-not-resolved=\"False\" />"
@@ -434,14 +427,14 @@ methods:
     name: "vnetAddressPrefix"
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomStringParameter&text=WorkspaceCustomStringParameter\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public WorkspaceCustomParameters withVnetAddressPrefix(WorkspaceCustomStringParameter vnetAddressPrefix)"
-  desc: "Set the vnetAddressPrefix property: Address prefix for Managed virtual network. Default value for this input is 10.139."
+  desc: "Set the vnetAddressPrefix property: Address prefix for Managed virtual network. Default value for this input is 10.139. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the WorkspaceCustomParameters object itself."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters&text=WorkspaceCustomParameters\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
-desc: "Custom Parameters used for Cluster Creation."
+desc: "Custom Parameters used for Workspace Creation. Not allowed in Serverless ComputeMode workspace."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters?alt=com.azure.resourcemanager.databricks.models.WorkspaceCustomParameters&text=WorkspaceCustomParameters\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.databricks.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

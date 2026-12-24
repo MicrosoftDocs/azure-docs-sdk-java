@@ -187,4 +187,4 @@ type: "class"
 desc: "Represents a single node in a Data box Edge/Gateway device Gateway devices, standalone Edge devices and a single node cluster Edge device will all have 1 node Multi-node Edge devices will have more than 1 nodes."
 metadata: {}
 package: "com.azure.resourcemanager.databoxedge.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databoxedge:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-databoxedge:1.1.0-alpha.20261223.1

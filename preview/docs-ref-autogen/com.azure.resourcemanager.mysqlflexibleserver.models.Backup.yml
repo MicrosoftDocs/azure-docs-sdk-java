@@ -30,16 +30,6 @@ constructors:
   syntax: "public Backup()"
   desc: "Creates an instance of Backup class."
 methods:
-- uid: "com.azure.resourcemanager.mysqlflexibleserver.models.Backup.backupIntervalHours()"
-  fullName: "com.azure.resourcemanager.mysqlflexibleserver.models.Backup.backupIntervalHours()"
-  name: "backupIntervalHours()"
-  nameWithType: "Backup.backupIntervalHours()"
-  summary: "Get the backup<wbr>Interval<wbr>Hours property: Backup interval hours for the server."
-  syntax: "public Integer backupIntervalHours()"
-  desc: "Get the backupIntervalHours property: Backup interval hours for the server."
-  returns:
-    description: "the backupIntervalHours value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
 - uid: "com.azure.resourcemanager.mysqlflexibleserver.models.Backup.backupRetentionDays()"
   fullName: "com.azure.resourcemanager.mysqlflexibleserver.models.Backup.backupRetentionDays()"
   name: "backupRetentionDays()"
@@ -108,20 +98,6 @@ methods:
   summary: "Validates the instance."
   syntax: "public void validate()"
   desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.mysqlflexibleserver.models.Backup.withBackupIntervalHours(java.lang.Integer)"
-  fullName: "com.azure.resourcemanager.mysqlflexibleserver.models.Backup.withBackupIntervalHours(Integer backupIntervalHours)"
-  name: "withBackupIntervalHours(Integer backupIntervalHours)"
-  nameWithType: "Backup.withBackupIntervalHours(Integer backupIntervalHours)"
-  summary: "Set the backup<wbr>Interval<wbr>Hours property: Backup interval hours for the server."
-  parameters:
-  - description: "the backupIntervalHours value to set."
-    name: "backupIntervalHours"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
-  syntax: "public Backup withBackupIntervalHours(Integer backupIntervalHours)"
-  desc: "Set the backupIntervalHours property: Backup interval hours for the server."
-  returns:
-    description: "the Backup object itself."
-    type: "<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.models.Backup?alt=com.azure.resourcemanager.mysqlflexibleserver.models.Backup&text=Backup\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.mysqlflexibleserver.models.Backup.withBackupRetentionDays(java.lang.Integer)"
   fullName: "com.azure.resourcemanager.mysqlflexibleserver.models.Backup.withBackupRetentionDays(Integer backupRetentionDays)"
   name: "withBackupRetentionDays(Integer backupRetentionDays)"
@@ -156,4 +132,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.mysqlflexibleserver.models.Backup?alt=com.azure.resourcemanager.mysqlflexibleserver.models.Backup&text=Backup\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.mysqlflexibleserver.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-mysqlflexibleserver:1.0.0-beta.6
+artifact: com.azure.resourcemanager:azure-resourcemanager-mysqlflexibleserver:1.1.0-alpha.20261222.1

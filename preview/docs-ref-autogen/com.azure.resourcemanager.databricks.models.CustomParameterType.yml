@@ -3,7 +3,7 @@ uid: "com.azure.resourcemanager.databricks.models.CustomParameterType"
 fullName: "com.azure.resourcemanager.databricks.models.CustomParameterType"
 name: "CustomParameterType"
 nameWithType: "CustomParameterType"
-summary: "Provisioning status of the workspace."
+summary: "The workspace's custom parameters."
 inheritances:
 - "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
 - "<xref href=\"com.azure.core.util.ExpandableStringEnum?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
@@ -42,38 +42,38 @@ fields:
   fullName: "com.azure.resourcemanager.databricks.models.CustomParameterType.BOOL"
   name: "BOOL"
   nameWithType: "CustomParameterType.BOOL"
-  summary: "Static value Bool for Custom<wbr>Parameter<wbr>Type."
+  summary: "Bool."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.CustomParameterType?alt=com.azure.resourcemanager.databricks.models.CustomParameterType&text=CustomParameterType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final CustomParameterType BOOL"
-  desc: "Static value Bool for CustomParameterType."
+  desc: "Bool."
 - uid: "com.azure.resourcemanager.databricks.models.CustomParameterType.OBJECT"
   fullName: "com.azure.resourcemanager.databricks.models.CustomParameterType.OBJECT"
   name: "OBJECT"
   nameWithType: "CustomParameterType.OBJECT"
-  summary: "Static value Object for Custom<wbr>Parameter<wbr>Type."
+  summary: "Object."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.CustomParameterType?alt=com.azure.resourcemanager.databricks.models.CustomParameterType&text=CustomParameterType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final CustomParameterType OBJECT"
-  desc: "Static value Object for CustomParameterType."
+  desc: "Object."
 - uid: "com.azure.resourcemanager.databricks.models.CustomParameterType.STRING"
   fullName: "com.azure.resourcemanager.databricks.models.CustomParameterType.STRING"
   name: "STRING"
   nameWithType: "CustomParameterType.STRING"
-  summary: "Static value String for Custom<wbr>Parameter<wbr>Type."
+  summary: "String."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.CustomParameterType?alt=com.azure.resourcemanager.databricks.models.CustomParameterType&text=CustomParameterType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final CustomParameterType STRING"
-  desc: "Static value String for CustomParameterType."
+  desc: "String."
 methods:
 - uid: "com.azure.resourcemanager.databricks.models.CustomParameterType.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.databricks.models.CustomParameterType.fromString(String name)"
@@ -104,7 +104,7 @@ methods:
     description: "known CustomParameterType values."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html\">Collection</a>&lt;<xref href=\"com.azure.resourcemanager.databricks.models.CustomParameterType?alt=com.azure.resourcemanager.databricks.models.CustomParameterType&text=CustomParameterType\" data-throw-if-not-resolved=\"False\" />&gt;"
 type: "class"
-desc: "Provisioning status of the workspace."
+desc: "The workspace's custom parameters."
 metadata: {}
 package: "com.azure.resourcemanager.databricks.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

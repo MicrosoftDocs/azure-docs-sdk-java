@@ -134,7 +134,7 @@ methods:
   syntax: "public Mono<Response<CallParticipant>> getParticipantWithResponse(CommunicationIdentifier targetParticipant)"
   desc: "Get a specific participant."
   returns:
-    description: "Response with the result of getting a desired participant in the\n         call."
+    description: "Response with the result of getting a desired participant in the call."
     type: "<xref href=\"reactor.core.publisher.Mono?alt=reactor.core.publisher.Mono&text=Mono\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.communication.callautomation.models.CallParticipant?alt=com.azure.communication.callautomation.models.CallParticipant&text=CallParticipant\" data-throw-if-not-resolved=\"False\" />&gt;&gt;"
 - uid: "com.azure.communication.callautomation.CallConnectionAsync.hangUp(boolean)"
   fullName: "com.azure.communication.callautomation.CallConnectionAsync.hangUp(boolean isForEveryone)"
@@ -267,7 +267,7 @@ methods:
   nameWithType: "CallConnectionAsync.transferCallToParticipant(CommunicationIdentifier targetParticipant)"
   summary: "Transfer the call to a participant."
   parameters:
-  - description: "A <xref uid=\"com.azure.communication.common.CommunicationIdentifier\" data-throw-if-not-resolved=\"false\" data-raw-source=\"CommunicationIdentifier\"></xref> representing the\n                          targetParticipant participant of this transfer."
+  - description: "A <xref uid=\"com.azure.communication.common.CommunicationIdentifier\" data-throw-if-not-resolved=\"false\" data-raw-source=\"CommunicationIdentifier\"></xref> representing the targetParticipant participant of this transfer."
     name: "targetParticipant"
     type: "<xref href=\"com.azure.communication.common.CommunicationIdentifier?alt=com.azure.communication.common.CommunicationIdentifier&text=CommunicationIdentifier\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public Mono<TransferCallResult> transferCallToParticipant(CommunicationIdentifier targetParticipant)"
@@ -287,10 +287,10 @@ methods:
   syntax: "public Mono<Response<TransferCallResult>> transferCallToParticipantWithResponse(TransferCallToParticipantOptions transferCallToParticipantOptions)"
   desc: "Transfer the call to a participant."
   returns:
-    description: "Response with result of transferring the call to a designated\n         participant."
+    description: "Response with result of transferring the call to a designated participant."
     type: "<xref href=\"reactor.core.publisher.Mono?alt=reactor.core.publisher.Mono&text=Mono\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.communication.callautomation.models.TransferCallResult?alt=com.azure.communication.callautomation.models.TransferCallResult&text=TransferCallResult\" data-throw-if-not-resolved=\"False\" />&gt;&gt;"
 type: "class"
 desc: "CallConnectionAsync for mid-call actions"
 metadata: {}
 package: "com.azure.communication.callautomation"
-artifact: com.azure:azure-communication-callautomation:1.6.0-beta.2
+artifact: com.azure:azure-communication-callautomation:1.9.0-alpha.20261222.1

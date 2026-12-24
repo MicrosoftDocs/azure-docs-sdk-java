@@ -86,11 +86,11 @@ methods:
   name: "targetVersion()"
   nameWithType: "MajorVersionUpgradePrecheckResourceProperties.targetVersion()"
   summary: "Get the target<wbr>Version property: The target PostgreSQL major version for the upgrade."
-  syntax: "public PostgresMajorVersion targetVersion()"
+  syntax: "public String targetVersion()"
   desc: "Get the targetVersion property: The target PostgreSQL major version for the upgrade."
   returns:
     description: "the targetVersion value."
-    type: "<xref href=\"com.azure.resourcemanager.postgresqlflexibleserver.models.PostgresMajorVersion?alt=com.azure.resourcemanager.postgresqlflexibleserver.models.PostgresMajorVersion&text=PostgresMajorVersion\" data-throw-if-not-resolved=\"False\" />"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.postgresqlflexibleserver.models.MajorVersionUpgradePrecheckResourceProperties.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.postgresqlflexibleserver.models.MajorVersionUpgradePrecheckResourceProperties.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -109,4 +109,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.postgresqlflexibleserver.models.MajorVersionUpgradePrecheckResourceProperties?alt=com.azure.resourcemanager.postgresqlflexibleserver.models.MajorVersionUpgradePrecheckResourceProperties&text=MajorVersionUpgradePrecheckResourceProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.postgresqlflexibleserver.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-postgresqlflexibleserver:2.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-postgresqlflexibleserver:3.2.0-alpha.20261222.1

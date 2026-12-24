@@ -26,21 +26,21 @@ methods:
   fullName: "com.azure.ai.projects.DeploymentsClient.getDeployment(String name)"
   name: "getDeployment(String name)"
   nameWithType: "DeploymentsClient.getDeployment(String name)"
-  summary: "Get a deployed model."
+  summary: "Get a deployment Retrieves a deployed model."
   parameters:
   - description: "Name of the deployment."
     name: "name"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public Deployment getDeployment(String name)"
-  desc: "Get a deployed model."
+  desc: "Get a deployment Retrieves a deployed model."
   returns:
-    description: "a deployed model."
+    description: "a deployment\n\n Retrieves a deployed model."
     type: "<xref href=\"com.azure.ai.projects.models.Deployment?alt=com.azure.ai.projects.models.Deployment&text=Deployment\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.projects.DeploymentsClient.getDeploymentWithResponse(java.lang.String,com.azure.core.http.rest.RequestOptions)"
   fullName: "com.azure.ai.projects.DeploymentsClient.getDeploymentWithResponse(String name, RequestOptions requestOptions)"
   name: "getDeploymentWithResponse(String name, RequestOptions requestOptions)"
   nameWithType: "DeploymentsClient.getDeploymentWithResponse(String name, RequestOptions requestOptions)"
-  summary: "Get a deployed model."
+  summary: "Get a deployment Retrieves a deployed model."
   parameters:
   - description: "Name of the deployment."
     name: "name"
@@ -49,17 +49,17 @@ methods:
     name: "requestOptions"
     type: "<xref href=\"com.azure.core.http.rest.RequestOptions?alt=com.azure.core.http.rest.RequestOptions&text=RequestOptions\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public Response<BinaryData> getDeploymentWithResponse(String name, RequestOptions requestOptions)"
-  desc: "Get a deployed model.\n\n**Response Body Schema**\n\n```java\n{\n     type: String(ModelDeployment) (Required)\n     name: String (Required)\n }\n```"
+  desc: "Get a deployment Retrieves a deployed model.\n\n**Response Body Schema**\n\n```java\n{\n     type: String(ModelDeployment) (Required)\n     name: String (Required)\n }\n```\n\n**Response Headers**\n\n    | ---------------------- | ------ | ------------------------------------------------------------------------------- |\n    | Name                   | Type   | Description                                                                     |\n    | x-ms-client-request-id | String | An opaque, globally-unique, client-generated string identifier for the request. |"
   returns:
-    description: "a deployed model along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
+    description: "a deployment\n\n Retrieves a deployed model along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.core.util.BinaryData?alt=com.azure.core.util.BinaryData&text=BinaryData\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.ai.projects.DeploymentsClient.listDeployments()"
   fullName: "com.azure.ai.projects.DeploymentsClient.listDeployments()"
   name: "listDeployments()"
   nameWithType: "DeploymentsClient.listDeployments()"
-  summary: "List all deployed models in the project."
+  summary: "List deployments Returns the deployed models available in the current project, optionally filtered by publisher, model name, or deployment type."
   syntax: "public PagedIterable<Deployment> listDeployments()"
-  desc: "List all deployed models in the project."
+  desc: "List deployments Returns the deployed models available in the current project, optionally filtered by publisher, model name, or deployment type."
   returns:
     description: "paged collection of Deployment items as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.projects.models.Deployment?alt=com.azure.ai.projects.models.Deployment&text=Deployment\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -67,13 +67,13 @@ methods:
   fullName: "com.azure.ai.projects.DeploymentsClient.listDeployments(RequestOptions requestOptions)"
   name: "listDeployments(RequestOptions requestOptions)"
   nameWithType: "DeploymentsClient.listDeployments(RequestOptions requestOptions)"
-  summary: "List all deployed models in the project."
+  summary: "List deployments Returns the deployed models available in the current project, optionally filtered by publisher, model name, or deployment type."
   parameters:
   - description: "The options to configure the HTTP request before HTTP client sends it."
     name: "requestOptions"
     type: "<xref href=\"com.azure.core.http.rest.RequestOptions?alt=com.azure.core.http.rest.RequestOptions&text=RequestOptions\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public PagedIterable<BinaryData> listDeployments(RequestOptions requestOptions)"
-  desc: "List all deployed models in the project.\n\n**Query Parameters**\n\n    | -------------- | ------ | -------- | ------------------------------------------------------------------------ |\n    | Name           | Type   | Required | Description                                                              |\n    | modelPublisher | String | No       | Model publisher to filter models by                                      |\n    | modelName      | String | No       | Model name (the publisher specific name) to filter models by             |\n    | deploymentType | String | No       | Type of deployment to filter list by. Allowed values: \"ModelDeployment\". |\n\nYou can add these to a request with <xref uid=\"com.azure.core.http.rest.RequestOptions.addQueryParam\" data-throw-if-not-resolved=\"false\" data-raw-source=\"RequestOptions#addQueryParam\"></xref>\n\n**Response Body Schema**\n\n```java\n{\n     type: String(ModelDeployment) (Required)\n     name: String (Required)\n }\n```"
+  desc: "List deployments Returns the deployed models available in the current project, optionally filtered by publisher, model name, or deployment type.\n\n**Query Parameters**\n\n    | -------------- | ------ | -------- | ------------------------------------------------------------------------ |\n    | Name           | Type   | Required | Description                                                              |\n    | modelPublisher | String | No       | Model publisher to filter models by                                      |\n    | modelName      | String | No       | Model name (the publisher specific name) to filter models by             |\n    | deploymentType | String | No       | Type of deployment to filter list by. Allowed values: \"ModelDeployment\". |\n\nYou can add these to a request with <xref uid=\"com.azure.core.http.rest.RequestOptions.addQueryParam\" data-throw-if-not-resolved=\"false\" data-raw-source=\"RequestOptions#addQueryParam\"></xref>\n\n**Response Body Schema**\n\n```java\n{\n     type: String(ModelDeployment) (Required)\n     name: String (Required)\n }\n```"
   returns:
     description: "paged collection of Deployment items as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.core.util.BinaryData?alt=com.azure.core.util.BinaryData&text=BinaryData\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -81,7 +81,7 @@ methods:
   fullName: "com.azure.ai.projects.DeploymentsClient.listDeployments(String modelPublisher, String modelName, DeploymentType deploymentType)"
   name: "listDeployments(String modelPublisher, String modelName, DeploymentType deploymentType)"
   nameWithType: "DeploymentsClient.listDeployments(String modelPublisher, String modelName, DeploymentType deploymentType)"
-  summary: "List all deployed models in the project."
+  summary: "List deployments Returns the deployed models available in the current project, optionally filtered by publisher, model name, or deployment type."
   parameters:
   - description: "Model publisher to filter models by."
     name: "modelPublisher"
@@ -93,7 +93,7 @@ methods:
     name: "deploymentType"
     type: "<xref href=\"com.azure.ai.projects.models.DeploymentType?alt=com.azure.ai.projects.models.DeploymentType&text=DeploymentType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public PagedIterable<Deployment> listDeployments(String modelPublisher, String modelName, DeploymentType deploymentType)"
-  desc: "List all deployed models in the project."
+  desc: "List deployments Returns the deployed models available in the current project, optionally filtered by publisher, model name, or deployment type."
   returns:
     description: "paged collection of Deployment items as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.projects.models.Deployment?alt=com.azure.ai.projects.models.Deployment&text=Deployment\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -101,4 +101,4 @@ type: "class"
 desc: "Initializes a new instance of the synchronous AIProjectClient type."
 metadata: {}
 package: "com.azure.ai.projects"
-artifact: com.azure:azure-ai-projects:2.1.0-beta.1
+artifact: com.azure:azure-ai-projects:2.12.0-alpha.20261223.1

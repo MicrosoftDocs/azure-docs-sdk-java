@@ -30,12 +30,16 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **FixedRatioVersionSelectionRule**</br> extends <xref href=\"com.azure.ai.agents.models.VersionSelectionRule?alt=com.azure.ai.agents.models.VersionSelectionRule&text=VersionSelectionRule\" data-throw-if-not-resolved=\"False\" />"
 constructors:
-- uid: "com.azure.ai.agents.models.FixedRatioVersionSelectionRule.FixedRatioVersionSelectionRule()"
-  fullName: "com.azure.ai.agents.models.FixedRatioVersionSelectionRule.FixedRatioVersionSelectionRule()"
-  name: "FixedRatioVersionSelectionRule()"
-  nameWithType: "FixedRatioVersionSelectionRule.FixedRatioVersionSelectionRule()"
+- uid: "com.azure.ai.agents.models.FixedRatioVersionSelectionRule.FixedRatioVersionSelectionRule(int)"
+  fullName: "com.azure.ai.agents.models.FixedRatioVersionSelectionRule.FixedRatioVersionSelectionRule(int trafficPercentage)"
+  name: "FixedRatioVersionSelectionRule(int trafficPercentage)"
+  nameWithType: "FixedRatioVersionSelectionRule.FixedRatioVersionSelectionRule(int trafficPercentage)"
   summary: "Creates an instance of Fixed<wbr>Ratio<wbr>Version<wbr>Selection<wbr>Rule class."
-  syntax: "public FixedRatioVersionSelectionRule()"
+  parameters:
+  - description: "the percentage of traffic to route to the version. Must be between 0 and 100."
+    name: "trafficPercentage"
+    type: "<xref href=\"int?alt=int&text=int\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public FixedRatioVersionSelectionRule(int trafficPercentage)"
   desc: "Creates an instance of FixedRatioVersionSelectionRule class."
 methods:
 - uid: "com.azure.ai.agents.models.FixedRatioVersionSelectionRule.fromJson(com.azure.json.JsonReader)"
@@ -122,4 +126,4 @@ type: "class"
 desc: "The FixedRatioVersionSelectionRule model."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.1.0-beta.1
+artifact: com.azure:azure-ai-agents:2.12.0-alpha.20261223.1

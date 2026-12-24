@@ -40,4 +40,4 @@ implements:
 - "<xref href=\"com.azure.resourcemanager.datamigration.models.DatabaseMigrationSqlMi.DefinitionStages.WithProperties?alt=com.azure.resourcemanager.datamigration.models.DatabaseMigrationSqlMi.DefinitionStages.WithProperties&text=WithProperties\" data-throw-if-not-resolved=\"False\" />"
 metadata: {}
 package: "com.azure.resourcemanager.datamigration.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datamigration:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-datamigration:1.3.0-alpha.20261222.1

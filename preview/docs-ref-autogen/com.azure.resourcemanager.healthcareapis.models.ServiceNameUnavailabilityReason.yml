@@ -3,7 +3,7 @@ uid: "com.azure.resourcemanager.healthcareapis.models.ServiceNameUnavailabilityR
 fullName: "com.azure.resourcemanager.healthcareapis.models.ServiceNameUnavailabilityReason"
 name: "ServiceNameUnavailabilityReason"
 nameWithType: "ServiceNameUnavailabilityReason"
-summary: "Defines values for Service<wbr>Name<wbr>Unavailability<wbr>Reason."
+summary: "The reason for unavailability."
 inheritances:
 - "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
 - "<xref href=\"java.lang.Enum?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
@@ -89,7 +89,7 @@ methods:
   syntax: "public static ServiceNameUnavailabilityReason[] values()"
   returns:
     type: "<xref href=\"com.azure.resourcemanager.healthcareapis.models.ServiceNameUnavailabilityReason?alt=com.azure.resourcemanager.healthcareapis.models.ServiceNameUnavailabilityReason&text=ServiceNameUnavailabilityReason\" data-throw-if-not-resolved=\"False\" />[]"
-desc: "Defines values for ServiceNameUnavailabilityReason."
+desc: "The reason for unavailability."
 metadata: {}
 package: "com.azure.resourcemanager.healthcareapis.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-healthcareapis:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-healthcareapis:1.3.0-alpha.20261222.1

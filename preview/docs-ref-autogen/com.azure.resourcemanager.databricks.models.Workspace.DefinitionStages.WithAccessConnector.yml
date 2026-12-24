@@ -1,0 +1,29 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithAccessConnector"
+fullName: "com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithAccessConnector"
+name: "Workspace.DefinitionStages.WithAccessConnector"
+nameWithType: "Workspace.DefinitionStages.WithAccessConnector"
+summary: "The stage of the Workspace definition allowing to specify access<wbr>Connector."
+syntax: "public static interface **Workspace.DefinitionStages.WithAccessConnector**"
+methods:
+- uid: "com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithAccessConnector.withAccessConnector(com.azure.resourcemanager.databricks.models.WorkspacePropertiesAccessConnector)"
+  fullName: "com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithAccessConnector.withAccessConnector(WorkspacePropertiesAccessConnector accessConnector)"
+  name: "withAccessConnector(WorkspacePropertiesAccessConnector accessConnector)"
+  nameWithType: "Workspace.DefinitionStages.WithAccessConnector.withAccessConnector(WorkspacePropertiesAccessConnector accessConnector)"
+  summary: "Specifies the access<wbr>Connector property: Access Connector Resource that is going to be associated with Databricks Workspace."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "Access Connector Resource that is going to be associated with Databricks\n Workspace. Not allowed in Serverless ComputeMode workspace."
+    name: "accessConnector"
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspacePropertiesAccessConnector?alt=com.azure.resourcemanager.databricks.models.WorkspacePropertiesAccessConnector&text=WorkspacePropertiesAccessConnector\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract Workspace.DefinitionStages.WithCreate withAccessConnector(WorkspacePropertiesAccessConnector accessConnector)"
+  desc: "Specifies the accessConnector property: Access Connector Resource that is going to be associated with Databricks Workspace. Not allowed in Serverless ComputeMode workspace.."
+  returns:
+    description: "the next definition stage."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The stage of the Workspace definition allowing to specify accessConnector."
+metadata: {}
+package: "com.azure.resourcemanager.databricks.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

@@ -107,4 +107,4 @@ type: "class"
 desc: "The type of AAD object the object identifier refers to."
 metadata: {}
 package: "com.azure.resourcemanager.datalakeanalytics.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datalakeanalytics:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-datalakeanalytics:1.1.0-alpha.20261223.1

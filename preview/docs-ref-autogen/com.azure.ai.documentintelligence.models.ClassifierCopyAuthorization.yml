@@ -23,9 +23,9 @@ inheritedClassMethods:
 syntax: "public final class **ClassifierCopyAuthorization**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.documentintelligence.models.ClassifierCopyAuthorization?alt=com.azure.ai.documentintelligence.models.ClassifierCopyAuthorization&text=ClassifierCopyAuthorization\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
 - uid: "com.azure.ai.documentintelligence.models.ClassifierCopyAuthorization.ClassifierCopyAuthorization(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.time.OffsetDateTime)"
-  fullName: "com.azure.ai.documentintelligence.models.ClassifierCopyAuthorization.ClassifierCopyAuthorization(String targetResourceId, String targetResourceRegion, String targetClassifierId, String targetClassifierLocation, String accessToken, OffsetDateTime expirationDateTime)"
-  name: "ClassifierCopyAuthorization(String targetResourceId, String targetResourceRegion, String targetClassifierId, String targetClassifierLocation, String accessToken, OffsetDateTime expirationDateTime)"
-  nameWithType: "ClassifierCopyAuthorization.ClassifierCopyAuthorization(String targetResourceId, String targetResourceRegion, String targetClassifierId, String targetClassifierLocation, String accessToken, OffsetDateTime expirationDateTime)"
+  fullName: "com.azure.ai.documentintelligence.models.ClassifierCopyAuthorization.ClassifierCopyAuthorization(String targetResourceId, String targetResourceRegion, String targetClassifierId, String targetClassifierLocation, String accessToken, OffsetDateTime expiresOn)"
+  name: "ClassifierCopyAuthorization(String targetResourceId, String targetResourceRegion, String targetClassifierId, String targetClassifierLocation, String accessToken, OffsetDateTime expiresOn)"
+  nameWithType: "ClassifierCopyAuthorization.ClassifierCopyAuthorization(String targetResourceId, String targetResourceRegion, String targetClassifierId, String targetClassifierLocation, String accessToken, OffsetDateTime expiresOn)"
   summary: "Creates an instance of Classifier<wbr>Copy<wbr>Authorization class."
   parameters:
   - description: "the targetResourceId value to set."
@@ -43,10 +43,10 @@ constructors:
   - description: "the accessToken value to set."
     name: "accessToken"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "the expirationDateTime value to set."
-    name: "expirationDateTime"
+  - description: "the expiresOn value to set."
+    name: "expiresOn"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/time/OffsetDateTime.html\">OffsetDateTime</a>"
-  syntax: "public ClassifierCopyAuthorization(String targetResourceId, String targetResourceRegion, String targetClassifierId, String targetClassifierLocation, String accessToken, OffsetDateTime expirationDateTime)"
+  syntax: "public ClassifierCopyAuthorization(String targetResourceId, String targetResourceRegion, String targetClassifierId, String targetClassifierLocation, String accessToken, OffsetDateTime expiresOn)"
   desc: "Creates an instance of ClassifierCopyAuthorization class."
 methods:
 - uid: "com.azure.ai.documentintelligence.models.ClassifierCopyAuthorization.fromJson(com.azure.json.JsonReader)"
@@ -78,15 +78,15 @@ methods:
   returns:
     description: "the accessToken value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.ai.documentintelligence.models.ClassifierCopyAuthorization.getExpirationDateTime()"
-  fullName: "com.azure.ai.documentintelligence.models.ClassifierCopyAuthorization.getExpirationDateTime()"
-  name: "getExpirationDateTime()"
-  nameWithType: "ClassifierCopyAuthorization.getExpirationDateTime()"
-  summary: "Get the expiration<wbr>Date<wbr>Time property: Date/time when the access token expires."
-  syntax: "public OffsetDateTime getExpirationDateTime()"
-  desc: "Get the expirationDateTime property: Date/time when the access token expires."
+- uid: "com.azure.ai.documentintelligence.models.ClassifierCopyAuthorization.getExpiresOn()"
+  fullName: "com.azure.ai.documentintelligence.models.ClassifierCopyAuthorization.getExpiresOn()"
+  name: "getExpiresOn()"
+  nameWithType: "ClassifierCopyAuthorization.getExpiresOn()"
+  summary: "Get the expires<wbr>On property: Date/time when the access token expires."
+  syntax: "public OffsetDateTime getExpiresOn()"
+  desc: "Get the expiresOn property: Date/time when the access token expires."
   returns:
-    description: "the expirationDateTime value."
+    description: "the expiresOn value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/time/OffsetDateTime.html\">OffsetDateTime</a>"
 - uid: "com.azure.ai.documentintelligence.models.ClassifierCopyAuthorization.getTargetClassifierId()"
   fullName: "com.azure.ai.documentintelligence.models.ClassifierCopyAuthorization.getTargetClassifierId()"
@@ -146,4 +146,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.documentintelligence.models.ClassifierCopyAuthorization?alt=com.azure.ai.documentintelligence.models.ClassifierCopyAuthorization&text=ClassifierCopyAuthorization\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.ai.documentintelligence.models"
-artifact: com.azure:azure-ai-documentintelligence:1.0.0-beta.4
+artifact: com.azure:azure-ai-documentintelligence:1.2.0-alpha.20261222.1

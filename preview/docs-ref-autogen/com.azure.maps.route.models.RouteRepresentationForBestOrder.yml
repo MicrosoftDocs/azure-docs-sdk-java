@@ -49,7 +49,7 @@ fields:
   field:
     type: "<xref href=\"com.azure.maps.route.models.RouteRepresentationForBestOrder?alt=com.azure.maps.route.models.RouteRepresentationForBestOrder&text=RouteRepresentationForBestOrder\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final RouteRepresentationForBestOrder NONE"
-  desc: "Includes only the optimized waypoint indices but does not include the route geometry in the response."
+  desc: "Includes only the optimized waypoint indices but does not include the route geometry in the response. This parameter value can only be used in conjunction with computeBestOrder=true."
 - uid: "com.azure.maps.route.models.RouteRepresentationForBestOrder.POLYLINE"
   fullName: "com.azure.maps.route.models.RouteRepresentationForBestOrder.POLYLINE"
   name: "POLYLINE"
@@ -107,4 +107,4 @@ type: "class"
 desc: "Defines values for RouteRepresentationForBestOrder."
 metadata: {}
 package: "com.azure.maps.route.models"
-artifact: com.azure:azure-maps-route:1.0.0-beta.3
+artifact: com.azure:azure-maps-route:1.0.0-alpha.20261222.1

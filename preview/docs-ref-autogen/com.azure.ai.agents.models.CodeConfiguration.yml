@@ -22,10 +22,10 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **CodeConfiguration**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.agents.models.CodeConfiguration?alt=com.azure.ai.agents.models.CodeConfiguration&text=CodeConfiguration\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
-- uid: "com.azure.ai.agents.models.CodeConfiguration.CodeConfiguration(java.lang.String,java.util.List<java.lang.String>)"
-  fullName: "com.azure.ai.agents.models.CodeConfiguration.CodeConfiguration(String runtime, List<String> entryPoint)"
-  name: "CodeConfiguration(String runtime, List<String> entryPoint)"
-  nameWithType: "CodeConfiguration.CodeConfiguration(String runtime, List<String> entryPoint)"
+- uid: "com.azure.ai.agents.models.CodeConfiguration.CodeConfiguration(java.lang.String,java.util.List<java.lang.String>,com.azure.ai.agents.models.CodeDependencyResolution)"
+  fullName: "com.azure.ai.agents.models.CodeConfiguration.CodeConfiguration(String runtime, List<String> entryPoint, CodeDependencyResolution dependencyResolution)"
+  name: "CodeConfiguration(String runtime, List<String> entryPoint, CodeDependencyResolution dependencyResolution)"
+  nameWithType: "CodeConfiguration.CodeConfiguration(String runtime, List<String> entryPoint, CodeDependencyResolution dependencyResolution)"
   summary: "Creates an instance of Code<wbr>Configuration class."
   parameters:
   - description: "the runtime value to set."
@@ -34,7 +34,10 @@ constructors:
   - description: "the entryPoint value to set."
     name: "entryPoint"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
-  syntax: "public CodeConfiguration(String runtime, List<String> entryPoint)"
+  - description: "the dependencyResolution value to set."
+    name: "dependencyResolution"
+    type: "<xref href=\"com.azure.ai.agents.models.CodeDependencyResolution?alt=com.azure.ai.agents.models.CodeDependencyResolution&text=CodeDependencyResolution\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public CodeConfiguration(String runtime, List<String> entryPoint, CodeDependencyResolution dependencyResolution)"
   desc: "Creates an instance of CodeConfiguration class."
 methods:
 - uid: "com.azure.ai.agents.models.CodeConfiguration.fromJson(com.azure.json.JsonReader)"
@@ -56,6 +59,26 @@ methods:
   returns:
     description: "An instance of CodeConfiguration if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
     type: "<xref href=\"com.azure.ai.agents.models.CodeConfiguration?alt=com.azure.ai.agents.models.CodeConfiguration&text=CodeConfiguration\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.ai.agents.models.CodeConfiguration.getContentSha256()"
+  fullName: "com.azure.ai.agents.models.CodeConfiguration.getContentSha256()"
+  name: "getContentSha256()"
+  nameWithType: "CodeConfiguration.getContentSha256()"
+  summary: "Get the content<wbr>Sha256 property: The SHA-256 hex digest of the uploaded code zip."
+  syntax: "public String getContentSha256()"
+  desc: "Get the contentSha256 property: The SHA-256 hex digest of the uploaded code zip. Set by the service from the \\`x-ms-code-zip-sha256\\` request header; read-only in responses and never accepted in request payloads."
+  returns:
+    description: "the contentSha256 value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.ai.agents.models.CodeConfiguration.getDependencyResolution()"
+  fullName: "com.azure.ai.agents.models.CodeConfiguration.getDependencyResolution()"
+  name: "getDependencyResolution()"
+  nameWithType: "CodeConfiguration.getDependencyResolution()"
+  summary: "Get the dependency<wbr>Resolution property: How package dependencies are resolved at deployment time."
+  syntax: "public CodeDependencyResolution getDependencyResolution()"
+  desc: "Get the dependencyResolution property: How package dependencies are resolved at deployment time. Defaults to \\`bundled\\`, where the caller bundles all dependencies into the uploaded zip and the service performs no remote build. \\`remote\\_build\\` instructs the service to build dependencies remotely from the manifest included in the uploaded zip."
+  returns:
+    description: "the dependencyResolution value."
+    type: "<xref href=\"com.azure.ai.agents.models.CodeDependencyResolution?alt=com.azure.ai.agents.models.CodeDependencyResolution&text=CodeDependencyResolution\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.agents.models.CodeConfiguration.getEntryPoint()"
   fullName: "com.azure.ai.agents.models.CodeConfiguration.getEntryPoint()"
   name: "getEntryPoint()"
@@ -94,4 +117,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.agents.models.CodeConfiguration?alt=com.azure.ai.agents.models.CodeConfiguration&text=CodeConfiguration\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.1.0-beta.1
+artifact: com.azure:azure-ai-agents:2.12.0-alpha.20261223.1

@@ -1,0 +1,29 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithDefaultCatalog"
+fullName: "com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithDefaultCatalog"
+name: "Workspace.DefinitionStages.WithDefaultCatalog"
+nameWithType: "Workspace.DefinitionStages.WithDefaultCatalog"
+summary: "The stage of the Workspace definition allowing to specify default<wbr>Catalog."
+syntax: "public static interface **Workspace.DefinitionStages.WithDefaultCatalog**"
+methods:
+- uid: "com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithDefaultCatalog.withDefaultCatalog(com.azure.resourcemanager.databricks.models.DefaultCatalogProperties)"
+  fullName: "com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithDefaultCatalog.withDefaultCatalog(DefaultCatalogProperties defaultCatalog)"
+  name: "withDefaultCatalog(DefaultCatalogProperties defaultCatalog)"
+  nameWithType: "Workspace.DefinitionStages.WithDefaultCatalog.withDefaultCatalog(DefaultCatalogProperties defaultCatalog)"
+  summary: "Specifies the default<wbr>Catalog property: Properties for Default Catalog configuration during workspace creation."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "Properties for Default Catalog configuration during workspace creation. Not allowed\n in Serverless ComputeMode workspace."
+    name: "defaultCatalog"
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.DefaultCatalogProperties?alt=com.azure.resourcemanager.databricks.models.DefaultCatalogProperties&text=DefaultCatalogProperties\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract Workspace.DefinitionStages.WithCreate withDefaultCatalog(DefaultCatalogProperties defaultCatalog)"
+  desc: "Specifies the defaultCatalog property: Properties for Default Catalog configuration during workspace creation. Not allowed in Serverless ComputeMode workspace.."
+  returns:
+    description: "the next definition stage."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The stage of the Workspace definition allowing to specify defaultCatalog."
+metadata: {}
+package: "com.azure.resourcemanager.databricks.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

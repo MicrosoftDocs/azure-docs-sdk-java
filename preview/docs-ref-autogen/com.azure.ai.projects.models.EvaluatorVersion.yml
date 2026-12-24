@@ -129,6 +129,26 @@ methods:
   returns:
     description: "the evaluatorType value."
     type: "<xref href=\"com.azure.ai.projects.models.EvaluatorType?alt=com.azure.ai.projects.models.EvaluatorType&text=EvaluatorType\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.ai.projects.models.EvaluatorVersion.getGenerationArtifacts()"
+  fullName: "com.azure.ai.projects.models.EvaluatorVersion.getGenerationArtifacts()"
+  name: "getGenerationArtifacts()"
+  nameWithType: "EvaluatorVersion.getGenerationArtifacts()"
+  summary: "Get the generation<wbr>Artifacts property: Provenance artifacts from the generation pipeline."
+  syntax: "public EvaluatorGenerationArtifacts getGenerationArtifacts()"
+  desc: "Get the generationArtifacts property: Provenance artifacts from the generation pipeline. Read-only; present only on evaluator versions created via an EvaluatorGenerationJob. Each artifact resolves to a versioned Foundry Dataset."
+  returns:
+    description: "the generationArtifacts value."
+    type: "<xref href=\"com.azure.ai.projects.models.EvaluatorGenerationArtifacts?alt=com.azure.ai.projects.models.EvaluatorGenerationArtifacts&text=EvaluatorGenerationArtifacts\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.ai.projects.models.EvaluatorVersion.getGenerationJobId()"
+  fullName: "com.azure.ai.projects.models.EvaluatorVersion.getGenerationJobId()"
+  name: "getGenerationJobId()"
+  nameWithType: "EvaluatorVersion.getGenerationJobId()"
+  summary: "Get the generation<wbr>Job<wbr>Id property: Read-only provenance link back to the Evaluator<wbr>Generation<wbr>Job that produced this version."
+  syntax: "public String getGenerationJobId()"
+  desc: "Get the generationJobId property: Read-only provenance link back to the EvaluatorGenerationJob that produced this version. Present only on evaluator versions created via the generation pipeline; absent for manually-created versions and unaffected by subsequent \\`PATCH\\` calls."
+  returns:
+    description: "the generationJobId value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.ai.projects.models.EvaluatorVersion.getId()"
   fullName: "com.azure.ai.projects.models.EvaluatorVersion.getId()"
   name: "getId()"
@@ -169,6 +189,16 @@ methods:
   returns:
     description: "the name value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.ai.projects.models.EvaluatorVersion.getSupportedEvaluationLevels()"
+  fullName: "com.azure.ai.projects.models.EvaluatorVersion.getSupportedEvaluationLevels()"
+  name: "getSupportedEvaluationLevels()"
+  nameWithType: "EvaluatorVersion.getSupportedEvaluationLevels()"
+  summary: "Get the supported<wbr>Evaluation<wbr>Levels property: Evaluation levels this evaluator supports (e.<wbr>g., \\`turn\\`, \\`conversation\\`)."
+  syntax: "public List<EvaluationLevel> getSupportedEvaluationLevels()"
+  desc: "Get the supportedEvaluationLevels property: Evaluation levels this evaluator supports (e.g., \\`turn\\`, \\`conversation\\`). When omitted on create, the service defaults to \\`\\[\"turn\"\\]\\`. On update, omitting this field leaves it unchanged; an empty list is rejected. Custom code-based evaluators support only \\`turn\\`; custom prompt-based evaluators support exactly one level (\\`turn\\` or \\`conversation\\`)."
+  returns:
+    description: "the supportedEvaluationLevels value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.ai.projects.models.EvaluationLevel?alt=com.azure.ai.projects.models.EvaluationLevel&text=EvaluationLevel\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.ai.projects.models.EvaluatorVersion.getTags()"
   fullName: "com.azure.ai.projects.models.EvaluatorVersion.getTags()"
   name: "getTags()"
@@ -189,6 +219,16 @@ methods:
   returns:
     description: "the version value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.ai.projects.models.EvaluatorVersion.getWarnings()"
+  fullName: "com.azure.ai.projects.models.EvaluatorVersion.getWarnings()"
+  name: "getWarnings()"
+  nameWithType: "EvaluatorVersion.getWarnings()"
+  summary: "Get the warnings property: Categories of warnings surfaced on this generated evaluator version."
+  syntax: "public List<GenerationWarningType> getWarnings()"
+  desc: "Get the warnings property: Categories of warnings surfaced on this generated evaluator version. Present only on versions created via an EvaluatorGenerationJob when the paired job produced non-empty warnings. Absent (treat as no warnings) when the version is not from generation, when the paired job was clean, or when a subsequent \\`PATCH\\` to \\`definition\\` cleared the paired job's advisories. Follow \\`generation\\_job\\_id\\` to fetch the detailed warning payloads."
+  returns:
+    description: "the warnings value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.ai.projects.models.GenerationWarningType?alt=com.azure.ai.projects.models.GenerationWarningType&text=GenerationWarningType\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.ai.projects.models.EvaluatorVersion.setDescription(java.lang.String)"
   fullName: "com.azure.ai.projects.models.EvaluatorVersion.setDescription(String description)"
   name: "setDescription(String description)"
@@ -231,6 +271,20 @@ methods:
   returns:
     description: "the EvaluatorVersion object itself."
     type: "<xref href=\"com.azure.ai.projects.models.EvaluatorVersion?alt=com.azure.ai.projects.models.EvaluatorVersion&text=EvaluatorVersion\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.ai.projects.models.EvaluatorVersion.setSupportedEvaluationLevels(java.util.List<com.azure.ai.projects.models.EvaluationLevel>)"
+  fullName: "com.azure.ai.projects.models.EvaluatorVersion.setSupportedEvaluationLevels(List<EvaluationLevel> supportedEvaluationLevels)"
+  name: "setSupportedEvaluationLevels(List<EvaluationLevel> supportedEvaluationLevels)"
+  nameWithType: "EvaluatorVersion.setSupportedEvaluationLevels(List<EvaluationLevel> supportedEvaluationLevels)"
+  summary: "Set the supported<wbr>Evaluation<wbr>Levels property: Evaluation levels this evaluator supports (e.<wbr>g., \\`turn\\`, \\`conversation\\`)."
+  parameters:
+  - description: "the supportedEvaluationLevels value to set."
+    name: "supportedEvaluationLevels"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.ai.projects.models.EvaluationLevel?alt=com.azure.ai.projects.models.EvaluationLevel&text=EvaluationLevel\" data-throw-if-not-resolved=\"False\" />&gt;"
+  syntax: "public EvaluatorVersion setSupportedEvaluationLevels(List<EvaluationLevel> supportedEvaluationLevels)"
+  desc: "Set the supportedEvaluationLevels property: Evaluation levels this evaluator supports (e.g., \\`turn\\`, \\`conversation\\`). When omitted on create, the service defaults to \\`\\[\"turn\"\\]\\`. On update, omitting this field leaves it unchanged; an empty list is rejected. Custom code-based evaluators support only \\`turn\\`; custom prompt-based evaluators support exactly one level (\\`turn\\` or \\`conversation\\`)."
+  returns:
+    description: "the EvaluatorVersion object itself."
+    type: "<xref href=\"com.azure.ai.projects.models.EvaluatorVersion?alt=com.azure.ai.projects.models.EvaluatorVersion&text=EvaluatorVersion\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.projects.models.EvaluatorVersion.setTags(java.util.Map<java.lang.String,java.lang.String>)"
   fullName: "com.azure.ai.projects.models.EvaluatorVersion.setTags(Map<String,String> tags)"
   name: "setTags(Map<String,String> tags)"
@@ -263,4 +317,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.projects.models.EvaluatorVersion?alt=com.azure.ai.projects.models.EvaluatorVersion&text=EvaluatorVersion\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.ai.projects.models"
-artifact: com.azure:azure-ai-projects:2.1.0-beta.1
+artifact: com.azure:azure-ai-projects:2.12.0-alpha.20261223.1

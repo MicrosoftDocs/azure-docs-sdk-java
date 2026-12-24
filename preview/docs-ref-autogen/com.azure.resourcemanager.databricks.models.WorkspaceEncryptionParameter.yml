@@ -71,13 +71,6 @@ methods:
   returns:
     description: "the type value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.CustomParameterType?alt=com.azure.resourcemanager.databricks.models.CustomParameterType&text=CustomParameterType\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.databricks.models.WorkspaceEncryptionParameter.validate()"
-  fullName: "com.azure.resourcemanager.databricks.models.WorkspaceEncryptionParameter.validate()"
-  name: "validate()"
-  nameWithType: "WorkspaceEncryptionParameter.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.databricks.models.WorkspaceEncryptionParameter.value()"
   fullName: "com.azure.resourcemanager.databricks.models.WorkspaceEncryptionParameter.value()"
   name: "value()"
@@ -88,6 +81,20 @@ methods:
   returns:
     description: "the value value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.Encryption?alt=com.azure.resourcemanager.databricks.models.Encryption&text=Encryption\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.databricks.models.WorkspaceEncryptionParameter.withType(com.azure.resourcemanager.databricks.models.CustomParameterType)"
+  fullName: "com.azure.resourcemanager.databricks.models.WorkspaceEncryptionParameter.withType(CustomParameterType type)"
+  name: "withType(CustomParameterType type)"
+  nameWithType: "WorkspaceEncryptionParameter.withType(CustomParameterType type)"
+  summary: "Set the type property: The type of variable that this is."
+  parameters:
+  - description: "the type value to set."
+    name: "type"
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.CustomParameterType?alt=com.azure.resourcemanager.databricks.models.CustomParameterType&text=CustomParameterType\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public WorkspaceEncryptionParameter withType(CustomParameterType type)"
+  desc: "Set the type property: The type of variable that this is."
+  returns:
+    description: "the WorkspaceEncryptionParameter object itself."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceEncryptionParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceEncryptionParameter&text=WorkspaceEncryptionParameter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.databricks.models.WorkspaceEncryptionParameter.withValue(com.azure.resourcemanager.databricks.models.Encryption)"
   fullName: "com.azure.resourcemanager.databricks.models.WorkspaceEncryptionParameter.withValue(Encryption value)"
   name: "withValue(Encryption value)"
@@ -108,4 +115,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceEncryptionParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceEncryptionParameter&text=WorkspaceEncryptionParameter\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.databricks.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

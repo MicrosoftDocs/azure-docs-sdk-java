@@ -25,10 +25,10 @@ methods:
   returns:
     description: "an agreement by ID."
     type: "<xref href=\"com.azure.resourcemanager.billing.models.Agreement?alt=com.azure.resourcemanager.billing.models.Agreement&text=Agreement\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.billing.models.Agreements.getWithResponse(java.lang.String,java.lang.String,java.lang.String,com.azure.core.util.Context)"
-  fullName: "com.azure.resourcemanager.billing.models.Agreements.getWithResponse(String billingAccountName, String agreementName, String expand, Context context)"
-  name: "getWithResponse(String billingAccountName, String agreementName, String expand, Context context)"
-  nameWithType: "Agreements.getWithResponse(String billingAccountName, String agreementName, String expand, Context context)"
+- uid: "com.azure.resourcemanager.billing.models.Agreements.getWithResponse(java.lang.String,java.lang.String,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.billing.models.Agreements.getWithResponse(String billingAccountName, String agreementName, Context context)"
+  name: "getWithResponse(String billingAccountName, String agreementName, Context context)"
+  nameWithType: "Agreements.getWithResponse(String billingAccountName, String agreementName, Context context)"
   summary: "Gets an agreement by ID."
   modifiers:
   - "abstract"
@@ -39,13 +39,10 @@ methods:
   - description: "The ID that uniquely identifies an agreement."
     name: "agreementName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "May be used to expand the participants."
-    name: "expand"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The context to associate with this operation."
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract Response<Agreement> getWithResponse(String billingAccountName, String agreementName, String expand, Context context)"
+  syntax: "public abstract Response<Agreement> getWithResponse(String billingAccountName, String agreementName, Context context)"
   desc: "Gets an agreement by ID."
   returns:
     description: "an agreement by ID along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
@@ -64,7 +61,7 @@ methods:
   syntax: "public abstract PagedIterable<Agreement> listByBillingAccount(String billingAccountName)"
   desc: "Lists the agreements for a billing account."
   returns:
-    description: "result of listing agreements as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "a container for a list of resources as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.billing.models.Agreement?alt=com.azure.resourcemanager.billing.models.Agreement&text=Agreement\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.billing.models.Agreements.listByBillingAccount(java.lang.String,java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.billing.models.Agreements.listByBillingAccount(String billingAccountName, String expand, Context context)"
@@ -86,10 +83,10 @@ methods:
   syntax: "public abstract PagedIterable<Agreement> listByBillingAccount(String billingAccountName, String expand, Context context)"
   desc: "Lists the agreements for a billing account."
   returns:
-    description: "result of listing agreements as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "a container for a list of resources as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.billing.models.Agreement?alt=com.azure.resourcemanager.billing.models.Agreement&text=Agreement\" data-throw-if-not-resolved=\"False\" />&gt;"
 type: "interface"
 desc: "Resource collection API of Agreements."
 metadata: {}
 package: "com.azure.resourcemanager.billing.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-billing:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-billing:1.1.0-alpha.20261222.1

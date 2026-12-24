@@ -306,4 +306,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.education.fluent.models.LabProperties?alt=com.azure.resourcemanager.education.fluent.models.LabProperties&text=LabProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.education.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-education:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-education:1.0.0-alpha.20261222.1

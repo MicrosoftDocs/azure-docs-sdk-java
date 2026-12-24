@@ -42,38 +42,38 @@ fields:
   fullName: "com.azure.resourcemanager.databricks.models.PeeringState.CONNECTED"
   name: "CONNECTED"
   nameWithType: "PeeringState.CONNECTED"
-  summary: "Static value Connected for Peering<wbr>State."
+  summary: "Connected."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.PeeringState?alt=com.azure.resourcemanager.databricks.models.PeeringState&text=PeeringState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final PeeringState CONNECTED"
-  desc: "Static value Connected for PeeringState."
+  desc: "Connected."
 - uid: "com.azure.resourcemanager.databricks.models.PeeringState.DISCONNECTED"
   fullName: "com.azure.resourcemanager.databricks.models.PeeringState.DISCONNECTED"
   name: "DISCONNECTED"
   nameWithType: "PeeringState.DISCONNECTED"
-  summary: "Static value Disconnected for Peering<wbr>State."
+  summary: "Disconnected."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.PeeringState?alt=com.azure.resourcemanager.databricks.models.PeeringState&text=PeeringState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final PeeringState DISCONNECTED"
-  desc: "Static value Disconnected for PeeringState."
+  desc: "Disconnected."
 - uid: "com.azure.resourcemanager.databricks.models.PeeringState.INITIATED"
   fullName: "com.azure.resourcemanager.databricks.models.PeeringState.INITIATED"
   name: "INITIATED"
   nameWithType: "PeeringState.INITIATED"
-  summary: "Static value Initiated for Peering<wbr>State."
+  summary: "Initiated."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.PeeringState?alt=com.azure.resourcemanager.databricks.models.PeeringState&text=PeeringState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final PeeringState INITIATED"
-  desc: "Static value Initiated for PeeringState."
+  desc: "Initiated."
 methods:
 - uid: "com.azure.resourcemanager.databricks.models.PeeringState.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.databricks.models.PeeringState.fromString(String name)"
@@ -107,4 +107,4 @@ type: "class"
 desc: "The status of the virtual network peering."
 metadata: {}
 package: "com.azure.resourcemanager.databricks.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

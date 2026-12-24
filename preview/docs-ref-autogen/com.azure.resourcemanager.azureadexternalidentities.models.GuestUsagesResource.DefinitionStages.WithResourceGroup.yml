@@ -1,0 +1,29 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithResourceGroup"
+fullName: "com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithResourceGroup"
+name: "GuestUsagesResource.DefinitionStages.WithResourceGroup"
+nameWithType: "GuestUsagesResource.DefinitionStages.WithResourceGroup"
+summary: "The stage of the Guest<wbr>Usages<wbr>Resource definition allowing to specify parent resource."
+syntax: "public static interface **GuestUsagesResource.DefinitionStages.WithResourceGroup**"
+methods:
+- uid: "com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithResourceGroup.withExistingResourceGroup(java.lang.String)"
+  fullName: "com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithResourceGroup.withExistingResourceGroup(String resourceGroupName)"
+  name: "withExistingResourceGroup(String resourceGroupName)"
+  nameWithType: "GuestUsagesResource.DefinitionStages.WithResourceGroup.withExistingResourceGroup(String resourceGroupName)"
+  summary: "Specifies resource<wbr>Group<wbr>Name."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the resource group."
+    name: "resourceGroupName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public abstract GuestUsagesResource.DefinitionStages.WithCreate withExistingResourceGroup(String resourceGroupName)"
+  desc: "Specifies resourceGroupName."
+  returns:
+    description: "the next definition stage."
+    type: "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The stage of the GuestUsagesResource definition allowing to specify parent resource."
+metadata: {}
+package: "com.azure.resourcemanager.azureadexternalidentities.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-azureadexternalidentities:1.0.0-alpha.20261222.1

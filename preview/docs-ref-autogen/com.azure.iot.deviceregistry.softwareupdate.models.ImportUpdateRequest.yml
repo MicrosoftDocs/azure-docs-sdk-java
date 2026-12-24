@@ -1,0 +1,108 @@
+### YamlMime:JavaType
+uid: "com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest"
+fullName: "com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest"
+name: "ImportUpdateRequest"
+nameWithType: "ImportUpdateRequest"
+summary: "Import update input metadata."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **ImportUpdateRequest**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest?alt=com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest&text=ImportUpdateRequest\" data-throw-if-not-resolved=\"False\" />&gt;"
+constructors:
+- uid: "com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest.ImportUpdateRequest(java.util.List<com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateInputItem>)"
+  fullName: "com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest.ImportUpdateRequest(List<ImportUpdateInputItem> importUpdateInput)"
+  name: "ImportUpdateRequest(List<ImportUpdateInputItem> importUpdateInput)"
+  nameWithType: "ImportUpdateRequest.ImportUpdateRequest(List<ImportUpdateInputItem> importUpdateInput)"
+  summary: "Creates an instance of Import<wbr>Update<wbr>Request class."
+  parameters:
+  - description: "the importUpdateInput value to set."
+    name: "importUpdateInput"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateInputItem?alt=com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateInputItem&text=ImportUpdateInputItem\" data-throw-if-not-resolved=\"False\" />&gt;"
+  syntax: "public ImportUpdateRequest(List<ImportUpdateInputItem> importUpdateInput)"
+  desc: "Creates an instance of ImportUpdateRequest class."
+methods:
+- uid: "com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "ImportUpdateRequest.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Import<wbr>Update<wbr>Request from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static ImportUpdateRequest fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If the deserialized JSON object was missing any required properties."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of ImportUpdateRequest from the JsonReader."
+  returns:
+    description: "An instance of ImportUpdateRequest if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
+    type: "<xref href=\"com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest?alt=com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest&text=ImportUpdateRequest\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest.getImportUpdateInput()"
+  fullName: "com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest.getImportUpdateInput()"
+  name: "getImportUpdateInput()"
+  nameWithType: "ImportUpdateRequest.getImportUpdateInput()"
+  summary: "Get the import<wbr>Update<wbr>Input property: Import update input metadata."
+  syntax: "public List<ImportUpdateInputItem> getImportUpdateInput()"
+  desc: "Get the importUpdateInput property: Import update input metadata."
+  returns:
+    description: "the importUpdateInput value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateInputItem?alt=com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateInputItem&text=ImportUpdateInputItem\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest.isEnableScan()"
+  fullName: "com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest.isEnableScan()"
+  name: "isEnableScan()"
+  nameWithType: "ImportUpdateRequest.isEnableScan()"
+  summary: "Get the enable<wbr>Scan property: Whether to enable anti-malware scan of the imported update payload files."
+  syntax: "public Boolean isEnableScan()"
+  desc: "Get the enableScan property: Whether to enable anti-malware scan of the imported update payload files."
+  returns:
+    description: "the enableScan value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
+- uid: "com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest.setEnableScan(java.lang.Boolean)"
+  fullName: "com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest.setEnableScan(Boolean enableScan)"
+  name: "setEnableScan(Boolean enableScan)"
+  nameWithType: "ImportUpdateRequest.setEnableScan(Boolean enableScan)"
+  summary: "Set the enable<wbr>Scan property: Whether to enable anti-malware scan of the imported update payload files."
+  parameters:
+  - description: "the enableScan value to set."
+    name: "enableScan"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
+  syntax: "public ImportUpdateRequest setEnableScan(Boolean enableScan)"
+  desc: "Set the enableScan property: Whether to enable anti-malware scan of the imported update payload files."
+  returns:
+    description: "the ImportUpdateRequest object itself."
+    type: "<xref href=\"com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest?alt=com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest&text=ImportUpdateRequest\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "ImportUpdateRequest.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+type: "class"
+desc: "Import update input metadata."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest?alt=com.azure.iot.deviceregistry.softwareupdate.models.ImportUpdateRequest&text=ImportUpdateRequest\" data-throw-if-not-resolved=\"False\" />&gt;"
+metadata: {}
+package: "com.azure.iot.deviceregistry.softwareupdate.models"
+artifact: com.azure:azure-iot-deviceregistry-softwareupdate:1.0.0-alpha.20261223.1

@@ -63,9 +63,9 @@ methods:
   fullName: "com.azure.ai.agents.models.CaptureStructuredOutputsTool.getDescription()"
   name: "getDescription()"
   nameWithType: "CaptureStructuredOutputsTool.getDescription()"
-  summary: "Get the description property: Optional user-defined description for this tool or configuration."
+  summary: "Get the description property: Deprecated."
   syntax: "public String getDescription()"
-  desc: "Get the description property: Optional user-defined description for this tool or configuration."
+  desc: "Get the description property: Deprecated. This property is deprecated and will be removed in a future version."
   returns:
     description: "the description value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -73,9 +73,9 @@ methods:
   fullName: "com.azure.ai.agents.models.CaptureStructuredOutputsTool.getName()"
   name: "getName()"
   nameWithType: "CaptureStructuredOutputsTool.getName()"
-  summary: "Get the name property: Optional user-defined name for this tool or configuration."
+  summary: "Get the name property: Deprecated."
   syntax: "public String getName()"
-  desc: "Get the name property: Optional user-defined name for this tool or configuration."
+  desc: "Get the name property: Deprecated. This property is deprecated and will be removed in a future version."
   returns:
     description: "the name value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -89,6 +89,16 @@ methods:
   returns:
     description: "the outputs value."
     type: "<xref href=\"com.azure.ai.agents.models.StructuredOutputDefinition?alt=com.azure.ai.agents.models.StructuredOutputDefinition&text=StructuredOutputDefinition\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.ai.agents.models.CaptureStructuredOutputsTool.getToolConfigs()"
+  fullName: "com.azure.ai.agents.models.CaptureStructuredOutputsTool.getToolConfigs()"
+  name: "getToolConfigs()"
+  nameWithType: "CaptureStructuredOutputsTool.getToolConfigs()"
+  summary: "Get the tool<wbr>Configs property: Deprecated."
+  syntax: "public Map<String,ToolConfig> getToolConfigs()"
+  desc: "Get the toolConfigs property: Deprecated. This property is deprecated and will be removed in a future version."
+  returns:
+    description: "the toolConfigs value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Map.html\">Map</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>,<xref href=\"com.azure.ai.agents.models.ToolConfig?alt=com.azure.ai.agents.models.ToolConfig&text=ToolConfig\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.ai.agents.models.CaptureStructuredOutputsTool.getType()"
   fullName: "com.azure.ai.agents.models.CaptureStructuredOutputsTool.getType()"
   name: "getType()"
@@ -104,13 +114,13 @@ methods:
   fullName: "com.azure.ai.agents.models.CaptureStructuredOutputsTool.setDescription(String description)"
   name: "setDescription(String description)"
   nameWithType: "CaptureStructuredOutputsTool.setDescription(String description)"
-  summary: "Set the description property: Optional user-defined description for this tool or configuration."
+  summary: "Set the description property: Deprecated."
   parameters:
   - description: "the description value to set."
     name: "description"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public CaptureStructuredOutputsTool setDescription(String description)"
-  desc: "Set the description property: Optional user-defined description for this tool or configuration."
+  desc: "Set the description property: Deprecated. This property is deprecated and will be removed in a future version."
   returns:
     description: "the CaptureStructuredOutputsTool object itself."
     type: "<xref href=\"com.azure.ai.agents.models.CaptureStructuredOutputsTool?alt=com.azure.ai.agents.models.CaptureStructuredOutputsTool&text=CaptureStructuredOutputsTool\" data-throw-if-not-resolved=\"False\" />"
@@ -118,13 +128,27 @@ methods:
   fullName: "com.azure.ai.agents.models.CaptureStructuredOutputsTool.setName(String name)"
   name: "setName(String name)"
   nameWithType: "CaptureStructuredOutputsTool.setName(String name)"
-  summary: "Set the name property: Optional user-defined name for this tool or configuration."
+  summary: "Set the name property: Deprecated."
   parameters:
   - description: "the name value to set."
     name: "name"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public CaptureStructuredOutputsTool setName(String name)"
-  desc: "Set the name property: Optional user-defined name for this tool or configuration."
+  desc: "Set the name property: Deprecated. This property is deprecated and will be removed in a future version."
+  returns:
+    description: "the CaptureStructuredOutputsTool object itself."
+    type: "<xref href=\"com.azure.ai.agents.models.CaptureStructuredOutputsTool?alt=com.azure.ai.agents.models.CaptureStructuredOutputsTool&text=CaptureStructuredOutputsTool\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.ai.agents.models.CaptureStructuredOutputsTool.setToolConfigs(java.util.Map<java.lang.String,com.azure.ai.agents.models.ToolConfig>)"
+  fullName: "com.azure.ai.agents.models.CaptureStructuredOutputsTool.setToolConfigs(Map<String,ToolConfig> toolConfigs)"
+  name: "setToolConfigs(Map<String,ToolConfig> toolConfigs)"
+  nameWithType: "CaptureStructuredOutputsTool.setToolConfigs(Map<String,ToolConfig> toolConfigs)"
+  summary: "Set the tool<wbr>Configs property: Deprecated."
+  parameters:
+  - description: "the toolConfigs value to set."
+    name: "toolConfigs"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Map.html\">Map</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>,<xref href=\"com.azure.ai.agents.models.ToolConfig?alt=com.azure.ai.agents.models.ToolConfig&text=ToolConfig\" data-throw-if-not-resolved=\"False\" />&gt;"
+  syntax: "public CaptureStructuredOutputsTool setToolConfigs(Map<String,ToolConfig> toolConfigs)"
+  desc: "Set the toolConfigs property: Deprecated. This property is deprecated and will be removed in a future version."
   returns:
     description: "the CaptureStructuredOutputsTool object itself."
     type: "<xref href=\"com.azure.ai.agents.models.CaptureStructuredOutputsTool?alt=com.azure.ai.agents.models.CaptureStructuredOutputsTool&text=CaptureStructuredOutputsTool\" data-throw-if-not-resolved=\"False\" />"
@@ -145,4 +169,4 @@ type: "class"
 desc: "A tool for capturing structured outputs."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.1.0-beta.1
+artifact: com.azure:azure-ai-agents:2.12.0-alpha.20261223.1

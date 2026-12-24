@@ -95,4 +95,4 @@ type: "class"
 desc: "Describes the type of the job. Valid modes are \\`Cloud\\` and 'Edge'."
 metadata: {}
 package: "com.azure.resourcemanager.streamanalytics.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.1.0-alpha.20261223.1

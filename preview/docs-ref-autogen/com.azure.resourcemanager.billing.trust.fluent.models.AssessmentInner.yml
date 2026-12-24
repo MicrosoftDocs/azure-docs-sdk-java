@@ -141,4 +141,4 @@ type: "class"
 desc: "A billing trust assessment. An assessment runs a set of rules to evaluate trust attributes of a billing account. The assessment is a singleton per parent resource and is always named 'default'. Re-issuing PUT with the same \\`assessmentType\\` is idempotent; changing \\`assessmentType\\` after the assessment exists is not supported."
 metadata: {}
 package: "com.azure.resourcemanager.billing.trust.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-alpha.20261222.1

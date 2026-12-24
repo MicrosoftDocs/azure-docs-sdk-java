@@ -383,30 +383,6 @@ methods:
   returns:
     description: "Response for successful stop transcription request."
     type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Void.html\">Void</a>&gt;"
-- uid: "com.azure.communication.callautomation.CallMedia.summarizeCall()"
-  fullName: "com.azure.communication.callautomation.CallMedia.summarizeCall()"
-  name: "summarizeCall()"
-  nameWithType: "CallMedia.summarizeCall()"
-  summary: "Summarize call details."
-  syntax: "public void summarizeCall()"
-  desc: "Summarize call details."
-- uid: "com.azure.communication.callautomation.CallMedia.summarizeCallWithResponse(com.azure.communication.callautomation.models.SummarizeCallOptions,com.azure.core.util.Context)"
-  fullName: "com.azure.communication.callautomation.CallMedia.summarizeCallWithResponse(SummarizeCallOptions options, Context context)"
-  name: "summarizeCallWithResponse(SummarizeCallOptions options, Context context)"
-  nameWithType: "CallMedia.summarizeCallWithResponse(SummarizeCallOptions options, Context context)"
-  summary: "Summarize call details."
-  parameters:
-  - description: "Options for the summarize call operation."
-    name: "options"
-    type: "<xref href=\"com.azure.communication.callautomation.models.SummarizeCallOptions?alt=com.azure.communication.callautomation.models.SummarizeCallOptions&text=SummarizeCallOptions\" data-throw-if-not-resolved=\"False\" />"
-  - description: "Context"
-    name: "context"
-    type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public Response<Void> summarizeCallWithResponse(SummarizeCallOptions options, Context context)"
-  desc: "Summarize call details."
-  returns:
-    description: "Response for successful summarize call request."
-    type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Void.html\">Void</a>&gt;"
 - uid: "com.azure.communication.callautomation.CallMedia.unhold(com.azure.communication.common.CommunicationIdentifier)"
   fullName: "com.azure.communication.callautomation.CallMedia.unhold(CommunicationIdentifier targetParticipant)"
   name: "unhold(CommunicationIdentifier targetParticipant)"
@@ -441,7 +417,7 @@ methods:
   nameWithType: "CallMedia.updateTranscription(String locale)"
   summary: "Updates transcription language in the call."
   parameters:
-  - description: "the locale to set for transcription."
+  - description: "Defines new locale for transcription."
     name: "locale"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public void updateTranscription(String locale)"
@@ -467,4 +443,4 @@ type: "class"
 desc: "CallContent."
 metadata: {}
 package: "com.azure.communication.callautomation"
-artifact: com.azure:azure-communication-callautomation:1.6.0-beta.2
+artifact: com.azure:azure-communication-callautomation:1.9.0-alpha.20261222.1

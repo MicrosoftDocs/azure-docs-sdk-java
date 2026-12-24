@@ -64,11 +64,11 @@ methods:
   name: "getAgentEndpoint()"
   nameWithType: "UpdateAgentDetailsOptions.getAgentEndpoint()"
   summary: "Get the agent<wbr>Endpoint property: The endpoint configuration for the agent."
-  syntax: "public AgentEndpoint getAgentEndpoint()"
+  syntax: "public AgentEndpointConfig getAgentEndpoint()"
   desc: "Get the agentEndpoint property: The endpoint configuration for the agent."
   returns:
     description: "the agentEndpoint value."
-    type: "<xref href=\"com.azure.ai.agents.models.AgentEndpoint?alt=com.azure.ai.agents.models.AgentEndpoint&text=AgentEndpoint\" data-throw-if-not-resolved=\"False\" />"
+    type: "<xref href=\"com.azure.ai.agents.models.AgentEndpointConfig?alt=com.azure.ai.agents.models.AgentEndpointConfig&text=AgentEndpointConfig\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.agents.models.UpdateAgentDetailsOptions.setAgentCard(com.azure.ai.agents.models.AgentCard)"
   fullName: "com.azure.ai.agents.models.UpdateAgentDetailsOptions.setAgentCard(AgentCard agentCard)"
   name: "setAgentCard(AgentCard agentCard)"
@@ -83,16 +83,16 @@ methods:
   returns:
     description: "the UpdateAgentDetailsOptions object itself."
     type: "<xref href=\"com.azure.ai.agents.models.UpdateAgentDetailsOptions?alt=com.azure.ai.agents.models.UpdateAgentDetailsOptions&text=UpdateAgentDetailsOptions\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.ai.agents.models.UpdateAgentDetailsOptions.setAgentEndpoint(com.azure.ai.agents.models.AgentEndpoint)"
-  fullName: "com.azure.ai.agents.models.UpdateAgentDetailsOptions.setAgentEndpoint(AgentEndpoint agentEndpoint)"
-  name: "setAgentEndpoint(AgentEndpoint agentEndpoint)"
-  nameWithType: "UpdateAgentDetailsOptions.setAgentEndpoint(AgentEndpoint agentEndpoint)"
+- uid: "com.azure.ai.agents.models.UpdateAgentDetailsOptions.setAgentEndpoint(com.azure.ai.agents.models.AgentEndpointConfig)"
+  fullName: "com.azure.ai.agents.models.UpdateAgentDetailsOptions.setAgentEndpoint(AgentEndpointConfig agentEndpoint)"
+  name: "setAgentEndpoint(AgentEndpointConfig agentEndpoint)"
+  nameWithType: "UpdateAgentDetailsOptions.setAgentEndpoint(AgentEndpointConfig agentEndpoint)"
   summary: "Set the agent<wbr>Endpoint property: The endpoint configuration for the agent."
   parameters:
   - description: "the agentEndpoint value to set."
     name: "agentEndpoint"
-    type: "<xref href=\"com.azure.ai.agents.models.AgentEndpoint?alt=com.azure.ai.agents.models.AgentEndpoint&text=AgentEndpoint\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public UpdateAgentDetailsOptions setAgentEndpoint(AgentEndpoint agentEndpoint)"
+    type: "<xref href=\"com.azure.ai.agents.models.AgentEndpointConfig?alt=com.azure.ai.agents.models.AgentEndpointConfig&text=AgentEndpointConfig\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public UpdateAgentDetailsOptions setAgentEndpoint(AgentEndpointConfig agentEndpoint)"
   desc: "Set the agentEndpoint property: The endpoint configuration for the agent."
   returns:
     description: "the UpdateAgentDetailsOptions object itself."
@@ -115,4 +115,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.agents.models.UpdateAgentDetailsOptions?alt=com.azure.ai.agents.models.UpdateAgentDetailsOptions&text=UpdateAgentDetailsOptions\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.1.0-beta.1
+artifact: com.azure:azure-ai-agents:2.12.0-alpha.20261223.1

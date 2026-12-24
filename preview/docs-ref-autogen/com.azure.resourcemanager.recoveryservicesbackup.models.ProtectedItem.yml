@@ -209,6 +209,16 @@ methods:
   returns:
     description: "the softDeleteRetentionPeriodInDays value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
+- uid: "com.azure.resourcemanager.recoveryservicesbackup.models.ProtectedItem.sourceLocation()"
+  fullName: "com.azure.resourcemanager.recoveryservicesbackup.models.ProtectedItem.sourceLocation()"
+  name: "sourceLocation()"
+  nameWithType: "ProtectedItem.sourceLocation()"
+  summary: "Get the source<wbr>Location property: Source location of the protected item datasource."
+  syntax: "public String sourceLocation()"
+  desc: "Get the sourceLocation property: Source location of the protected item datasource."
+  returns:
+    description: "the sourceLocation value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.recoveryservicesbackup.models.ProtectedItem.sourceResourceId()"
   fullName: "com.azure.resourcemanager.recoveryservicesbackup.models.ProtectedItem.sourceResourceId()"
   name: "sourceResourceId()"
@@ -491,4 +501,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.ProtectedItem?alt=com.azure.resourcemanager.recoveryservicesbackup.models.ProtectedItem&text=ProtectedItem\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.recoveryservicesbackup.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-recoveryservicesbackup:1.7.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-recoveryservicesbackup:1.10.0-alpha.20261222.1

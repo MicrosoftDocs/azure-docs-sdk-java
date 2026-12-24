@@ -10,11 +10,10 @@ interfaces:
 - "com.azure.resourcemanager.signalr.fluent.SignalRManagementClient"
 - "com.azure.resourcemanager.signalr.fluent.SignalRPrivateEndpointConnectionsClient"
 - "com.azure.resourcemanager.signalr.fluent.SignalRPrivateLinkResourcesClient"
-- "com.azure.resourcemanager.signalr.fluent.SignalRReplicasClient"
 - "com.azure.resourcemanager.signalr.fluent.SignalRSharedPrivateLinkResourcesClient"
 - "com.azure.resourcemanager.signalr.fluent.SignalRsClient"
 - "com.azure.resourcemanager.signalr.fluent.UsagesClient"
 desc: "Package containing the service clients for SignalRManagementClient. REST API for Azure SignalR Service."
 metadata: {}
 package: "com.azure.resourcemanager.signalr.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-signalr:1.0.0-beta.9
+artifact: com.azure.resourcemanager:azure-resourcemanager-signalr:1.1.0-alpha.20261222.1

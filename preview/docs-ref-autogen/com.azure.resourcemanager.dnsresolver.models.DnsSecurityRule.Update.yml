@@ -46,4 +46,4 @@ implements:
 - "<xref href=\"com.azure.resourcemanager.dnsresolver.models.DnsSecurityRule.UpdateStages.WithTags?alt=com.azure.resourcemanager.dnsresolver.models.DnsSecurityRule.UpdateStages.WithTags&text=WithTags\" data-throw-if-not-resolved=\"False\" />"
 metadata: {}
 package: "com.azure.resourcemanager.dnsresolver.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-dnsresolver:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-dnsresolver:1.2.0-alpha.20261222.1

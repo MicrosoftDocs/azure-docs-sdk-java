@@ -103,9 +103,9 @@ methods:
   fullName: "com.azure.resourcemanager.mysqlflexibleserver.fluent.models.DatabaseInner.systemData()"
   name: "systemData()"
   nameWithType: "DatabaseInner.systemData()"
-  summary: "Get the system<wbr>Data property: Azure Resource Manager metadata containing created<wbr>By and modified<wbr>By information."
+  summary: "Get the system<wbr>Data property: The system metadata relating to this resource."
   syntax: "public SystemData systemData()"
-  desc: "Get the systemData property: Azure Resource Manager metadata containing createdBy and modifiedBy information."
+  desc: "Get the systemData property: The system metadata relating to this resource."
   returns:
     description: "the systemData value."
     type: "<xref href=\"com.azure.core.management.SystemData?alt=com.azure.core.management.SystemData&text=SystemData\" data-throw-if-not-resolved=\"False\" />"
@@ -172,4 +172,4 @@ type: "class"
 desc: "Represents a Database."
 metadata: {}
 package: "com.azure.resourcemanager.mysqlflexibleserver.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-mysqlflexibleserver:1.0.0-beta.6
+artifact: com.azure.resourcemanager:azure-resourcemanager-mysqlflexibleserver:1.1.0-alpha.20261222.1

@@ -180,4 +180,4 @@ type: "interface"
 desc: "An instance of this class provides access to all the operations defined in RulesClient."
 metadata: {}
 package: "com.azure.resourcemanager.billing.trust.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-alpha.20261222.1

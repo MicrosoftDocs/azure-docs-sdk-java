@@ -164,4 +164,4 @@ type: "class"
 desc: "Properties of a business verification rule. Verifies the billing account's business identity. Sold-to fields (\\`soldTo\\`, \\`registrationNumber\\`, \\`taxIds\\`) reflect the billing account's information on file and cannot be supplied by end users."
 metadata: {}
 package: "com.azure.resourcemanager.billing.trust.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-alpha.20261222.1

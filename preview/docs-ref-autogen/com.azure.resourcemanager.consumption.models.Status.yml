@@ -143,4 +143,4 @@ type: "class"
 desc: "The status of the lot."
 metadata: {}
 package: "com.azure.resourcemanager.consumption.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.2.0-alpha.20261222.1

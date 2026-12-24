@@ -67,12 +67,12 @@ fields:
   nameWithType: "CallAutomationServiceVersion.V2025_06_15"
   summary: "Service version `2025-06-15`."
   desc: "Service version `2025-06-15`."
-- uid: "com.azure.communication.callautomation.CallAutomationServiceVersion.V2025_08_15_PREVIEW"
-  fullName: "com.azure.communication.callautomation.CallAutomationServiceVersion.V2025_08_15_PREVIEW"
-  name: "V2025_08_15_PREVIEW"
-  nameWithType: "CallAutomationServiceVersion.V2025_08_15_PREVIEW"
-  summary: "Service version `2025-08-15-preview`."
-  desc: "Service version `2025-08-15-preview`."
+- uid: "com.azure.communication.callautomation.CallAutomationServiceVersion.V2026_03_12"
+  fullName: "com.azure.communication.callautomation.CallAutomationServiceVersion.V2026_03_12"
+  name: "V2026_03_12"
+  nameWithType: "CallAutomationServiceVersion.V2026_03_12"
+  summary: "Service version `2026-03-12`."
+  desc: "Service version `2026-03-12`."
 methods:
 - uid: "com.azure.communication.callautomation.CallAutomationServiceVersion.getLatest()"
   fullName: "com.azure.communication.callautomation.CallAutomationServiceVersion.getLatest()"
@@ -119,4 +119,4 @@ implements:
 - "<xref href=\"com.azure.core.util.ServiceVersion?alt=com.azure.core.util.ServiceVersion&text=ServiceVersion\" data-throw-if-not-resolved=\"False\" />"
 metadata: {}
 package: "com.azure.communication.callautomation"
-artifact: com.azure:azure-communication-callautomation:1.6.0-beta.2
+artifact: com.azure:azure-communication-callautomation:1.9.0-alpha.20261222.1

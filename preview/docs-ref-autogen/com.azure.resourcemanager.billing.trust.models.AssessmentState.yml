@@ -179,4 +179,4 @@ type: "class"
 desc: "The aggregated evaluation state of an assessment, derived from its rules."
 metadata: {}
 package: "com.azure.resourcemanager.billing.trust.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-alpha.20261222.1

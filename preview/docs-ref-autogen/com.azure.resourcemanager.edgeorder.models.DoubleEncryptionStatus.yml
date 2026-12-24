@@ -95,4 +95,4 @@ type: "class"
 desc: "Double encryption status as entered by the customer. It is compulsory to give this parameter if the 'Deny' or 'Disabled' policy is configured."
 metadata: {}
 package: "com.azure.resourcemanager.edgeorder.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-edgeorder:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-edgeorder:1.1.0-alpha.20261222.1

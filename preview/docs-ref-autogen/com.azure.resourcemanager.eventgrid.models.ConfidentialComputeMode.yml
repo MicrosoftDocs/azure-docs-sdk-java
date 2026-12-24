@@ -95,4 +95,4 @@ type: "class"
 desc: "This property specifies the mode of the Azure Confidential Compute configuration. Possible values are 'Disabled' or 'Enabled'. This is an immutable property set at the time of resource creation and cannot be modified later. Enabling this property ensures that messages are processed and stored in a Azure Confidential Compute environment."
 metadata: {}
 package: "com.azure.resourcemanager.eventgrid.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-alpha.20261222.1

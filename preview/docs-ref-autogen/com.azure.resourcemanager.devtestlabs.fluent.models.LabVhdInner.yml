@@ -20,16 +20,27 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **LabVhdInner**"
-constructors:
-- uid: "com.azure.resourcemanager.devtestlabs.fluent.models.LabVhdInner.LabVhdInner()"
-  fullName: "com.azure.resourcemanager.devtestlabs.fluent.models.LabVhdInner.LabVhdInner()"
-  name: "LabVhdInner()"
-  nameWithType: "LabVhdInner.LabVhdInner()"
-  summary: "Creates an instance of Lab<wbr>Vhd<wbr>Inner class."
-  syntax: "public LabVhdInner()"
-  desc: "Creates an instance of LabVhdInner class."
+syntax: "public final class **LabVhdInner**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.devtestlabs.fluent.models.LabVhdInner?alt=com.azure.resourcemanager.devtestlabs.fluent.models.LabVhdInner&text=LabVhdInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 methods:
+- uid: "com.azure.resourcemanager.devtestlabs.fluent.models.LabVhdInner.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.devtestlabs.fluent.models.LabVhdInner.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "LabVhdInner.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Lab<wbr>Vhd<wbr>Inner from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static LabVhdInner fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the LabVhdInner."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of LabVhdInner from the JsonReader."
+  returns:
+    description: "An instance of LabVhdInner if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.devtestlabs.fluent.models.LabVhdInner?alt=com.azure.resourcemanager.devtestlabs.fluent.models.LabVhdInner&text=LabVhdInner\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.devtestlabs.fluent.models.LabVhdInner.id()"
   fullName: "com.azure.resourcemanager.devtestlabs.fluent.models.LabVhdInner.id()"
   name: "id()"
@@ -40,29 +51,22 @@ methods:
   returns:
     description: "the id value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.devtestlabs.fluent.models.LabVhdInner.validate()"
-  fullName: "com.azure.resourcemanager.devtestlabs.fluent.models.LabVhdInner.validate()"
-  name: "validate()"
-  nameWithType: "LabVhdInner.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.devtestlabs.fluent.models.LabVhdInner.withId(java.lang.String)"
-  fullName: "com.azure.resourcemanager.devtestlabs.fluent.models.LabVhdInner.withId(String id)"
-  name: "withId(String id)"
-  nameWithType: "LabVhdInner.withId(String id)"
-  summary: "Set the id property: The URI to the VHD."
+- uid: "com.azure.resourcemanager.devtestlabs.fluent.models.LabVhdInner.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.devtestlabs.fluent.models.LabVhdInner.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "LabVhdInner.toJson(JsonWriter jsonWriter)"
   parameters:
-  - description: "the id value to set."
-    name: "id"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  syntax: "public LabVhdInner withId(String id)"
-  desc: "Set the id property: The URI to the VHD."
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
-    description: "the LabVhdInner object itself."
-    type: "<xref href=\"com.azure.resourcemanager.devtestlabs.fluent.models.LabVhdInner?alt=com.azure.resourcemanager.devtestlabs.fluent.models.LabVhdInner&text=LabVhdInner\" data-throw-if-not-resolved=\"False\" />"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Properties of a VHD in the lab."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.devtestlabs.fluent.models.LabVhdInner?alt=com.azure.resourcemanager.devtestlabs.fluent.models.LabVhdInner&text=LabVhdInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.devtestlabs.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-devtestlabs:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-devtestlabs:1.3.0-alpha.20261222.1

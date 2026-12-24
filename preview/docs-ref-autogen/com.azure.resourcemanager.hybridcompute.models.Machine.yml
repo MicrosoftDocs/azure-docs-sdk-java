@@ -205,11 +205,11 @@ methods:
   summary: "Gets the identity property: Identity for the resource."
   modifiers:
   - "abstract"
-  syntax: "public abstract ManagedServiceIdentity identity()"
+  syntax: "public abstract Identity identity()"
   desc: "Gets the identity property: Identity for the resource."
   returns:
     description: "the identity value."
-    type: "<xref href=\"com.azure.resourcemanager.hybridcompute.models.ManagedServiceIdentity?alt=com.azure.resourcemanager.hybridcompute.models.ManagedServiceIdentity&text=ManagedServiceIdentity\" data-throw-if-not-resolved=\"False\" />"
+    type: "<xref href=\"com.azure.resourcemanager.hybridcompute.models.Identity?alt=com.azure.resourcemanager.hybridcompute.models.Identity&text=Identity\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.hybridcompute.models.Machine.identityKeyStore()"
   fullName: "com.azure.resourcemanager.hybridcompute.models.Machine.identityKeyStore()"
   name: "identityKeyStore()"
@@ -662,4 +662,4 @@ type: "interface"
 desc: "An immutable client-side representation of Machine."
 metadata: {}
 package: "com.azure.resourcemanager.hybridcompute.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-hybridcompute:1.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-hybridcompute:1.3.0-alpha.20261222.1

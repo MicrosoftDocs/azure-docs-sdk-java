@@ -18,4 +18,4 @@ interfaces:
 desc: "Package containing the service clients for DnsResolverManagementClient. The DNS Resolver Management Client."
 metadata: {}
 package: "com.azure.resourcemanager.dnsresolver.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-dnsresolver:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-dnsresolver:1.2.0-alpha.20261222.1

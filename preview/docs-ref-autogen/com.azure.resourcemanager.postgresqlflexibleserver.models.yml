@@ -32,11 +32,6 @@ classes:
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.DataEncryption"
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.DataEncryptionType"
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.DatabaseMigrationState"
-- "com.azure.resourcemanager.postgresqlflexibleserver.models.DbAgentForUpdate"
-- "com.azure.resourcemanager.postgresqlflexibleserver.models.DbAgentForUpdateProperties"
-- "com.azure.resourcemanager.postgresqlflexibleserver.models.DbAgentProperties"
-- "com.azure.resourcemanager.postgresqlflexibleserver.models.DbAgentProvisioningState"
-- "com.azure.resourcemanager.postgresqlflexibleserver.models.DbAgentState"
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.DbLevelValidationStatus"
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.DbServerMetadata"
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.DelegatedSubnetUsage"
@@ -97,7 +92,6 @@ classes:
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.OverwriteDatabasesOnTargetServer"
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.PasswordBasedAuth"
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.PolicyDetail"
-- "com.azure.resourcemanager.postgresqlflexibleserver.models.PostgresMajorVersion"
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.PrecheckErrorInfo"
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.PrecheckResult"
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.PrincipalType"
@@ -154,7 +148,6 @@ classes:
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.ZoneRedundantHighAvailabilitySupport"
 enums:
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.CapabilityStatus"
-- "com.azure.resourcemanager.postgresqlflexibleserver.models.DbAgentForUpdateState"
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.ThreatProtectionState"
 interfaces:
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.AdministratorMicrosoftEntra"
@@ -215,8 +208,6 @@ interfaces:
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.Database.DefinitionStages.WithCreate"
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.Database.DefinitionStages.WithParentResource"
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.Databases"
-- "com.azure.resourcemanager.postgresqlflexibleserver.models.DbAgent"
-- "com.azure.resourcemanager.postgresqlflexibleserver.models.DbAgents"
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.FirewallRule"
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.FirewallRule.Definition"
 - "com.azure.resourcemanager.postgresqlflexibleserver.models.FirewallRule.DefinitionStages"
@@ -368,4 +359,4 @@ interfaces:
 desc: "Package containing the data models for PostgreSql. The Azure Database for PostgreSQL management API provides create, read, update, and delete functionality for Azure PostgreSQL resources including servers, databases, firewall rules, network configuration, security alert policies, log files and configurations with new business model."
 metadata: {}
 package: "com.azure.resourcemanager.postgresqlflexibleserver.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-postgresqlflexibleserver:2.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-postgresqlflexibleserver:3.2.0-alpha.20261222.1

@@ -50,17 +50,6 @@ methods:
   returns:
     description: "the billingType value."
     type: "<xref href=\"com.azure.resourcemanager.edgeorder.models.BillingType?alt=com.azure.resourcemanager.edgeorder.models.BillingType&text=BillingType\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.edgeorder.models.Pav2MeterDetails.chargingType()"
-  fullName: "com.azure.resourcemanager.edgeorder.models.Pav2MeterDetails.chargingType()"
-  name: "chargingType()"
-  nameWithType: "Pav2MeterDetails.chargingType()"
-  summary: "Get the charging<wbr>Type property: Charging type."
-  overridden: "com.azure.resourcemanager.edgeorder.models.MeterDetails.chargingType()"
-  syntax: "public ChargingType chargingType()"
-  desc: "Get the chargingType property: Charging type."
-  returns:
-    description: "the chargingType value."
-    type: "<xref href=\"com.azure.resourcemanager.edgeorder.models.ChargingType?alt=com.azure.resourcemanager.edgeorder.models.ChargingType&text=ChargingType\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.edgeorder.models.Pav2MeterDetails.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.edgeorder.models.Pav2MeterDetails.fromJson(JsonReader jsonReader)"
   name: "fromJson(JsonReader jsonReader)"
@@ -90,17 +79,6 @@ methods:
   returns:
     description: "the meterGuid value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.edgeorder.models.Pav2MeterDetails.multiplier()"
-  fullName: "com.azure.resourcemanager.edgeorder.models.Pav2MeterDetails.multiplier()"
-  name: "multiplier()"
-  nameWithType: "Pav2MeterDetails.multiplier()"
-  summary: "Get the multiplier property: Billing unit applicable for Pav2 billing."
-  overridden: "com.azure.resourcemanager.edgeorder.models.MeterDetails.multiplier()"
-  syntax: "public Double multiplier()"
-  desc: "Get the multiplier property: Billing unit applicable for Pav2 billing."
-  returns:
-    description: "the multiplier value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Double.html\">Double</a>"
 - uid: "com.azure.resourcemanager.edgeorder.models.Pav2MeterDetails.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.edgeorder.models.Pav2MeterDetails.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -126,4 +104,4 @@ type: "class"
 desc: "Billing type PAV2 meter details."
 metadata: {}
 package: "com.azure.resourcemanager.edgeorder.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-edgeorder:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-edgeorder:1.1.0-alpha.20261222.1

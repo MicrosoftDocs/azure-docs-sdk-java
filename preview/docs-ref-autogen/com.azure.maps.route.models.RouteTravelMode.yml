@@ -32,10 +32,10 @@ constructors:
   fullName: "com.azure.maps.route.models.RouteTravelMode.RouteTravelMode()"
   name: "RouteTravelMode()"
   nameWithType: "RouteTravelMode.RouteTravelMode()"
-  summary: "Creates a new instance of Response<wbr>Travel<wbr>Mode value."
+  summary: "Creates a new instance of Route<wbr>Travel<wbr>Mode value."
   deprecatedTag: "Use the <xref uid=\"com.azure.maps.route.models.RouteTravelMode.fromString(java.lang.String)\" data-throw-if-not-resolved=\"false\" data-raw-source=\"#fromString(String)\"></xref> factory method."
   syntax: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Deprecated.html\">@Deprecated</a></br>public RouteTravelMode()"
-  desc: "Creates a new instance of ResponseTravelMode value."
+  desc: "Creates a new instance of RouteTravelMode value."
   hasDeprecatedTag: true
 fields:
 - uid: "com.azure.maps.route.models.RouteTravelMode.BICYCLE"
@@ -151,7 +151,7 @@ methods:
   fullName: "com.azure.maps.route.models.RouteTravelMode.fromString(String name)"
   name: "fromString(String name)"
   nameWithType: "RouteTravelMode.fromString(String name)"
-  summary: "Creates or finds a Response<wbr>Travel<wbr>Mode from its string representation."
+  summary: "Creates or finds a Route<wbr>Travel<wbr>Mode from its string representation."
   modifiers:
   - "static"
   parameters:
@@ -159,24 +159,24 @@ methods:
     name: "name"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public static RouteTravelMode fromString(String name)"
-  desc: "Creates or finds a ResponseTravelMode from its string representation."
+  desc: "Creates or finds a RouteTravelMode from its string representation."
   returns:
-    description: "the corresponding ResponseTravelMode."
+    description: "the corresponding RouteTravelMode."
     type: "<xref href=\"com.azure.maps.route.models.RouteTravelMode?alt=com.azure.maps.route.models.RouteTravelMode&text=RouteTravelMode\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.maps.route.models.RouteTravelMode.values()"
   fullName: "com.azure.maps.route.models.RouteTravelMode.values()"
   name: "values()"
   nameWithType: "RouteTravelMode.values()"
-  summary: "Gets known Response<wbr>Travel<wbr>Mode values."
+  summary: "Gets known Route<wbr>Travel<wbr>Mode values."
   modifiers:
   - "static"
   syntax: "public static Collection<RouteTravelMode> values()"
-  desc: "Gets known ResponseTravelMode values."
+  desc: "Gets known RouteTravelMode values."
   returns:
-    description: "known ResponseTravelMode values."
+    description: "known RouteTravelMode values."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html\">Collection</a>&lt;<xref href=\"com.azure.maps.route.models.RouteTravelMode?alt=com.azure.maps.route.models.RouteTravelMode&text=RouteTravelMode\" data-throw-if-not-resolved=\"False\" />&gt;"
 type: "class"
 desc: "Travel mode for the calculated route. The value will be set to \\`other\\` if the requested mode of transport is not possible in this section."
 metadata: {}
 package: "com.azure.maps.route.models"
-artifact: com.azure:azure-maps-route:1.0.0-beta.3
+artifact: com.azure:azure-maps-route:1.0.0-alpha.20261222.1

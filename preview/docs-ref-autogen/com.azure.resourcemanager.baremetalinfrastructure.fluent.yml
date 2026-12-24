@@ -5,10 +5,9 @@ name: "com.azure.resourcemanager.baremetalinfrastructure.fluent"
 summary: "Package containing the service clients for Bare<wbr>Metal<wbr>Infrastructure<wbr>Client."
 interfaces:
 - "com.azure.resourcemanager.baremetalinfrastructure.fluent.AzureBareMetalInstancesClient"
-- "com.azure.resourcemanager.baremetalinfrastructure.fluent.AzureBareMetalStorageInstancesClient"
 - "com.azure.resourcemanager.baremetalinfrastructure.fluent.BareMetalInfrastructureClient"
 - "com.azure.resourcemanager.baremetalinfrastructure.fluent.OperationsClient"
-desc: "Package containing the service clients for BareMetalInfrastructureClient. The Bare Metal Infrastructure Management client."
+desc: "Package containing the service clients for BareMetalInfrastructureClient. The BareMetalInfrastructure Management client."
 metadata: {}
 package: "com.azure.resourcemanager.baremetalinfrastructure.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-baremetalinfrastructure:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-baremetalinfrastructure:1.1.0-alpha.20261222.1

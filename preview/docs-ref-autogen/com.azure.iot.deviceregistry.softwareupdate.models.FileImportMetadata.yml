@@ -1,0 +1,97 @@
+### YamlMime:JavaType
+uid: "com.azure.iot.deviceregistry.softwareupdate.models.FileImportMetadata"
+fullName: "com.azure.iot.deviceregistry.softwareupdate.models.FileImportMetadata"
+name: "FileImportMetadata"
+nameWithType: "FileImportMetadata"
+summary: "Metadata describing an update file."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **FileImportMetadata**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.iot.deviceregistry.softwareupdate.models.FileImportMetadata?alt=com.azure.iot.deviceregistry.softwareupdate.models.FileImportMetadata&text=FileImportMetadata\" data-throw-if-not-resolved=\"False\" />&gt;"
+constructors:
+- uid: "com.azure.iot.deviceregistry.softwareupdate.models.FileImportMetadata.FileImportMetadata(java.lang.String,java.lang.String)"
+  fullName: "com.azure.iot.deviceregistry.softwareupdate.models.FileImportMetadata.FileImportMetadata(String fileName, String url)"
+  name: "FileImportMetadata(String fileName, String url)"
+  nameWithType: "FileImportMetadata.FileImportMetadata(String fileName, String url)"
+  summary: "Creates an instance of File<wbr>Import<wbr>Metadata class."
+  parameters:
+  - description: "the fileName value to set."
+    name: "fileName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "the url value to set."
+    name: "url"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public FileImportMetadata(String fileName, String url)"
+  desc: "Creates an instance of FileImportMetadata class."
+methods:
+- uid: "com.azure.iot.deviceregistry.softwareupdate.models.FileImportMetadata.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.iot.deviceregistry.softwareupdate.models.FileImportMetadata.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "FileImportMetadata.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of File<wbr>Import<wbr>Metadata from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static FileImportMetadata fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If the deserialized JSON object was missing any required properties."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of FileImportMetadata from the JsonReader."
+  returns:
+    description: "An instance of FileImportMetadata if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
+    type: "<xref href=\"com.azure.iot.deviceregistry.softwareupdate.models.FileImportMetadata?alt=com.azure.iot.deviceregistry.softwareupdate.models.FileImportMetadata&text=FileImportMetadata\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.iot.deviceregistry.softwareupdate.models.FileImportMetadata.getFileName()"
+  fullName: "com.azure.iot.deviceregistry.softwareupdate.models.FileImportMetadata.getFileName()"
+  name: "getFileName()"
+  nameWithType: "FileImportMetadata.getFileName()"
+  summary: "Get the file<wbr>Name property: Update file name as specified inside import manifest."
+  syntax: "public String getFileName()"
+  desc: "Get the fileName property: Update file name as specified inside import manifest."
+  returns:
+    description: "the fileName value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.iot.deviceregistry.softwareupdate.models.FileImportMetadata.getUrl()"
+  fullName: "com.azure.iot.deviceregistry.softwareupdate.models.FileImportMetadata.getUrl()"
+  name: "getUrl()"
+  nameWithType: "FileImportMetadata.getUrl()"
+  summary: "Get the url property: Azure Blob location from which the update file can be downloaded by Device Update for Device Registry."
+  syntax: "public String getUrl()"
+  desc: "Get the url property: Azure Blob location from which the update file can be downloaded by Device Update for Device Registry. This is typically a read-only SAS-protected blob URL with an expiration set to at least 4 hours."
+  returns:
+    description: "the url value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.iot.deviceregistry.softwareupdate.models.FileImportMetadata.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.iot.deviceregistry.softwareupdate.models.FileImportMetadata.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "FileImportMetadata.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+type: "class"
+desc: "Metadata describing an update file."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.iot.deviceregistry.softwareupdate.models.FileImportMetadata?alt=com.azure.iot.deviceregistry.softwareupdate.models.FileImportMetadata&text=FileImportMetadata\" data-throw-if-not-resolved=\"False\" />&gt;"
+metadata: {}
+package: "com.azure.iot.deviceregistry.softwareupdate.models"
+artifact: com.azure:azure-iot-deviceregistry-softwareupdate:1.0.0-alpha.20261223.1

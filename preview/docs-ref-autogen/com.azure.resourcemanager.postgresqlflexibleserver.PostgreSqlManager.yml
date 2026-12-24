@@ -162,16 +162,6 @@ methods:
   returns:
     description: "Resource collection API of Databases."
     type: "<xref href=\"com.azure.resourcemanager.postgresqlflexibleserver.models.Databases?alt=com.azure.resourcemanager.postgresqlflexibleserver.models.Databases&text=Databases\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.postgresqlflexibleserver.PostgreSqlManager.dbAgents()"
-  fullName: "com.azure.resourcemanager.postgresqlflexibleserver.PostgreSqlManager.dbAgents()"
-  name: "dbAgents()"
-  nameWithType: "PostgreSqlManager.dbAgents()"
-  summary: "Gets the resource collection API of Db<wbr>Agents."
-  syntax: "public DbAgents dbAgents()"
-  desc: "Gets the resource collection API of DbAgents."
-  returns:
-    description: "Resource collection API of DbAgents."
-    type: "<xref href=\"com.azure.resourcemanager.postgresqlflexibleserver.models.DbAgents?alt=com.azure.resourcemanager.postgresqlflexibleserver.models.DbAgents&text=DbAgents\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.postgresqlflexibleserver.PostgreSqlManager.firewallRules()"
   fullName: "com.azure.resourcemanager.postgresqlflexibleserver.PostgreSqlManager.firewallRules()"
   name: "firewallRules()"
@@ -346,4 +336,4 @@ type: "class"
 desc: "Entry point to PostgreSqlManager. The Azure Database for PostgreSQL management API provides create, read, update, and delete functionality for Azure PostgreSQL resources including servers, databases, firewall rules, network configuration, security alert policies, log files and configurations with new business model."
 metadata: {}
 package: "com.azure.resourcemanager.postgresqlflexibleserver"
-artifact: com.azure.resourcemanager:azure-resourcemanager-postgresqlflexibleserver:2.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-postgresqlflexibleserver:3.2.0-alpha.20261222.1

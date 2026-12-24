@@ -26,4 +26,4 @@ type: "interface"
 desc: "The stage of the AssessmentResult update allowing to specify workloadId."
 metadata: {}
 package: "com.azure.resourcemanager.advisor.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-advisor:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-advisor:1.1.0-alpha.20261223.1

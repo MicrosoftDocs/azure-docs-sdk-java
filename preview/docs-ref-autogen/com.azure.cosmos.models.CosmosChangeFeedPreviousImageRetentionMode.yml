@@ -1,0 +1,89 @@
+### YamlMime:JavaType
+uid: "com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode"
+fullName: "com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode"
+name: "CosmosChangeFeedPreviousImageRetentionMode"
+nameWithType: "CosmosChangeFeedPreviousImageRetentionMode"
+summary: "Specifies which operations retain previous item images for the all versions and deletes change feed."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **CosmosChangeFeedPreviousImageRetentionMode**"
+fields:
+- uid: "com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode.DISABLED"
+  fullName: "com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode.DISABLED"
+  name: "DISABLED"
+  nameWithType: "CosmosChangeFeedPreviousImageRetentionMode.DISABLED"
+  summary: "Does not request previous image capture for the all versions and deletes change feed."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode?alt=com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode&text=CosmosChangeFeedPreviousImageRetentionMode\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final CosmosChangeFeedPreviousImageRetentionMode DISABLED"
+  desc: "Does not request previous image capture for the all versions and deletes change feed. This does not disable capture enabled by other features or account-level configuration."
+- uid: "com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode.ENABLED_FOR_ALL_OPERATIONS"
+  fullName: "com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode.ENABLED_FOR_ALL_OPERATIONS"
+  name: "ENABLED_FOR_ALL_OPERATIONS"
+  nameWithType: "CosmosChangeFeedPreviousImageRetentionMode.ENABLED_FOR_ALL_OPERATIONS"
+  summary: "Retains previous images for replace, patch, updating upsert, and delete operations."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode?alt=com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode&text=CosmosChangeFeedPreviousImageRetentionMode\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final CosmosChangeFeedPreviousImageRetentionMode ENABLED_FOR_ALL_OPERATIONS"
+  desc: "Retains previous images for replace, patch, updating upsert, and delete operations. Creating an item has no previous image."
+- uid: "com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode.ENABLED_FOR_DELETE_OPERATIONS"
+  fullName: "com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode.ENABLED_FOR_DELETE_OPERATIONS"
+  name: "ENABLED_FOR_DELETE_OPERATIONS"
+  nameWithType: "CosmosChangeFeedPreviousImageRetentionMode.ENABLED_FOR_DELETE_OPERATIONS"
+  summary: "Retains previous images for delete operations."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode?alt=com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode&text=CosmosChangeFeedPreviousImageRetentionMode\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final CosmosChangeFeedPreviousImageRetentionMode ENABLED_FOR_DELETE_OPERATIONS"
+  desc: "Retains previous images for delete operations."
+- uid: "com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode.ENABLED_FOR_REPLACE_OPERATIONS"
+  fullName: "com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode.ENABLED_FOR_REPLACE_OPERATIONS"
+  name: "ENABLED_FOR_REPLACE_OPERATIONS"
+  nameWithType: "CosmosChangeFeedPreviousImageRetentionMode.ENABLED_FOR_REPLACE_OPERATIONS"
+  summary: "Retains previous images for replace and patch operations, and for upsert operations that update an existing item."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode?alt=com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode&text=CosmosChangeFeedPreviousImageRetentionMode\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final CosmosChangeFeedPreviousImageRetentionMode ENABLED_FOR_REPLACE_OPERATIONS"
+  desc: "Retains previous images for replace and patch operations, and for upsert operations that update an existing item. Creating an item, including through upsert, has no previous image."
+methods:
+- uid: "com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode.toString()"
+  fullName: "com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode.toString()"
+  name: "toString()"
+  nameWithType: "CosmosChangeFeedPreviousImageRetentionMode.toString()"
+  summary: "Gets the name of this retention mode."
+  overridden: "java.lang.Object.toString()"
+  syntax: "public String toString()"
+  desc: "Gets the name of this retention mode."
+  returns:
+    description: "the retention mode name."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+type: "class"
+desc: "Specifies which operations retain previous item images for the all versions and deletes change feed. These settings contribute to the container's effective retention policy. Other features or account-level configuration can also enable previous image capture.\n\nUse the predefined constants on this class to select a mode. This is not a Java enum, allowing additional modes to be introduced without requiring exhaustive enum switches in application code."
+metadata: {}
+package: "com.azure.cosmos.models"
+artifact: com.azure:azure-cosmos:4.84.0-alpha.20261222.1

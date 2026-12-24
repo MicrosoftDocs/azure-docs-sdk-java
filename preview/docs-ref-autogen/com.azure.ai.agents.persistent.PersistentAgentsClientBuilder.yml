@@ -195,4 +195,4 @@ implements:
 - "<xref href=\"com.azure.core.client.traits.TokenCredentialTrait?alt=com.azure.core.client.traits.TokenCredentialTrait&text=TokenCredentialTrait\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.agents.persistent.PersistentAgentsClientBuilder?alt=com.azure.ai.agents.persistent.PersistentAgentsClientBuilder&text=PersistentAgentsClientBuilder\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.ai.agents.persistent"
-artifact: com.azure:azure-ai-agents-persistent:1.0.0-beta.2
+artifact: com.azure:azure-ai-agents-persistent:1.0.0-alpha.20261223.1

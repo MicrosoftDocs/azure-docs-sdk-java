@@ -13,6 +13,7 @@ inheritedClassMethods:
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>fromString(java.lang.String,java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>fromString&text=<T>fromString\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>values(java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>values&text=<T>values\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.equals(java.lang.Object)?alt=com.azure.core.util.ExpandableStringEnum.equals&text=equals\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.getValue()?alt=com.azure.core.util.ExpandableStringEnum.getValue&text=getValue\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.hashCode()?alt=com.azure.core.util.ExpandableStringEnum.hashCode&text=hashCode\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.toString()?alt=com.azure.core.util.ExpandableStringEnum.toString&text=toString\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
@@ -41,50 +42,50 @@ fields:
   fullName: "com.azure.resourcemanager.frontdoor.models.EndpointType.AFD"
   name: "AFD"
   nameWithType: "EndpointType.AFD"
-  summary: "Static value AFD for Endpoint<wbr>Type."
+  summary: "AFD."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.EndpointType?alt=com.azure.resourcemanager.frontdoor.models.EndpointType&text=EndpointType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final EndpointType AFD"
-  desc: "Static value AFD for EndpointType."
+  desc: "AFD."
 - uid: "com.azure.resourcemanager.frontdoor.models.EndpointType.ATM"
   fullName: "com.azure.resourcemanager.frontdoor.models.EndpointType.ATM"
   name: "ATM"
   nameWithType: "EndpointType.ATM"
-  summary: "Static value ATM for Endpoint<wbr>Type."
+  summary: "ATM."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.EndpointType?alt=com.azure.resourcemanager.frontdoor.models.EndpointType&text=EndpointType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final EndpointType ATM"
-  desc: "Static value ATM for EndpointType."
+  desc: "ATM."
 - uid: "com.azure.resourcemanager.frontdoor.models.EndpointType.AZURE_REGION"
   fullName: "com.azure.resourcemanager.frontdoor.models.EndpointType.AZURE_REGION"
   name: "AZURE_REGION"
   nameWithType: "EndpointType.AZURE_REGION"
-  summary: "Static value Azure<wbr>Region for Endpoint<wbr>Type."
+  summary: "Azure<wbr>Region."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.EndpointType?alt=com.azure.resourcemanager.frontdoor.models.EndpointType&text=EndpointType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final EndpointType AZURE_REGION"
-  desc: "Static value AzureRegion for EndpointType."
+  desc: "AzureRegion."
 - uid: "com.azure.resourcemanager.frontdoor.models.EndpointType.CDN"
   fullName: "com.azure.resourcemanager.frontdoor.models.EndpointType.CDN"
   name: "CDN"
   nameWithType: "EndpointType.CDN"
-  summary: "Static value CDN for Endpoint<wbr>Type."
+  summary: "CDN."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.EndpointType?alt=com.azure.resourcemanager.frontdoor.models.EndpointType&text=EndpointType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final EndpointType CDN"
-  desc: "Static value CDN for EndpointType."
+  desc: "CDN."
 methods:
 - uid: "com.azure.resourcemanager.frontdoor.models.EndpointType.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.frontdoor.models.EndpointType.fromString(String name)"
@@ -118,4 +119,4 @@ type: "class"
 desc: "The type of endpoint."
 metadata: {}
 package: "com.azure.resourcemanager.frontdoor.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.3.0-alpha.20261223.1

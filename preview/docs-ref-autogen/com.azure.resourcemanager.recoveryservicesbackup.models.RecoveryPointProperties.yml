@@ -51,6 +51,16 @@ methods:
   returns:
     description: "An instance of RecoveryPointProperties if the JsonReader was pointing to an instance of it, or null if it\n was pointing to JSON null."
     type: "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.RecoveryPointProperties?alt=com.azure.resourcemanager.recoveryservicesbackup.models.RecoveryPointProperties&text=RecoveryPointProperties\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.recoveryservicesbackup.models.RecoveryPointProperties.immutabilityProperties()"
+  fullName: "com.azure.resourcemanager.recoveryservicesbackup.models.RecoveryPointProperties.immutabilityProperties()"
+  name: "immutabilityProperties()"
+  nameWithType: "RecoveryPointProperties.immutabilityProperties()"
+  summary: "Get the immutability<wbr>Properties property: Immutability properties of the recovery point."
+  syntax: "public RecoveryPointImmutabilityProperties immutabilityProperties()"
+  desc: "Get the immutabilityProperties property: Immutability properties of the recovery point."
+  returns:
+    description: "the immutabilityProperties value."
+    type: "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.RecoveryPointImmutabilityProperties?alt=com.azure.resourcemanager.recoveryservicesbackup.models.RecoveryPointImmutabilityProperties&text=RecoveryPointImmutabilityProperties\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.recoveryservicesbackup.models.RecoveryPointProperties.isSoftDeleted()"
   fullName: "com.azure.resourcemanager.recoveryservicesbackup.models.RecoveryPointProperties.isSoftDeleted()"
   name: "isSoftDeleted()"
@@ -89,4 +99,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.RecoveryPointProperties?alt=com.azure.resourcemanager.recoveryservicesbackup.models.RecoveryPointProperties&text=RecoveryPointProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.recoveryservicesbackup.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-recoveryservicesbackup:1.7.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-recoveryservicesbackup:1.10.0-alpha.20261222.1

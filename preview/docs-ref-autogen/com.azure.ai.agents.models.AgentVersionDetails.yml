@@ -151,6 +151,16 @@ methods:
   returns:
     description: "the objectType value."
     type: "<xref href=\"com.azure.ai.agents.models.AgentObjectType?alt=com.azure.ai.agents.models.AgentObjectType&text=AgentObjectType\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.ai.agents.models.AgentVersionDetails.getStatus()"
+  fullName: "com.azure.ai.agents.models.AgentVersionDetails.getStatus()"
+  name: "getStatus()"
+  nameWithType: "AgentVersionDetails.getStatus()"
+  summary: "Get the status property: The provisioning status of the agent version."
+  syntax: "public AgentVersionStatus getStatus()"
+  desc: "Get the status property: The provisioning status of the agent version. Defaults to 'active' for non-hosted agents. For hosted agents, reflects infrastructure readiness."
+  returns:
+    description: "the status value."
+    type: "<xref href=\"com.azure.ai.agents.models.AgentVersionStatus?alt=com.azure.ai.agents.models.AgentVersionStatus&text=AgentVersionStatus\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.agents.models.AgentVersionDetails.getVersion()"
   fullName: "com.azure.ai.agents.models.AgentVersionDetails.getVersion()"
   name: "getVersion()"
@@ -161,6 +171,16 @@ methods:
   returns:
     description: "the version value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.ai.agents.models.AgentVersionDetails.isDraft()"
+  fullName: "com.azure.ai.agents.models.AgentVersionDetails.isDraft()"
+  name: "isDraft()"
+  nameWithType: "AgentVersionDetails.isDraft()"
+  summary: "Get the draft property: Whether this agent version is a draft (candidate) rather than a release."
+  syntax: "public Boolean isDraft()"
+  desc: "Get the draft property: Whether this agent version is a draft (candidate) rather than a release. Draft versions are recorded but excluded from default 'latest' resolution and are not auto-promoted. Defaults to false."
+  returns:
+    description: "the draft value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
 - uid: "com.azure.ai.agents.models.AgentVersionDetails.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.ai.agents.models.AgentVersionDetails.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -179,4 +199,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.agents.models.AgentVersionDetails?alt=com.azure.ai.agents.models.AgentVersionDetails&text=AgentVersionDetails\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.1.0-beta.1
+artifact: com.azure:azure-ai-agents:2.12.0-alpha.20261223.1

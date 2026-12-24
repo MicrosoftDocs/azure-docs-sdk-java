@@ -466,4 +466,4 @@ type: "class"
 desc: "Information about managed application."
 metadata: {}
 package: "com.azure.resourcemanager.managedapplications.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-managedapplications:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-managedapplications:1.1.0-alpha.20261222.1

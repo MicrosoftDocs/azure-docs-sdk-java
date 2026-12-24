@@ -2,11 +2,11 @@
 uid: "com.azure.resourcemanager.imagebuilder"
 fullName: "com.azure.resourcemanager.imagebuilder"
 name: "com.azure.resourcemanager.imagebuilder"
-summary: "Package containing the classes for Image<wbr>Builder<wbr>Client."
+summary: "Package containing the classes for Image<wbr>Builder."
 classes:
 - "com.azure.resourcemanager.imagebuilder.ImageBuilderManager"
 - "com.azure.resourcemanager.imagebuilder.ImageBuilderManager.Configurable"
-desc: "Package containing the classes for ImageBuilderClient. Azure Virtual Machine Image Builder Client."
+desc: "Package containing the classes for ImageBuilder. Virtual Machine Image Template."
 metadata: {}
 package: "com.azure.resourcemanager.imagebuilder"
-artifact: com.azure.resourcemanager:azure-resourcemanager-imagebuilder:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-imagebuilder:1.4.0-alpha.20261223.1

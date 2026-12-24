@@ -178,11 +178,11 @@ methods:
   fullName: "com.azure.resourcemanager.healthcareapis.fluent.HealthcareApisManagementClient.getSubscriptionId()"
   name: "getSubscriptionId()"
   nameWithType: "HealthcareApisManagementClient.getSubscriptionId()"
-  summary: "Gets The subscription identifier."
+  summary: "Gets The ID of the target subscription."
   modifiers:
   - "abstract"
   syntax: "public abstract String getSubscriptionId()"
-  desc: "Gets The subscription identifier."
+  desc: "Gets The ID of the target subscription."
   returns:
     description: "the subscriptionId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -226,4 +226,4 @@ type: "interface"
 desc: "The interface for HealthcareApisManagementClient class."
 metadata: {}
 package: "com.azure.resourcemanager.healthcareapis.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-healthcareapis:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-healthcareapis:1.3.0-alpha.20261222.1

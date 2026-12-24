@@ -161,13 +161,6 @@ methods:
   returns:
     description: "the useRemoteGateways value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
-- uid: "com.azure.resourcemanager.databricks.fluent.models.VirtualNetworkPeeringPropertiesFormat.validate()"
-  fullName: "com.azure.resourcemanager.databricks.fluent.models.VirtualNetworkPeeringPropertiesFormat.validate()"
-  name: "validate()"
-  nameWithType: "VirtualNetworkPeeringPropertiesFormat.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.databricks.fluent.models.VirtualNetworkPeeringPropertiesFormat.withAllowForwardedTraffic(java.lang.Boolean)"
   fullName: "com.azure.resourcemanager.databricks.fluent.models.VirtualNetworkPeeringPropertiesFormat.withAllowForwardedTraffic(Boolean allowForwardedTraffic)"
   name: "withAllowForwardedTraffic(Boolean allowForwardedTraffic)"
@@ -286,4 +279,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.databricks.fluent.models.VirtualNetworkPeeringPropertiesFormat?alt=com.azure.resourcemanager.databricks.fluent.models.VirtualNetworkPeeringPropertiesFormat&text=VirtualNetworkPeeringPropertiesFormat\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.databricks.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

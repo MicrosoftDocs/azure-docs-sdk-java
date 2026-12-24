@@ -226,11 +226,11 @@ methods:
   name: "version()"
   nameWithType: "ServerPropertiesForPatch.version()"
   summary: "Get the version property: Major version of PostgreSQL database engine."
-  syntax: "public PostgresMajorVersion version()"
+  syntax: "public String version()"
   desc: "Get the version property: Major version of PostgreSQL database engine."
   returns:
     description: "the version value."
-    type: "<xref href=\"com.azure.resourcemanager.postgresqlflexibleserver.models.PostgresMajorVersion?alt=com.azure.resourcemanager.postgresqlflexibleserver.models.PostgresMajorVersion&text=PostgresMajorVersion\" data-throw-if-not-resolved=\"False\" />"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.ServerPropertiesForPatch.withAdministratorLoginPassword(java.lang.String)"
   fullName: "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.ServerPropertiesForPatch.withAdministratorLoginPassword(String administratorLoginPassword)"
   name: "withAdministratorLoginPassword(String administratorLoginPassword)"
@@ -441,16 +441,16 @@ methods:
   returns:
     description: "the ServerPropertiesForPatch object itself."
     type: "<xref href=\"com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.ServerPropertiesForPatch?alt=com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.ServerPropertiesForPatch&text=ServerPropertiesForPatch\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.ServerPropertiesForPatch.withVersion(com.azure.resourcemanager.postgresqlflexibleserver.models.PostgresMajorVersion)"
-  fullName: "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.ServerPropertiesForPatch.withVersion(PostgresMajorVersion version)"
-  name: "withVersion(PostgresMajorVersion version)"
-  nameWithType: "ServerPropertiesForPatch.withVersion(PostgresMajorVersion version)"
+- uid: "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.ServerPropertiesForPatch.withVersion(java.lang.String)"
+  fullName: "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.ServerPropertiesForPatch.withVersion(String version)"
+  name: "withVersion(String version)"
+  nameWithType: "ServerPropertiesForPatch.withVersion(String version)"
   summary: "Set the version property: Major version of PostgreSQL database engine."
   parameters:
   - description: "the version value to set."
     name: "version"
-    type: "<xref href=\"com.azure.resourcemanager.postgresqlflexibleserver.models.PostgresMajorVersion?alt=com.azure.resourcemanager.postgresqlflexibleserver.models.PostgresMajorVersion&text=PostgresMajorVersion\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public ServerPropertiesForPatch withVersion(PostgresMajorVersion version)"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public ServerPropertiesForPatch withVersion(String version)"
   desc: "Set the version property: Major version of PostgreSQL database engine."
   returns:
     description: "the ServerPropertiesForPatch object itself."
@@ -461,4 +461,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.ServerPropertiesForPatch?alt=com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.ServerPropertiesForPatch&text=ServerPropertiesForPatch\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-postgresqlflexibleserver:2.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-postgresqlflexibleserver:3.2.0-alpha.20261222.1

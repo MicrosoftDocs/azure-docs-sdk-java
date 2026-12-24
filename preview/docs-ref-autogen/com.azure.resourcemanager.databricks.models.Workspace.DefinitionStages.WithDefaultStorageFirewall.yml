@@ -1,0 +1,29 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithDefaultStorageFirewall"
+fullName: "com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithDefaultStorageFirewall"
+name: "Workspace.DefinitionStages.WithDefaultStorageFirewall"
+nameWithType: "Workspace.DefinitionStages.WithDefaultStorageFirewall"
+summary: "The stage of the Workspace definition allowing to specify default<wbr>Storage<wbr>Firewall."
+syntax: "public static interface **Workspace.DefinitionStages.WithDefaultStorageFirewall**"
+methods:
+- uid: "com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithDefaultStorageFirewall.withDefaultStorageFirewall(com.azure.resourcemanager.databricks.models.DefaultStorageFirewall)"
+  fullName: "com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithDefaultStorageFirewall.withDefaultStorageFirewall(DefaultStorageFirewall defaultStorageFirewall)"
+  name: "withDefaultStorageFirewall(DefaultStorageFirewall defaultStorageFirewall)"
+  nameWithType: "Workspace.DefinitionStages.WithDefaultStorageFirewall.withDefaultStorageFirewall(DefaultStorageFirewall defaultStorageFirewall)"
+  summary: "Specifies the default<wbr>Storage<wbr>Firewall property: Gets or Sets Default Storage Firewall configuration information."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "Gets or Sets Default Storage Firewall configuration information. Not\n allowed in Serverless ComputeMode workspace."
+    name: "defaultStorageFirewall"
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.DefaultStorageFirewall?alt=com.azure.resourcemanager.databricks.models.DefaultStorageFirewall&text=DefaultStorageFirewall\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract Workspace.DefinitionStages.WithCreate withDefaultStorageFirewall(DefaultStorageFirewall defaultStorageFirewall)"
+  desc: "Specifies the defaultStorageFirewall property: Gets or Sets Default Storage Firewall configuration information. Not allowed in Serverless ComputeMode workspace.."
+  returns:
+    description: "the next definition stage."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The stage of the Workspace definition allowing to specify defaultStorageFirewall."
+metadata: {}
+package: "com.azure.resourcemanager.databricks.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

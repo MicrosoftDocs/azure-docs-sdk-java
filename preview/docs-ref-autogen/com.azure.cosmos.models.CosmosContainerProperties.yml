@@ -71,6 +71,16 @@ methods:
   returns:
     description: "ChangeFeedPolicy"
     type: "<xref href=\"com.azure.cosmos.models.ChangeFeedPolicy?alt=com.azure.cosmos.models.ChangeFeedPolicy&text=ChangeFeedPolicy\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.cosmos.models.CosmosContainerProperties.getChangeFeedPreviousImageRetentionMode()"
+  fullName: "com.azure.cosmos.models.CosmosContainerProperties.getChangeFeedPreviousImageRetentionMode()"
+  name: "getChangeFeedPreviousImageRetentionMode()"
+  nameWithType: "CosmosContainerProperties.getChangeFeedPreviousImageRetentionMode()"
+  summary: "Gets the previous image retention mode configured for this container's all versions and deletes change feed."
+  syntax: "public CosmosChangeFeedPreviousImageRetentionMode getChangeFeedPreviousImageRetentionMode()"
+  desc: "Gets the previous image retention mode configured for this container's all versions and deletes change feed. This is not the effective capture setting: other features or account-level configuration can also enable capture. Reading this property does not add a retention policy to the container."
+  returns:
+    description: "the configured mode, or <code>null</code> if this feature's mode is not specified."
+    type: "<xref href=\"com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode?alt=com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode&text=CosmosChangeFeedPreviousImageRetentionMode\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.cosmos.models.CosmosContainerProperties.getClientEncryptionPolicy()"
   fullName: "com.azure.cosmos.models.CosmosContainerProperties.getClientEncryptionPolicy()"
   name: "getClientEncryptionPolicy()"
@@ -131,6 +141,16 @@ methods:
   returns:
     description: "the FullTextPolicy"
     type: "<xref href=\"com.azure.cosmos.models.CosmosFullTextPolicy?alt=com.azure.cosmos.models.CosmosFullTextPolicy&text=CosmosFullTextPolicy\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.cosmos.models.CosmosContainerProperties.getGlobalSecondaryIndexDefinition()"
+  fullName: "com.azure.cosmos.models.CosmosContainerProperties.getGlobalSecondaryIndexDefinition()"
+  name: "getGlobalSecondaryIndexDefinition()"
+  nameWithType: "CosmosContainerProperties.getGlobalSecondaryIndexDefinition()"
+  summary: "Gets the global secondary index definition for this container in the Azure Cosmos DB service."
+  syntax: "public CosmosGlobalSecondaryIndexDefinition getGlobalSecondaryIndexDefinition()"
+  desc: "Gets the global secondary index definition for this container in the Azure Cosmos DB service. A global secondary index is derived from a source container and is defined by a SQL-like query."
+  returns:
+    description: "the CosmosGlobalSecondaryIndexDefinition"
+    type: "<xref href=\"com.azure.cosmos.models.CosmosGlobalSecondaryIndexDefinition?alt=com.azure.cosmos.models.CosmosGlobalSecondaryIndexDefinition&text=CosmosGlobalSecondaryIndexDefinition\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.cosmos.models.CosmosContainerProperties.getId()"
   fullName: "com.azure.cosmos.models.CosmosContainerProperties.getId()"
   name: "getId()"
@@ -229,6 +249,20 @@ methods:
   returns:
     description: "the CosmosContainerProperties."
     type: "<xref href=\"com.azure.cosmos.models.CosmosContainerProperties?alt=com.azure.cosmos.models.CosmosContainerProperties&text=CosmosContainerProperties\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.cosmos.models.CosmosContainerProperties.setChangeFeedPreviousImageRetentionMode(com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode)"
+  fullName: "com.azure.cosmos.models.CosmosContainerProperties.setChangeFeedPreviousImageRetentionMode(CosmosChangeFeedPreviousImageRetentionMode mode)"
+  name: "setChangeFeedPreviousImageRetentionMode(CosmosChangeFeedPreviousImageRetentionMode mode)"
+  nameWithType: "CosmosContainerProperties.setChangeFeedPreviousImageRetentionMode(CosmosChangeFeedPreviousImageRetentionMode mode)"
+  summary: "Sets the previous image retention mode for this container's all versions and deletes change feed."
+  parameters:
+  - description: "the previous image retention mode; must not be <code>null</code>."
+    name: "mode"
+    type: "<xref href=\"com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode?alt=com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode&text=CosmosChangeFeedPreviousImageRetentionMode\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public CosmosContainerProperties setChangeFeedPreviousImageRetentionMode(CosmosChangeFeedPreviousImageRetentionMode mode)"
+  desc: "Sets the previous image retention mode for this container's all versions and deletes change feed. The mode can be specified when creating a container or changed by replacing an existing container's properties. Other retention policy settings returned by the service are preserved.\n\nReplace operations include patch operations and upserts that update an existing item. Creating an item has no previous image. When no path selection is already configured, the service retains the full previous item. Enabling capture can increase write and storage costs and does not retroactively capture earlier images.\n\nThis setting does not enable continuous backup or the all versions and deletes change feed. The account must already support that change feed mode and container-level previous image retention. Captured images are read using the existing change feed APIs, including <xref uid=\"com.azure.cosmos.models.ChangeFeedProcessorItem.getPrevious()\" data-throw-if-not-resolved=\"false\" data-raw-source=\"ChangeFeedProcessorItem#getPrevious()\"></xref>.\n\n<xref uid=\"com.azure.cosmos.models.CosmosChangeFeedPreviousImageRetentionMode.DISABLED\" data-throw-if-not-resolved=\"false\" data-raw-source=\"CosmosChangeFeedPreviousImageRetentionMode#DISABLED\"></xref> withdraws this feature's request for capture; it does not disable capture enabled by other features or account-level configuration. Leaving the entire retention policy unspecified when replacing a container preserves the service's existing policy. To change this feature's contribution, specify a mode explicitly rather than omitting the policy."
+  returns:
+    description: "the CosmosContainerProperties."
+    type: "<xref href=\"com.azure.cosmos.models.CosmosContainerProperties?alt=com.azure.cosmos.models.CosmosContainerProperties&text=CosmosContainerProperties\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.cosmos.models.CosmosContainerProperties.setClientEncryptionPolicy(com.azure.cosmos.models.ClientEncryptionPolicy)"
   fullName: "com.azure.cosmos.models.CosmosContainerProperties.setClientEncryptionPolicy(ClientEncryptionPolicy value)"
   name: "setClientEncryptionPolicy(ClientEncryptionPolicy value)"
@@ -289,13 +323,27 @@ methods:
   fullName: "com.azure.cosmos.models.CosmosContainerProperties.setFullTextPolicy(CosmosFullTextPolicy value)"
   name: "setFullTextPolicy(CosmosFullTextPolicy value)"
   nameWithType: "CosmosContainerProperties.setFullTextPolicy(CosmosFullTextPolicy value)"
-  summary: "Gets the Full Text Policy containing paths for full text search and the language specification for each path."
+  summary: "Sets the Full Text Policy containing paths for full text search and the language specification for each path."
   parameters:
   - description: "the FullTextPolicy."
     name: "value"
     type: "<xref href=\"com.azure.cosmos.models.CosmosFullTextPolicy?alt=com.azure.cosmos.models.CosmosFullTextPolicy&text=CosmosFullTextPolicy\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public CosmosContainerProperties setFullTextPolicy(CosmosFullTextPolicy value)"
-  desc: "Gets the Full Text Policy containing paths for full text search and the language specification for each path. It also contains the default language to be used."
+  desc: "Sets the Full Text Policy containing paths for full text search and the language specification for each path. It also contains the default language to be used."
+  returns:
+    description: "the CosmosContainerProperties."
+    type: "<xref href=\"com.azure.cosmos.models.CosmosContainerProperties?alt=com.azure.cosmos.models.CosmosContainerProperties&text=CosmosContainerProperties\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.cosmos.models.CosmosContainerProperties.setGlobalSecondaryIndexDefinition(com.azure.cosmos.models.CosmosGlobalSecondaryIndexDefinition)"
+  fullName: "com.azure.cosmos.models.CosmosContainerProperties.setGlobalSecondaryIndexDefinition(CosmosGlobalSecondaryIndexDefinition value)"
+  name: "setGlobalSecondaryIndexDefinition(CosmosGlobalSecondaryIndexDefinition value)"
+  nameWithType: "CosmosContainerProperties.setGlobalSecondaryIndexDefinition(CosmosGlobalSecondaryIndexDefinition value)"
+  summary: "Sets the global secondary index definition for this container in the Azure Cosmos DB service."
+  parameters:
+  - description: "the CosmosGlobalSecondaryIndexDefinition to be used."
+    name: "value"
+    type: "<xref href=\"com.azure.cosmos.models.CosmosGlobalSecondaryIndexDefinition?alt=com.azure.cosmos.models.CosmosGlobalSecondaryIndexDefinition&text=CosmosGlobalSecondaryIndexDefinition\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public CosmosContainerProperties setGlobalSecondaryIndexDefinition(CosmosGlobalSecondaryIndexDefinition value)"
+  desc: "Sets the global secondary index definition for this container in the Azure Cosmos DB service. A global secondary index is derived from a source container and is defined by a SQL-like query.\n\nExample:\n\n```java\nCosmosGlobalSecondaryIndexDefinition gsiDef =\n     new CosmosGlobalSecondaryIndexDefinition(\"gsi-src\", \"SELECT c.customerId, c.emailAddress FROM c\");\n containerProperties.setGlobalSecondaryIndexDefinition(gsiDef);\n```"
   returns:
     description: "the CosmosContainerProperties."
     type: "<xref href=\"com.azure.cosmos.models.CosmosContainerProperties?alt=com.azure.cosmos.models.CosmosContainerProperties&text=CosmosContainerProperties\" data-throw-if-not-resolved=\"False\" />"
@@ -373,4 +421,4 @@ type: "class"
 desc: "Represents a container in the Azure Cosmos DB database service. A cosmos container is a named logical container for cosmos items.\n\nA database may contain zero or more named containers and each container consists of zero or more JSON items. Being schema-free, the items in a container do not need to share the same structure or fields. Since containers are application resources, they can be authorized using either the master key or resource keys."
 metadata: {}
 package: "com.azure.cosmos.models"
-artifact: com.azure:azure-cosmos:4.71.0-beta.1
+artifact: com.azure:azure-cosmos:4.84.0-alpha.20261222.1

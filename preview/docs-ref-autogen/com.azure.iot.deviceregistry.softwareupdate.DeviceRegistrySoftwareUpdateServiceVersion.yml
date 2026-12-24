@@ -1,0 +1,86 @@
+### YamlMime:JavaEnum
+uid: "com.azure.iot.deviceregistry.softwareupdate.DeviceRegistrySoftwareUpdateServiceVersion"
+fullName: "com.azure.iot.deviceregistry.softwareupdate.DeviceRegistrySoftwareUpdateServiceVersion"
+name: "DeviceRegistrySoftwareUpdateServiceVersion"
+nameWithType: "DeviceRegistrySoftwareUpdateServiceVersion"
+summary: "Service version of Device<wbr>Registry<wbr>Software<wbr>Update<wbr>Client."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"java.lang.Enum?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html\">Enum</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#valueOf-java.lang.Class-java.lang.String-\">valueOf</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#compareTo-E-\">compareTo</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#describeConstable--\">describeConstable</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#getDeclaringClass--\">getDeclaringClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#name--\">name</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#ordinal--\">ordinal</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html#toString--\">toString</a>"
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public enum **DeviceRegistrySoftwareUpdateServiceVersion**</br> extends <a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html\">Enum</a>&lt;<xref href=\"com.azure.iot.deviceregistry.softwareupdate.DeviceRegistrySoftwareUpdateServiceVersion?alt=com.azure.iot.deviceregistry.softwareupdate.DeviceRegistrySoftwareUpdateServiceVersion&text=DeviceRegistrySoftwareUpdateServiceVersion\" data-throw-if-not-resolved=\"False\" />&gt;</br> implements <xref href=\"com.azure.core.util.ServiceVersion?alt=com.azure.core.util.ServiceVersion&text=ServiceVersion\" data-throw-if-not-resolved=\"False\" />"
+fields:
+- uid: "com.azure.iot.deviceregistry.softwareupdate.DeviceRegistrySoftwareUpdateServiceVersion.V2026_11_02_PREVIEW"
+  fullName: "com.azure.iot.deviceregistry.softwareupdate.DeviceRegistrySoftwareUpdateServiceVersion.V2026_11_02_PREVIEW"
+  name: "V2026_11_02_PREVIEW"
+  nameWithType: "DeviceRegistrySoftwareUpdateServiceVersion.V2026_11_02_PREVIEW"
+  summary: "Enum value 2026-11-02-preview."
+  desc: "Enum value 2026-11-02-preview."
+methods:
+- uid: "com.azure.iot.deviceregistry.softwareupdate.DeviceRegistrySoftwareUpdateServiceVersion.getLatest()"
+  fullName: "com.azure.iot.deviceregistry.softwareupdate.DeviceRegistrySoftwareUpdateServiceVersion.getLatest()"
+  name: "getLatest()"
+  nameWithType: "DeviceRegistrySoftwareUpdateServiceVersion.getLatest()"
+  summary: "Gets the latest service version supported by this client library."
+  modifiers:
+  - "static"
+  syntax: "public static DeviceRegistrySoftwareUpdateServiceVersion getLatest()"
+  desc: "Gets the latest service version supported by this client library."
+  returns:
+    description: "The latest <xref uid=\"com.azure.iot.deviceregistry.softwareupdate.DeviceRegistrySoftwareUpdateServiceVersion\" data-throw-if-not-resolved=\"false\" data-raw-source=\"DeviceRegistrySoftwareUpdateServiceVersion\"></xref>."
+    type: "<xref href=\"com.azure.iot.deviceregistry.softwareupdate.DeviceRegistrySoftwareUpdateServiceVersion?alt=com.azure.iot.deviceregistry.softwareupdate.DeviceRegistrySoftwareUpdateServiceVersion&text=DeviceRegistrySoftwareUpdateServiceVersion\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.iot.deviceregistry.softwareupdate.DeviceRegistrySoftwareUpdateServiceVersion.getVersion()"
+  fullName: "com.azure.iot.deviceregistry.softwareupdate.DeviceRegistrySoftwareUpdateServiceVersion.getVersion()"
+  name: "getVersion()"
+  nameWithType: "DeviceRegistrySoftwareUpdateServiceVersion.getVersion()"
+  syntax: "public String getVersion()"
+  returns:
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.iot.deviceregistry.softwareupdate.DeviceRegistrySoftwareUpdateServiceVersion.valueOf(java.lang.String)"
+  fullName: "com.azure.iot.deviceregistry.softwareupdate.DeviceRegistrySoftwareUpdateServiceVersion.valueOf(String name)"
+  name: "valueOf(String name)"
+  nameWithType: "DeviceRegistrySoftwareUpdateServiceVersion.valueOf(String name)"
+  modifiers:
+  - "static"
+  parameters:
+  - name: "name"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public static DeviceRegistrySoftwareUpdateServiceVersion valueOf(String name)"
+  returns:
+    type: "<xref href=\"com.azure.iot.deviceregistry.softwareupdate.DeviceRegistrySoftwareUpdateServiceVersion?alt=com.azure.iot.deviceregistry.softwareupdate.DeviceRegistrySoftwareUpdateServiceVersion&text=DeviceRegistrySoftwareUpdateServiceVersion\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.iot.deviceregistry.softwareupdate.DeviceRegistrySoftwareUpdateServiceVersion.values()"
+  fullName: "com.azure.iot.deviceregistry.softwareupdate.DeviceRegistrySoftwareUpdateServiceVersion.values()"
+  name: "values()"
+  nameWithType: "DeviceRegistrySoftwareUpdateServiceVersion.values()"
+  modifiers:
+  - "static"
+  syntax: "public static DeviceRegistrySoftwareUpdateServiceVersion[] values()"
+  returns:
+    type: "<xref href=\"com.azure.iot.deviceregistry.softwareupdate.DeviceRegistrySoftwareUpdateServiceVersion?alt=com.azure.iot.deviceregistry.softwareupdate.DeviceRegistrySoftwareUpdateServiceVersion&text=DeviceRegistrySoftwareUpdateServiceVersion\" data-throw-if-not-resolved=\"False\" />[]"
+desc: "Service version of DeviceRegistrySoftwareUpdateClient."
+implements:
+- "<xref href=\"com.azure.core.util.ServiceVersion?alt=com.azure.core.util.ServiceVersion&text=ServiceVersion\" data-throw-if-not-resolved=\"False\" />"
+metadata: {}
+package: "com.azure.iot.deviceregistry.softwareupdate"
+artifact: com.azure:azure-iot-deviceregistry-softwareupdate:1.0.0-alpha.20261223.1

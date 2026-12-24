@@ -365,11 +365,11 @@ methods:
   name: "version()"
   nameWithType: "ServerInner.version()"
   summary: "Get the version property: Major version of PostgreSQL database engine."
-  syntax: "public PostgresMajorVersion version()"
+  syntax: "public String version()"
   desc: "Get the version property: Major version of PostgreSQL database engine."
   returns:
     description: "the version value."
-    type: "<xref href=\"com.azure.resourcemanager.postgresqlflexibleserver.models.PostgresMajorVersion?alt=com.azure.resourcemanager.postgresqlflexibleserver.models.PostgresMajorVersion&text=PostgresMajorVersion\" data-throw-if-not-resolved=\"False\" />"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.ServerInner.withAdministratorLogin(java.lang.String)"
   fullName: "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.ServerInner.withAdministratorLogin(String administratorLogin)"
   name: "withAdministratorLogin(String administratorLogin)"
@@ -658,16 +658,16 @@ methods:
   syntax: "public ServerInner withTags(Map<String,String> tags)"
   returns:
     type: "<xref href=\"com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.ServerInner?alt=com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.ServerInner&text=ServerInner\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.ServerInner.withVersion(com.azure.resourcemanager.postgresqlflexibleserver.models.PostgresMajorVersion)"
-  fullName: "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.ServerInner.withVersion(PostgresMajorVersion version)"
-  name: "withVersion(PostgresMajorVersion version)"
-  nameWithType: "ServerInner.withVersion(PostgresMajorVersion version)"
+- uid: "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.ServerInner.withVersion(java.lang.String)"
+  fullName: "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models.ServerInner.withVersion(String version)"
+  name: "withVersion(String version)"
+  nameWithType: "ServerInner.withVersion(String version)"
   summary: "Set the version property: Major version of PostgreSQL database engine."
   parameters:
   - description: "the version value to set."
     name: "version"
-    type: "<xref href=\"com.azure.resourcemanager.postgresqlflexibleserver.models.PostgresMajorVersion?alt=com.azure.resourcemanager.postgresqlflexibleserver.models.PostgresMajorVersion&text=PostgresMajorVersion\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public ServerInner withVersion(PostgresMajorVersion version)"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public ServerInner withVersion(String version)"
   desc: "Set the version property: Major version of PostgreSQL database engine."
   returns:
     description: "the ServerInner object itself."
@@ -676,4 +676,4 @@ type: "class"
 desc: "Properties of a server."
 metadata: {}
 package: "com.azure.resourcemanager.postgresqlflexibleserver.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-postgresqlflexibleserver:2.1.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-postgresqlflexibleserver:3.2.0-alpha.20261222.1

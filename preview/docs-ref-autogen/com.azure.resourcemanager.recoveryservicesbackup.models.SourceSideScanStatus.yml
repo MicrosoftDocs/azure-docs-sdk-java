@@ -38,6 +38,18 @@ constructors:
   desc: "Creates a new instance of SourceSideScanStatus value."
   hasDeprecatedTag: true
 fields:
+- uid: "com.azure.resourcemanager.recoveryservicesbackup.models.SourceSideScanStatus.CONFIGURATION_FAILED"
+  fullName: "com.azure.resourcemanager.recoveryservicesbackup.models.SourceSideScanStatus.CONFIGURATION_FAILED"
+  name: "CONFIGURATION_FAILED"
+  nameWithType: "SourceSideScanStatus.CONFIGURATION_FAILED"
+  summary: "Source side scan configuration failed."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.SourceSideScanStatus?alt=com.azure.resourcemanager.recoveryservicesbackup.models.SourceSideScanStatus&text=SourceSideScanStatus\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final SourceSideScanStatus CONFIGURATION_FAILED"
+  desc: "Source side scan configuration failed."
 - uid: "com.azure.resourcemanager.recoveryservicesbackup.models.SourceSideScanStatus.CONFIGURED"
   fullName: "com.azure.resourcemanager.recoveryservicesbackup.models.SourceSideScanStatus.CONFIGURED"
   name: "CONFIGURED"
@@ -107,4 +119,4 @@ type: "class"
 desc: "Threat status of the container."
 metadata: {}
 package: "com.azure.resourcemanager.recoveryservicesbackup.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-recoveryservicesbackup:1.7.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-recoveryservicesbackup:1.10.0-alpha.20261222.1

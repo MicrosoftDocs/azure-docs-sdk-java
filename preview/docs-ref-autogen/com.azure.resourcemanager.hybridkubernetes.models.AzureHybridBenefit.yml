@@ -107,4 +107,4 @@ type: "class"
 desc: "Indicates whether Azure Hybrid Benefit is opted in."
 metadata: {}
 package: "com.azure.resourcemanager.hybridkubernetes.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-hybridkubernetes:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-hybridkubernetes:1.1.0-alpha.20261222.1

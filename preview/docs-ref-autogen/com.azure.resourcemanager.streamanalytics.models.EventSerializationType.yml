@@ -62,30 +62,6 @@ fields:
     type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.EventSerializationType?alt=com.azure.resourcemanager.streamanalytics.models.EventSerializationType&text=EventSerializationType\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final EventSerializationType CSV"
   desc: "Static value Csv for EventSerializationType."
-- uid: "com.azure.resourcemanager.streamanalytics.models.EventSerializationType.CUSTOM_CLR"
-  fullName: "com.azure.resourcemanager.streamanalytics.models.EventSerializationType.CUSTOM_CLR"
-  name: "CUSTOM_CLR"
-  nameWithType: "EventSerializationType.CUSTOM_CLR"
-  summary: "Static value Custom<wbr>Clr for Event<wbr>Serialization<wbr>Type."
-  modifiers:
-  - "static"
-  - "final"
-  field:
-    type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.EventSerializationType?alt=com.azure.resourcemanager.streamanalytics.models.EventSerializationType&text=EventSerializationType\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public static final EventSerializationType CUSTOM_CLR"
-  desc: "Static value CustomClr for EventSerializationType."
-- uid: "com.azure.resourcemanager.streamanalytics.models.EventSerializationType.DELTA"
-  fullName: "com.azure.resourcemanager.streamanalytics.models.EventSerializationType.DELTA"
-  name: "DELTA"
-  nameWithType: "EventSerializationType.DELTA"
-  summary: "Static value Delta for Event<wbr>Serialization<wbr>Type."
-  modifiers:
-  - "static"
-  - "final"
-  field:
-    type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.EventSerializationType?alt=com.azure.resourcemanager.streamanalytics.models.EventSerializationType&text=EventSerializationType\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public static final EventSerializationType DELTA"
-  desc: "Static value Delta for EventSerializationType."
 - uid: "com.azure.resourcemanager.streamanalytics.models.EventSerializationType.JSON"
   fullName: "com.azure.resourcemanager.streamanalytics.models.EventSerializationType.JSON"
   name: "JSON"
@@ -143,4 +119,4 @@ type: "class"
 desc: "Indicates the type of serialization that the input or output uses. Required on PUT (CreateOrReplace) requests."
 metadata: {}
 package: "com.azure.resourcemanager.streamanalytics.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.1.0-alpha.20261223.1

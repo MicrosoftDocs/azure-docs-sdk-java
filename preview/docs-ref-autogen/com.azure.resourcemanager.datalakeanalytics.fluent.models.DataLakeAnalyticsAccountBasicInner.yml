@@ -203,4 +203,4 @@ type: "class"
 desc: "A Data Lake Analytics account object, containing all information associated with the named Data Lake Analytics account."
 metadata: {}
 package: "com.azure.resourcemanager.datalakeanalytics.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datalakeanalytics:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-datalakeanalytics:1.1.0-alpha.20261223.1

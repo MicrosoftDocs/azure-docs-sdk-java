@@ -3,7 +3,7 @@ uid: "com.azure.resourcemanager.databricks.models.AccessConnectorUpdate"
 fullName: "com.azure.resourcemanager.databricks.models.AccessConnectorUpdate"
 name: "AccessConnectorUpdate"
 nameWithType: "AccessConnectorUpdate"
-summary: "An update to an azure databricks access<wbr>Connector."
+summary: "An update to an Azure Databricks Access Connector."
 inheritances:
 - "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
 inheritedClassMethods:
@@ -81,13 +81,6 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.databricks.models.AccessConnectorUpdate.validate()"
-  fullName: "com.azure.resourcemanager.databricks.models.AccessConnectorUpdate.validate()"
-  name: "validate()"
-  nameWithType: "AccessConnectorUpdate.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.databricks.models.AccessConnectorUpdate.withIdentity(com.azure.resourcemanager.databricks.models.ManagedServiceIdentity)"
   fullName: "com.azure.resourcemanager.databricks.models.AccessConnectorUpdate.withIdentity(ManagedServiceIdentity identity)"
   name: "withIdentity(ManagedServiceIdentity identity)"
@@ -117,9 +110,9 @@ methods:
     description: "the AccessConnectorUpdate object itself."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.AccessConnectorUpdate?alt=com.azure.resourcemanager.databricks.models.AccessConnectorUpdate&text=AccessConnectorUpdate\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
-desc: "An update to an azure databricks accessConnector."
+desc: "An update to an Azure Databricks Access Connector."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.databricks.models.AccessConnectorUpdate?alt=com.azure.resourcemanager.databricks.models.AccessConnectorUpdate&text=AccessConnectorUpdate\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.databricks.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

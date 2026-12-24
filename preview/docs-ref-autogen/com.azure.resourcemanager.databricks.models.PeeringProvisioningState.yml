@@ -42,50 +42,50 @@ fields:
   fullName: "com.azure.resourcemanager.databricks.models.PeeringProvisioningState.DELETING"
   name: "DELETING"
   nameWithType: "PeeringProvisioningState.DELETING"
-  summary: "Static value Deleting for Peering<wbr>Provisioning<wbr>State."
+  summary: "Deleting."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.PeeringProvisioningState?alt=com.azure.resourcemanager.databricks.models.PeeringProvisioningState&text=PeeringProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final PeeringProvisioningState DELETING"
-  desc: "Static value Deleting for PeeringProvisioningState."
+  desc: "Deleting."
 - uid: "com.azure.resourcemanager.databricks.models.PeeringProvisioningState.FAILED"
   fullName: "com.azure.resourcemanager.databricks.models.PeeringProvisioningState.FAILED"
   name: "FAILED"
   nameWithType: "PeeringProvisioningState.FAILED"
-  summary: "Static value Failed for Peering<wbr>Provisioning<wbr>State."
+  summary: "Failed."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.PeeringProvisioningState?alt=com.azure.resourcemanager.databricks.models.PeeringProvisioningState&text=PeeringProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final PeeringProvisioningState FAILED"
-  desc: "Static value Failed for PeeringProvisioningState."
+  desc: "Failed."
 - uid: "com.azure.resourcemanager.databricks.models.PeeringProvisioningState.SUCCEEDED"
   fullName: "com.azure.resourcemanager.databricks.models.PeeringProvisioningState.SUCCEEDED"
   name: "SUCCEEDED"
   nameWithType: "PeeringProvisioningState.SUCCEEDED"
-  summary: "Static value Succeeded for Peering<wbr>Provisioning<wbr>State."
+  summary: "Succeeded."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.PeeringProvisioningState?alt=com.azure.resourcemanager.databricks.models.PeeringProvisioningState&text=PeeringProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final PeeringProvisioningState SUCCEEDED"
-  desc: "Static value Succeeded for PeeringProvisioningState."
+  desc: "Succeeded."
 - uid: "com.azure.resourcemanager.databricks.models.PeeringProvisioningState.UPDATING"
   fullName: "com.azure.resourcemanager.databricks.models.PeeringProvisioningState.UPDATING"
   name: "UPDATING"
   nameWithType: "PeeringProvisioningState.UPDATING"
-  summary: "Static value Updating for Peering<wbr>Provisioning<wbr>State."
+  summary: "Updating."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.PeeringProvisioningState?alt=com.azure.resourcemanager.databricks.models.PeeringProvisioningState&text=PeeringProvisioningState\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final PeeringProvisioningState UPDATING"
-  desc: "Static value Updating for PeeringProvisioningState."
+  desc: "Updating."
 methods:
 - uid: "com.azure.resourcemanager.databricks.models.PeeringProvisioningState.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.databricks.models.PeeringProvisioningState.fromString(String name)"
@@ -119,4 +119,4 @@ type: "class"
 desc: "The current provisioning state."
 metadata: {}
 package: "com.azure.resourcemanager.databricks.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

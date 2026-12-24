@@ -345,4 +345,4 @@ type: "class"
 desc: "Customer creates a Contact Profile Resource, which will contain all of the configurations required for scheduling a contact."
 metadata: {}
 package: "com.azure.resourcemanager.orbital.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-orbital:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-orbital:1.1.0-alpha.20261222.1

@@ -10,7 +10,6 @@ interfaces:
 - "com.azure.resourcemanager.streamanalytics.fluent.OperationsClient"
 - "com.azure.resourcemanager.streamanalytics.fluent.OutputsClient"
 - "com.azure.resourcemanager.streamanalytics.fluent.PrivateEndpointsClient"
-- "com.azure.resourcemanager.streamanalytics.fluent.SkusClient"
 - "com.azure.resourcemanager.streamanalytics.fluent.StreamAnalyticsManagementClient"
 - "com.azure.resourcemanager.streamanalytics.fluent.StreamingJobsClient"
 - "com.azure.resourcemanager.streamanalytics.fluent.SubscriptionsClient"
@@ -18,4 +17,4 @@ interfaces:
 desc: "Package containing the service clients for StreamAnalyticsManagementClient. Stream Analytics Client."
 metadata: {}
 package: "com.azure.resourcemanager.streamanalytics.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.1.0-alpha.20261223.1

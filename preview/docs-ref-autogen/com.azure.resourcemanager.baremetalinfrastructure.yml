@@ -6,7 +6,7 @@ summary: "Package containing the classes for Bare<wbr>Metal<wbr>Infrastructure<w
 classes:
 - "com.azure.resourcemanager.baremetalinfrastructure.BareMetalInfrastructureManager"
 - "com.azure.resourcemanager.baremetalinfrastructure.BareMetalInfrastructureManager.Configurable"
-desc: "Package containing the classes for BareMetalInfrastructureClient. The Bare Metal Infrastructure Management client."
+desc: "Package containing the classes for BareMetalInfrastructureClient. The BareMetalInfrastructure Management client."
 metadata: {}
 package: "com.azure.resourcemanager.baremetalinfrastructure"
-artifact: com.azure.resourcemanager:azure-resourcemanager-baremetalinfrastructure:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-baremetalinfrastructure:1.1.0-alpha.20261222.1

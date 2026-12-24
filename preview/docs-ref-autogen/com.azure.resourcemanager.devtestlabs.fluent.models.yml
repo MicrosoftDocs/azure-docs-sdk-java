@@ -2,7 +2,7 @@
 uid: "com.azure.resourcemanager.devtestlabs.fluent.models"
 fullName: "com.azure.resourcemanager.devtestlabs.fluent.models"
 name: "com.azure.resourcemanager.devtestlabs.fluent.models"
-summary: "Package containing the inner data models for Dev<wbr>Test<wbr>Labs<wbr>Client."
+summary: "Package containing the inner data models for Dev<wbr>Test<wbr>Labs."
 classes:
 - "com.azure.resourcemanager.devtestlabs.fluent.models.ApplicableScheduleInner"
 - "com.azure.resourcemanager.devtestlabs.fluent.models.ApplicableSchedulePropertiesInner"
@@ -35,7 +35,7 @@ classes:
 - "com.azure.resourcemanager.devtestlabs.fluent.models.LabVirtualMachinePropertiesInner"
 - "com.azure.resourcemanager.devtestlabs.fluent.models.NotificationChannelInner"
 - "com.azure.resourcemanager.devtestlabs.fluent.models.NotificationChannelProperties"
-- "com.azure.resourcemanager.devtestlabs.fluent.models.OperationMetadataInner"
+- "com.azure.resourcemanager.devtestlabs.fluent.models.OperationInner"
 - "com.azure.resourcemanager.devtestlabs.fluent.models.OperationResultInner"
 - "com.azure.resourcemanager.devtestlabs.fluent.models.PolicyInner"
 - "com.azure.resourcemanager.devtestlabs.fluent.models.PolicyProperties"
@@ -52,7 +52,7 @@ classes:
 - "com.azure.resourcemanager.devtestlabs.fluent.models.UserProperties"
 - "com.azure.resourcemanager.devtestlabs.fluent.models.VirtualNetworkInner"
 - "com.azure.resourcemanager.devtestlabs.fluent.models.VirtualNetworkProperties"
-desc: "Package containing the inner data models for DevTestLabsClient. The DevTest Labs Client."
+desc: "Package containing the inner data models for DevTestLabs. The DevTest Labs Client."
 metadata: {}
 package: "com.azure.resourcemanager.devtestlabs.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-devtestlabs:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-devtestlabs:1.3.0-alpha.20261222.1

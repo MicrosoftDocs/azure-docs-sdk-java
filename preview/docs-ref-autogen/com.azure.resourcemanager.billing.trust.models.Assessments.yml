@@ -20,8 +20,11 @@ methods:
   - description: "Resource create parameters."
     name: "resource"
     type: "<xref href=\"com.azure.resourcemanager.billing.trust.fluent.models.AssessmentInner?alt=com.azure.resourcemanager.billing.trust.fluent.models.AssessmentInner&text=AssessmentInner\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract void createOrUpdate(String resourceUri, AssessmentInner resource)"
+  syntax: "public abstract Assessment createOrUpdate(String resourceUri, AssessmentInner resource)"
   desc: "Create or update an Assessment. Long-running operation — returns 200 (replace) or 201 (create) with the \\`Azure-AsyncOperation\\` polling header on both responses."
+  returns:
+    description: "a billing trust assessment."
+    type: "<xref href=\"com.azure.resourcemanager.billing.trust.models.Assessment?alt=com.azure.resourcemanager.billing.trust.models.Assessment&text=Assessment\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.billing.trust.models.Assessments.createOrUpdate(java.lang.String,com.azure.resourcemanager.billing.trust.fluent.models.AssessmentInner,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.billing.trust.models.Assessments.createOrUpdate(String resourceUri, AssessmentInner resource, Context context)"
   name: "createOrUpdate(String resourceUri, AssessmentInner resource, Context context)"
@@ -39,8 +42,11 @@ methods:
   - description: "The context to associate with this operation."
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract void createOrUpdate(String resourceUri, AssessmentInner resource, Context context)"
+  syntax: "public abstract Assessment createOrUpdate(String resourceUri, AssessmentInner resource, Context context)"
   desc: "Create or update an Assessment. Long-running operation — returns 200 (replace) or 201 (create) with the \\`Azure-AsyncOperation\\` polling header on both responses."
+  returns:
+    description: "a billing trust assessment."
+    type: "<xref href=\"com.azure.resourcemanager.billing.trust.models.Assessment?alt=com.azure.resourcemanager.billing.trust.models.Assessment&text=Assessment\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.billing.trust.models.Assessments.delete(java.lang.String)"
   fullName: "com.azure.resourcemanager.billing.trust.models.Assessments.delete(String resourceUri)"
   name: "delete(String resourceUri)"
@@ -179,4 +185,4 @@ type: "interface"
 desc: "Resource collection API of Assessments."
 metadata: {}
 package: "com.azure.resourcemanager.billing.trust.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-alpha.20261222.1

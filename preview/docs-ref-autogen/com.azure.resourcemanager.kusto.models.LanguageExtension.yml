@@ -18,6 +18,18 @@ methods:
   returns:
     description: "the inner object."
     type: "<xref href=\"com.azure.resourcemanager.kusto.fluent.models.LanguageExtensionInner?alt=com.azure.resourcemanager.kusto.fluent.models.LanguageExtensionInner&text=LanguageExtensionInner\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.kusto.models.LanguageExtension.languageExtensionCustomImageName()"
+  fullName: "com.azure.resourcemanager.kusto.models.LanguageExtension.languageExtensionCustomImageName()"
+  name: "languageExtensionCustomImageName()"
+  nameWithType: "LanguageExtension.languageExtensionCustomImageName()"
+  summary: "Gets the language<wbr>Extension<wbr>Custom<wbr>Image<wbr>Name property: The language extension custom image name."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String languageExtensionCustomImageName()"
+  desc: "Gets the languageExtensionCustomImageName property: The language extension custom image name."
+  returns:
+    description: "the languageExtensionCustomImageName value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.kusto.models.LanguageExtension.languageExtensionImageName()"
   fullName: "com.azure.resourcemanager.kusto.models.LanguageExtension.languageExtensionImageName()"
   name: "languageExtensionImageName()"
@@ -46,4 +58,4 @@ type: "interface"
 desc: "An immutable client-side representation of LanguageExtension."
 metadata: {}
 package: "com.azure.resourcemanager.kusto.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-kusto:1.0.0-beta.6
+artifact: com.azure.resourcemanager:azure-resourcemanager-kusto:1.3.0-alpha.20261222.1

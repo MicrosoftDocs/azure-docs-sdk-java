@@ -6,6 +6,18 @@ nameWithType: "Workspace"
 summary: "An immutable client-side representation of Workspace."
 syntax: "public interface **Workspace**"
 methods:
+- uid: "com.azure.resourcemanager.databricks.models.Workspace.accessConnector()"
+  fullName: "com.azure.resourcemanager.databricks.models.Workspace.accessConnector()"
+  name: "accessConnector()"
+  nameWithType: "Workspace.accessConnector()"
+  summary: "Gets the access<wbr>Connector property: Access Connector Resource that is going to be associated with Databricks Workspace."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract WorkspacePropertiesAccessConnector accessConnector()"
+  desc: "Gets the accessConnector property: Access Connector Resource that is going to be associated with Databricks Workspace. Not allowed in Serverless ComputeMode workspace."
+  returns:
+    description: "the accessConnector value."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspacePropertiesAccessConnector?alt=com.azure.resourcemanager.databricks.models.WorkspacePropertiesAccessConnector&text=WorkspacePropertiesAccessConnector\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.databricks.models.Workspace.authorizations()"
   fullName: "com.azure.resourcemanager.databricks.models.Workspace.authorizations()"
   name: "authorizations()"
@@ -18,6 +30,18 @@ methods:
   returns:
     description: "the authorizations value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceProviderAuthorization?alt=com.azure.resourcemanager.databricks.models.WorkspaceProviderAuthorization&text=WorkspaceProviderAuthorization\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.azure.resourcemanager.databricks.models.Workspace.computeMode()"
+  fullName: "com.azure.resourcemanager.databricks.models.Workspace.computeMode()"
+  name: "computeMode()"
+  nameWithType: "Workspace.computeMode()"
+  summary: "Gets the compute<wbr>Mode property: The workspace compute mode."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract ComputeMode computeMode()"
+  desc: "Gets the computeMode property: The workspace compute mode. Required on create, cannot be changed. Possible values include: 'Serverless', 'Hybrid'."
+  returns:
+    description: "the computeMode value."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.ComputeMode?alt=com.azure.resourcemanager.databricks.models.ComputeMode&text=ComputeMode\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.databricks.models.Workspace.createdBy()"
   fullName: "com.azure.resourcemanager.databricks.models.Workspace.createdBy()"
   name: "createdBy()"
@@ -42,6 +66,30 @@ methods:
   returns:
     description: "the createdDateTime value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/time/OffsetDateTime.html\">OffsetDateTime</a>"
+- uid: "com.azure.resourcemanager.databricks.models.Workspace.defaultCatalog()"
+  fullName: "com.azure.resourcemanager.databricks.models.Workspace.defaultCatalog()"
+  name: "defaultCatalog()"
+  nameWithType: "Workspace.defaultCatalog()"
+  summary: "Gets the default<wbr>Catalog property: Properties for Default Catalog configuration during workspace creation."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract DefaultCatalogProperties defaultCatalog()"
+  desc: "Gets the defaultCatalog property: Properties for Default Catalog configuration during workspace creation. Not allowed in Serverless ComputeMode workspace."
+  returns:
+    description: "the defaultCatalog value."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.DefaultCatalogProperties?alt=com.azure.resourcemanager.databricks.models.DefaultCatalogProperties&text=DefaultCatalogProperties\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.databricks.models.Workspace.defaultStorageFirewall()"
+  fullName: "com.azure.resourcemanager.databricks.models.Workspace.defaultStorageFirewall()"
+  name: "defaultStorageFirewall()"
+  nameWithType: "Workspace.defaultStorageFirewall()"
+  summary: "Gets the default<wbr>Storage<wbr>Firewall property: Gets or Sets Default Storage Firewall configuration information."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract DefaultStorageFirewall defaultStorageFirewall()"
+  desc: "Gets the defaultStorageFirewall property: Gets or Sets Default Storage Firewall configuration information. Not allowed in Serverless ComputeMode workspace."
+  returns:
+    description: "the defaultStorageFirewall value."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.DefaultStorageFirewall?alt=com.azure.resourcemanager.databricks.models.DefaultStorageFirewall&text=DefaultStorageFirewall\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.databricks.models.Workspace.diskEncryptionSetId()"
   fullName: "com.azure.resourcemanager.databricks.models.Workspace.diskEncryptionSetId()"
   name: "diskEncryptionSetId()"
@@ -50,7 +98,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract String diskEncryptionSetId()"
-  desc: "Gets the diskEncryptionSetId property: The resource Id of the managed disk encryption set."
+  desc: "Gets the diskEncryptionSetId property: The resource Id of the managed disk encryption set. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the diskEncryptionSetId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -62,10 +110,22 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract WorkspacePropertiesEncryption encryption()"
-  desc: "Gets the encryption property: Encryption properties for databricks workspace."
+  desc: "Gets the encryption property: Encryption properties for databricks workspace. Supported in both Serverless and Hybrid ComputeMode workspace."
   returns:
     description: "the encryption value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspacePropertiesEncryption?alt=com.azure.resourcemanager.databricks.models.WorkspacePropertiesEncryption&text=WorkspacePropertiesEncryption\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.databricks.models.Workspace.enhancedSecurityCompliance()"
+  fullName: "com.azure.resourcemanager.databricks.models.Workspace.enhancedSecurityCompliance()"
+  name: "enhancedSecurityCompliance()"
+  nameWithType: "Workspace.enhancedSecurityCompliance()"
+  summary: "Gets the enhanced<wbr>Security<wbr>Compliance property: Contains settings related to the Enhanced Security and Compliance Add-On."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract EnhancedSecurityComplianceDefinition enhancedSecurityCompliance()"
+  desc: "Gets the enhancedSecurityCompliance property: Contains settings related to the Enhanced Security and Compliance Add-On. Supported in both Serverless and Hybrid ComputeMode workspace."
+  returns:
+    description: "the enhancedSecurityCompliance value."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.EnhancedSecurityComplianceDefinition?alt=com.azure.resourcemanager.databricks.models.EnhancedSecurityComplianceDefinition&text=EnhancedSecurityComplianceDefinition\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.databricks.models.Workspace.id()"
   fullName: "com.azure.resourcemanager.databricks.models.Workspace.id()"
   name: "id()"
@@ -90,6 +150,18 @@ methods:
   returns:
     description: "the inner object."
     type: "<xref href=\"com.azure.resourcemanager.databricks.fluent.models.WorkspaceInner?alt=com.azure.resourcemanager.databricks.fluent.models.WorkspaceInner&text=WorkspaceInner\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.databricks.models.Workspace.isUcEnabled()"
+  fullName: "com.azure.resourcemanager.databricks.models.Workspace.isUcEnabled()"
+  name: "isUcEnabled()"
+  nameWithType: "Workspace.isUcEnabled()"
+  summary: "Gets the is<wbr>UcEnabled property: Indicates whether unity catalog enabled for the workspace or not."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract Boolean isUcEnabled()"
+  desc: "Gets the isUcEnabled property: Indicates whether unity catalog enabled for the workspace or not. Set as true in Serverless ComputeMode workspace."
+  returns:
+    description: "the isUcEnabled value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
 - uid: "com.azure.resourcemanager.databricks.models.Workspace.location()"
   fullName: "com.azure.resourcemanager.databricks.models.Workspace.location()"
   name: "location()"
@@ -110,7 +182,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract ManagedIdentityConfiguration managedDiskIdentity()"
-  desc: "Gets the managedDiskIdentity property: The details of Managed Identity of Disk Encryption Set used for Managed Disk Encryption."
+  desc: "Gets the managedDiskIdentity property: The details of Managed Identity of Disk Encryption Set used for Managed Disk Encryption. Only returned in Hybrid ComputeMode workspace."
   returns:
     description: "the managedDiskIdentity value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.ManagedIdentityConfiguration?alt=com.azure.resourcemanager.databricks.models.ManagedIdentityConfiguration&text=ManagedIdentityConfiguration\" data-throw-if-not-resolved=\"False\" />"
@@ -122,7 +194,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract String managedResourceGroupId()"
-  desc: "Gets the managedResourceGroupId property: The managed resource group Id."
+  desc: "Gets the managedResourceGroupId property: The managed resource group Id. Required in Hybrid ComputeMode workspace. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the managedResourceGroupId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -158,7 +230,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract List<PrivateEndpointConnection> privateEndpointConnections()"
-  desc: "Gets the privateEndpointConnections property: Private endpoint connections created on the workspace."
+  desc: "Gets the privateEndpointConnections property: Private endpoint connections created on the workspace. Supported in both Serverless and Hybrid ComputeMode workspace."
   returns:
     description: "the privateEndpointConnections value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.databricks.models.PrivateEndpointConnection?alt=com.azure.resourcemanager.databricks.models.PrivateEndpointConnection&text=PrivateEndpointConnection\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -182,7 +254,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract PublicNetworkAccess publicNetworkAccess()"
-  desc: "Gets the publicNetworkAccess property: The network access type for accessing workspace. Set value to disabled to access workspace only via private link."
+  desc: "Gets the publicNetworkAccess property: The network access type for accessing workspace. Set value to disabled to access workspace only via private link. Used to configure front-end only private link for Serverless ComputeMode workspace."
   returns:
     description: "the publicNetworkAccess value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.PublicNetworkAccess?alt=com.azure.resourcemanager.databricks.models.PublicNetworkAccess&text=PublicNetworkAccess\" data-throw-if-not-resolved=\"False\" />"
@@ -246,7 +318,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract RequiredNsgRules requiredNsgRules()"
-  desc: "Gets the requiredNsgRules property: Gets or sets a value indicating whether data plane (clusters) to control plane communication happen over private endpoint. Supported values are 'AllRules' and 'NoAzureDatabricksRules'. 'NoAzureServiceRules' value is for internal use only."
+  desc: "Gets the requiredNsgRules property: Gets or sets a value indicating whether data plane (clusters) to control plane communication happen over private endpoint. Supported values are 'AllRules' and 'NoAzureDatabricksRules'. 'NoAzureServiceRules' value is for internal use only. Not allowed in Serverless ComputeMode workspace."
   returns:
     description: "the requiredNsgRules value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.RequiredNsgRules?alt=com.azure.resourcemanager.databricks.models.RequiredNsgRules&text=RequiredNsgRules\" data-throw-if-not-resolved=\"False\" />"
@@ -282,7 +354,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract ManagedIdentityConfiguration storageAccountIdentity()"
-  desc: "Gets the storageAccountIdentity property: The details of Managed Identity of Storage Account."
+  desc: "Gets the storageAccountIdentity property: The details of Managed Identity of Storage Account. Only returned in Hybrid ComputeMode workspace."
   returns:
     description: "the storageAccountIdentity value."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.ManagedIdentityConfiguration?alt=com.azure.resourcemanager.databricks.models.ManagedIdentityConfiguration&text=ManagedIdentityConfiguration\" data-throw-if-not-resolved=\"False\" />"
@@ -290,11 +362,11 @@ methods:
   fullName: "com.azure.resourcemanager.databricks.models.Workspace.systemData()"
   name: "systemData()"
   nameWithType: "Workspace.systemData()"
-  summary: "Gets the system<wbr>Data property: The system metadata relating to this resource."
+  summary: "Gets the system<wbr>Data property: Azure Resource Manager metadata containing created<wbr>By and modified<wbr>By information."
   modifiers:
   - "abstract"
   syntax: "public abstract SystemData systemData()"
-  desc: "Gets the systemData property: The system metadata relating to this resource."
+  desc: "Gets the systemData property: Azure Resource Manager metadata containing createdBy and modifiedBy information."
   returns:
     description: "the systemData value."
     type: "<xref href=\"com.azure.core.management.SystemData?alt=com.azure.core.management.SystemData&text=SystemData\" data-throw-if-not-resolved=\"False\" />"
@@ -386,4 +458,4 @@ type: "interface"
 desc: "An immutable client-side representation of Workspace."
 metadata: {}
 package: "com.azure.resourcemanager.databricks.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

@@ -139,4 +139,4 @@ type: "class"
 desc: "A resource that supports private link capabilities."
 metadata: {}
 package: "com.azure.resourcemanager.relay.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-relay:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-relay:1.2.0-alpha.20261222.1

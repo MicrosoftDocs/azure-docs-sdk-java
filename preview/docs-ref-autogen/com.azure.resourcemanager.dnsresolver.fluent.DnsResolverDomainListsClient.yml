@@ -26,7 +26,7 @@ methods:
   syntax: "public abstract SyncPoller<PollResult<DnsResolverDomainListInner>,DnsResolverDomainListInner> beginBulk(String resourceGroupName, String dnsResolverDomainListName, DnsResolverDomainListBulk parameters)"
   desc: "Uploads or downloads the list of domains for a DNS Resolver Domain List from a storage link."
   returns:
-    description: "the <xref uid=\"com.azure.core.util.polling.SyncPoller\" data-throw-if-not-resolved=\"false\" data-raw-source=\"SyncPoller\"></xref> for polling of long-running operation."
+    description: "the <xref uid=\"com.azure.core.util.polling.SyncPoller\" data-throw-if-not-resolved=\"false\" data-raw-source=\"SyncPoller\"></xref> for polling of describes a DNS resolver domain list."
     type: "<xref href=\"com.azure.core.util.polling.SyncPoller?alt=com.azure.core.util.polling.SyncPoller&text=SyncPoller\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.core.management.polling.PollResult?alt=com.azure.core.management.polling.PollResult&text=PollResult\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.dnsresolver.fluent.models.DnsResolverDomainListInner?alt=com.azure.resourcemanager.dnsresolver.fluent.models.DnsResolverDomainListInner&text=DnsResolverDomainListInner\" data-throw-if-not-resolved=\"False\" />&gt;,<xref href=\"com.azure.resourcemanager.dnsresolver.fluent.models.DnsResolverDomainListInner?alt=com.azure.resourcemanager.dnsresolver.fluent.models.DnsResolverDomainListInner&text=DnsResolverDomainListInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.dnsresolver.fluent.DnsResolverDomainListsClient.beginBulk(java.lang.String,java.lang.String,com.azure.resourcemanager.dnsresolver.models.DnsResolverDomainListBulk,java.lang.String,java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.dnsresolver.fluent.DnsResolverDomainListsClient.beginBulk(String resourceGroupName, String dnsResolverDomainListName, DnsResolverDomainListBulk parameters, String ifMatch, String ifNoneMatch, Context context)"
@@ -57,7 +57,7 @@ methods:
   syntax: "public abstract SyncPoller<PollResult<DnsResolverDomainListInner>,DnsResolverDomainListInner> beginBulk(String resourceGroupName, String dnsResolverDomainListName, DnsResolverDomainListBulk parameters, String ifMatch, String ifNoneMatch, Context context)"
   desc: "Uploads or downloads the list of domains for a DNS Resolver Domain List from a storage link."
   returns:
-    description: "the <xref uid=\"com.azure.core.util.polling.SyncPoller\" data-throw-if-not-resolved=\"false\" data-raw-source=\"SyncPoller\"></xref> for polling of long-running operation."
+    description: "the <xref uid=\"com.azure.core.util.polling.SyncPoller\" data-throw-if-not-resolved=\"false\" data-raw-source=\"SyncPoller\"></xref> for polling of describes a DNS resolver domain list."
     type: "<xref href=\"com.azure.core.util.polling.SyncPoller?alt=com.azure.core.util.polling.SyncPoller&text=SyncPoller\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.core.management.polling.PollResult?alt=com.azure.core.management.polling.PollResult&text=PollResult\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.dnsresolver.fluent.models.DnsResolverDomainListInner?alt=com.azure.resourcemanager.dnsresolver.fluent.models.DnsResolverDomainListInner&text=DnsResolverDomainListInner\" data-throw-if-not-resolved=\"False\" />&gt;,<xref href=\"com.azure.resourcemanager.dnsresolver.fluent.models.DnsResolverDomainListInner?alt=com.azure.resourcemanager.dnsresolver.fluent.models.DnsResolverDomainListInner&text=DnsResolverDomainListInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.dnsresolver.fluent.DnsResolverDomainListsClient.beginCreateOrUpdate(java.lang.String,java.lang.String,com.azure.resourcemanager.dnsresolver.fluent.models.DnsResolverDomainListInner)"
   fullName: "com.azure.resourcemanager.dnsresolver.fluent.DnsResolverDomainListsClient.beginCreateOrUpdate(String resourceGroupName, String dnsResolverDomainListName, DnsResolverDomainListInner parameters)"
@@ -226,7 +226,7 @@ methods:
   syntax: "public abstract DnsResolverDomainListInner bulk(String resourceGroupName, String dnsResolverDomainListName, DnsResolverDomainListBulk parameters)"
   desc: "Uploads or downloads the list of domains for a DNS Resolver Domain List from a storage link."
   returns:
-    description: "the response."
+    description: "describes a DNS resolver domain list."
     type: "<xref href=\"com.azure.resourcemanager.dnsresolver.fluent.models.DnsResolverDomainListInner?alt=com.azure.resourcemanager.dnsresolver.fluent.models.DnsResolverDomainListInner&text=DnsResolverDomainListInner\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.dnsresolver.fluent.DnsResolverDomainListsClient.bulk(java.lang.String,java.lang.String,com.azure.resourcemanager.dnsresolver.models.DnsResolverDomainListBulk,java.lang.String,java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.dnsresolver.fluent.DnsResolverDomainListsClient.bulk(String resourceGroupName, String dnsResolverDomainListName, DnsResolverDomainListBulk parameters, String ifMatch, String ifNoneMatch, Context context)"
@@ -257,7 +257,7 @@ methods:
   syntax: "public abstract DnsResolverDomainListInner bulk(String resourceGroupName, String dnsResolverDomainListName, DnsResolverDomainListBulk parameters, String ifMatch, String ifNoneMatch, Context context)"
   desc: "Uploads or downloads the list of domains for a DNS Resolver Domain List from a storage link."
   returns:
-    description: "the response."
+    description: "describes a DNS resolver domain list."
     type: "<xref href=\"com.azure.resourcemanager.dnsresolver.fluent.models.DnsResolverDomainListInner?alt=com.azure.resourcemanager.dnsresolver.fluent.models.DnsResolverDomainListInner&text=DnsResolverDomainListInner\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.dnsresolver.fluent.DnsResolverDomainListsClient.createOrUpdate(java.lang.String,java.lang.String,com.azure.resourcemanager.dnsresolver.fluent.models.DnsResolverDomainListInner)"
   fullName: "com.azure.resourcemanager.dnsresolver.fluent.DnsResolverDomainListsClient.createOrUpdate(String resourceGroupName, String dnsResolverDomainListName, DnsResolverDomainListInner parameters)"
@@ -514,4 +514,4 @@ type: "interface"
 desc: "An instance of this class provides access to all the operations defined in DnsResolverDomainListsClient."
 metadata: {}
 package: "com.azure.resourcemanager.dnsresolver.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-dnsresolver:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-dnsresolver:1.2.0-alpha.20261222.1

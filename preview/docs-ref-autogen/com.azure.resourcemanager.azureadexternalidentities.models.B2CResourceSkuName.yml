@@ -1,0 +1,104 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName"
+fullName: "com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName"
+name: "B2CResourceSkuName"
+nameWithType: "B2CResourceSkuName"
+summary: "Defines values for B2CResource<wbr>Sku<wbr>Name."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"com.azure.core.util.ExpandableStringEnum?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "<xref href=\"com.azure.core.util.ExpandableStringEnum?alt=com.azure.core.util.ExpandableStringEnum&text=ExpandableStringEnum\" data-throw-if-not-resolved=\"False\" />"
+  methodsRef:
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>fromString(java.lang.String,java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>fromString&text=<T>fromString\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>values(java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>values&text=<T>values\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.equals(java.lang.Object)?alt=com.azure.core.util.ExpandableStringEnum.equals&text=equals\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.getValue()?alt=com.azure.core.util.ExpandableStringEnum.getValue&text=getValue\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.hashCode()?alt=com.azure.core.util.ExpandableStringEnum.hashCode&text=hashCode\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.toString()?alt=com.azure.core.util.ExpandableStringEnum.toString&text=toString\" data-throw-if-not-resolved=\"False\" />"
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **B2CResourceSkuName**</br> extends <xref href=\"com.azure.core.util.ExpandableStringEnum?alt=com.azure.core.util.ExpandableStringEnum&text=ExpandableStringEnum\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName&text=B2CResourceSkuName\" data-throw-if-not-resolved=\"False\" />&gt;"
+constructors:
+- uid: "com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName.B2CResourceSkuName()"
+  fullName: "com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName.B2CResourceSkuName()"
+  name: "B2CResourceSkuName()"
+  nameWithType: "B2CResourceSkuName.B2CResourceSkuName()"
+  syntax: "public B2CResourceSkuName()"
+fields:
+- uid: "com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName.PREMIUM_P1"
+  fullName: "com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName.PREMIUM_P1"
+  name: "PREMIUM_P1"
+  nameWithType: "B2CResourceSkuName.PREMIUM_P1"
+  summary: "Static value PremiumP1 for B2CResource<wbr>Sku<wbr>Name."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName&text=B2CResourceSkuName\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final B2CResourceSkuName PREMIUM_P1"
+  desc: "Static value PremiumP1 for B2CResourceSkuName."
+- uid: "com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName.PREMIUM_P2"
+  fullName: "com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName.PREMIUM_P2"
+  name: "PREMIUM_P2"
+  nameWithType: "B2CResourceSkuName.PREMIUM_P2"
+  summary: "Static value PremiumP2 for B2CResource<wbr>Sku<wbr>Name."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName&text=B2CResourceSkuName\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final B2CResourceSkuName PREMIUM_P2"
+  desc: "Static value PremiumP2 for B2CResourceSkuName."
+- uid: "com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName.STANDARD"
+  fullName: "com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName.STANDARD"
+  name: "STANDARD"
+  nameWithType: "B2CResourceSkuName.STANDARD"
+  summary: "Static value Standard for B2CResource<wbr>Sku<wbr>Name."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName&text=B2CResourceSkuName\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final B2CResourceSkuName STANDARD"
+  desc: "Static value Standard for B2CResourceSkuName."
+methods:
+- uid: "com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName.fromString(java.lang.String)"
+  fullName: "com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName.fromString(String name)"
+  name: "fromString(String name)"
+  nameWithType: "B2CResourceSkuName.fromString(String name)"
+  summary: "Creates or finds a B2CResource<wbr>Sku<wbr>Name from its string representation."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "a name to look for."
+    name: "name"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public static B2CResourceSkuName fromString(String name)"
+  desc: "Creates or finds a B2CResourceSkuName from its string representation."
+  returns:
+    description: "the corresponding B2CResourceSkuName."
+    type: "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName&text=B2CResourceSkuName\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName.values()"
+  fullName: "com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName.values()"
+  name: "values()"
+  nameWithType: "B2CResourceSkuName.values()"
+  modifiers:
+  - "static"
+  syntax: "public static Collection<B2CResourceSkuName> values()"
+  returns:
+    description: "known B2CResourceSkuName values."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html\">Collection</a>&lt;<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CResourceSkuName&text=B2CResourceSkuName\" data-throw-if-not-resolved=\"False\" />&gt;"
+type: "class"
+desc: "Defines values for B2CResourceSkuName."
+metadata: {}
+package: "com.azure.resourcemanager.azureadexternalidentities.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-azureadexternalidentities:1.0.0-alpha.20261222.1

@@ -17,7 +17,7 @@ interfaces:
 - "com.azure.resourcemanager.frontdoor.fluent.PreconfiguredEndpointsClient"
 - "com.azure.resourcemanager.frontdoor.fluent.ReportsClient"
 - "com.azure.resourcemanager.frontdoor.fluent.RulesEnginesClient"
-desc: "Package containing the service clients for FrontDoorManagementClient. FrontDoor Client."
+desc: "Package containing the service clients for FrontDoorManagementClient. APIs to manage web application firewall rules."
 metadata: {}
 package: "com.azure.resourcemanager.frontdoor.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.3.0-alpha.20261223.1

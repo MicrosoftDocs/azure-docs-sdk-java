@@ -1,0 +1,17 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.Definition"
+fullName: "com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.Definition"
+name: "GuestUsagesResource.Definition"
+nameWithType: "GuestUsagesResource.Definition"
+summary: "The entirety of the Guest<wbr>Usages<wbr>Resource definition."
+syntax: "public static interface **GuestUsagesResource.Definition**</br> extends <xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.Blank?alt=com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.Blank&text=Blank\" data-throw-if-not-resolved=\"False\" />, <xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithLocation?alt=com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithLocation&text=WithLocation\" data-throw-if-not-resolved=\"False\" />, <xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithResourceGroup?alt=com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithResourceGroup&text=WithResourceGroup\" data-throw-if-not-resolved=\"False\" />, <xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The entirety of the GuestUsagesResource definition."
+implements:
+- "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.Blank?alt=com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.Blank&text=Blank\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithLocation?alt=com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithLocation&text=WithLocation\" data-throw-if-not-resolved=\"False\" />"
+- "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithResourceGroup?alt=com.azure.resourcemanager.azureadexternalidentities.models.GuestUsagesResource.DefinitionStages.WithResourceGroup&text=WithResourceGroup\" data-throw-if-not-resolved=\"False\" />"
+metadata: {}
+package: "com.azure.resourcemanager.azureadexternalidentities.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-azureadexternalidentities:1.0.0-alpha.20261222.1

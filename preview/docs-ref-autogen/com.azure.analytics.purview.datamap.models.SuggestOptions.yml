@@ -139,4 +139,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.analytics.purview.datamap.models.SuggestOptions?alt=com.azure.analytics.purview.datamap.models.SuggestOptions&text=SuggestOptions\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.analytics.purview.datamap.models"
-artifact: com.azure:azure-analytics-purview-datamap:1.0.0-beta.2
+artifact: com.azure:azure-analytics-purview-datamap:1.0.0-alpha.20261223.1

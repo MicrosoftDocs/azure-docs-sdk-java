@@ -132,16 +132,6 @@ methods:
   returns:
     description: "Resource collection API of SignalRPrivateLinkResources."
     type: "<xref href=\"com.azure.resourcemanager.signalr.models.SignalRPrivateLinkResources?alt=com.azure.resourcemanager.signalr.models.SignalRPrivateLinkResources&text=SignalRPrivateLinkResources\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.signalr.SignalRManager.signalRReplicas()"
-  fullName: "com.azure.resourcemanager.signalr.SignalRManager.signalRReplicas()"
-  name: "signalRReplicas()"
-  nameWithType: "SignalRManager.signalRReplicas()"
-  summary: "Gets the resource collection API of Signal<wbr>RReplicas."
-  syntax: "public SignalRReplicas signalRReplicas()"
-  desc: "Gets the resource collection API of SignalRReplicas. It manages Replica."
-  returns:
-    description: "Resource collection API of SignalRReplicas."
-    type: "<xref href=\"com.azure.resourcemanager.signalr.models.SignalRReplicas?alt=com.azure.resourcemanager.signalr.models.SignalRReplicas&text=SignalRReplicas\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.signalr.SignalRManager.signalRs()"
   fullName: "com.azure.resourcemanager.signalr.SignalRManager.signalRs()"
   name: "signalRs()"
@@ -176,4 +166,4 @@ type: "class"
 desc: "Entry point to SignalRManager. REST API for Azure SignalR Service."
 metadata: {}
 package: "com.azure.resourcemanager.signalr"
-artifact: com.azure.resourcemanager:azure-resourcemanager-signalr:1.0.0-beta.9
+artifact: com.azure.resourcemanager:azure-resourcemanager-signalr:1.1.0-alpha.20261222.1

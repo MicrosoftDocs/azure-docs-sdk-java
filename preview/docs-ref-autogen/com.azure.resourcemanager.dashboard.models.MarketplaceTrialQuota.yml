@@ -93,17 +93,10 @@ methods:
   returns:
     description: "the trialStartAt value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/time/OffsetDateTime.html\">OffsetDateTime</a>"
-- uid: "com.azure.resourcemanager.dashboard.models.MarketplaceTrialQuota.validate()"
-  fullName: "com.azure.resourcemanager.dashboard.models.MarketplaceTrialQuota.validate()"
-  name: "validate()"
-  nameWithType: "MarketplaceTrialQuota.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 type: "class"
 desc: "The allocation details of the per subscription free trial slot of the subscription."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.dashboard.models.MarketplaceTrialQuota?alt=com.azure.resourcemanager.dashboard.models.MarketplaceTrialQuota&text=MarketplaceTrialQuota\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.dashboard.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-dashboard:1.2.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-dashboard:1.3.0-alpha.20261222.1

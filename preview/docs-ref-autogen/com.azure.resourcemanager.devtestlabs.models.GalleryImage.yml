@@ -150,6 +150,18 @@ methods:
   returns:
     description: "the planId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.devtestlabs.models.GalleryImage.systemData()"
+  fullName: "com.azure.resourcemanager.devtestlabs.models.GalleryImage.systemData()"
+  name: "systemData()"
+  nameWithType: "GalleryImage.systemData()"
+  summary: "Gets the system<wbr>Data property: Azure Resource Manager metadata containing created<wbr>By and modified<wbr>By information."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract SystemData systemData()"
+  desc: "Gets the systemData property: Azure Resource Manager metadata containing createdBy and modifiedBy information."
+  returns:
+    description: "the systemData value."
+    type: "<xref href=\"com.azure.core.management.SystemData?alt=com.azure.core.management.SystemData&text=SystemData\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.devtestlabs.models.GalleryImage.tags()"
   fullName: "com.azure.resourcemanager.devtestlabs.models.GalleryImage.tags()"
   name: "tags()"
@@ -178,4 +190,4 @@ type: "interface"
 desc: "An immutable client-side representation of GalleryImage."
 metadata: {}
 package: "com.azure.resourcemanager.devtestlabs.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-devtestlabs:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-devtestlabs:1.3.0-alpha.20261222.1

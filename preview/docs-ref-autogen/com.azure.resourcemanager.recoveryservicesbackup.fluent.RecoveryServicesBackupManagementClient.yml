@@ -222,6 +222,18 @@ methods:
   returns:
     description: "the BmsPrepareDataMoveOperationResultsClient object."
     type: "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.fluent.BmsPrepareDataMoveOperationResultsClient?alt=com.azure.resourcemanager.recoveryservicesbackup.fluent.BmsPrepareDataMoveOperationResultsClient&text=BmsPrepareDataMoveOperationResultsClient\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.recoveryservicesbackup.fluent.RecoveryServicesBackupManagementClient.getConfigureSourceScans()"
+  fullName: "com.azure.resourcemanager.recoveryservicesbackup.fluent.RecoveryServicesBackupManagementClient.getConfigureSourceScans()"
+  name: "getConfigureSourceScans()"
+  nameWithType: "RecoveryServicesBackupManagementClient.getConfigureSourceScans()"
+  summary: "Gets the Configure<wbr>Source<wbr>Scans<wbr>Client object to access its operations."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract ConfigureSourceScansClient getConfigureSourceScans()"
+  desc: "Gets the ConfigureSourceScansClient object to access its operations."
+  returns:
+    description: "the ConfigureSourceScansClient object."
+    type: "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.fluent.ConfigureSourceScansClient?alt=com.azure.resourcemanager.recoveryservicesbackup.fluent.ConfigureSourceScansClient&text=ConfigureSourceScansClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.recoveryservicesbackup.fluent.RecoveryServicesBackupManagementClient.getDefaultPollInterval()"
   fullName: "com.azure.resourcemanager.recoveryservicesbackup.fluent.RecoveryServicesBackupManagementClient.getDefaultPollInterval()"
   name: "getDefaultPollInterval()"
@@ -498,6 +510,18 @@ methods:
   returns:
     description: "the ProtectionContainerRefreshOperationResultsClient object."
     type: "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.fluent.ProtectionContainerRefreshOperationResultsClient?alt=com.azure.resourcemanager.recoveryservicesbackup.fluent.ProtectionContainerRefreshOperationResultsClient&text=ProtectionContainerRefreshOperationResultsClient\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.recoveryservicesbackup.fluent.RecoveryServicesBackupManagementClient.getProtectionContainerRefreshOperationStatuses()"
+  fullName: "com.azure.resourcemanager.recoveryservicesbackup.fluent.RecoveryServicesBackupManagementClient.getProtectionContainerRefreshOperationStatuses()"
+  name: "getProtectionContainerRefreshOperationStatuses()"
+  nameWithType: "RecoveryServicesBackupManagementClient.getProtectionContainerRefreshOperationStatuses()"
+  summary: "Gets the Protection<wbr>Container<wbr>Refresh<wbr>Operation<wbr>Statuses<wbr>Client object to access its operations."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract ProtectionContainerRefreshOperationStatusesClient getProtectionContainerRefreshOperationStatuses()"
+  desc: "Gets the ProtectionContainerRefreshOperationStatusesClient object to access its operations."
+  returns:
+    description: "the ProtectionContainerRefreshOperationStatusesClient object."
+    type: "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.fluent.ProtectionContainerRefreshOperationStatusesClient?alt=com.azure.resourcemanager.recoveryservicesbackup.fluent.ProtectionContainerRefreshOperationStatusesClient&text=ProtectionContainerRefreshOperationStatusesClient\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.recoveryservicesbackup.fluent.RecoveryServicesBackupManagementClient.getProtectionContainers()"
   fullName: "com.azure.resourcemanager.recoveryservicesbackup.fluent.RecoveryServicesBackupManagementClient.getProtectionContainers()"
   name: "getProtectionContainers()"
@@ -694,4 +718,4 @@ type: "interface"
 desc: "The interface for RecoveryServicesBackupManagementClient class."
 metadata: {}
 package: "com.azure.resourcemanager.recoveryservicesbackup.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-recoveryservicesbackup:1.7.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-recoveryservicesbackup:1.10.0-alpha.20261222.1

@@ -14,11 +14,11 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The time zone ID (e.g. Pacific Standard time)."
+  - description: "The time zone ID (e.g. China Standard Time, Greenland Standard Time, Pacific Standard\n time, etc.). The possible values for this property can be found in `IReadOnlyCollection&lt;string&gt;\n TimeZoneConverter.TZConvert.KnownWindowsTimeZoneIds`\n (https://github.com/mattjohnsonpint/TimeZoneConverter/blob/main/README.md)."
     name: "timeZoneId"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract Schedule.DefinitionStages.WithCreate withTimeZoneId(String timeZoneId)"
-  desc: "Specifies the timeZoneId property: The time zone ID (e.g. Pacific Standard time).."
+  desc: "Specifies the timeZoneId property: The time zone ID (e.g. China Standard Time, Greenland Standard Time, Pacific Standard time, etc.). The possible values for this property can be found in \\`IReadOnlyCollection<string> TimeZoneConverter.TZConvert.KnownWindowsTimeZoneIds\\` (https://github.com/mattjohnsonpint/TimeZoneConverter/blob/main/README.md)."
   returns:
     description: "the next definition stage."
     type: "<xref href=\"com.azure.resourcemanager.devtestlabs.models.Schedule.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.devtestlabs.models.Schedule.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
@@ -26,4 +26,4 @@ type: "interface"
 desc: "The stage of the Schedule definition allowing to specify timeZoneId."
 metadata: {}
 package: "com.azure.resourcemanager.devtestlabs.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-devtestlabs:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-devtestlabs:1.3.0-alpha.20261222.1

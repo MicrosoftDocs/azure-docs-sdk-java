@@ -107,4 +107,4 @@ type: "class"
 desc: "Initial values for an education qualification rule. Per-domain entries (\\`domainNames\\` + \\`tenantId\\`) are used to populate the rule when the assessment is created."
 metadata: {}
 package: "com.azure.resourcemanager.billing.trust.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-alpha.20261222.1

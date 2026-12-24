@@ -141,4 +141,4 @@ type: "class"
 desc: "Capture logs and metrics of Azure resources based on ARM tags."
 metadata: {}
 package: "com.azure.resourcemanager.elastic.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-elastic:1.3.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-elastic:1.3.0-alpha.20261223.1

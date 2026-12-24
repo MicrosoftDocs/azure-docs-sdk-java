@@ -76,21 +76,21 @@ methods:
   name: "getFontStyle()"
   nameWithType: "DocumentStyle.getFontStyle()"
   summary: "Get the font<wbr>Style property: Font style."
-  syntax: "public FontStyle getFontStyle()"
+  syntax: "public DocumentFontStyle getFontStyle()"
   desc: "Get the fontStyle property: Font style."
   returns:
     description: "the fontStyle value."
-    type: "<xref href=\"com.azure.ai.documentintelligence.models.FontStyle?alt=com.azure.ai.documentintelligence.models.FontStyle&text=FontStyle\" data-throw-if-not-resolved=\"False\" />"
+    type: "<xref href=\"com.azure.ai.documentintelligence.models.DocumentFontStyle?alt=com.azure.ai.documentintelligence.models.DocumentFontStyle&text=DocumentFontStyle\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.documentintelligence.models.DocumentStyle.getFontWeight()"
   fullName: "com.azure.ai.documentintelligence.models.DocumentStyle.getFontWeight()"
   name: "getFontWeight()"
   nameWithType: "DocumentStyle.getFontWeight()"
   summary: "Get the font<wbr>Weight property: Font weight."
-  syntax: "public FontWeight getFontWeight()"
+  syntax: "public DocumentFontWeight getFontWeight()"
   desc: "Get the fontWeight property: Font weight."
   returns:
     description: "the fontWeight value."
-    type: "<xref href=\"com.azure.ai.documentintelligence.models.FontWeight?alt=com.azure.ai.documentintelligence.models.FontWeight&text=FontWeight\" data-throw-if-not-resolved=\"False\" />"
+    type: "<xref href=\"com.azure.ai.documentintelligence.models.DocumentFontWeight?alt=com.azure.ai.documentintelligence.models.DocumentFontWeight&text=DocumentFontWeight\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.ai.documentintelligence.models.DocumentStyle.getSimilarFontFamily()"
   fullName: "com.azure.ai.documentintelligence.models.DocumentStyle.getSimilarFontFamily()"
   name: "getSimilarFontFamily()"
@@ -139,4 +139,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.documentintelligence.models.DocumentStyle?alt=com.azure.ai.documentintelligence.models.DocumentStyle&text=DocumentStyle\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.ai.documentintelligence.models"
-artifact: com.azure:azure-ai-documentintelligence:1.0.0-beta.4
+artifact: com.azure:azure-ai-documentintelligence:1.2.0-alpha.20261222.1

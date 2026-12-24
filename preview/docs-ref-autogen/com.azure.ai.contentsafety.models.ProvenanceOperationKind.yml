@@ -83,4 +83,4 @@ type: "class"
 desc: "Kind of asynchronous Content Provenance Detection operation."
 metadata: {}
 package: "com.azure.ai.contentsafety.models"
-artifact: com.azure:azure-ai-contentsafety:1.1.0-beta.1
+artifact: com.azure:azure-ai-contentsafety:1.2.0-alpha.20261222.1

@@ -19,11 +19,9 @@ inheritedClassMethods:
   - "<xref href=\"com.azure.resourcemanager.streamanalytics.models.InputProperties.toJson(com.azure.json.JsonWriter)?alt=com.azure.resourcemanager.streamanalytics.models.InputProperties.toJson&text=toJson\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.streamanalytics.models.InputProperties.type()?alt=com.azure.resourcemanager.streamanalytics.models.InputProperties.type&text=type\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.streamanalytics.models.InputProperties.validate()?alt=com.azure.resourcemanager.streamanalytics.models.InputProperties.validate&text=validate\" data-throw-if-not-resolved=\"False\" />"
-  - "<xref href=\"com.azure.resourcemanager.streamanalytics.models.InputProperties.watermarkSettings()?alt=com.azure.resourcemanager.streamanalytics.models.InputProperties.watermarkSettings&text=watermarkSettings\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.streamanalytics.models.InputProperties.withCompression(com.azure.resourcemanager.streamanalytics.models.Compression)?alt=com.azure.resourcemanager.streamanalytics.models.InputProperties.withCompression&text=withCompression\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.streamanalytics.models.InputProperties.withPartitionKey(java.lang.String)?alt=com.azure.resourcemanager.streamanalytics.models.InputProperties.withPartitionKey&text=withPartitionKey\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.streamanalytics.models.InputProperties.withSerialization(com.azure.resourcemanager.streamanalytics.models.Serialization)?alt=com.azure.resourcemanager.streamanalytics.models.InputProperties.withSerialization&text=withSerialization\" data-throw-if-not-resolved=\"False\" />"
-  - "<xref href=\"com.azure.resourcemanager.streamanalytics.models.InputProperties.withWatermarkSettings(com.azure.resourcemanager.streamanalytics.models.InputWatermarkProperties)?alt=com.azure.resourcemanager.streamanalytics.models.InputProperties.withWatermarkSettings&text=withWatermarkSettings\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
   methodsRef:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
@@ -57,28 +55,6 @@ methods:
   returns:
     description: "the datasource value."
     type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.StreamInputDataSource?alt=com.azure.resourcemanager.streamanalytics.models.StreamInputDataSource&text=StreamInputDataSource\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.streamanalytics.models.StreamInputProperties.diagnostics()"
-  fullName: "com.azure.resourcemanager.streamanalytics.models.StreamInputProperties.diagnostics()"
-  name: "diagnostics()"
-  nameWithType: "StreamInputProperties.diagnostics()"
-  summary: "Get the diagnostics property: Describes conditions applicable to the Input, Output, or the job overall, that warrant customer attention."
-  overridden: "com.azure.resourcemanager.streamanalytics.models.InputProperties.diagnostics()"
-  syntax: "public Diagnostics diagnostics()"
-  desc: "Get the diagnostics property: Describes conditions applicable to the Input, Output, or the job overall, that warrant customer attention."
-  returns:
-    description: "the diagnostics value."
-    type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.Diagnostics?alt=com.azure.resourcemanager.streamanalytics.models.Diagnostics&text=Diagnostics\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.streamanalytics.models.StreamInputProperties.etag()"
-  fullName: "com.azure.resourcemanager.streamanalytics.models.StreamInputProperties.etag()"
-  name: "etag()"
-  nameWithType: "StreamInputProperties.etag()"
-  summary: "Get the etag property: The current entity tag for the input."
-  overridden: "com.azure.resourcemanager.streamanalytics.models.InputProperties.etag()"
-  syntax: "public String etag()"
-  desc: "Get the etag property: The current entity tag for the input. This is an opaque string. You can use it to detect whether the resource has changed between requests. You can also use it in the If-Match or If-None-Match headers for write operations for optimistic concurrency."
-  returns:
-    description: "the etag value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.streamanalytics.models.StreamInputProperties.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.streamanalytics.models.StreamInputProperties.fromJson(JsonReader jsonReader)"
   name: "fromJson(JsonReader jsonReader)"
@@ -183,21 +159,8 @@ methods:
   desc: "Set the serialization property: Describes how data from an input is serialized or how data is serialized when written to an output. Required on PUT (CreateOrReplace) requests."
   returns:
     type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.StreamInputProperties?alt=com.azure.resourcemanager.streamanalytics.models.StreamInputProperties&text=StreamInputProperties\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.streamanalytics.models.StreamInputProperties.withWatermarkSettings(com.azure.resourcemanager.streamanalytics.models.InputWatermarkProperties)"
-  fullName: "com.azure.resourcemanager.streamanalytics.models.StreamInputProperties.withWatermarkSettings(InputWatermarkProperties watermarkSettings)"
-  name: "withWatermarkSettings(InputWatermarkProperties watermarkSettings)"
-  nameWithType: "StreamInputProperties.withWatermarkSettings(InputWatermarkProperties watermarkSettings)"
-  summary: "Set the watermark<wbr>Settings property: Settings which determine whether to read watermark events."
-  overridden: "com.azure.resourcemanager.streamanalytics.models.InputProperties.withWatermarkSettings(com.azure.resourcemanager.streamanalytics.models.InputWatermarkProperties)"
-  parameters:
-  - name: "watermarkSettings"
-    type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.InputWatermarkProperties?alt=com.azure.resourcemanager.streamanalytics.models.InputWatermarkProperties&text=InputWatermarkProperties\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public StreamInputProperties withWatermarkSettings(InputWatermarkProperties watermarkSettings)"
-  desc: "Set the watermarkSettings property: Settings which determine whether to read watermark events."
-  returns:
-    type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.StreamInputProperties?alt=com.azure.resourcemanager.streamanalytics.models.StreamInputProperties&text=StreamInputProperties\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "The properties that are associated with an input containing stream data."
 metadata: {}
 package: "com.azure.resourcemanager.streamanalytics.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.1.0-alpha.20261223.1

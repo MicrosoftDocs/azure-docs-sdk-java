@@ -131,4 +131,4 @@ type: "class"
 desc: "An enumeration of possible authentication types when connecting."
 metadata: {}
 package: "com.azure.resourcemanager.datamigration.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datamigration:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-datamigration:1.3.0-alpha.20261222.1

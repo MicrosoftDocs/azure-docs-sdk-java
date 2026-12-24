@@ -35,14 +35,14 @@ fields:
   fullName: "com.azure.resourcemanager.imagebuilder.models.VMBootOptimizationState.DISABLED"
   name: "DISABLED"
   nameWithType: "VMBootOptimizationState.DISABLED"
-  summary: "Enum value Disabled."
-  desc: "Enum value Disabled."
+  summary: "Disabled."
+  desc: "Disabled."
 - uid: "com.azure.resourcemanager.imagebuilder.models.VMBootOptimizationState.ENABLED"
   fullName: "com.azure.resourcemanager.imagebuilder.models.VMBootOptimizationState.ENABLED"
   name: "ENABLED"
   nameWithType: "VMBootOptimizationState.ENABLED"
-  summary: "Enum value Enabled."
-  desc: "Enum value Enabled."
+  summary: "Enabled."
+  desc: "Enabled."
 methods:
 - uid: "com.azure.resourcemanager.imagebuilder.models.VMBootOptimizationState.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.imagebuilder.models.VMBootOptimizationState.fromString(String value)"
@@ -92,4 +92,4 @@ methods:
 desc: "Enabling this field will improve VM boot time by optimizing the final customized image output."
 metadata: {}
 package: "com.azure.resourcemanager.imagebuilder.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-imagebuilder:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-imagebuilder:1.4.0-alpha.20261223.1

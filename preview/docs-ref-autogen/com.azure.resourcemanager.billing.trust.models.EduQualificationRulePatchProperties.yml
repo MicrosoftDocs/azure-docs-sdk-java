@@ -107,4 +107,4 @@ type: "class"
 desc: "Patch body for an eduQualification rule. Only \\`supplementalDocuments\\` is settable, and only when evaluationState == actionRequired."
 metadata: {}
 package: "com.azure.resourcemanager.billing.trust.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-alpha.20261222.1

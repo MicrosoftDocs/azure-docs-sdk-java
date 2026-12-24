@@ -55,17 +55,6 @@ methods:
   returns:
     description: "the binding value."
     type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.FunctionBinding?alt=com.azure.resourcemanager.streamanalytics.models.FunctionBinding&text=FunctionBinding\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.streamanalytics.models.ScalarFunctionProperties.etag()"
-  fullName: "com.azure.resourcemanager.streamanalytics.models.ScalarFunctionProperties.etag()"
-  name: "etag()"
-  nameWithType: "ScalarFunctionProperties.etag()"
-  summary: "Get the etag property: The current entity tag for the function."
-  overridden: "com.azure.resourcemanager.streamanalytics.models.FunctionProperties.etag()"
-  syntax: "public String etag()"
-  desc: "Get the etag property: The current entity tag for the function. This is an opaque string. You can use it to detect whether the resource has changed between requests. You can also use it in the If-Match or If-None-Match headers for write operations for optimistic concurrency."
-  returns:
-    description: "the etag value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.streamanalytics.models.ScalarFunctionProperties.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.streamanalytics.models.ScalarFunctionProperties.fromJson(JsonReader jsonReader)"
   name: "fromJson(JsonReader jsonReader)"
@@ -188,4 +177,4 @@ type: "class"
 desc: "The properties that are associated with a scalar function."
 metadata: {}
 package: "com.azure.resourcemanager.streamanalytics.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.1.0-alpha.20261223.1

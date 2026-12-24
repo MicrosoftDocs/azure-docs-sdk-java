@@ -20,14 +20,45 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **ServiceCosmosDbConfigurationInfo**"
+syntax: "public final class **ServiceCosmosDbConfigurationInfo**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo?alt=com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo&text=ServiceCosmosDbConfigurationInfo\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
 - uid: "com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo.ServiceCosmosDbConfigurationInfo()"
   fullName: "com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo.ServiceCosmosDbConfigurationInfo()"
   name: "ServiceCosmosDbConfigurationInfo()"
   nameWithType: "ServiceCosmosDbConfigurationInfo.ServiceCosmosDbConfigurationInfo()"
+  summary: "Creates an instance of Service<wbr>Cosmos<wbr>DbConfiguration<wbr>Info class."
   syntax: "public ServiceCosmosDbConfigurationInfo()"
+  desc: "Creates an instance of ServiceCosmosDbConfigurationInfo class."
 methods:
+- uid: "com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo.crossTenantCmkApplicationId()"
+  fullName: "com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo.crossTenantCmkApplicationId()"
+  name: "crossTenantCmkApplicationId()"
+  nameWithType: "ServiceCosmosDbConfigurationInfo.crossTenantCmkApplicationId()"
+  summary: "Get the cross<wbr>Tenant<wbr>Cmk<wbr>Application<wbr>Id property: The multi-tenant application id used to enable CMK access for services in a data sovereign region."
+  syntax: "public String crossTenantCmkApplicationId()"
+  desc: "Get the crossTenantCmkApplicationId property: The multi-tenant application id used to enable CMK access for services in a data sovereign region."
+  returns:
+    description: "the crossTenantCmkApplicationId value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "ServiceCosmosDbConfigurationInfo.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Service<wbr>Cosmos<wbr>DbConfiguration<wbr>Info from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static ServiceCosmosDbConfigurationInfo fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the ServiceCosmosDbConfigurationInfo."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of ServiceCosmosDbConfigurationInfo from the JsonReader."
+  returns:
+    description: "An instance of ServiceCosmosDbConfigurationInfo if the JsonReader was pointing to an instance of it, or\n null if it was pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo?alt=com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo&text=ServiceCosmosDbConfigurationInfo\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo.keyVaultKeyUri()"
   fullName: "com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo.keyVaultKeyUri()"
   name: "keyVaultKeyUri()"
@@ -48,6 +79,18 @@ methods:
   returns:
     description: "the offerThroughput value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
+- uid: "com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "ServiceCosmosDbConfigurationInfo.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo.validate()"
   fullName: "com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo.validate()"
   name: "validate()"
@@ -55,6 +98,20 @@ methods:
   summary: "Validates the instance."
   syntax: "public void validate()"
   desc: "Validates the instance."
+- uid: "com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo.withCrossTenantCmkApplicationId(java.lang.String)"
+  fullName: "com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo.withCrossTenantCmkApplicationId(String crossTenantCmkApplicationId)"
+  name: "withCrossTenantCmkApplicationId(String crossTenantCmkApplicationId)"
+  nameWithType: "ServiceCosmosDbConfigurationInfo.withCrossTenantCmkApplicationId(String crossTenantCmkApplicationId)"
+  summary: "Set the cross<wbr>Tenant<wbr>Cmk<wbr>Application<wbr>Id property: The multi-tenant application id used to enable CMK access for services in a data sovereign region."
+  parameters:
+  - description: "the crossTenantCmkApplicationId value to set."
+    name: "crossTenantCmkApplicationId"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public ServiceCosmosDbConfigurationInfo withCrossTenantCmkApplicationId(String crossTenantCmkApplicationId)"
+  desc: "Set the crossTenantCmkApplicationId property: The multi-tenant application id used to enable CMK access for services in a data sovereign region."
+  returns:
+    description: "the ServiceCosmosDbConfigurationInfo object itself."
+    type: "<xref href=\"com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo?alt=com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo&text=ServiceCosmosDbConfigurationInfo\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo.withKeyVaultKeyUri(java.lang.String)"
   fullName: "com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo.withKeyVaultKeyUri(String keyVaultKeyUri)"
   name: "withKeyVaultKeyUri(String keyVaultKeyUri)"
@@ -85,6 +142,8 @@ methods:
     type: "<xref href=\"com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo?alt=com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo&text=ServiceCosmosDbConfigurationInfo\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "The settings for the Cosmos DB database backing the service."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo?alt=com.azure.resourcemanager.healthcareapis.models.ServiceCosmosDbConfigurationInfo&text=ServiceCosmosDbConfigurationInfo\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.healthcareapis.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-healthcareapis:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-healthcareapis:1.3.0-alpha.20261222.1

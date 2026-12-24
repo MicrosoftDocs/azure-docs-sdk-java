@@ -32,10 +32,10 @@ constructors:
   fullName: "com.azure.maps.route.models.RouteDelayReason.RouteDelayReason()"
   name: "RouteDelayReason()"
   nameWithType: "RouteDelayReason.RouteDelayReason()"
-  summary: "Creates a new instance of Simple<wbr>Category value."
+  summary: "Creates a new instance of Route<wbr>Delay<wbr>Reason value."
   deprecatedTag: "Use the <xref uid=\"com.azure.maps.route.models.RouteDelayReason.fromString(java.lang.String)\" data-throw-if-not-resolved=\"false\" data-raw-source=\"#fromString(String)\"></xref> factory method."
   syntax: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Deprecated.html\">@Deprecated</a></br>public RouteDelayReason()"
-  desc: "Creates a new instance of SimpleCategory value."
+  desc: "Creates a new instance of RouteDelayReason value."
   hasDeprecatedTag: true
 fields:
 - uid: "com.azure.maps.route.models.RouteDelayReason.JAM"
@@ -91,7 +91,7 @@ methods:
   fullName: "com.azure.maps.route.models.RouteDelayReason.fromString(String name)"
   name: "fromString(String name)"
   nameWithType: "RouteDelayReason.fromString(String name)"
-  summary: "Creates or finds a Simple<wbr>Category from its string representation."
+  summary: "Creates or finds a Route<wbr>Delay<wbr>Reason from its string representation."
   modifiers:
   - "static"
   parameters:
@@ -99,24 +99,24 @@ methods:
     name: "name"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public static RouteDelayReason fromString(String name)"
-  desc: "Creates or finds a SimpleCategory from its string representation."
+  desc: "Creates or finds a RouteDelayReason from its string representation."
   returns:
-    description: "the corresponding SimpleCategory."
+    description: "the corresponding RouteDelayReason."
     type: "<xref href=\"com.azure.maps.route.models.RouteDelayReason?alt=com.azure.maps.route.models.RouteDelayReason&text=RouteDelayReason\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.maps.route.models.RouteDelayReason.values()"
   fullName: "com.azure.maps.route.models.RouteDelayReason.values()"
   name: "values()"
   nameWithType: "RouteDelayReason.values()"
-  summary: "Gets known Simple<wbr>Category values."
+  summary: "Gets known Route<wbr>Delay<wbr>Reason values."
   modifiers:
   - "static"
   syntax: "public static Collection<RouteDelayReason> values()"
-  desc: "Gets known SimpleCategory values."
+  desc: "Gets known RouteDelayReason values."
   returns:
-    description: "known SimpleCategory values."
+    description: "known RouteDelayReason values."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html\">Collection</a>&lt;<xref href=\"com.azure.maps.route.models.RouteDelayReason?alt=com.azure.maps.route.models.RouteDelayReason&text=RouteDelayReason\" data-throw-if-not-resolved=\"False\" />&gt;"
 type: "class"
 desc: "Type of the incident. Can currently be JAM, ROAD\\_WORK, ROAD\\_CLOSURE, or OTHER. See \"tec\" for detailed information."
 metadata: {}
 package: "com.azure.maps.route.models"
-artifact: com.azure:azure-maps-route:1.0.0-beta.3
+artifact: com.azure:azure-maps-route:1.0.0-alpha.20261222.1

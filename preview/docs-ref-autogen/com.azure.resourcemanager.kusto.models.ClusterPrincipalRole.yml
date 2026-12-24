@@ -13,6 +13,7 @@ inheritedClassMethods:
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>fromString(java.lang.String,java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>fromString&text=<T>fromString\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>values(java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>values&text=<T>values\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.equals(java.lang.Object)?alt=com.azure.core.util.ExpandableStringEnum.equals&text=equals\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.getValue()?alt=com.azure.core.util.ExpandableStringEnum.getValue&text=getValue\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.hashCode()?alt=com.azure.core.util.ExpandableStringEnum.hashCode&text=hashCode\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.toString()?alt=com.azure.core.util.ExpandableStringEnum.toString&text=toString\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
@@ -49,6 +50,18 @@ fields:
     type: "<xref href=\"com.azure.resourcemanager.kusto.models.ClusterPrincipalRole?alt=com.azure.resourcemanager.kusto.models.ClusterPrincipalRole&text=ClusterPrincipalRole\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final ClusterPrincipalRole ALL_DATABASES_ADMIN"
   desc: "Static value AllDatabasesAdmin for ClusterPrincipalRole."
+- uid: "com.azure.resourcemanager.kusto.models.ClusterPrincipalRole.ALL_DATABASES_MONITOR"
+  fullName: "com.azure.resourcemanager.kusto.models.ClusterPrincipalRole.ALL_DATABASES_MONITOR"
+  name: "ALL_DATABASES_MONITOR"
+  nameWithType: "ClusterPrincipalRole.ALL_DATABASES_MONITOR"
+  summary: "Static value All<wbr>Databases<wbr>Monitor for Cluster<wbr>Principal<wbr>Role."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.resourcemanager.kusto.models.ClusterPrincipalRole?alt=com.azure.resourcemanager.kusto.models.ClusterPrincipalRole&text=ClusterPrincipalRole\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final ClusterPrincipalRole ALL_DATABASES_MONITOR"
+  desc: "Static value AllDatabasesMonitor for ClusterPrincipalRole."
 - uid: "com.azure.resourcemanager.kusto.models.ClusterPrincipalRole.ALL_DATABASES_VIEWER"
   fullName: "com.azure.resourcemanager.kusto.models.ClusterPrincipalRole.ALL_DATABASES_VIEWER"
   name: "ALL_DATABASES_VIEWER"
@@ -94,4 +107,4 @@ type: "class"
 desc: "Cluster principal role."
 metadata: {}
 package: "com.azure.resourcemanager.kusto.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-kusto:1.0.0-beta.6
+artifact: com.azure.resourcemanager:azure-resourcemanager-kusto:1.3.0-alpha.20261222.1

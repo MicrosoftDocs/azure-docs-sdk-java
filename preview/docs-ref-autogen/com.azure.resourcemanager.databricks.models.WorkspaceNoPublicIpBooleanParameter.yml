@@ -1,0 +1,118 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter"
+fullName: "com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter"
+name: "WorkspaceNoPublicIpBooleanParameter"
+nameWithType: "WorkspaceNoPublicIpBooleanParameter"
+summary: "The value which should be used for this field."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **WorkspaceNoPublicIpBooleanParameter**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter&text=WorkspaceNoPublicIpBooleanParameter\" data-throw-if-not-resolved=\"False\" />&gt;"
+constructors:
+- uid: "com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter.WorkspaceNoPublicIpBooleanParameter()"
+  fullName: "com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter.WorkspaceNoPublicIpBooleanParameter()"
+  name: "WorkspaceNoPublicIpBooleanParameter()"
+  nameWithType: "WorkspaceNoPublicIpBooleanParameter.WorkspaceNoPublicIpBooleanParameter()"
+  summary: "Creates an instance of Workspace<wbr>NoPublic<wbr>IpBoolean<wbr>Parameter class."
+  syntax: "public WorkspaceNoPublicIpBooleanParameter()"
+  desc: "Creates an instance of WorkspaceNoPublicIpBooleanParameter class."
+methods:
+- uid: "com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "WorkspaceNoPublicIpBooleanParameter.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Workspace<wbr>NoPublic<wbr>IpBoolean<wbr>Parameter from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static WorkspaceNoPublicIpBooleanParameter fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If the deserialized JSON object was missing any required properties."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of WorkspaceNoPublicIpBooleanParameter from the JsonReader."
+  returns:
+    description: "An instance of WorkspaceNoPublicIpBooleanParameter if the JsonReader was pointing to an instance of it,\n or null if it was pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter&text=WorkspaceNoPublicIpBooleanParameter\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "WorkspaceNoPublicIpBooleanParameter.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter.type()"
+  fullName: "com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter.type()"
+  name: "type()"
+  nameWithType: "WorkspaceNoPublicIpBooleanParameter.type()"
+  summary: "Get the type property: The type of variable that this is."
+  syntax: "public CustomParameterType type()"
+  desc: "Get the type property: The type of variable that this is."
+  returns:
+    description: "the type value."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.CustomParameterType?alt=com.azure.resourcemanager.databricks.models.CustomParameterType&text=CustomParameterType\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter.value()"
+  fullName: "com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter.value()"
+  name: "value()"
+  nameWithType: "WorkspaceNoPublicIpBooleanParameter.value()"
+  summary: "Get the value property: The value which should be used for this field."
+  syntax: "public boolean value()"
+  desc: "Get the value property: The value which should be used for this field."
+  returns:
+    description: "the value value."
+    type: "<xref href=\"boolean?alt=boolean&text=boolean\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter.withType(com.azure.resourcemanager.databricks.models.CustomParameterType)"
+  fullName: "com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter.withType(CustomParameterType type)"
+  name: "withType(CustomParameterType type)"
+  nameWithType: "WorkspaceNoPublicIpBooleanParameter.withType(CustomParameterType type)"
+  summary: "Set the type property: The type of variable that this is."
+  parameters:
+  - description: "the type value to set."
+    name: "type"
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.CustomParameterType?alt=com.azure.resourcemanager.databricks.models.CustomParameterType&text=CustomParameterType\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public WorkspaceNoPublicIpBooleanParameter withType(CustomParameterType type)"
+  desc: "Set the type property: The type of variable that this is."
+  returns:
+    description: "the WorkspaceNoPublicIpBooleanParameter object itself."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter&text=WorkspaceNoPublicIpBooleanParameter\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter.withValue(boolean)"
+  fullName: "com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter.withValue(boolean value)"
+  name: "withValue(boolean value)"
+  nameWithType: "WorkspaceNoPublicIpBooleanParameter.withValue(boolean value)"
+  summary: "Set the value property: The value which should be used for this field."
+  parameters:
+  - description: "the value value to set."
+    name: "value"
+    type: "<xref href=\"boolean?alt=boolean&text=boolean\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public WorkspaceNoPublicIpBooleanParameter withValue(boolean value)"
+  desc: "Set the value property: The value which should be used for this field."
+  returns:
+    description: "the WorkspaceNoPublicIpBooleanParameter object itself."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter&text=WorkspaceNoPublicIpBooleanParameter\" data-throw-if-not-resolved=\"False\" />"
+type: "class"
+desc: "The value which should be used for this field."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter?alt=com.azure.resourcemanager.databricks.models.WorkspaceNoPublicIpBooleanParameter&text=WorkspaceNoPublicIpBooleanParameter\" data-throw-if-not-resolved=\"False\" />&gt;"
+metadata: {}
+package: "com.azure.resourcemanager.databricks.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

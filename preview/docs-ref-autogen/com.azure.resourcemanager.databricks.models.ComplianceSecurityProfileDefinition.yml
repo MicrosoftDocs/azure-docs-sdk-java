@@ -1,0 +1,118 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition"
+fullName: "com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition"
+name: "ComplianceSecurityProfileDefinition"
+nameWithType: "ComplianceSecurityProfileDefinition"
+summary: "Status of Compliance Security Profile feature."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **ComplianceSecurityProfileDefinition**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition?alt=com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition&text=ComplianceSecurityProfileDefinition\" data-throw-if-not-resolved=\"False\" />&gt;"
+constructors:
+- uid: "com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition.ComplianceSecurityProfileDefinition()"
+  fullName: "com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition.ComplianceSecurityProfileDefinition()"
+  name: "ComplianceSecurityProfileDefinition()"
+  nameWithType: "ComplianceSecurityProfileDefinition.ComplianceSecurityProfileDefinition()"
+  summary: "Creates an instance of Compliance<wbr>Security<wbr>Profile<wbr>Definition class."
+  syntax: "public ComplianceSecurityProfileDefinition()"
+  desc: "Creates an instance of ComplianceSecurityProfileDefinition class."
+methods:
+- uid: "com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition.complianceStandards()"
+  fullName: "com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition.complianceStandards()"
+  name: "complianceStandards()"
+  nameWithType: "ComplianceSecurityProfileDefinition.complianceStandards()"
+  summary: "Get the compliance<wbr>Standards property: Compliance standards associated with the workspace."
+  syntax: "public List<String> complianceStandards()"
+  desc: "Get the complianceStandards property: Compliance standards associated with the workspace."
+  returns:
+    description: "the complianceStandards value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
+- uid: "com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "ComplianceSecurityProfileDefinition.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Compliance<wbr>Security<wbr>Profile<wbr>Definition from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static ComplianceSecurityProfileDefinition fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the ComplianceSecurityProfileDefinition."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of ComplianceSecurityProfileDefinition from the JsonReader."
+  returns:
+    description: "An instance of ComplianceSecurityProfileDefinition if the JsonReader was pointing to an instance of it,\n or null if it was pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition?alt=com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition&text=ComplianceSecurityProfileDefinition\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "ComplianceSecurityProfileDefinition.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition.value()"
+  fullName: "com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition.value()"
+  name: "value()"
+  nameWithType: "ComplianceSecurityProfileDefinition.value()"
+  summary: "Get the value property: The value property."
+  syntax: "public ComplianceSecurityProfileValue value()"
+  desc: "Get the value property: The value property."
+  returns:
+    description: "the value value."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileValue?alt=com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileValue&text=ComplianceSecurityProfileValue\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition.withComplianceStandards(java.util.List<java.lang.String>)"
+  fullName: "com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition.withComplianceStandards(List<String> complianceStandards)"
+  name: "withComplianceStandards(List<String> complianceStandards)"
+  nameWithType: "ComplianceSecurityProfileDefinition.withComplianceStandards(List<String> complianceStandards)"
+  summary: "Set the compliance<wbr>Standards property: Compliance standards associated with the workspace."
+  parameters:
+  - description: "the complianceStandards value to set."
+    name: "complianceStandards"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
+  syntax: "public ComplianceSecurityProfileDefinition withComplianceStandards(List<String> complianceStandards)"
+  desc: "Set the complianceStandards property: Compliance standards associated with the workspace."
+  returns:
+    description: "the ComplianceSecurityProfileDefinition object itself."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition?alt=com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition&text=ComplianceSecurityProfileDefinition\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition.withValue(com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileValue)"
+  fullName: "com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition.withValue(ComplianceSecurityProfileValue value)"
+  name: "withValue(ComplianceSecurityProfileValue value)"
+  nameWithType: "ComplianceSecurityProfileDefinition.withValue(ComplianceSecurityProfileValue value)"
+  summary: "Set the value property: The value property."
+  parameters:
+  - description: "the value value to set."
+    name: "value"
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileValue?alt=com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileValue&text=ComplianceSecurityProfileValue\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public ComplianceSecurityProfileDefinition withValue(ComplianceSecurityProfileValue value)"
+  desc: "Set the value property: The value property."
+  returns:
+    description: "the ComplianceSecurityProfileDefinition object itself."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition?alt=com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition&text=ComplianceSecurityProfileDefinition\" data-throw-if-not-resolved=\"False\" />"
+type: "class"
+desc: "Status of Compliance Security Profile feature."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition?alt=com.azure.resourcemanager.databricks.models.ComplianceSecurityProfileDefinition&text=ComplianceSecurityProfileDefinition\" data-throw-if-not-resolved=\"False\" />&gt;"
+metadata: {}
+package: "com.azure.resourcemanager.databricks.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

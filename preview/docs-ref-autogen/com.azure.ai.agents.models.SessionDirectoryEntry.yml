@@ -45,9 +45,9 @@ methods:
   fullName: "com.azure.ai.agents.models.SessionDirectoryEntry.getModifiedTime()"
   name: "getModifiedTime()"
   nameWithType: "SessionDirectoryEntry.getModifiedTime()"
-  summary: "Get the modified<wbr>Time property: The last modification time in UTC (ISO 8601)."
+  summary: "Get the modified<wbr>Time property: The Unix timestamp (in seconds) when the file was last modified."
   syntax: "public OffsetDateTime getModifiedTime()"
-  desc: "Get the modifiedTime property: The last modification time in UTC (ISO 8601)."
+  desc: "Get the modifiedTime property: The Unix timestamp (in seconds) when the file was last modified."
   returns:
     description: "the modifiedTime value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/time/OffsetDateTime.html\">OffsetDateTime</a>"
@@ -99,4 +99,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.ai.agents.models.SessionDirectoryEntry?alt=com.azure.ai.agents.models.SessionDirectoryEntry&text=SessionDirectoryEntry\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.1.0-beta.1
+artifact: com.azure:azure-ai-agents:2.12.0-alpha.20261223.1

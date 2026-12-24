@@ -154,4 +154,4 @@ type: "class"
 desc: "Specifies the properties or parameters for an order. Order is a grouping of one or more order items."
 metadata: {}
 package: "com.azure.resourcemanager.edgeorder.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-edgeorder:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-edgeorder:1.1.0-alpha.20261222.1

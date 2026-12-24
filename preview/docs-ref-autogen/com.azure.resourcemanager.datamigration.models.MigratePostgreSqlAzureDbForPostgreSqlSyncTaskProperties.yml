@@ -216,4 +216,4 @@ type: "class"
 desc: "Properties for the task that migrates PostgreSQL databases to Azure Database for PostgreSQL for online migrations."
 metadata: {}
 package: "com.azure.resourcemanager.datamigration.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datamigration:1.1.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-datamigration:1.3.0-alpha.20261222.1

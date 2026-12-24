@@ -32,6 +32,7 @@ inheritedClassMethods:
   - "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.ProtectionContainer.healthStatus()?alt=com.azure.resourcemanager.recoveryservicesbackup.models.ProtectionContainer.healthStatus&text=healthStatus\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.ProtectionContainer.protectableObjectType()?alt=com.azure.resourcemanager.recoveryservicesbackup.models.ProtectionContainer.protectableObjectType&text=protectableObjectType\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.ProtectionContainer.registrationStatus()?alt=com.azure.resourcemanager.recoveryservicesbackup.models.ProtectionContainer.registrationStatus&text=registrationStatus\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.ProtectionContainer.sourceLocation()?alt=com.azure.resourcemanager.recoveryservicesbackup.models.ProtectionContainer.sourceLocation&text=sourceLocation\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
   methodsRef:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
@@ -206,4 +207,4 @@ type: "class"
 desc: "IaaS VM workload-specific backup item representing an Azure Resource Manager virtual machine."
 metadata: {}
 package: "com.azure.resourcemanager.recoveryservicesbackup.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-recoveryservicesbackup:1.7.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-recoveryservicesbackup:1.10.0-alpha.20261222.1

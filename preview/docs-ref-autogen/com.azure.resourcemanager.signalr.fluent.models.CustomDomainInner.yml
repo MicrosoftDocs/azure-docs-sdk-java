@@ -113,9 +113,9 @@ methods:
   fullName: "com.azure.resourcemanager.signalr.fluent.models.CustomDomainInner.systemData()"
   name: "systemData()"
   nameWithType: "CustomDomainInner.systemData()"
-  summary: "Get the system<wbr>Data property: Azure Resource Manager metadata containing created<wbr>By and modified<wbr>By information."
+  summary: "Get the system<wbr>Data property: Metadata pertaining to creation and last modification of the resource."
   syntax: "public SystemData systemData()"
-  desc: "Get the systemData property: Azure Resource Manager metadata containing createdBy and modifiedBy information."
+  desc: "Get the systemData property: Metadata pertaining to creation and last modification of the resource."
   returns:
     description: "the systemData value."
     type: "<xref href=\"com.azure.core.management.SystemData?alt=com.azure.core.management.SystemData&text=SystemData\" data-throw-if-not-resolved=\"False\" />"
@@ -182,4 +182,4 @@ type: "class"
 desc: "A custom domain."
 metadata: {}
 package: "com.azure.resourcemanager.signalr.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-signalr:1.0.0-beta.9
+artifact: com.azure.resourcemanager:azure-resourcemanager-signalr:1.1.0-alpha.20261222.1

@@ -1,0 +1,12 @@
+### YamlMime:JavaPackage
+uid: "com.azure.resourcemanager.azureadexternalidentities"
+fullName: "com.azure.resourcemanager.azureadexternalidentities"
+name: "com.azure.resourcemanager.azureadexternalidentities"
+summary: "Package containing the classes for External<wbr>Identities<wbr>Configuration<wbr>Client."
+classes:
+- "com.azure.resourcemanager.azureadexternalidentities.ExternalIdentitiesConfigurationManager"
+- "com.azure.resourcemanager.azureadexternalidentities.ExternalIdentitiesConfigurationManager.Configurable"
+desc: "Package containing the classes for ExternalIdentitiesConfigurationClient. External Identities Configuration Client."
+metadata: {}
+package: "com.azure.resourcemanager.azureadexternalidentities"
+artifact: com.azure.resourcemanager:azure-resourcemanager-azureadexternalidentities:1.0.0-alpha.20261222.1

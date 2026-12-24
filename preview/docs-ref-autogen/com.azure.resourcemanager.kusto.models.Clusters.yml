@@ -6,6 +6,47 @@ nameWithType: "Clusters"
 summary: "Resource collection API of Clusters."
 syntax: "public interface **Clusters**"
 methods:
+- uid: "com.azure.resourcemanager.kusto.models.Clusters.addCalloutPolicies(java.lang.String,java.lang.String,com.azure.resourcemanager.kusto.models.CalloutPoliciesList)"
+  fullName: "com.azure.resourcemanager.kusto.models.Clusters.addCalloutPolicies(String resourceGroupName, String clusterName, CalloutPoliciesList calloutPolicies)"
+  name: "addCalloutPolicies(String resourceGroupName, String clusterName, CalloutPoliciesList calloutPolicies)"
+  nameWithType: "Clusters.addCalloutPolicies(String resourceGroupName, String clusterName, CalloutPoliciesList calloutPolicies)"
+  summary: "Adds a list of callout policies for engine services."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the resource group. The name is case insensitive."
+    name: "resourceGroupName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The name of the Kusto cluster."
+    name: "clusterName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The callout policies to add."
+    name: "calloutPolicies"
+    type: "<xref href=\"com.azure.resourcemanager.kusto.models.CalloutPoliciesList?alt=com.azure.resourcemanager.kusto.models.CalloutPoliciesList&text=CalloutPoliciesList\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract void addCalloutPolicies(String resourceGroupName, String clusterName, CalloutPoliciesList calloutPolicies)"
+  desc: "Adds a list of callout policies for engine services."
+- uid: "com.azure.resourcemanager.kusto.models.Clusters.addCalloutPolicies(java.lang.String,java.lang.String,com.azure.resourcemanager.kusto.models.CalloutPoliciesList,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.kusto.models.Clusters.addCalloutPolicies(String resourceGroupName, String clusterName, CalloutPoliciesList calloutPolicies, Context context)"
+  name: "addCalloutPolicies(String resourceGroupName, String clusterName, CalloutPoliciesList calloutPolicies, Context context)"
+  nameWithType: "Clusters.addCalloutPolicies(String resourceGroupName, String clusterName, CalloutPoliciesList calloutPolicies, Context context)"
+  summary: "Adds a list of callout policies for engine services."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the resource group. The name is case insensitive."
+    name: "resourceGroupName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The name of the Kusto cluster."
+    name: "clusterName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The callout policies to add."
+    name: "calloutPolicies"
+    type: "<xref href=\"com.azure.resourcemanager.kusto.models.CalloutPoliciesList?alt=com.azure.resourcemanager.kusto.models.CalloutPoliciesList&text=CalloutPoliciesList\" data-throw-if-not-resolved=\"False\" />"
+  - description: "The context to associate with this operation."
+    name: "context"
+    type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract void addCalloutPolicies(String resourceGroupName, String clusterName, CalloutPoliciesList calloutPolicies, Context context)"
+  desc: "Adds a list of callout policies for engine services."
 - uid: "com.azure.resourcemanager.kusto.models.Clusters.addLanguageExtensions(java.lang.String,java.lang.String,com.azure.resourcemanager.kusto.models.LanguageExtensionsList)"
   fullName: "com.azure.resourcemanager.kusto.models.Clusters.addLanguageExtensions(String resourceGroupName, String clusterName, LanguageExtensionsList languageExtensionsToAdd)"
   name: "addLanguageExtensions(String resourceGroupName, String clusterName, LanguageExtensionsList languageExtensionsToAdd)"
@@ -14,7 +55,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -33,7 +74,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -55,7 +96,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Azure location (region) name."
+  - description: "The name of Azure region."
     name: "location"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the cluster."
@@ -74,7 +115,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Azure location (region) name."
+  - description: "The name of Azure region."
     name: "location"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the cluster."
@@ -112,7 +153,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -160,7 +201,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -176,7 +217,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -195,7 +236,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -217,7 +258,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -236,7 +277,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -293,7 +334,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -312,7 +353,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -362,7 +403,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract PagedIterable<Cluster> listByResourceGroup(String resourceGroupName)"
@@ -378,7 +419,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The context to associate with this operation."
@@ -389,6 +430,47 @@ methods:
   returns:
     description: "the list Kusto clusters operation response as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.kusto.models.Cluster?alt=com.azure.resourcemanager.kusto.models.Cluster&text=Cluster\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.azure.resourcemanager.kusto.models.Clusters.listCalloutPolicies(java.lang.String,java.lang.String)"
+  fullName: "com.azure.resourcemanager.kusto.models.Clusters.listCalloutPolicies(String resourceGroupName, String clusterName)"
+  name: "listCalloutPolicies(String resourceGroupName, String clusterName)"
+  nameWithType: "Clusters.listCalloutPolicies(String resourceGroupName, String clusterName)"
+  summary: "Returns the allowed callout policies for the specified service."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the resource group. The name is case insensitive."
+    name: "resourceGroupName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The name of the Kusto cluster."
+    name: "clusterName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public abstract PagedIterable<CalloutPolicy> listCalloutPolicies(String resourceGroupName, String clusterName)"
+  desc: "Returns the allowed callout policies for the specified service."
+  returns:
+    description: "a list of the service's callout policy objects as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.kusto.models.CalloutPolicy?alt=com.azure.resourcemanager.kusto.models.CalloutPolicy&text=CalloutPolicy\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.azure.resourcemanager.kusto.models.Clusters.listCalloutPolicies(java.lang.String,java.lang.String,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.kusto.models.Clusters.listCalloutPolicies(String resourceGroupName, String clusterName, Context context)"
+  name: "listCalloutPolicies(String resourceGroupName, String clusterName, Context context)"
+  nameWithType: "Clusters.listCalloutPolicies(String resourceGroupName, String clusterName, Context context)"
+  summary: "Returns the allowed callout policies for the specified service."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the resource group. The name is case insensitive."
+    name: "resourceGroupName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The name of the Kusto cluster."
+    name: "clusterName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The context to associate with this operation."
+    name: "context"
+    type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract PagedIterable<CalloutPolicy> listCalloutPolicies(String resourceGroupName, String clusterName, Context context)"
+  desc: "Returns the allowed callout policies for the specified service."
+  returns:
+    description: "a list of the service's callout policy objects as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.kusto.models.CalloutPolicy?alt=com.azure.resourcemanager.kusto.models.CalloutPolicy&text=CalloutPolicy\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.kusto.models.Clusters.listFollowerDatabases(java.lang.String,java.lang.String)"
   fullName: "com.azure.resourcemanager.kusto.models.Clusters.listFollowerDatabases(String resourceGroupName, String clusterName)"
   name: "listFollowerDatabases(String resourceGroupName, String clusterName)"
@@ -397,7 +479,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -416,7 +498,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -430,6 +512,47 @@ methods:
   returns:
     description: "the list Kusto database principals operation response as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.kusto.models.FollowerDatabaseDefinition?alt=com.azure.resourcemanager.kusto.models.FollowerDatabaseDefinition&text=FollowerDatabaseDefinition\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.azure.resourcemanager.kusto.models.Clusters.listFollowerDatabasesGet(java.lang.String,java.lang.String)"
+  fullName: "com.azure.resourcemanager.kusto.models.Clusters.listFollowerDatabasesGet(String resourceGroupName, String clusterName)"
+  name: "listFollowerDatabasesGet(String resourceGroupName, String clusterName)"
+  nameWithType: "Clusters.listFollowerDatabasesGet(String resourceGroupName, String clusterName)"
+  summary: "Returns a list of databases that are owned by this cluster and were followed by another cluster."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the resource group. The name is case insensitive."
+    name: "resourceGroupName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The name of the Kusto cluster."
+    name: "clusterName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public abstract PagedIterable<FollowerDatabaseDefinitionGet> listFollowerDatabasesGet(String resourceGroupName, String clusterName)"
+  desc: "Returns a list of databases that are owned by this cluster and were followed by another cluster."
+  returns:
+    description: "the list Kusto database principals operation response as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.kusto.models.FollowerDatabaseDefinitionGet?alt=com.azure.resourcemanager.kusto.models.FollowerDatabaseDefinitionGet&text=FollowerDatabaseDefinitionGet\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.azure.resourcemanager.kusto.models.Clusters.listFollowerDatabasesGet(java.lang.String,java.lang.String,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.kusto.models.Clusters.listFollowerDatabasesGet(String resourceGroupName, String clusterName, Context context)"
+  name: "listFollowerDatabasesGet(String resourceGroupName, String clusterName, Context context)"
+  nameWithType: "Clusters.listFollowerDatabasesGet(String resourceGroupName, String clusterName, Context context)"
+  summary: "Returns a list of databases that are owned by this cluster and were followed by another cluster."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the resource group. The name is case insensitive."
+    name: "resourceGroupName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The name of the Kusto cluster."
+    name: "clusterName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The context to associate with this operation."
+    name: "context"
+    type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract PagedIterable<FollowerDatabaseDefinitionGet> listFollowerDatabasesGet(String resourceGroupName, String clusterName, Context context)"
+  desc: "Returns a list of databases that are owned by this cluster and were followed by another cluster."
+  returns:
+    description: "the list Kusto database principals operation response as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.kusto.models.FollowerDatabaseDefinitionGet?alt=com.azure.resourcemanager.kusto.models.FollowerDatabaseDefinitionGet&text=FollowerDatabaseDefinitionGet\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.kusto.models.Clusters.listLanguageExtensions(java.lang.String,java.lang.String)"
   fullName: "com.azure.resourcemanager.kusto.models.Clusters.listLanguageExtensions(String resourceGroupName, String clusterName)"
   name: "listLanguageExtensions(String resourceGroupName, String clusterName)"
@@ -438,7 +561,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -457,7 +580,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -479,7 +602,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -488,7 +611,7 @@ methods:
   syntax: "public abstract PagedIterable<OutboundNetworkDependenciesEndpoint> listOutboundNetworkDependenciesEndpoints(String resourceGroupName, String clusterName)"
   desc: "Gets the network endpoints of all outbound dependencies of a Kusto cluster."
   returns:
-    description: "the network endpoints of all outbound dependencies of a Kusto cluster as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "the network endpoints of all outbound dependencies of a Kusto cluster as paginated response with\n <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.kusto.models.OutboundNetworkDependenciesEndpoint?alt=com.azure.resourcemanager.kusto.models.OutboundNetworkDependenciesEndpoint&text=OutboundNetworkDependenciesEndpoint\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.kusto.models.Clusters.listOutboundNetworkDependenciesEndpoints(java.lang.String,java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.kusto.models.Clusters.listOutboundNetworkDependenciesEndpoints(String resourceGroupName, String clusterName, Context context)"
@@ -498,7 +621,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -510,7 +633,7 @@ methods:
   syntax: "public abstract PagedIterable<OutboundNetworkDependenciesEndpoint> listOutboundNetworkDependenciesEndpoints(String resourceGroupName, String clusterName, Context context)"
   desc: "Gets the network endpoints of all outbound dependencies of a Kusto cluster."
   returns:
-    description: "the network endpoints of all outbound dependencies of a Kusto cluster as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "the network endpoints of all outbound dependencies of a Kusto cluster as paginated response with\n <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.kusto.models.OutboundNetworkDependenciesEndpoint?alt=com.azure.resourcemanager.kusto.models.OutboundNetworkDependenciesEndpoint&text=OutboundNetworkDependenciesEndpoint\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.kusto.models.Clusters.listSkus()"
   fullName: "com.azure.resourcemanager.kusto.models.Clusters.listSkus()"
@@ -548,7 +671,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -567,7 +690,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -581,6 +704,88 @@ methods:
   returns:
     description: "list of available SKUs for a Kusto Cluster as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.kusto.models.AzureResourceSku?alt=com.azure.resourcemanager.kusto.models.AzureResourceSku&text=AzureResourceSku\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.azure.resourcemanager.kusto.models.Clusters.migrate(java.lang.String,java.lang.String,com.azure.resourcemanager.kusto.models.ClusterMigrateRequest)"
+  fullName: "com.azure.resourcemanager.kusto.models.Clusters.migrate(String resourceGroupName, String clusterName, ClusterMigrateRequest clusterMigrateRequest)"
+  name: "migrate(String resourceGroupName, String clusterName, ClusterMigrateRequest clusterMigrateRequest)"
+  nameWithType: "Clusters.migrate(String resourceGroupName, String clusterName, ClusterMigrateRequest clusterMigrateRequest)"
+  summary: "Migrate data from a Kusto cluster to another cluster."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the resource group. The name is case insensitive."
+    name: "resourceGroupName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The name of the Kusto cluster."
+    name: "clusterName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The cluster migrate request parameters."
+    name: "clusterMigrateRequest"
+    type: "<xref href=\"com.azure.resourcemanager.kusto.models.ClusterMigrateRequest?alt=com.azure.resourcemanager.kusto.models.ClusterMigrateRequest&text=ClusterMigrateRequest\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract void migrate(String resourceGroupName, String clusterName, ClusterMigrateRequest clusterMigrateRequest)"
+  desc: "Migrate data from a Kusto cluster to another cluster."
+- uid: "com.azure.resourcemanager.kusto.models.Clusters.migrate(java.lang.String,java.lang.String,com.azure.resourcemanager.kusto.models.ClusterMigrateRequest,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.kusto.models.Clusters.migrate(String resourceGroupName, String clusterName, ClusterMigrateRequest clusterMigrateRequest, Context context)"
+  name: "migrate(String resourceGroupName, String clusterName, ClusterMigrateRequest clusterMigrateRequest, Context context)"
+  nameWithType: "Clusters.migrate(String resourceGroupName, String clusterName, ClusterMigrateRequest clusterMigrateRequest, Context context)"
+  summary: "Migrate data from a Kusto cluster to another cluster."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the resource group. The name is case insensitive."
+    name: "resourceGroupName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The name of the Kusto cluster."
+    name: "clusterName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The cluster migrate request parameters."
+    name: "clusterMigrateRequest"
+    type: "<xref href=\"com.azure.resourcemanager.kusto.models.ClusterMigrateRequest?alt=com.azure.resourcemanager.kusto.models.ClusterMigrateRequest&text=ClusterMigrateRequest\" data-throw-if-not-resolved=\"False\" />"
+  - description: "The context to associate with this operation."
+    name: "context"
+    type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract void migrate(String resourceGroupName, String clusterName, ClusterMigrateRequest clusterMigrateRequest, Context context)"
+  desc: "Migrate data from a Kusto cluster to another cluster."
+- uid: "com.azure.resourcemanager.kusto.models.Clusters.removeCalloutPolicy(java.lang.String,java.lang.String,com.azure.resourcemanager.kusto.models.CalloutPolicyToRemove)"
+  fullName: "com.azure.resourcemanager.kusto.models.Clusters.removeCalloutPolicy(String resourceGroupName, String clusterName, CalloutPolicyToRemove calloutPolicy)"
+  name: "removeCalloutPolicy(String resourceGroupName, String clusterName, CalloutPolicyToRemove calloutPolicy)"
+  nameWithType: "Clusters.removeCalloutPolicy(String resourceGroupName, String clusterName, CalloutPolicyToRemove calloutPolicy)"
+  summary: "Removes callout policy for engine services."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the resource group. The name is case insensitive."
+    name: "resourceGroupName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The name of the Kusto cluster."
+    name: "clusterName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The callout policies to remove."
+    name: "calloutPolicy"
+    type: "<xref href=\"com.azure.resourcemanager.kusto.models.CalloutPolicyToRemove?alt=com.azure.resourcemanager.kusto.models.CalloutPolicyToRemove&text=CalloutPolicyToRemove\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract void removeCalloutPolicy(String resourceGroupName, String clusterName, CalloutPolicyToRemove calloutPolicy)"
+  desc: "Removes callout policy for engine services."
+- uid: "com.azure.resourcemanager.kusto.models.Clusters.removeCalloutPolicy(java.lang.String,java.lang.String,com.azure.resourcemanager.kusto.models.CalloutPolicyToRemove,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.kusto.models.Clusters.removeCalloutPolicy(String resourceGroupName, String clusterName, CalloutPolicyToRemove calloutPolicy, Context context)"
+  name: "removeCalloutPolicy(String resourceGroupName, String clusterName, CalloutPolicyToRemove calloutPolicy, Context context)"
+  nameWithType: "Clusters.removeCalloutPolicy(String resourceGroupName, String clusterName, CalloutPolicyToRemove calloutPolicy, Context context)"
+  summary: "Removes callout policy for engine services."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the resource group. The name is case insensitive."
+    name: "resourceGroupName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The name of the Kusto cluster."
+    name: "clusterName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The callout policies to remove."
+    name: "calloutPolicy"
+    type: "<xref href=\"com.azure.resourcemanager.kusto.models.CalloutPolicyToRemove?alt=com.azure.resourcemanager.kusto.models.CalloutPolicyToRemove&text=CalloutPolicyToRemove\" data-throw-if-not-resolved=\"False\" />"
+  - description: "The context to associate with this operation."
+    name: "context"
+    type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract void removeCalloutPolicy(String resourceGroupName, String clusterName, CalloutPolicyToRemove calloutPolicy, Context context)"
+  desc: "Removes callout policy for engine services."
 - uid: "com.azure.resourcemanager.kusto.models.Clusters.removeLanguageExtensions(java.lang.String,java.lang.String,com.azure.resourcemanager.kusto.models.LanguageExtensionsList)"
   fullName: "com.azure.resourcemanager.kusto.models.Clusters.removeLanguageExtensions(String resourceGroupName, String clusterName, LanguageExtensionsList languageExtensionsToRemove)"
   name: "removeLanguageExtensions(String resourceGroupName, String clusterName, LanguageExtensionsList languageExtensionsToRemove)"
@@ -589,7 +794,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -608,7 +813,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -630,7 +835,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -646,7 +851,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -665,7 +870,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -681,7 +886,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group containing the Kusto cluster."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The name of the Kusto cluster."
@@ -696,4 +901,4 @@ type: "interface"
 desc: "Resource collection API of Clusters."
 metadata: {}
 package: "com.azure.resourcemanager.kusto.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-kusto:1.0.0-beta.6
+artifact: com.azure.resourcemanager:azure-resourcemanager-kusto:1.3.0-alpha.20261222.1

@@ -1,0 +1,80 @@
+### YamlMime:JavaType
+uid: "com.azure.communication.jobrouter.models.QueueSelectorAttachment"
+fullName: "com.azure.communication.jobrouter.models.QueueSelectorAttachment"
+name: "QueueSelectorAttachment"
+nameWithType: "QueueSelectorAttachment"
+summary: "An attachment of queue selectors to resolve a queue to a job from a classification policy."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public class **QueueSelectorAttachment**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.communication.jobrouter.models.QueueSelectorAttachment?alt=com.azure.communication.jobrouter.models.QueueSelectorAttachment&text=QueueSelectorAttachment\" data-throw-if-not-resolved=\"False\" />&gt;"
+constructors:
+- uid: "com.azure.communication.jobrouter.models.QueueSelectorAttachment.QueueSelectorAttachment()"
+  fullName: "com.azure.communication.jobrouter.models.QueueSelectorAttachment.QueueSelectorAttachment()"
+  name: "QueueSelectorAttachment()"
+  nameWithType: "QueueSelectorAttachment.QueueSelectorAttachment()"
+  summary: "Creates an instance of Queue<wbr>Selector<wbr>Attachment class."
+  syntax: "public QueueSelectorAttachment()"
+  desc: "Creates an instance of QueueSelectorAttachment class."
+methods:
+- uid: "com.azure.communication.jobrouter.models.QueueSelectorAttachment.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.communication.jobrouter.models.QueueSelectorAttachment.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "QueueSelectorAttachment.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Queue<wbr>Selector<wbr>Attachment from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static QueueSelectorAttachment fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the QueueSelectorAttachment."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of QueueSelectorAttachment from the JsonReader."
+  returns:
+    description: "An instance of QueueSelectorAttachment if the JsonReader was pointing to an instance of it, or null if it\n was pointing to JSON null."
+    type: "<xref href=\"com.azure.communication.jobrouter.models.QueueSelectorAttachment?alt=com.azure.communication.jobrouter.models.QueueSelectorAttachment&text=QueueSelectorAttachment\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.communication.jobrouter.models.QueueSelectorAttachment.getKind()"
+  fullName: "com.azure.communication.jobrouter.models.QueueSelectorAttachment.getKind()"
+  name: "getKind()"
+  nameWithType: "QueueSelectorAttachment.getKind()"
+  summary: "Get the kind property: The type discriminator describing a sub-type of Queue<wbr>Selector<wbr>Attachment."
+  syntax: "public QueueSelectorAttachmentKind getKind()"
+  desc: "Get the kind property: The type discriminator describing a sub-type of QueueSelectorAttachment."
+  returns:
+    description: "the kind value."
+    type: "<xref href=\"com.azure.communication.jobrouter.models.QueueSelectorAttachmentKind?alt=com.azure.communication.jobrouter.models.QueueSelectorAttachmentKind&text=QueueSelectorAttachmentKind\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.communication.jobrouter.models.QueueSelectorAttachment.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.communication.jobrouter.models.QueueSelectorAttachment.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "QueueSelectorAttachment.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+type: "class"
+desc: "An attachment of queue selectors to resolve a queue to a job from a classification policy."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.communication.jobrouter.models.QueueSelectorAttachment?alt=com.azure.communication.jobrouter.models.QueueSelectorAttachment&text=QueueSelectorAttachment\" data-throw-if-not-resolved=\"False\" />&gt;"
+metadata: {}
+package: "com.azure.communication.jobrouter.models"
+artifact: com.azure:azure-communication-jobrouter:2.0.0-alpha.20261222.1

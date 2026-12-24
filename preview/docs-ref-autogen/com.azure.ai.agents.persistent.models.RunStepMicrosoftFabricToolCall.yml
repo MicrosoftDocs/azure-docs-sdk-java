@@ -86,4 +86,4 @@ type: "class"
 desc: "A record of a call to a Microsoft Fabric tool, issued by the model in evaluation of a defined tool, that represents executed Microsoft Fabric operations."
 metadata: {}
 package: "com.azure.ai.agents.persistent.models"
-artifact: com.azure:azure-ai-agents-persistent:1.0.0-beta.2
+artifact: com.azure:azure-ai-agents-persistent:1.0.0-alpha.20261223.1

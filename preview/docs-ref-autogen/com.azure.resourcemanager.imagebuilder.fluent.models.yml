@@ -2,7 +2,7 @@
 uid: "com.azure.resourcemanager.imagebuilder.fluent.models"
 fullName: "com.azure.resourcemanager.imagebuilder.fluent.models"
 name: "com.azure.resourcemanager.imagebuilder.fluent.models"
-summary: "Package containing the inner data models for Image<wbr>Builder<wbr>Client."
+summary: "Package containing the inner data models for Image<wbr>Builder."
 classes:
 - "com.azure.resourcemanager.imagebuilder.fluent.models.ImageTemplateInner"
 - "com.azure.resourcemanager.imagebuilder.fluent.models.ImageTemplateProperties"
@@ -10,7 +10,7 @@ classes:
 - "com.azure.resourcemanager.imagebuilder.fluent.models.RunOutputInner"
 - "com.azure.resourcemanager.imagebuilder.fluent.models.RunOutputProperties"
 - "com.azure.resourcemanager.imagebuilder.fluent.models.TriggerInner"
-desc: "Package containing the inner data models for ImageBuilderClient. Azure Virtual Machine Image Builder Client."
+desc: "Package containing the inner data models for ImageBuilder. Virtual Machine Image Template."
 metadata: {}
 package: "com.azure.resourcemanager.imagebuilder.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-imagebuilder:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-imagebuilder:1.4.0-alpha.20261223.1

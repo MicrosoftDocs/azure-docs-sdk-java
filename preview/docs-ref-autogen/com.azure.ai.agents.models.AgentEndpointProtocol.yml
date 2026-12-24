@@ -74,6 +74,30 @@ fields:
     type: "<xref href=\"com.azure.ai.agents.models.AgentEndpointProtocol?alt=com.azure.ai.agents.models.AgentEndpointProtocol&text=AgentEndpointProtocol\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final AgentEndpointProtocol INVOCATIONS"
   desc: "Static value invocations for AgentEndpointProtocol."
+- uid: "com.azure.ai.agents.models.AgentEndpointProtocol.INVOCATIONS_WS"
+  fullName: "com.azure.ai.agents.models.AgentEndpointProtocol.INVOCATIONS_WS"
+  name: "INVOCATIONS_WS"
+  nameWithType: "AgentEndpointProtocol.INVOCATIONS_WS"
+  summary: "Web<wbr>Socket-based protocol for hosted voice and real-time streaming agents."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.ai.agents.models.AgentEndpointProtocol?alt=com.azure.ai.agents.models.AgentEndpointProtocol&text=AgentEndpointProtocol\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final AgentEndpointProtocol INVOCATIONS_WS"
+  desc: "WebSocket-based protocol for hosted voice and real-time streaming agents."
+- uid: "com.azure.ai.agents.models.AgentEndpointProtocol.MCP"
+  fullName: "com.azure.ai.agents.models.AgentEndpointProtocol.MCP"
+  name: "MCP"
+  nameWithType: "AgentEndpointProtocol.MCP"
+  summary: "Static value mcp for Agent<wbr>Endpoint<wbr>Protocol."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.ai.agents.models.AgentEndpointProtocol?alt=com.azure.ai.agents.models.AgentEndpointProtocol&text=AgentEndpointProtocol\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final AgentEndpointProtocol MCP"
+  desc: "Static value mcp for AgentEndpointProtocol."
 - uid: "com.azure.ai.agents.models.AgentEndpointProtocol.RESPONSES"
   fullName: "com.azure.ai.agents.models.AgentEndpointProtocol.RESPONSES"
   name: "RESPONSES"
@@ -86,6 +110,30 @@ fields:
     type: "<xref href=\"com.azure.ai.agents.models.AgentEndpointProtocol?alt=com.azure.ai.agents.models.AgentEndpointProtocol&text=AgentEndpointProtocol\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final AgentEndpointProtocol RESPONSES"
   desc: "Static value responses for AgentEndpointProtocol."
+- uid: "com.azure.ai.agents.models.AgentEndpointProtocol.VOICE"
+  fullName: "com.azure.ai.agents.models.AgentEndpointProtocol.VOICE"
+  name: "VOICE"
+  nameWithType: "AgentEndpointProtocol.VOICE"
+  summary: "Static value voice for Agent<wbr>Endpoint<wbr>Protocol."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.ai.agents.models.AgentEndpointProtocol?alt=com.azure.ai.agents.models.AgentEndpointProtocol&text=AgentEndpointProtocol\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final AgentEndpointProtocol VOICE"
+  desc: "Static value voice for AgentEndpointProtocol."
+- uid: "com.azure.ai.agents.models.AgentEndpointProtocol.VOICE_CONVERSATION_ENGINE"
+  fullName: "com.azure.ai.agents.models.AgentEndpointProtocol.VOICE_CONVERSATION_ENGINE"
+  name: "VOICE_CONVERSATION_ENGINE"
+  nameWithType: "AgentEndpointProtocol.VOICE_CONVERSATION_ENGINE"
+  summary: "Text conversation protocol for a hosted agent used by Voice Live Bridge."
+  modifiers:
+  - "static"
+  - "final"
+  field:
+    type: "<xref href=\"com.azure.ai.agents.models.AgentEndpointProtocol?alt=com.azure.ai.agents.models.AgentEndpointProtocol&text=AgentEndpointProtocol\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static final AgentEndpointProtocol VOICE_CONVERSATION_ENGINE"
+  desc: "Text conversation protocol for a hosted agent used by Voice Live Bridge. Declare version \\`1.0.0\\`; audio transport remains outside this protocol."
 methods:
 - uid: "com.azure.ai.agents.models.AgentEndpointProtocol.fromString(java.lang.String)"
   fullName: "com.azure.ai.agents.models.AgentEndpointProtocol.fromString(String name)"
@@ -119,4 +167,4 @@ type: "class"
 desc: "Defines values for AgentEndpointProtocol."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.1.0-beta.1
+artifact: com.azure:azure-ai-agents:2.12.0-alpha.20261223.1

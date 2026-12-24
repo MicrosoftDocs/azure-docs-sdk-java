@@ -42,38 +42,38 @@ fields:
   fullName: "com.azure.resourcemanager.databricks.models.RequiredNsgRules.ALL_RULES"
   name: "ALL_RULES"
   nameWithType: "RequiredNsgRules.ALL_RULES"
-  summary: "Static value All<wbr>Rules for Required<wbr>Nsg<wbr>Rules."
+  summary: "All<wbr>Rules."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.RequiredNsgRules?alt=com.azure.resourcemanager.databricks.models.RequiredNsgRules&text=RequiredNsgRules\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final RequiredNsgRules ALL_RULES"
-  desc: "Static value AllRules for RequiredNsgRules."
+  desc: "AllRules."
 - uid: "com.azure.resourcemanager.databricks.models.RequiredNsgRules.NO_AZURE_DATABRICKS_RULES"
   fullName: "com.azure.resourcemanager.databricks.models.RequiredNsgRules.NO_AZURE_DATABRICKS_RULES"
   name: "NO_AZURE_DATABRICKS_RULES"
   nameWithType: "RequiredNsgRules.NO_AZURE_DATABRICKS_RULES"
-  summary: "Static value No<wbr>Azure<wbr>Databricks<wbr>Rules for Required<wbr>Nsg<wbr>Rules."
+  summary: "No<wbr>Azure<wbr>Databricks<wbr>Rules."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.RequiredNsgRules?alt=com.azure.resourcemanager.databricks.models.RequiredNsgRules&text=RequiredNsgRules\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final RequiredNsgRules NO_AZURE_DATABRICKS_RULES"
-  desc: "Static value NoAzureDatabricksRules for RequiredNsgRules."
+  desc: "NoAzureDatabricksRules."
 - uid: "com.azure.resourcemanager.databricks.models.RequiredNsgRules.NO_AZURE_SERVICE_RULES"
   fullName: "com.azure.resourcemanager.databricks.models.RequiredNsgRules.NO_AZURE_SERVICE_RULES"
   name: "NO_AZURE_SERVICE_RULES"
   nameWithType: "RequiredNsgRules.NO_AZURE_SERVICE_RULES"
-  summary: "Static value No<wbr>Azure<wbr>Service<wbr>Rules for Required<wbr>Nsg<wbr>Rules."
+  summary: "No<wbr>Azure<wbr>Service<wbr>Rules."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.RequiredNsgRules?alt=com.azure.resourcemanager.databricks.models.RequiredNsgRules&text=RequiredNsgRules\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final RequiredNsgRules NO_AZURE_SERVICE_RULES"
-  desc: "Static value NoAzureServiceRules for RequiredNsgRules."
+  desc: "NoAzureServiceRules."
 methods:
 - uid: "com.azure.resourcemanager.databricks.models.RequiredNsgRules.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.databricks.models.RequiredNsgRules.fromString(String name)"
@@ -104,7 +104,7 @@ methods:
     description: "known RequiredNsgRules values."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html\">Collection</a>&lt;<xref href=\"com.azure.resourcemanager.databricks.models.RequiredNsgRules?alt=com.azure.resourcemanager.databricks.models.RequiredNsgRules&text=RequiredNsgRules\" data-throw-if-not-resolved=\"False\" />&gt;"
 type: "class"
-desc: "Gets or sets a value indicating whether data plane (clusters) to control plane communication happen over private endpoint. Supported values are 'AllRules' and 'NoAzureDatabricksRules'. 'NoAzureServiceRules' value is for internal use only."
+desc: "Gets or sets a value indicating whether data plane (clusters) to control plane communication happen over private endpoint. Supported values are 'AllRules' and 'NoAzureDatabricksRules'. 'NoAzureServiceRules' value is for internal use only. Not allowed in Serverless ComputeMode workspace."
 metadata: {}
 package: "com.azure.resourcemanager.databricks.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

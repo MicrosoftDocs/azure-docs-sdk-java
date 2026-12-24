@@ -1,0 +1,29 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.UpdateStages.WithBillingConfig"
+fullName: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.UpdateStages.WithBillingConfig"
+name: "B2CTenantResource.UpdateStages.WithBillingConfig"
+nameWithType: "B2CTenantResource.UpdateStages.WithBillingConfig"
+summary: "The stage of the B2CTenant<wbr>Resource update allowing to specify billing<wbr>Config."
+syntax: "public static interface **B2CTenantResource.UpdateStages.WithBillingConfig**"
+methods:
+- uid: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.UpdateStages.WithBillingConfig.withBillingConfig(com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResourcePropertiesBillingConfig)"
+  fullName: "com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.UpdateStages.WithBillingConfig.withBillingConfig(B2CTenantResourcePropertiesBillingConfig billingConfig)"
+  name: "withBillingConfig(B2CTenantResourcePropertiesBillingConfig billingConfig)"
+  nameWithType: "B2CTenantResource.UpdateStages.WithBillingConfig.withBillingConfig(B2CTenantResourcePropertiesBillingConfig billingConfig)"
+  summary: "Specifies the billing<wbr>Config property: The billing configuration for the tenant.."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The billing configuration for the tenant."
+    name: "billingConfig"
+    type: "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResourcePropertiesBillingConfig?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResourcePropertiesBillingConfig&text=B2CTenantResourcePropertiesBillingConfig\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract B2CTenantResource.Update withBillingConfig(B2CTenantResourcePropertiesBillingConfig billingConfig)"
+  desc: "Specifies the billingConfig property: The billing configuration for the tenant.."
+  returns:
+    description: "the next definition stage."
+    type: "<xref href=\"com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.Update?alt=com.azure.resourcemanager.azureadexternalidentities.models.B2CTenantResource.Update&text=Update\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The stage of the B2CTenantResource update allowing to specify billingConfig."
+metadata: {}
+package: "com.azure.resourcemanager.azureadexternalidentities.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-azureadexternalidentities:1.0.0-alpha.20261222.1

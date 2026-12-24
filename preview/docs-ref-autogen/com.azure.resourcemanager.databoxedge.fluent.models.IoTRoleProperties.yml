@@ -194,4 +194,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.databoxedge.fluent.models.IoTRoleProperties?alt=com.azure.resourcemanager.databoxedge.fluent.models.IoTRoleProperties&text=IoTRoleProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.databoxedge.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databoxedge:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-databoxedge:1.1.0-alpha.20261223.1

@@ -131,4 +131,4 @@ type: "class"
 desc: "Enum describing allowed operation states."
 metadata: {}
 package: "com.azure.health.deidentification.models"
-artifact: com.azure:azure-health-deidentification:1.1.0-beta.1
+artifact: com.azure:azure-health-deidentification:1.1.0-alpha.20261222.1

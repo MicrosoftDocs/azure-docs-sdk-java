@@ -97,4 +97,4 @@ type: "class"
 desc: "Version indicator that references a specific agent version by name."
 metadata: {}
 package: "com.azure.ai.agents.models"
-artifact: com.azure:azure-ai-agents:2.1.0-beta.1
+artifact: com.azure:azure-ai-agents:2.12.0-alpha.20261223.1

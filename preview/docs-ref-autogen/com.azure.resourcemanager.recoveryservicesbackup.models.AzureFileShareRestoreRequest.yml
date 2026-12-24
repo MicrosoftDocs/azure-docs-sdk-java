@@ -67,6 +67,16 @@ methods:
   returns:
     description: "An instance of AzureFileShareRestoreRequest if the JsonReader was pointing to an instance of it, or null\n if it was pointing to JSON null."
     type: "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.AzureFileShareRestoreRequest?alt=com.azure.resourcemanager.recoveryservicesbackup.models.AzureFileShareRestoreRequest&text=AzureFileShareRestoreRequest\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.recoveryservicesbackup.models.AzureFileShareRestoreRequest.identityInfo()"
+  fullName: "com.azure.resourcemanager.recoveryservicesbackup.models.AzureFileShareRestoreRequest.identityInfo()"
+  name: "identityInfo()"
+  nameWithType: "AzureFileShareRestoreRequest.identityInfo()"
+  summary: "Get the identity<wbr>Info property: Managed identity information required to access the storage account."
+  syntax: "public IdentityInfo identityInfo()"
+  desc: "Get the identityInfo property: Managed identity information required to access the storage account."
+  returns:
+    description: "the identityInfo value."
+    type: "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.IdentityInfo?alt=com.azure.resourcemanager.recoveryservicesbackup.models.IdentityInfo&text=IdentityInfo\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.recoveryservicesbackup.models.AzureFileShareRestoreRequest.objectType()"
   fullName: "com.azure.resourcemanager.recoveryservicesbackup.models.AzureFileShareRestoreRequest.objectType()"
   name: "objectType()"
@@ -152,6 +162,20 @@ methods:
     type: "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.CopyOptions?alt=com.azure.resourcemanager.recoveryservicesbackup.models.CopyOptions&text=CopyOptions\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public AzureFileShareRestoreRequest withCopyOptions(CopyOptions copyOptions)"
   desc: "Set the copyOptions property: Options to resolve copy conflicts."
+  returns:
+    description: "the AzureFileShareRestoreRequest object itself."
+    type: "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.AzureFileShareRestoreRequest?alt=com.azure.resourcemanager.recoveryservicesbackup.models.AzureFileShareRestoreRequest&text=AzureFileShareRestoreRequest\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.recoveryservicesbackup.models.AzureFileShareRestoreRequest.withIdentityInfo(com.azure.resourcemanager.recoveryservicesbackup.models.IdentityInfo)"
+  fullName: "com.azure.resourcemanager.recoveryservicesbackup.models.AzureFileShareRestoreRequest.withIdentityInfo(IdentityInfo identityInfo)"
+  name: "withIdentityInfo(IdentityInfo identityInfo)"
+  nameWithType: "AzureFileShareRestoreRequest.withIdentityInfo(IdentityInfo identityInfo)"
+  summary: "Set the identity<wbr>Info property: Managed identity information required to access the storage account."
+  parameters:
+  - description: "the identityInfo value to set."
+    name: "identityInfo"
+    type: "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.IdentityInfo?alt=com.azure.resourcemanager.recoveryservicesbackup.models.IdentityInfo&text=IdentityInfo\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public AzureFileShareRestoreRequest withIdentityInfo(IdentityInfo identityInfo)"
+  desc: "Set the identityInfo property: Managed identity information required to access the storage account."
   returns:
     description: "the AzureFileShareRestoreRequest object itself."
     type: "<xref href=\"com.azure.resourcemanager.recoveryservicesbackup.models.AzureFileShareRestoreRequest?alt=com.azure.resourcemanager.recoveryservicesbackup.models.AzureFileShareRestoreRequest&text=AzureFileShareRestoreRequest\" data-throw-if-not-resolved=\"False\" />"
@@ -242,4 +266,4 @@ type: "class"
 desc: "AzureFileShare Restore Request."
 metadata: {}
 package: "com.azure.resourcemanager.recoveryservicesbackup.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-recoveryservicesbackup:1.7.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-recoveryservicesbackup:1.10.0-alpha.20261222.1

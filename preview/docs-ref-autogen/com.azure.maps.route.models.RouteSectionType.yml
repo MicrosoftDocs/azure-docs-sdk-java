@@ -32,10 +32,10 @@ constructors:
   fullName: "com.azure.maps.route.models.RouteSectionType.RouteSectionType()"
   name: "RouteSectionType()"
   nameWithType: "RouteSectionType.RouteSectionType()"
-  summary: "Creates a new instance of Response<wbr>Section<wbr>Type value."
+  summary: "Creates a new instance of Route<wbr>Section<wbr>Type value."
   deprecatedTag: "Use the <xref uid=\"com.azure.maps.route.models.RouteSectionType.fromString(java.lang.String)\" data-throw-if-not-resolved=\"false\" data-raw-source=\"#fromString(String)\"></xref> factory method."
   syntax: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Deprecated.html\">@Deprecated</a></br>public RouteSectionType()"
-  desc: "Creates a new instance of ResponseSectionType value."
+  desc: "Creates a new instance of RouteSectionType value."
   hasDeprecatedTag: true
 fields:
 - uid: "com.azure.maps.route.models.RouteSectionType.CARPOOL"
@@ -187,7 +187,7 @@ methods:
   fullName: "com.azure.maps.route.models.RouteSectionType.fromString(String name)"
   name: "fromString(String name)"
   nameWithType: "RouteSectionType.fromString(String name)"
-  summary: "Creates or finds a Response<wbr>Section<wbr>Type from its string representation."
+  summary: "Creates or finds a Route<wbr>Section<wbr>Type from its string representation."
   modifiers:
   - "static"
   parameters:
@@ -195,24 +195,24 @@ methods:
     name: "name"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public static RouteSectionType fromString(String name)"
-  desc: "Creates or finds a ResponseSectionType from its string representation."
+  desc: "Creates or finds a RouteSectionType from its string representation."
   returns:
-    description: "the corresponding ResponseSectionType."
+    description: "the corresponding RouteSectionType."
     type: "<xref href=\"com.azure.maps.route.models.RouteSectionType?alt=com.azure.maps.route.models.RouteSectionType&text=RouteSectionType\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.maps.route.models.RouteSectionType.values()"
   fullName: "com.azure.maps.route.models.RouteSectionType.values()"
   name: "values()"
   nameWithType: "RouteSectionType.values()"
-  summary: "Gets known Response<wbr>Section<wbr>Type values."
+  summary: "Gets known Route<wbr>Section<wbr>Type values."
   modifiers:
   - "static"
   syntax: "public static Collection<RouteSectionType> values()"
-  desc: "Gets known ResponseSectionType values."
+  desc: "Gets known RouteSectionType values."
   returns:
-    description: "known ResponseSectionType values."
+    description: "known RouteSectionType values."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html\">Collection</a>&lt;<xref href=\"com.azure.maps.route.models.RouteSectionType?alt=com.azure.maps.route.models.RouteSectionType&text=RouteSectionType\" data-throw-if-not-resolved=\"False\" />&gt;"
 type: "class"
 desc: "Section types of the reported route response."
 metadata: {}
 package: "com.azure.maps.route.models"
-artifact: com.azure:azure-maps-route:1.0.0-beta.3
+artifact: com.azure:azure-maps-route:1.0.0-alpha.20261222.1

@@ -13,6 +13,7 @@ inheritedClassMethods:
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>fromString(java.lang.String,java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>fromString&text=<T>fromString\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.<T>values(java.lang.Class<T>)?alt=com.azure.core.util.ExpandableStringEnum.<T>values&text=<T>values\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.equals(java.lang.Object)?alt=com.azure.core.util.ExpandableStringEnum.equals&text=equals\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.core.util.ExpandableStringEnum.getValue()?alt=com.azure.core.util.ExpandableStringEnum.getValue&text=getValue\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.hashCode()?alt=com.azure.core.util.ExpandableStringEnum.hashCode&text=hashCode\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.core.util.ExpandableStringEnum.toString()?alt=com.azure.core.util.ExpandableStringEnum.toString&text=toString\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
@@ -41,26 +42,26 @@ fields:
   fullName: "com.azure.resourcemanager.frontdoor.models.FrontDoorProtocol.HTTP"
   name: "HTTP"
   nameWithType: "FrontDoorProtocol.HTTP"
-  summary: "Static value Http for Front<wbr>Door<wbr>Protocol."
+  summary: "Http."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.FrontDoorProtocol?alt=com.azure.resourcemanager.frontdoor.models.FrontDoorProtocol&text=FrontDoorProtocol\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final FrontDoorProtocol HTTP"
-  desc: "Static value Http for FrontDoorProtocol."
+  desc: "Http."
 - uid: "com.azure.resourcemanager.frontdoor.models.FrontDoorProtocol.HTTPS"
   fullName: "com.azure.resourcemanager.frontdoor.models.FrontDoorProtocol.HTTPS"
   name: "HTTPS"
   nameWithType: "FrontDoorProtocol.HTTPS"
-  summary: "Static value Https for Front<wbr>Door<wbr>Protocol."
+  summary: "Https."
   modifiers:
   - "static"
   - "final"
   field:
     type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.FrontDoorProtocol?alt=com.azure.resourcemanager.frontdoor.models.FrontDoorProtocol&text=FrontDoorProtocol\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static final FrontDoorProtocol HTTPS"
-  desc: "Static value Https for FrontDoorProtocol."
+  desc: "Https."
 methods:
 - uid: "com.azure.resourcemanager.frontdoor.models.FrontDoorProtocol.fromString(java.lang.String)"
   fullName: "com.azure.resourcemanager.frontdoor.models.FrontDoorProtocol.fromString(String name)"
@@ -94,4 +95,4 @@ type: "class"
 desc: "Accepted protocol schemes."
 metadata: {}
 package: "com.azure.resourcemanager.frontdoor.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.3.0-alpha.20261223.1

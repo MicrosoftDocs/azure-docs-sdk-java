@@ -58,16 +58,6 @@ methods:
   returns:
     description: "the blobPathPrefix value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.streamanalytics.fluent.models.BlobOutputDataSourceProperties.blobWriteMode()"
-  fullName: "com.azure.resourcemanager.streamanalytics.fluent.models.BlobOutputDataSourceProperties.blobWriteMode()"
-  name: "blobWriteMode()"
-  nameWithType: "BlobOutputDataSourceProperties.blobWriteMode()"
-  summary: "Get the blob<wbr>Write<wbr>Mode property: Blob write mode."
-  syntax: "public BlobWriteMode blobWriteMode()"
-  desc: "Get the blobWriteMode property: Blob write mode."
-  returns:
-    description: "the blobWriteMode value."
-    type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.BlobWriteMode?alt=com.azure.resourcemanager.streamanalytics.models.BlobWriteMode&text=BlobWriteMode\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.streamanalytics.fluent.models.BlobOutputDataSourceProperties.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.streamanalytics.fluent.models.BlobOutputDataSourceProperties.fromJson(JsonReader jsonReader)"
   name: "fromJson(JsonReader jsonReader)"
@@ -132,20 +122,6 @@ methods:
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public BlobOutputDataSourceProperties withBlobPathPrefix(String blobPathPrefix)"
   desc: "Set the blobPathPrefix property: Blob path prefix."
-  returns:
-    description: "the BlobOutputDataSourceProperties object itself."
-    type: "<xref href=\"com.azure.resourcemanager.streamanalytics.fluent.models.BlobOutputDataSourceProperties?alt=com.azure.resourcemanager.streamanalytics.fluent.models.BlobOutputDataSourceProperties&text=BlobOutputDataSourceProperties\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.streamanalytics.fluent.models.BlobOutputDataSourceProperties.withBlobWriteMode(com.azure.resourcemanager.streamanalytics.models.BlobWriteMode)"
-  fullName: "com.azure.resourcemanager.streamanalytics.fluent.models.BlobOutputDataSourceProperties.withBlobWriteMode(BlobWriteMode blobWriteMode)"
-  name: "withBlobWriteMode(BlobWriteMode blobWriteMode)"
-  nameWithType: "BlobOutputDataSourceProperties.withBlobWriteMode(BlobWriteMode blobWriteMode)"
-  summary: "Set the blob<wbr>Write<wbr>Mode property: Blob write mode."
-  parameters:
-  - description: "the blobWriteMode value to set."
-    name: "blobWriteMode"
-    type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.BlobWriteMode?alt=com.azure.resourcemanager.streamanalytics.models.BlobWriteMode&text=BlobWriteMode\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public BlobOutputDataSourceProperties withBlobWriteMode(BlobWriteMode blobWriteMode)"
-  desc: "Set the blobWriteMode property: Blob write mode."
   returns:
     description: "the BlobOutputDataSourceProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.streamanalytics.fluent.models.BlobOutputDataSourceProperties?alt=com.azure.resourcemanager.streamanalytics.fluent.models.BlobOutputDataSourceProperties&text=BlobOutputDataSourceProperties\" data-throw-if-not-resolved=\"False\" />"
@@ -218,4 +194,4 @@ type: "class"
 desc: "The properties that are associated with a blob output."
 metadata: {}
 package: "com.azure.resourcemanager.streamanalytics.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.1.0-alpha.20261223.1

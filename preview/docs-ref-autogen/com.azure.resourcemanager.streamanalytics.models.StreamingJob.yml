@@ -114,18 +114,6 @@ methods:
   returns:
     description: "the eventsOutOfOrderPolicy value."
     type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.EventsOutOfOrderPolicy?alt=com.azure.resourcemanager.streamanalytics.models.EventsOutOfOrderPolicy&text=EventsOutOfOrderPolicy\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.streamanalytics.models.StreamingJob.externals()"
-  fullName: "com.azure.resourcemanager.streamanalytics.models.StreamingJob.externals()"
-  name: "externals()"
-  nameWithType: "StreamingJob.externals()"
-  summary: "Gets the externals property: The storage account where the custom code artifacts are located."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract External externals()"
-  desc: "Gets the externals property: The storage account where the custom code artifacts are located."
-  returns:
-    description: "the externals value."
-    type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.External?alt=com.azure.resourcemanager.streamanalytics.models.External&text=External\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.streamanalytics.models.StreamingJob.functions()"
   fullName: "com.azure.resourcemanager.streamanalytics.models.StreamingJob.functions()"
   name: "functions()"
@@ -154,11 +142,11 @@ methods:
   fullName: "com.azure.resourcemanager.streamanalytics.models.StreamingJob.identity()"
   name: "identity()"
   nameWithType: "StreamingJob.identity()"
-  summary: "Gets the identity property: Describes the managed identity assigned to this job that can be used to authenticate with inputs and outputs."
+  summary: "Gets the identity property: Describes the system-assigned managed identity assigned to this job that can be used to authenticate with inputs and outputs."
   modifiers:
   - "abstract"
   syntax: "public abstract Identity identity()"
-  desc: "Gets the identity property: Describes the managed identity assigned to this job that can be used to authenticate with inputs and outputs."
+  desc: "Gets the identity property: Describes the system-assigned managed identity assigned to this job that can be used to authenticate with inputs and outputs."
   returns:
     description: "the identity value."
     type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.Identity?alt=com.azure.resourcemanager.streamanalytics.models.Identity&text=Identity\" data-throw-if-not-resolved=\"False\" />"
@@ -431,18 +419,6 @@ methods:
   returns:
     description: "the sku value."
     type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.Sku?alt=com.azure.resourcemanager.streamanalytics.models.Sku&text=Sku\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.streamanalytics.models.StreamingJob.skuPropertiesSku()"
-  fullName: "com.azure.resourcemanager.streamanalytics.models.StreamingJob.skuPropertiesSku()"
-  name: "skuPropertiesSku()"
-  nameWithType: "StreamingJob.skuPropertiesSku()"
-  summary: "Gets the sku<wbr>Properties<wbr>Sku property: Describes the SKU of the streaming job."
-  modifiers:
-  - "abstract"
-  syntax: "public abstract Sku skuPropertiesSku()"
-  desc: "Gets the skuPropertiesSku property: Describes the SKU of the streaming job. Required on PUT (CreateOrReplace) requests."
-  returns:
-    description: "the skuPropertiesSku value."
-    type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.Sku?alt=com.azure.resourcemanager.streamanalytics.models.Sku&text=Sku\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.streamanalytics.models.StreamingJob.start()"
   fullName: "com.azure.resourcemanager.streamanalytics.models.StreamingJob.start()"
   name: "start()"
@@ -542,4 +518,4 @@ type: "interface"
 desc: "An immutable client-side representation of StreamingJob."
 metadata: {}
 package: "com.azure.resourcemanager.streamanalytics.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.1.0-alpha.20261223.1

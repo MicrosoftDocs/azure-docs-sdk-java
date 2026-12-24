@@ -37,16 +37,6 @@ constructors:
   syntax: "public AzureSqlReferenceInputDataSource()"
   desc: "Creates an instance of AzureSqlReferenceInputDataSource class."
 methods:
-- uid: "com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource.authenticationMode()"
-  fullName: "com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource.authenticationMode()"
-  name: "authenticationMode()"
-  nameWithType: "AzureSqlReferenceInputDataSource.authenticationMode()"
-  summary: "Get the authentication<wbr>Mode property: Authentication Mode."
-  syntax: "public AuthenticationMode authenticationMode()"
-  desc: "Get the authenticationMode property: Authentication Mode."
-  returns:
-    description: "the authenticationMode value."
-    type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.AuthenticationMode?alt=com.azure.resourcemanager.streamanalytics.models.AuthenticationMode&text=AuthenticationMode\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource.database()"
   fullName: "com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource.database()"
   name: "database()"
@@ -136,6 +126,16 @@ methods:
   returns:
     description: "the server value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource.table()"
+  fullName: "com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource.table()"
+  name: "table()"
+  nameWithType: "AzureSqlReferenceInputDataSource.table()"
+  summary: "Get the table property: This element is associated with the datasource element."
+  syntax: "public String table()"
+  desc: "Get the table property: This element is associated with the datasource element. The name of the table in the Azure SQL database.."
+  returns:
+    description: "the table value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -178,20 +178,6 @@ methods:
   overridden: "com.azure.resourcemanager.streamanalytics.models.ReferenceInputDataSource.validate()"
   syntax: "public void validate()"
   desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource.withAuthenticationMode(com.azure.resourcemanager.streamanalytics.models.AuthenticationMode)"
-  fullName: "com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource.withAuthenticationMode(AuthenticationMode authenticationMode)"
-  name: "withAuthenticationMode(AuthenticationMode authenticationMode)"
-  nameWithType: "AzureSqlReferenceInputDataSource.withAuthenticationMode(AuthenticationMode authenticationMode)"
-  summary: "Set the authentication<wbr>Mode property: Authentication Mode."
-  parameters:
-  - description: "the authenticationMode value to set."
-    name: "authenticationMode"
-    type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.AuthenticationMode?alt=com.azure.resourcemanager.streamanalytics.models.AuthenticationMode&text=AuthenticationMode\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public AzureSqlReferenceInputDataSource withAuthenticationMode(AuthenticationMode authenticationMode)"
-  desc: "Set the authenticationMode property: Authentication Mode."
-  returns:
-    description: "the AzureSqlReferenceInputDataSource object itself."
-    type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource?alt=com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource&text=AzureSqlReferenceInputDataSource\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource.withDatabase(java.lang.String)"
   fullName: "com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource.withDatabase(String database)"
   name: "withDatabase(String database)"
@@ -290,6 +276,20 @@ methods:
   returns:
     description: "the AzureSqlReferenceInputDataSource object itself."
     type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource?alt=com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource&text=AzureSqlReferenceInputDataSource\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource.withTable(java.lang.String)"
+  fullName: "com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource.withTable(String table)"
+  name: "withTable(String table)"
+  nameWithType: "AzureSqlReferenceInputDataSource.withTable(String table)"
+  summary: "Set the table property: This element is associated with the datasource element."
+  parameters:
+  - description: "the table value to set."
+    name: "table"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public AzureSqlReferenceInputDataSource withTable(String table)"
+  desc: "Set the table property: This element is associated with the datasource element. The name of the table in the Azure SQL database.."
+  returns:
+    description: "the AzureSqlReferenceInputDataSource object itself."
+    type: "<xref href=\"com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource?alt=com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource&text=AzureSqlReferenceInputDataSource\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource.withUser(java.lang.String)"
   fullName: "com.azure.resourcemanager.streamanalytics.models.AzureSqlReferenceInputDataSource.withUser(String user)"
   name: "withUser(String user)"
@@ -308,4 +308,4 @@ type: "class"
 desc: "Describes an Azure SQL database reference input data source."
 metadata: {}
 package: "com.azure.resourcemanager.streamanalytics.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-streamanalytics:1.1.0-alpha.20261223.1

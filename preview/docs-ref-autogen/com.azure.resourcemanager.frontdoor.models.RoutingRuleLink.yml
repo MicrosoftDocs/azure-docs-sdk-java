@@ -20,16 +20,27 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **RoutingRuleLink**"
-constructors:
-- uid: "com.azure.resourcemanager.frontdoor.models.RoutingRuleLink.RoutingRuleLink()"
-  fullName: "com.azure.resourcemanager.frontdoor.models.RoutingRuleLink.RoutingRuleLink()"
-  name: "RoutingRuleLink()"
-  nameWithType: "RoutingRuleLink.RoutingRuleLink()"
-  summary: "Creates an instance of Routing<wbr>Rule<wbr>Link class."
-  syntax: "public RoutingRuleLink()"
-  desc: "Creates an instance of RoutingRuleLink class."
+syntax: "public final class **RoutingRuleLink**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.frontdoor.models.RoutingRuleLink?alt=com.azure.resourcemanager.frontdoor.models.RoutingRuleLink&text=RoutingRuleLink\" data-throw-if-not-resolved=\"False\" />&gt;"
 methods:
+- uid: "com.azure.resourcemanager.frontdoor.models.RoutingRuleLink.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.frontdoor.models.RoutingRuleLink.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "RoutingRuleLink.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Routing<wbr>Rule<wbr>Link from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static RoutingRuleLink fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the RoutingRuleLink."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of RoutingRuleLink from the JsonReader."
+  returns:
+    description: "An instance of RoutingRuleLink if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.RoutingRuleLink?alt=com.azure.resourcemanager.frontdoor.models.RoutingRuleLink&text=RoutingRuleLink\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.frontdoor.models.RoutingRuleLink.id()"
   fullName: "com.azure.resourcemanager.frontdoor.models.RoutingRuleLink.id()"
   name: "id()"
@@ -40,29 +51,22 @@ methods:
   returns:
     description: "the id value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.frontdoor.models.RoutingRuleLink.validate()"
-  fullName: "com.azure.resourcemanager.frontdoor.models.RoutingRuleLink.validate()"
-  name: "validate()"
-  nameWithType: "RoutingRuleLink.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.frontdoor.models.RoutingRuleLink.withId(java.lang.String)"
-  fullName: "com.azure.resourcemanager.frontdoor.models.RoutingRuleLink.withId(String id)"
-  name: "withId(String id)"
-  nameWithType: "RoutingRuleLink.withId(String id)"
-  summary: "Set the id property: Resource ID."
+- uid: "com.azure.resourcemanager.frontdoor.models.RoutingRuleLink.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.frontdoor.models.RoutingRuleLink.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "RoutingRuleLink.toJson(JsonWriter jsonWriter)"
   parameters:
-  - description: "the id value to set."
-    name: "id"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  syntax: "public RoutingRuleLink withId(String id)"
-  desc: "Set the id property: Resource ID."
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
-    description: "the RoutingRuleLink object itself."
-    type: "<xref href=\"com.azure.resourcemanager.frontdoor.models.RoutingRuleLink?alt=com.azure.resourcemanager.frontdoor.models.RoutingRuleLink&text=RoutingRuleLink\" data-throw-if-not-resolved=\"False\" />"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Defines the Resource ID for a Routing Rule."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.frontdoor.models.RoutingRuleLink?alt=com.azure.resourcemanager.frontdoor.models.RoutingRuleLink&text=RoutingRuleLink\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.frontdoor.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-frontdoor:1.3.0-alpha.20261223.1

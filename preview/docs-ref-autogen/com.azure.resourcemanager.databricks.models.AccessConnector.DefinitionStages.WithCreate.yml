@@ -4,7 +4,7 @@ fullName: "com.azure.resourcemanager.databricks.models.AccessConnector.Definitio
 name: "AccessConnector.DefinitionStages.WithCreate"
 nameWithType: "AccessConnector.DefinitionStages.WithCreate"
 summary: "The stage of the Access<wbr>Connector definition which contains all the minimum required properties for the resource to be created, but also allows for any other optional properties to be specified."
-syntax: "public static interface **AccessConnector.DefinitionStages.WithCreate**</br> extends <xref href=\"com.azure.resourcemanager.databricks.models.AccessConnector.DefinitionStages.WithTags?alt=com.azure.resourcemanager.databricks.models.AccessConnector.DefinitionStages.WithTags&text=WithTags\" data-throw-if-not-resolved=\"False\" />, <xref href=\"com.azure.resourcemanager.databricks.models.AccessConnector.DefinitionStages.WithIdentity?alt=com.azure.resourcemanager.databricks.models.AccessConnector.DefinitionStages.WithIdentity&text=WithIdentity\" data-throw-if-not-resolved=\"False\" />, <xref href=\"com.azure.resourcemanager.databricks.models.AccessConnector.DefinitionStages.WithProperties?alt=com.azure.resourcemanager.databricks.models.AccessConnector.DefinitionStages.WithProperties&text=WithProperties\" data-throw-if-not-resolved=\"False\" />"
+syntax: "public static interface **AccessConnector.DefinitionStages.WithCreate**</br> extends <xref href=\"com.azure.resourcemanager.databricks.models.AccessConnector.DefinitionStages.WithTags?alt=com.azure.resourcemanager.databricks.models.AccessConnector.DefinitionStages.WithTags&text=WithTags\" data-throw-if-not-resolved=\"False\" />, <xref href=\"com.azure.resourcemanager.databricks.models.AccessConnector.DefinitionStages.WithProperties?alt=com.azure.resourcemanager.databricks.models.AccessConnector.DefinitionStages.WithProperties&text=WithProperties\" data-throw-if-not-resolved=\"False\" />, <xref href=\"com.azure.resourcemanager.databricks.models.AccessConnector.DefinitionStages.WithIdentity?alt=com.azure.resourcemanager.databricks.models.AccessConnector.DefinitionStages.WithIdentity&text=WithIdentity\" data-throw-if-not-resolved=\"False\" />"
 methods:
 - uid: "com.azure.resourcemanager.databricks.models.AccessConnector.DefinitionStages.WithCreate.create()"
   fullName: "com.azure.resourcemanager.databricks.models.AccessConnector.DefinitionStages.WithCreate.create()"
@@ -42,4 +42,4 @@ implements:
 - "<xref href=\"com.azure.resourcemanager.databricks.models.AccessConnector.DefinitionStages.WithTags?alt=com.azure.resourcemanager.databricks.models.AccessConnector.DefinitionStages.WithTags&text=WithTags\" data-throw-if-not-resolved=\"False\" />"
 metadata: {}
 package: "com.azure.resourcemanager.databricks.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

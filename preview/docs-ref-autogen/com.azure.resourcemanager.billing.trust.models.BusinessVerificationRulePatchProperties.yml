@@ -131,4 +131,4 @@ type: "class"
 desc: "Patch body for a businessVerification rule. Settable while evaluationState is \\`pending\\` or \\`actionRequired\\`. \\`externalId\\` lets the customer disambiguate an ambiguous verification match (e.g. via DUNS); \\`supplementalDocuments\\` carries references to documents uploaded via the assessment-scoped upload-token action."
 metadata: {}
 package: "com.azure.resourcemanager.billing.trust.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-billing-trust:1.0.0-alpha.20261222.1

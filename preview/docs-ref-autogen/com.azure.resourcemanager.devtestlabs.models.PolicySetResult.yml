@@ -20,16 +20,27 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **PolicySetResult**"
-constructors:
-- uid: "com.azure.resourcemanager.devtestlabs.models.PolicySetResult.PolicySetResult()"
-  fullName: "com.azure.resourcemanager.devtestlabs.models.PolicySetResult.PolicySetResult()"
-  name: "PolicySetResult()"
-  nameWithType: "PolicySetResult.PolicySetResult()"
-  summary: "Creates an instance of Policy<wbr>Set<wbr>Result class."
-  syntax: "public PolicySetResult()"
-  desc: "Creates an instance of PolicySetResult class."
+syntax: "public final class **PolicySetResult**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.devtestlabs.models.PolicySetResult?alt=com.azure.resourcemanager.devtestlabs.models.PolicySetResult&text=PolicySetResult\" data-throw-if-not-resolved=\"False\" />&gt;"
 methods:
+- uid: "com.azure.resourcemanager.devtestlabs.models.PolicySetResult.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.devtestlabs.models.PolicySetResult.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "PolicySetResult.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Policy<wbr>Set<wbr>Result from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static PolicySetResult fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the PolicySetResult."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of PolicySetResult from the JsonReader."
+  returns:
+    description: "An instance of PolicySetResult if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.devtestlabs.models.PolicySetResult?alt=com.azure.resourcemanager.devtestlabs.models.PolicySetResult&text=PolicySetResult\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.devtestlabs.models.PolicySetResult.hasError()"
   fullName: "com.azure.resourcemanager.devtestlabs.models.PolicySetResult.hasError()"
   name: "hasError()"
@@ -50,43 +61,22 @@ methods:
   returns:
     description: "the policyViolations value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.devtestlabs.models.PolicyViolation?alt=com.azure.resourcemanager.devtestlabs.models.PolicyViolation&text=PolicyViolation\" data-throw-if-not-resolved=\"False\" />&gt;"
-- uid: "com.azure.resourcemanager.devtestlabs.models.PolicySetResult.validate()"
-  fullName: "com.azure.resourcemanager.devtestlabs.models.PolicySetResult.validate()"
-  name: "validate()"
-  nameWithType: "PolicySetResult.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.devtestlabs.models.PolicySetResult.withHasError(java.lang.Boolean)"
-  fullName: "com.azure.resourcemanager.devtestlabs.models.PolicySetResult.withHasError(Boolean hasError)"
-  name: "withHasError(Boolean hasError)"
-  nameWithType: "PolicySetResult.withHasError(Boolean hasError)"
-  summary: "Set the has<wbr>Error property: A value indicating whether this policy set evaluation has discovered violations."
+- uid: "com.azure.resourcemanager.devtestlabs.models.PolicySetResult.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.devtestlabs.models.PolicySetResult.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "PolicySetResult.toJson(JsonWriter jsonWriter)"
   parameters:
-  - description: "the hasError value to set."
-    name: "hasError"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
-  syntax: "public PolicySetResult withHasError(Boolean hasError)"
-  desc: "Set the hasError property: A value indicating whether this policy set evaluation has discovered violations."
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
-    description: "the PolicySetResult object itself."
-    type: "<xref href=\"com.azure.resourcemanager.devtestlabs.models.PolicySetResult?alt=com.azure.resourcemanager.devtestlabs.models.PolicySetResult&text=PolicySetResult\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.devtestlabs.models.PolicySetResult.withPolicyViolations(java.util.List<com.azure.resourcemanager.devtestlabs.models.PolicyViolation>)"
-  fullName: "com.azure.resourcemanager.devtestlabs.models.PolicySetResult.withPolicyViolations(List<PolicyViolation> policyViolations)"
-  name: "withPolicyViolations(List<PolicyViolation> policyViolations)"
-  nameWithType: "PolicySetResult.withPolicyViolations(List<PolicyViolation> policyViolations)"
-  summary: "Set the policy<wbr>Violations property: The list of policy violations."
-  parameters:
-  - description: "the policyViolations value to set."
-    name: "policyViolations"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.devtestlabs.models.PolicyViolation?alt=com.azure.resourcemanager.devtestlabs.models.PolicyViolation&text=PolicyViolation\" data-throw-if-not-resolved=\"False\" />&gt;"
-  syntax: "public PolicySetResult withPolicyViolations(List<PolicyViolation> policyViolations)"
-  desc: "Set the policyViolations property: The list of policy violations."
-  returns:
-    description: "the PolicySetResult object itself."
-    type: "<xref href=\"com.azure.resourcemanager.devtestlabs.models.PolicySetResult?alt=com.azure.resourcemanager.devtestlabs.models.PolicySetResult&text=PolicySetResult\" data-throw-if-not-resolved=\"False\" />"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Result of a policy set evaluation."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.devtestlabs.models.PolicySetResult?alt=com.azure.resourcemanager.devtestlabs.models.PolicySetResult&text=PolicySetResult\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.devtestlabs.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-devtestlabs:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-devtestlabs:1.3.0-alpha.20261222.1

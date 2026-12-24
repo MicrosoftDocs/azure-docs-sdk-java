@@ -1,0 +1,29 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithComputeMode"
+fullName: "com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithComputeMode"
+name: "Workspace.DefinitionStages.WithComputeMode"
+nameWithType: "Workspace.DefinitionStages.WithComputeMode"
+summary: "The stage of the Workspace definition allowing to specify compute<wbr>Mode."
+syntax: "public static interface **Workspace.DefinitionStages.WithComputeMode**"
+methods:
+- uid: "com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithComputeMode.withComputeMode(com.azure.resourcemanager.databricks.models.ComputeMode)"
+  fullName: "com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithComputeMode.withComputeMode(ComputeMode computeMode)"
+  name: "withComputeMode(ComputeMode computeMode)"
+  nameWithType: "Workspace.DefinitionStages.WithComputeMode.withComputeMode(ComputeMode computeMode)"
+  summary: "Specifies the compute<wbr>Mode property: The workspace compute mode."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The workspace compute mode. Required on create, cannot be changed. Possible values\n include: 'Serverless', 'Hybrid'."
+    name: "computeMode"
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.ComputeMode?alt=com.azure.resourcemanager.databricks.models.ComputeMode&text=ComputeMode\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract Workspace.DefinitionStages.WithCreate withComputeMode(ComputeMode computeMode)"
+  desc: "Specifies the computeMode property: The workspace compute mode. Required on create, cannot be changed. Possible values include: 'Serverless', 'Hybrid'."
+  returns:
+    description: "the next definition stage."
+    type: "<xref href=\"com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
+type: "interface"
+desc: "The stage of the Workspace definition allowing to specify computeMode."
+metadata: {}
+package: "com.azure.resourcemanager.databricks.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

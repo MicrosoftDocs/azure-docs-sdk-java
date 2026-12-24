@@ -111,13 +111,6 @@ methods:
   returns:
     description: "the users value."
     type: "<xref href=\"com.azure.resourcemanager.dashboard.models.Users?alt=com.azure.resourcemanager.dashboard.models.Users&text=Users\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.dashboard.models.GrafanaConfigurations.validate()"
-  fullName: "com.azure.resourcemanager.dashboard.models.GrafanaConfigurations.validate()"
-  name: "validate()"
-  nameWithType: "GrafanaConfigurations.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.dashboard.models.GrafanaConfigurations.withSecurity(com.azure.resourcemanager.dashboard.models.Security)"
   fullName: "com.azure.resourcemanager.dashboard.models.GrafanaConfigurations.withSecurity(Security security)"
   name: "withSecurity(Security security)"
@@ -194,4 +187,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.dashboard.models.GrafanaConfigurations?alt=com.azure.resourcemanager.dashboard.models.GrafanaConfigurations&text=GrafanaConfigurations\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.dashboard.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-dashboard:1.2.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-dashboard:1.3.0-alpha.20261222.1

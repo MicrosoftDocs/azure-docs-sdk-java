@@ -20,7 +20,7 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public class **TeamsPhoneCallDetails**"
+syntax: "public final class **TeamsPhoneCallDetails**"
 constructors:
 - uid: "com.azure.communication.callautomation.models.TeamsPhoneCallDetails.TeamsPhoneCallDetails()"
   fullName: "com.azure.communication.callautomation.models.TeamsPhoneCallDetails.TeamsPhoneCallDetails()"
@@ -250,4 +250,4 @@ type: "class"
 desc: "Container for details relating to the entity responsible for the creation of these call details."
 metadata: {}
 package: "com.azure.communication.callautomation.models"
-artifact: com.azure:azure-communication-callautomation:1.6.0-beta.2
+artifact: com.azure:azure-communication-callautomation:1.9.0-alpha.20261222.1

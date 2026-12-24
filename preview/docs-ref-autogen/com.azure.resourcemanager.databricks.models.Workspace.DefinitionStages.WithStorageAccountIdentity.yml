@@ -14,11 +14,11 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The details of Managed Identity of Storage Account."
+  - description: "The details of Managed Identity of Storage Account. Only returned in Hybrid\n ComputeMode workspace."
     name: "storageAccountIdentity"
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.ManagedIdentityConfiguration?alt=com.azure.resourcemanager.databricks.models.ManagedIdentityConfiguration&text=ManagedIdentityConfiguration\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract Workspace.DefinitionStages.WithCreate withStorageAccountIdentity(ManagedIdentityConfiguration storageAccountIdentity)"
-  desc: "Specifies the storageAccountIdentity property: The details of Managed Identity of Storage Account."
+  desc: "Specifies the storageAccountIdentity property: The details of Managed Identity of Storage Account. Only returned in Hybrid ComputeMode workspace.."
   returns:
     description: "the next definition stage."
     type: "<xref href=\"com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithCreate?alt=com.azure.resourcemanager.databricks.models.Workspace.DefinitionStages.WithCreate&text=WithCreate\" data-throw-if-not-resolved=\"False\" />"
@@ -26,4 +26,4 @@ type: "interface"
 desc: "The stage of the Workspace definition allowing to specify storageAccountIdentity."
 metadata: {}
 package: "com.azure.resourcemanager.databricks.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.0.0-beta.5
+artifact: com.azure.resourcemanager:azure-resourcemanager-databricks:1.1.0-alpha.20261223.1

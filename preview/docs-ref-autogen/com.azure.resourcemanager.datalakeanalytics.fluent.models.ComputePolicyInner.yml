@@ -151,4 +151,4 @@ type: "class"
 desc: "Data Lake Analytics compute policy information."
 metadata: {}
 package: "com.azure.resourcemanager.datalakeanalytics.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datalakeanalytics:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-datalakeanalytics:1.1.0-alpha.20261223.1

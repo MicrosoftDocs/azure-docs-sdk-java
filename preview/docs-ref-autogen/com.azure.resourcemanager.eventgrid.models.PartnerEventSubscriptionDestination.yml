@@ -107,4 +107,4 @@ type: "class"
 desc: "The PartnerEventSubscriptionDestination model."
 metadata: {}
 package: "com.azure.resourcemanager.eventgrid.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-alpha.20261222.1
