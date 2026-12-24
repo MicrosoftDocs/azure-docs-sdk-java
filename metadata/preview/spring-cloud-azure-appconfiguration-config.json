@@ -1,7 +1,7 @@
 {
   "Name": "spring-cloud-azure-appconfiguration-config",
-  "Version": "7.0.0-beta.1",
-  "DevVersion": null,
+  "Version": "7.7.0-alpha.20261223.3",
+  "DevVersion": "7.7.0-alpha.20261223.3",
   "DirectoryPath": "sdk/spring/spring-cloud-azure-appconfiguration-config",
   "ServiceDirectory": "spring",
   "ReadMePath": "sdk/spring/spring-cloud-azure-appconfiguration-config/README.md",
@@ -10,25 +10,26 @@
   "SdkType": "spring",
   "IsNewSdk": true,
   "ArtifactName": "spring-cloud-azure-appconfiguration-config",
-  "ReleaseStatus": "2025-12-23",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "skipPublishDocMs": false,
-    "skipVerifyChangeLog": true,
-    "skipPublishDocGithubIo": false,
-    "name": "spring-cloud-azure-appconfiguration-config",
-    "releaseInBatch": "${{ parameters.release_springcloudazureappconfigurationconfig }}",
     "triggeringPaths": [
       "/sdk/spring/ci.yml"
     ],
+    "groupId": "com.azure.spring",
+    "skipPublishDocMs": false,
+    "releaseInBatch": "${{ parameters.release_springcloudazureappconfigurationconfig }}",
+    "skipPublishDocGithubIo": false,
     "safeName": "springcloudazureappconfigurationconfig",
-    "groupId": "com.azure.spring"
+    "name": "spring-cloud-azure-appconfiguration-config",
+    "skipVerifyChangeLog": true
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": null,
+  "ApiHash": "e733628dcf3e14be023c91cf149607e8fef46bd0a78a050a119dde421634eac8",
   "Namespaces": [
     "com.azure.spring.cloud.appconfiguration.config"
   ]
