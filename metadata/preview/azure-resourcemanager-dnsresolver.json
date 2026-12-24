@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-dnsresolver",
-  "Version": "1.2.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.2.0-alpha.20261223.1",
+  "DevVersion": "1.2.0-alpha.20261223.1",
   "DirectoryPath": "sdk/dnsresolver/azure-resourcemanager-dnsresolver",
   "ServiceDirectory": "dnsresolver",
   "ReadMePath": "sdk/dnsresolver/azure-resourcemanager-dnsresolver/README.md",
@@ -10,20 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-dnsresolver",
-  "ReleaseStatus": "2025-10-07",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "safeName": "azureresourcemanagerdnsresolver",
+    "groupId": "com.azure.resourcemanager",
     "triggeringPaths": [
       "/sdk/dnsresolver/ci.yml"
     ],
-    "groupId": "com.azure.resourcemanager",
+    "safeName": "azureresourcemanagerdnsresolver",
     "name": "azure-resourcemanager-dnsresolver"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
+  "SpecProjectPath": "specification/dnsresolver/resource-manager/Microsoft.Network/DnsResolver",
+  "ApiHash": "9a48dd8069a27dfd1730fa66d5b9b43c931dfdfc4c97c1d8eb524bb0eafd098d",
   "Namespaces": [
     "com.azure.resourcemanager.dnsresolver",
     "com.azure.resourcemanager.dnsresolver.fluent",
