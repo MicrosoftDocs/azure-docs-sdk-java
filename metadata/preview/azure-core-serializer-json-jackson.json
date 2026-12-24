@@ -1,0 +1,60 @@
+{
+  "Name": "azure-core-serializer-json-jackson",
+  "Version": "1.8.0-alpha.20261224.1",
+  "DevVersion": "1.8.0-alpha.20261224.1",
+  "DirectoryPath": "sdk/core/azure-core-serializer-json-jackson",
+  "ServiceDirectory": "core",
+  "ReadMePath": "sdk/core/azure-core-serializer-json-jackson/README.md",
+  "ChangeLogPath": "sdk/core/azure-core-serializer-json-jackson/CHANGELOG.md",
+  "Group": "com.azure",
+  "SdkType": "client",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-core-serializer-json-jackson",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": [
+    "com.azure:azure-core-tracing-opentelemetry-samples",
+    "com.azure:azure-core-perf",
+    "com.azure:perf-test-core"
+  ],
+  "ArtifactDetails": {
+    "safeName": "azurecoreserializerjsonjackson",
+    "releaseInBatch": "${{ parameters.release_azurecoreserializerjsonjackson }}",
+    "name": "azure-core-serializer-json-jackson",
+    "groupId": "com.azure",
+    "triggeringPaths": [
+      "/sdk/core/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": [
+      {
+        "GenerateVMJobs": true,
+        "Name": "Java_ci_test_base",
+        "NonSparseParameters": "Agent",
+        "Path": "eng/pipelines/templates/stages/platform-matrix.json",
+        "Selection": "sparse"
+      },
+      {
+        "PRBatching": false,
+        "Name": "version_overrides_tests",
+        "GenerateVMJobs": true,
+        "Path": "sdk/core/version-overrides-matrix.json",
+        "Selection": "all"
+      },
+      {
+        "PRBatching": false,
+        "Name": "version_overrides_vertx_tests",
+        "GenerateVMJobs": true,
+        "Path": "sdk/core/version-overrides-vertx-matrix.json",
+        "Selection": "all"
+      }
+    ]
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "407bcd302ff17680cf79d1e77f0dcbfaeb64a201a32e19be29fd34aea024cf7a",
+  "Namespaces": [
+    "com.azure.core.serializer.json.jackson",
+    "com.azure.core.serializer.json.jackson.models"
+  ]
+}

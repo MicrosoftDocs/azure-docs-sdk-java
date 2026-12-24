@@ -1,7 +1,7 @@
 {
   "Name": "azure-core-serializer-avro-apache",
-  "Version": "1.0.0-beta.69",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261224.1",
+  "DevVersion": "1.0.0-alpha.20261224.1",
   "DirectoryPath": "sdk/core/azure-core-serializer-avro-apache",
   "ServiceDirectory": "core",
   "ReadMePath": "sdk/core/azure-core-serializer-avro-apache/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-core-serializer-avro-apache",
-  "ReleaseStatus": "2026-10-27",
+  "ReleaseStatus": "2026-12-02",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-core-tracing-opentelemetry-samples",
@@ -19,9 +19,9 @@
   ],
   "ArtifactDetails": {
     "safeName": "azurecoreserializeravroapache",
-    "groupId": "com.azure",
-    "name": "azure-core-serializer-avro-apache",
     "releaseInBatch": "${{ parameters.release_azurecoreserializeravroapache }}",
+    "name": "azure-core-serializer-avro-apache",
+    "groupId": "com.azure",
     "triggeringPaths": [
       "/sdk/core/ci.yml"
     ]
@@ -29,29 +29,30 @@
   "CIParameters": {
     "CIMatrixConfigs": [
       {
-        "Name": "Java_ci_test_base",
         "GenerateVMJobs": true,
+        "Name": "Java_ci_test_base",
+        "NonSparseParameters": "Agent",
         "Path": "eng/pipelines/templates/stages/platform-matrix.json",
-        "Selection": "sparse",
-        "NonSparseParameters": "Agent"
+        "Selection": "sparse"
       },
       {
+        "PRBatching": false,
         "Name": "version_overrides_tests",
         "GenerateVMJobs": true,
         "Path": "sdk/core/version-overrides-matrix.json",
-        "Selection": "all",
-        "PRBatching": false
+        "Selection": "all"
       },
       {
+        "PRBatching": false,
         "Name": "version_overrides_vertx_tests",
         "GenerateVMJobs": true,
         "Path": "sdk/core/version-overrides-vertx-matrix.json",
-        "Selection": "all",
-        "PRBatching": false
+        "Selection": "all"
       }
     ]
   },
   "SpecProjectPath": null,
+  "ApiHash": "874117b4df92a17d9596b50354458c73d63a70e1f6d3415b484b350c476daf91",
   "Namespaces": [
     "com.azure.core.serializer.avro.apache"
   ],
