@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-postgresqlflexibleserver",
-  "Version": "2.1.0-beta.3",
-  "DevVersion": null,
+  "Version": "3.2.0-alpha.20261223.1",
+  "DevVersion": "3.2.0-alpha.20261223.1",
   "DirectoryPath": "sdk/postgresqlflexibleserver/azure-resourcemanager-postgresqlflexibleserver",
   "ServiceDirectory": "postgresqlflexibleserver",
   "ReadMePath": "sdk/postgresqlflexibleserver/azure-resourcemanager-postgresqlflexibleserver/README.md",
@@ -10,21 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-postgresqlflexibleserver",
-  "ReleaseStatus": "2026-09-29",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-resourcemanager-postgresqlflexibleserver",
     "triggeringPaths": [
       "/sdk/postgresqlflexibleserver/ci.yml"
     ],
-    "safeName": "azureresourcemanagerpostgresqlflexibleserver",
-    "groupId": "com.azure.resourcemanager"
+    "name": "azure-resourcemanager-postgresqlflexibleserver",
+    "groupId": "com.azure.resourcemanager",
+    "safeName": "azureresourcemanagerpostgresqlflexibleserver"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
-  "SpecProjectPath": "specification/postgresql/DBforPostgreSQL.Management",
+  "SpecProjectPath": "specification/postgresql/resource-manager/Microsoft.DBforPostgreSQL/PostgreSql",
+  "ApiHash": "761a2d7ec721fb1ef734d2b0fc54fc05a7b7cef73e6fc2f48bb39fc66d7b2471",
   "Namespaces": [
     "com.azure.resourcemanager.postgresqlflexibleserver",
     "com.azure.resourcemanager.postgresqlflexibleserver.fluent",
