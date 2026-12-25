@@ -1,7 +1,7 @@
 {
   "Name": "azure-communication-messages",
-  "Version": "1.2.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.3.0-alpha.20261225.1",
+  "DevVersion": "1.3.0-alpha.20261225.1",
   "DirectoryPath": "sdk/communication/azure-communication-messages",
   "ServiceDirectory": "communication/azure-communication-messages",
   "ReadMePath": "sdk/communication/azure-communication-messages/README.md",
@@ -10,18 +10,26 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-communication-messages",
-  "ReleaseStatus": "2025-02-11",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-communication-messages",
     "safeName": "azurecommunicationmessages",
-    "groupId": "com.azure"
+    "groupId": "com.azure",
+    "name": "azure-communication-messages",
+    "triggeringPaths": [
+      "/sdk/communication/azure-communication-messages/ci.yml"
+    ]
   },
-  "CIMatrixConfigs": [],
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/communication/Communication.Messages",
+  "ApiHash": "ac317663b8dde045b29bef77834b09a36e3608bcdaf96d6b603cc1ca28b08aed",
   "Namespaces": [
     "com.azure.communication.messages",
     "com.azure.communication.messages.models",
     "com.azure.communication.messages.models.channels"
-  ]
+  ],
+  "CIMatrixConfigs": []
 }
