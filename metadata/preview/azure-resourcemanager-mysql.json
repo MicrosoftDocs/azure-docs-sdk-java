@@ -1,0 +1,35 @@
+{
+  "Name": "azure-resourcemanager-mysql",
+  "Version": "1.1.0-alpha.20261225.1",
+  "DevVersion": "1.1.0-alpha.20261225.1",
+  "DirectoryPath": "sdk/mysql/azure-resourcemanager-mysql",
+  "ServiceDirectory": "mysql",
+  "ReadMePath": "sdk/mysql/azure-resourcemanager-mysql/README.md",
+  "ChangeLogPath": "sdk/mysql/azure-resourcemanager-mysql/CHANGELOG.md",
+  "Group": "com.azure.resourcemanager",
+  "SdkType": "mgmt",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-resourcemanager-mysql",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "name": "azure-resourcemanager-mysql",
+    "safeName": "azureresourcemanagermysql",
+    "triggeringPaths": [
+      "/sdk/mysql/ci.yml"
+    ],
+    "groupId": "com.azure.resourcemanager"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "e51fb65ed6482849a43a7a640c421919fc7b4df5bf6b48d76b9120a6d17e9b77",
+  "Namespaces": [
+    "com.azure.resourcemanager.mysql",
+    "com.azure.resourcemanager.mysql.fluent",
+    "com.azure.resourcemanager.mysql.fluent.models",
+    "com.azure.resourcemanager.mysql.models"
+  ]
+}
