@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-deploymentmanager",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261225.1",
+  "DevVersion": "1.0.0-alpha.20261225.1",
   "DirectoryPath": "sdk/deploymentmanager/azure-resourcemanager-deploymentmanager",
   "ServiceDirectory": "deploymentmanager",
   "ReadMePath": "sdk/deploymentmanager/azure-resourcemanager-deploymentmanager/README.md",
@@ -10,21 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-deploymentmanager",
-  "ReleaseStatus": "2026-06-04",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-resourcemanager-deploymentmanager",
-    "groupId": "com.azure.resourcemanager",
-    "safeName": "azureresourcemanagerdeploymentmanager",
     "triggeringPaths": [
       "/sdk/deploymentmanager/ci.yml"
-    ]
+    ],
+    "groupId": "com.azure.resourcemanager",
+    "name": "azure-resourcemanager-deploymentmanager",
+    "safeName": "azureresourcemanagerdeploymentmanager"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": null,
+  "ApiHash": "b4d70074451020e15972771f109cd811729c93ed3fb214b8ca9f4240948928dc",
   "Namespaces": [
     "com.azure.resourcemanager.deploymentmanager",
     "com.azure.resourcemanager.deploymentmanager.fluent",
