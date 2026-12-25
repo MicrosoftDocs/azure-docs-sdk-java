@@ -1,7 +1,7 @@
 {
   "Name": "azure-security-keyvault-administration",
-  "Version": "4.9.0-beta.1",
-  "DevVersion": null,
+  "Version": "4.11.0-alpha.20261225.1",
+  "DevVersion": "4.11.0-alpha.20261225.1",
   "DirectoryPath": "sdk/keyvault/azure-security-keyvault-administration",
   "ServiceDirectory": "keyvault",
   "ReadMePath": "sdk/keyvault/azure-security-keyvault-administration/README.md",
@@ -10,25 +10,26 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-security-keyvault-administration",
-  "ReleaseStatus": "2026-07-03",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-security-keyvault-perf",
     "com.azure:perf-test-core"
   ],
   "ArtifactDetails": {
+    "groupId": "com.azure",
+    "releaseInBatch": "${{ parameters.release_azuresecuritykeyvaultadministration }}",
     "triggeringPaths": [
       "/sdk/keyvault/ci.yml"
     ],
-    "safeName": "azuresecuritykeyvaultadministration",
     "name": "azure-security-keyvault-administration",
-    "groupId": "com.azure",
-    "releaseInBatch": "${{ parameters.release_azuresecuritykeyvaultadministration }}"
+    "safeName": "azuresecuritykeyvaultadministration"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/keyvault/data-plane/Administration",
+  "ApiHash": "bd1fdabc62c0a4da13e44dcf732ea23f98a7cf5bdc39fae3db18cb117b8d9fc7",
   "Namespaces": [
     "com.azure.security.keyvault.administration",
     "com.azure.security.keyvault.administration.models"
