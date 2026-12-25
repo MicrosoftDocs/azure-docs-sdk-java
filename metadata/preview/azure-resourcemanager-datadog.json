@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-datadog",
-  "Version": "1.2.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.2.0-alpha.20261225.1",
+  "DevVersion": "1.2.0-alpha.20261225.1",
   "DirectoryPath": "sdk/datadog/azure-resourcemanager-datadog",
   "ServiceDirectory": "datadog",
   "ReadMePath": "sdk/datadog/azure-resourcemanager-datadog/README.md",
@@ -10,21 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-datadog",
-  "ReleaseStatus": "2026-07-03",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
     "safeName": "azureresourcemanagerdatadog",
-    "groupId": "com.azure.resourcemanager",
-    "name": "azure-resourcemanager-datadog",
     "triggeringPaths": [
       "/sdk/datadog/ci.yml"
-    ]
+    ],
+    "groupId": "com.azure.resourcemanager",
+    "name": "azure-resourcemanager-datadog"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/datadog/Datadog.Management",
+  "ApiHash": "6e6580eea6afd957c17eb2f029867577ead696a8ce29f8a51d30331605cbcd24",
   "Namespaces": [
     "com.azure.resourcemanager.datadog",
     "com.azure.resourcemanager.datadog.fluent",
