@@ -1,7 +1,7 @@
 {
   "Name": "azure-data-schemaregistry-apacheavro",
-  "Version": "1.2.0-beta.2",
-  "DevVersion": null,
+  "Version": "1.3.0-alpha.20261225.1",
+  "DevVersion": "1.3.0-alpha.20261225.1",
   "DirectoryPath": "sdk/schemaregistry/azure-data-schemaregistry-apacheavro",
   "ServiceDirectory": "schemaregistry",
   "ReadMePath": "sdk/schemaregistry/azure-data-schemaregistry-apacheavro/README.md",
@@ -10,7 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-data-schemaregistry-apacheavro",
-  "ReleaseStatus": "2023-02-13",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "safeName": "azuredataschemaregistryapacheavro",
+    "triggeringPaths": [
+      "/sdk/schemaregistry/ci.yml"
+    ],
+    "name": "azure-data-schemaregistry-apacheavro",
+    "groupId": "com.azure",
+    "releaseInBatch": "${{ parameters.release_azuredataschemaregistryapacheavro }}"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "48d8acc7bc4c35d200701ee8d1c6286c0a52b47bc69e52fea0e9f022ce0d3a70",
   "Namespaces": [
     "com.azure.data.schemaregistry.apacheavro"
   ],
