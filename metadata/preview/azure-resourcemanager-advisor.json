@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-advisor",
-  "Version": "1.1.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261225.1",
+  "DevVersion": "1.1.0-alpha.20261225.1",
   "DirectoryPath": "sdk/advisor/azure-resourcemanager-advisor",
   "ServiceDirectory": "advisor",
   "ReadMePath": "sdk/advisor/azure-resourcemanager-advisor/README.md",
@@ -10,12 +10,12 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-advisor",
-  "ReleaseStatus": "2026-10-13",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "groupId": "com.azure.resourcemanager",
     "safeName": "azureresourcemanageradvisor",
+    "groupId": "com.azure.resourcemanager",
     "triggeringPaths": [
       "/sdk/advisor/ci.yml"
     ],
@@ -25,7 +25,7 @@
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/advisor/resource-manager/Microsoft.Advisor/Advisor",
-  "ApiHash": "9c8667b8d27969144e9689c2669881b6035b826ff32d187a744e469e189ef9ef",
+  "ApiHash": "a743738b3eb5bb03000399f2ac7d2a0d9ab10d0d117fee71aa2e9bbdc446bb2b",
   "Namespaces": [
     "com.azure.resourcemanager.advisor",
     "com.azure.resourcemanager.advisor.fluent",
