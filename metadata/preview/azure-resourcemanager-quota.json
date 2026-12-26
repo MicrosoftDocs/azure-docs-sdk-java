@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-quota",
-  "Version": "2.1.0-beta.1",
-  "DevVersion": null,
+  "Version": "2.1.0-alpha.20261225.1",
+  "DevVersion": "2.1.0-alpha.20261225.1",
   "DirectoryPath": "sdk/quota/azure-resourcemanager-quota",
   "ServiceDirectory": "quota",
   "ReadMePath": "sdk/quota/azure-resourcemanager-quota/README.md",
@@ -10,12 +10,12 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-quota",
-  "ReleaseStatus": "2026-11-19",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-resourcemanager-quota",
     "safeName": "azureresourcemanagerquota",
+    "name": "azure-resourcemanager-quota",
     "triggeringPaths": [
       "/sdk/quota/ci.yml"
     ],
@@ -25,7 +25,7 @@
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/quota/resource-manager/Microsoft.Quota/Quota",
-  "ApiHash": "14fb9062a8bcb8a836941b142c0253b921afb633586f94bf9b7641e248cef3c6",
+  "ApiHash": "e0c94d18131d29864d63d91c116e0828819369cab9525e68755c0f1e411879eb",
   "Namespaces": [
     "com.azure.resourcemanager.quota",
     "com.azure.resourcemanager.quota.fluent",
