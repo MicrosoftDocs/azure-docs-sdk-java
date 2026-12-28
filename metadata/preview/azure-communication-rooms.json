@@ -1,16 +1,31 @@
 {
   "Name": "azure-communication-rooms",
-  "Version": "1.1.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.4.0-alpha.20261228.1",
+  "DevVersion": "1.4.0-alpha.20261228.1",
   "DirectoryPath": "sdk/communication/azure-communication-rooms",
-  "ServiceDirectory": "communication",
+  "ServiceDirectory": "communication/azure-communication-rooms",
   "ReadMePath": "sdk/communication/azure-communication-rooms/README.md",
   "ChangeLogPath": "sdk/communication/azure-communication-rooms/CHANGELOG.md",
   "Group": "com.azure",
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-communication-rooms",
-  "ReleaseStatus": "2023-10-03",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "safeName": "azurecommunicationrooms",
+    "groupId": "com.azure",
+    "name": "azure-communication-rooms",
+    "triggeringPaths": [
+      "/sdk/communication/azure-communication-rooms/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "d1c9d60b7b817dae594904ae8cc89521db1ec26383dc31b90003110f26a4b6f9",
   "Namespaces": [
     "com.azure.communication.rooms",
     "com.azure.communication.rooms.models"
