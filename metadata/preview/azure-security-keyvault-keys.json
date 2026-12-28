@@ -1,7 +1,7 @@
 {
   "Name": "azure-security-keyvault-keys",
-  "Version": "4.12.0-beta.2",
-  "DevVersion": null,
+  "Version": "4.14.0-alpha.20261228.1",
+  "DevVersion": "4.14.0-alpha.20261228.1",
   "DirectoryPath": "sdk/keyvault/azure-security-keyvault-keys",
   "ServiceDirectory": "keyvault",
   "ReadMePath": "sdk/keyvault/azure-security-keyvault-keys/README.md",
@@ -10,25 +10,26 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-security-keyvault-keys",
-  "ReleaseStatus": "2026-09-28",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-security-keyvault-perf",
     "com.azure:perf-test-core"
   ],
   "ArtifactDetails": {
-    "safeName": "azuresecuritykeyvaultkeys",
-    "groupId": "com.azure",
-    "name": "azure-security-keyvault-keys",
     "releaseInBatch": "${{ parameters.release_azuresecuritykeyvaultkeys }}",
+    "safeName": "azuresecuritykeyvaultkeys",
     "triggeringPaths": [
       "/sdk/keyvault/ci.yml"
-    ]
+    ],
+    "groupId": "com.azure",
+    "name": "azure-security-keyvault-keys"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/keyvault/data-plane/Keys",
+  "ApiHash": "99e36c1524c919f97a672ab15200903205ee082bd012481056178c242924f9dc",
   "Namespaces": [
     "com.azure.security.keyvault.keys",
     "com.azure.security.keyvault.keys.cryptography",
