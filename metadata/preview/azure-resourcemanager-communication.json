@@ -1,16 +1,31 @@
 {
   "Name": "azure-resourcemanager-communication",
-  "Version": "2.1.0-beta.2",
-  "DevVersion": null,
+  "Version": "2.4.0-alpha.20261229.1",
+  "DevVersion": "2.4.0-alpha.20261229.1",
   "DirectoryPath": "sdk/communication/azure-resourcemanager-communication",
-  "ServiceDirectory": "communication",
+  "ServiceDirectory": "communication/azure-resourcemanager-communication",
   "ReadMePath": "sdk/communication/azure-resourcemanager-communication/README.md",
   "ChangeLogPath": "sdk/communication/azure-resourcemanager-communication/CHANGELOG.md",
   "Group": "com.azure.resourcemanager",
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-communication",
-  "ReleaseStatus": "2023-11-23",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "groupId": "com.azure.resourcemanager",
+    "safeName": "azureresourcemanagercommunication",
+    "name": "azure-resourcemanager-communication",
+    "triggeringPaths": [
+      "/sdk/communication/azure-resourcemanager-communication/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "93ccc8c6f21f92fac3dbcbf36d134fa730ecf036066deb1865369f64a30084e1",
   "Namespaces": [
     "com.azure.resourcemanager.communication",
     "com.azure.resourcemanager.communication.fluent",
