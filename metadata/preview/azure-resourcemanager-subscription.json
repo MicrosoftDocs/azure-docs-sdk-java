@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-subscription",
-  "Version": "1.1.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261229.1",
+  "DevVersion": "1.1.0-alpha.20261229.1",
   "DirectoryPath": "sdk/subscription/azure-resourcemanager-subscription",
   "ServiceDirectory": "subscription",
   "ReadMePath": "sdk/subscription/azure-resourcemanager-subscription/README.md",
@@ -10,21 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-subscription",
-  "ReleaseStatus": "2026-01-08",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-resourcemanager-subscription",
+    "safeName": "azureresourcemanagersubscription",
     "triggeringPaths": [
       "/sdk/subscription/ci.yml"
     ],
-    "safeName": "azureresourcemanagersubscription",
-    "groupId": "com.azure.resourcemanager"
+    "groupId": "com.azure.resourcemanager",
+    "name": "azure-resourcemanager-subscription"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": null,
+  "ApiHash": "72b9bfe063a309b7cd6b0506c06cdefc13c4876098cbb4dbd7e8adcf54f02258",
   "Namespaces": [
     "com.azure.resourcemanager.subscription",
     "com.azure.resourcemanager.subscription.fluent",
