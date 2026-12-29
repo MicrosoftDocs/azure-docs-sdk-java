@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-hybridcompute",
-  "Version": "1.1.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.3.0-alpha.20261228.1",
+  "DevVersion": "1.3.0-alpha.20261228.1",
   "DirectoryPath": "sdk/hybridcompute/azure-resourcemanager-hybridcompute",
   "ServiceDirectory": "hybridcompute",
   "ReadMePath": "sdk/hybridcompute/azure-resourcemanager-hybridcompute/README.md",
@@ -10,21 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-hybridcompute",
-  "ReleaseStatus": "2026-07-23",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-resourcemanager-hybridcompute",
     "safeName": "azureresourcemanagerhybridcompute",
     "groupId": "com.azure.resourcemanager",
     "triggeringPaths": [
       "/sdk/hybridcompute/ci.yml"
-    ]
+    ],
+    "name": "azure-resourcemanager-hybridcompute"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/hybridcompute/resource-manager/Microsoft.HybridCompute/HybridCompute",
+  "ApiHash": "2387be5107cf5b959b4c807d96466b1b80f4724f573172997761162086ae9f94",
   "Namespaces": [
     "com.azure.resourcemanager.hybridcompute",
     "com.azure.resourcemanager.hybridcompute.fluent",
