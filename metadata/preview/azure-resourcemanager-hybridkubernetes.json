@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-hybridkubernetes",
-  "Version": "1.1.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261228.1",
+  "DevVersion": "1.1.0-alpha.20261228.1",
   "DirectoryPath": "sdk/hybridkubernetes/azure-resourcemanager-hybridkubernetes",
   "ServiceDirectory": "hybridkubernetes",
   "ReadMePath": "sdk/hybridkubernetes/azure-resourcemanager-hybridkubernetes/README.md",
@@ -10,12 +10,12 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-hybridkubernetes",
-  "ReleaseStatus": "2025-03-25",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-resourcemanager-hybridkubernetes",
     "safeName": "azureresourcemanagerhybridkubernetes",
+    "name": "azure-resourcemanager-hybridkubernetes",
     "groupId": "com.azure.resourcemanager",
     "triggeringPaths": [
       "/sdk/hybridkubernetes/ci.yml"
@@ -24,6 +24,8 @@
   "CIParameters": {
     "CIMatrixConfigs": []
   },
+  "SpecProjectPath": null,
+  "ApiHash": "17485f3a88f216d267858767a66e735413538b6ce454f1e9ff866695d0fd7d68",
   "Namespaces": [
     "com.azure.resourcemanager.hybridkubernetes",
     "com.azure.resourcemanager.hybridkubernetes.fluent",
