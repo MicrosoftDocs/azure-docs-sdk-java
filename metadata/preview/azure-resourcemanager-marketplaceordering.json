@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-marketplaceordering",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261229.1",
+  "DevVersion": "1.1.0-alpha.20261229.1",
   "DirectoryPath": "sdk/marketplaceordering/azure-resourcemanager-marketplaceordering",
   "ServiceDirectory": "marketplaceordering",
   "ReadMePath": "sdk/marketplaceordering/azure-resourcemanager-marketplaceordering/README.md",
@@ -10,9 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-marketplaceordering",
-  "ReleaseStatus": "2024-10-09",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "triggeringPaths": [
+      "/sdk/marketplaceordering/ci.yml"
+    ],
+    "safeName": "azureresourcemanagermarketplaceordering",
+    "name": "azure-resourcemanager-marketplaceordering",
+    "groupId": "com.azure.resourcemanager"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "5fb61bb7faf123d08fc5da25f6a3f96bc369c5e5ad964405c28631dd03449fbb",
   "Namespaces": [
     "com.azure.resourcemanager.marketplaceordering",
     "com.azure.resourcemanager.marketplaceordering.fluent",
