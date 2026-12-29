@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-billing",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261228.1",
+  "DevVersion": "1.1.0-alpha.20261228.1",
   "DirectoryPath": "sdk/billing/azure-resourcemanager-billing",
   "ServiceDirectory": "billing",
   "ReadMePath": "sdk/billing/azure-resourcemanager-billing/README.md",
@@ -10,7 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-billing",
-  "ReleaseStatus": "2023-01-12",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "groupId": "com.azure.resourcemanager",
+    "safeName": "azureresourcemanagerbilling",
+    "name": "azure-resourcemanager-billing",
+    "triggeringPaths": [
+      "/sdk/billing/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "12f7d8201ef00bf02870196eb6150df20c9a52fefc32cd88368930cab95073c1",
   "Namespaces": [
     "com.azure.resourcemanager.billing",
     "com.azure.resourcemanager.billing.fluent",
