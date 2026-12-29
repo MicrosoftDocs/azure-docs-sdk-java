@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-cosmos",
-  "Version": "2.56.0-beta.1",
-  "DevVersion": null,
+  "Version": "2.57.0-alpha.20261229.1",
+  "DevVersion": "2.57.0-alpha.20261229.1",
   "DirectoryPath": "sdk/cosmos/azure-resourcemanager-cosmos",
   "ServiceDirectory": "cosmos/azure-resourcemanager-cosmos",
   "ReadMePath": "sdk/cosmos/azure-resourcemanager-cosmos/README.md",
@@ -10,22 +10,23 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-cosmos",
-  "ReleaseStatus": "2026-08-20",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "releaseInBatch": "${{ parameters.release_azureresourcemanagercosmos }}",
+    "groupId": "com.azure.resourcemanager",
+    "name": "azure-resourcemanager-cosmos",
     "safeName": "azureresourcemanagercosmos",
     "triggeringPaths": [
       "/sdk/cosmos/azure-resourcemanager-cosmos/ci.yml"
     ],
-    "name": "azure-resourcemanager-cosmos",
-    "groupId": "com.azure.resourcemanager"
+    "releaseInBatch": "${{ parameters.release_azureresourcemanagercosmos }}"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/cosmos-db/resource-manager/Microsoft.DocumentDB/DocumentDB",
+  "ApiHash": "0ead52cf1f4edfabea6d7f03b0ddbeb8f02ec19afc238c857d67090ed5975db4",
   "Namespaces": [
     "com.azure.resourcemanager.cosmos",
     "com.azure.resourcemanager.cosmos.fluent",
