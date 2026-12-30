@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-iothub",
-  "Version": "1.4.0-beta.4",
-  "DevVersion": null,
+  "Version": "1.5.0-alpha.20261230.1",
+  "DevVersion": "1.5.0-alpha.20261230.1",
   "DirectoryPath": "sdk/iothub/azure-resourcemanager-iothub",
   "ServiceDirectory": "iothub",
   "ReadMePath": "sdk/iothub/azure-resourcemanager-iothub/README.md",
@@ -10,21 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-iothub",
-  "ReleaseStatus": "2026-10-09",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
+    "name": "azure-resourcemanager-iothub",
+    "groupId": "com.azure.resourcemanager",
     "triggeringPaths": [
       "/sdk/iothub/ci.yml"
     ],
-    "safeName": "azureresourcemanageriothub",
-    "groupId": "com.azure.resourcemanager",
-    "name": "azure-resourcemanager-iothub"
+    "safeName": "azureresourcemanageriothub"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/iothub/resource-manager/Microsoft.Devices/IoTHub",
+  "ApiHash": "5205792cf3fc6c3fc2d552f20fdbc4eb83a057596c1c5a00a868ff08c2b3b517",
   "Namespaces": [
     "com.azure.resourcemanager.iothub",
     "com.azure.resourcemanager.iothub.fluent",
