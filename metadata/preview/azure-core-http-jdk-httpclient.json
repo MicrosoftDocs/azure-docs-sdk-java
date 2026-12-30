@@ -1,7 +1,7 @@
 {
   "Name": "azure-core-http-jdk-httpclient",
-  "Version": "1.0.0-beta.19",
-  "DevVersion": null,
+  "Version": "1.5.0-alpha.20261230.3",
+  "DevVersion": "1.5.0-alpha.20261230.3",
   "DirectoryPath": "sdk/core/azure-core-http-jdk-httpclient",
   "ServiceDirectory": "core",
   "ReadMePath": "sdk/core/azure-core-http-jdk-httpclient/README.md",
@@ -10,17 +10,51 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-core-http-jdk-httpclient",
-  "ReleaseStatus": "2024-11-14",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
-  "AdditionalValidationPackages": null,
+  "AdditionalValidationPackages": [
+    "com.azure:azure-core-tracing-opentelemetry-samples",
+    "com.azure:azure-core-perf",
+    "com.azure:perf-test-core"
+  ],
   "ArtifactDetails": {
+    "releaseInBatch": "${{ parameters.release_azurecorehttpjdkhttpclient }}",
     "name": "azure-core-http-jdk-httpclient",
-    "groupId": "com.azure",
+    "triggeringPaths": [
+      "/sdk/core/ci.yml"
+    ],
     "safeName": "azurecorehttpjdkhttpclient",
-    "releaseInBatch": "${{ parameters.release_azurecorehttpjdkhttpclient }}"
+    "groupId": "com.azure"
   },
-  "CIMatrixConfigs": [],
+  "CIParameters": {
+    "CIMatrixConfigs": [
+      {
+        "Name": "Java_ci_test_base",
+        "Selection": "sparse",
+        "NonSparseParameters": "Agent",
+        "GenerateVMJobs": true,
+        "Path": "eng/pipelines/templates/stages/platform-matrix.json"
+      },
+      {
+        "Name": "version_overrides_tests",
+        "Selection": "all",
+        "PRBatching": false,
+        "GenerateVMJobs": true,
+        "Path": "sdk/core/version-overrides-matrix.json"
+      },
+      {
+        "Name": "version_overrides_vertx_tests",
+        "Selection": "all",
+        "PRBatching": false,
+        "GenerateVMJobs": true,
+        "Path": "sdk/core/version-overrides-vertx-matrix.json"
+      }
+    ]
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "d596cd0c8f5da09f0b7d434ed3e6783d17dce538a16097878d449ff1cd9e44e7",
   "Namespaces": [
     "com.azure.core.http.jdk.httpclient"
-  ]
+  ],
+  "CIMatrixConfigs": []
 }

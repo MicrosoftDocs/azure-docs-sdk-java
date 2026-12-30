@@ -1,7 +1,7 @@
 {
   "Name": "azure-core-test",
-  "Version": "1.27.0-beta.20",
-  "DevVersion": null,
+  "Version": "1.27.0-alpha.20261230.3",
+  "DevVersion": "1.27.0-alpha.20261230.3",
   "DirectoryPath": "sdk/core/azure-core-test",
   "ServiceDirectory": "core",
   "ReadMePath": "sdk/core/azure-core-test/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-core-test",
-  "ReleaseStatus": "2026-10-27",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": [
     "com.azure:azure-core-tracing-opentelemetry-samples",
@@ -18,40 +18,41 @@
     "com.azure:perf-test-core"
   ],
   "ArtifactDetails": {
-    "safeName": "azurecoretest",
-    "groupId": "com.azure",
-    "name": "azure-core-test",
     "releaseInBatch": "${{ parameters.release_azurecoretest }}",
+    "name": "azure-core-test",
     "triggeringPaths": [
       "/sdk/core/ci.yml"
-    ]
+    ],
+    "safeName": "azurecoretest",
+    "groupId": "com.azure"
   },
   "CIParameters": {
     "CIMatrixConfigs": [
       {
         "Name": "Java_ci_test_base",
-        "GenerateVMJobs": true,
-        "Path": "eng/pipelines/templates/stages/platform-matrix.json",
         "Selection": "sparse",
-        "NonSparseParameters": "Agent"
+        "NonSparseParameters": "Agent",
+        "GenerateVMJobs": true,
+        "Path": "eng/pipelines/templates/stages/platform-matrix.json"
       },
       {
         "Name": "version_overrides_tests",
-        "GenerateVMJobs": true,
-        "Path": "sdk/core/version-overrides-matrix.json",
         "Selection": "all",
-        "PRBatching": false
+        "PRBatching": false,
+        "GenerateVMJobs": true,
+        "Path": "sdk/core/version-overrides-matrix.json"
       },
       {
         "Name": "version_overrides_vertx_tests",
-        "GenerateVMJobs": true,
-        "Path": "sdk/core/version-overrides-vertx-matrix.json",
         "Selection": "all",
-        "PRBatching": false
+        "PRBatching": false,
+        "GenerateVMJobs": true,
+        "Path": "sdk/core/version-overrides-vertx-matrix.json"
       }
     ]
   },
   "SpecProjectPath": null,
+  "ApiHash": "371b69e03706c4c24777c9a4f5d4c816c4b3a3495857a7453261a19915836518",
   "Namespaces": [
     "com.azure.core.test"
   ],
