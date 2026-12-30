@@ -6,7 +6,7 @@ ms.topic: reference
 ms.devlang: java
 ms.service: appconfiguration
 ---
-# Azure App Configuration client library for Java - version 1.13.0-alpha.20261230.1 
+# Azure App Configuration client library for Java - version 1.13.0-alpha.20261230.4 
 
 Azure App Configuration is a managed service that helps developers centralize their application configurations simply and securely.
 

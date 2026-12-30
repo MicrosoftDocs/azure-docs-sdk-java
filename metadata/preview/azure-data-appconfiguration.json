@@ -1,7 +1,7 @@
 {
   "Name": "azure-data-appconfiguration",
-  "Version": "1.13.0-alpha.20261230.1",
-  "DevVersion": "1.13.0-alpha.20261230.1",
+  "Version": "1.13.0-alpha.20261230.4",
+  "DevVersion": "1.13.0-alpha.20261230.4",
   "DirectoryPath": "sdk/appconfiguration/azure-data-appconfiguration",
   "ServiceDirectory": "appconfiguration",
   "ReadMePath": "sdk/appconfiguration/azure-data-appconfiguration/README.md",
@@ -16,19 +16,19 @@
     "com.azure:perf-test-core"
   ],
   "ArtifactDetails": {
-    "name": "azure-data-appconfiguration",
-    "safeName": "azuredataappconfiguration",
-    "releaseInBatch": "${{ parameters.release_azuredataappconfiguration }}",
-    "groupId": "com.azure",
     "triggeringPaths": [
       "/sdk/appconfiguration/ci.yml"
-    ]
+    ],
+    "releaseInBatch": "${{ parameters.release_azuredataappconfiguration }}",
+    "name": "azure-data-appconfiguration",
+    "groupId": "com.azure",
+    "safeName": "azuredataappconfiguration"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/appconfiguration/data-plane/AppConfiguration",
-  "ApiHash": "6b1f705e67a439c261860b24455916fa3ae0b0dc446d4985badfc104f54b7d60",
+  "ApiHash": "35212a6b404c6fb754badcb6a3666fc3ef68f4e9e620532f8ba34afab0104759",
   "Namespaces": [
     "com.azure.data.appconfiguration",
     "com.azure.data.appconfiguration.models"
