@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-education",
-  "Version": "1.0.0-beta.4",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261229.1",
+  "DevVersion": "1.0.0-alpha.20261229.1",
   "DirectoryPath": "sdk/education/azure-resourcemanager-education",
   "ServiceDirectory": "education",
   "ReadMePath": "sdk/education/azure-resourcemanager-education/README.md",
@@ -10,14 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-education",
-  "ReleaseStatus": "2024-10-14",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-resourcemanager-education",
+    "triggeringPaths": [
+      "/sdk/education/ci.yml"
+    ],
+    "safeName": "azureresourcemanagereducation",
     "groupId": "com.azure.resourcemanager",
-    "safeName": "azureresourcemanagereducation"
+    "name": "azure-resourcemanager-education"
   },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "50f5df2e3f612401d96e6fe6197fd16bf05ca87fdb9e85b79da85b02b3d22aef",
   "Namespaces": [
     "com.azure.resourcemanager.education",
     "com.azure.resourcemanager.education.fluent",
