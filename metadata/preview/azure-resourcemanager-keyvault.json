@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-keyvault",
-  "Version": "2.58.0-beta.1",
-  "DevVersion": null,
+  "Version": "2.58.0-alpha.20261230.1",
+  "DevVersion": "2.58.0-alpha.20261230.1",
   "DirectoryPath": "sdk/keyvault/azure-resourcemanager-keyvault",
   "ServiceDirectory": "keyvault/azure-resourcemanager-keyvault",
   "ReadMePath": "sdk/keyvault/azure-resourcemanager-keyvault/README.md",
@@ -10,22 +10,23 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-keyvault",
-  "ReleaseStatus": "2026-11-11",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "releaseInBatch": "${{ parameters.release_azureresourcemanagerkeyvault }}",
-    "name": "azure-resourcemanager-keyvault",
+    "groupId": "com.azure.resourcemanager",
     "triggeringPaths": [
       "/sdk/keyvault/azure-resourcemanager-keyvault/ci.yml"
     ],
-    "safeName": "azureresourcemanagerkeyvault",
-    "groupId": "com.azure.resourcemanager"
+    "releaseInBatch": "${{ parameters.release_azureresourcemanagerkeyvault }}",
+    "name": "azure-resourcemanager-keyvault",
+    "safeName": "azureresourcemanagerkeyvault"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/keyvault/resource-manager/Microsoft.KeyVault/KeyVault",
+  "ApiHash": "8aabfc52daa5c6256d57d7a6c9359825854d4a7ad92e77a1858a494e2abd25b9",
   "Namespaces": [
     "com.azure.resourcemanager.keyvault",
     "com.azure.resourcemanager.keyvault.fluent",
