@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-delegatednetwork",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261230.1",
+  "DevVersion": "1.0.0-alpha.20261230.1",
   "DirectoryPath": "sdk/delegatednetwork/azure-resourcemanager-delegatednetwork",
   "ServiceDirectory": "delegatednetwork",
   "ReadMePath": "sdk/delegatednetwork/azure-resourcemanager-delegatednetwork/README.md",
@@ -10,14 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-delegatednetwork",
-  "ReleaseStatus": "2024-10-17",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-resourcemanager-delegatednetwork",
+    "triggeringPaths": [
+      "/sdk/delegatednetwork/ci.yml"
+    ],
+    "safeName": "azureresourcemanagerdelegatednetwork",
     "groupId": "com.azure.resourcemanager",
-    "safeName": "azureresourcemanagerdelegatednetwork"
+    "name": "azure-resourcemanager-delegatednetwork"
   },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "969b6b71e60354b35013d1754761f0c628c7f2b21b614c02f56e952915bc2be1",
   "Namespaces": [
     "com.azure.resourcemanager.delegatednetwork",
     "com.azure.resourcemanager.delegatednetwork.fluent",
