@@ -1,0 +1,37 @@
+{
+  "Name": "azure-resourcemanager",
+  "Version": "2.68.0-alpha.20261230.1",
+  "DevVersion": "2.68.0-alpha.20261230.1",
+  "DirectoryPath": "sdk/resourcemanager/azure-resourcemanager",
+  "ServiceDirectory": "resourcemanager",
+  "ReadMePath": "sdk/resourcemanager/azure-resourcemanager/README.md",
+  "ChangeLogPath": "sdk/resourcemanager/azure-resourcemanager/CHANGELOG.md",
+  "Group": "com.azure.resourcemanager",
+  "SdkType": "mgmt",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-resourcemanager",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": [
+    "com.azure.resourcemanager:azure-resourcemanager-samples",
+    "com.azure.resourcemanager:azure-resourcemanager-perf",
+    "com.azure:perf-test-core"
+  ],
+  "ArtifactDetails": {
+    "groupId": "com.azure.resourcemanager",
+    "releaseInBatch": "${{ parameters.release_azureresourcemanager }}",
+    "name": "azure-resourcemanager",
+    "safeName": "azureresourcemanager",
+    "triggeringPaths": [
+      "/sdk/resourcemanager/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "6155f31f4ff94bfa57c5704367c9bef5f15456af354cee2230b475e8d7ae6ba0",
+  "Namespaces": [
+    "com.azure.resourcemanager"
+  ]
+}
