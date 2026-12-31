@@ -1,7 +1,7 @@
 {
   "Name": "spring-cloud-azure-feature-management-web",
-  "Version": "7.0.0-beta.1",
-  "DevVersion": null,
+  "Version": "7.7.0-alpha.20261230.2",
+  "DevVersion": "7.7.0-alpha.20261230.2",
   "DirectoryPath": "sdk/spring/spring-cloud-azure-feature-management-web",
   "ServiceDirectory": "spring",
   "ReadMePath": "sdk/spring/spring-cloud-azure-feature-management-web/README.md",
@@ -10,25 +10,26 @@
   "SdkType": "spring",
   "IsNewSdk": true,
   "ArtifactName": "spring-cloud-azure-feature-management-web",
-  "ReleaseStatus": "2025-12-23",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "skipPublishDocMs": false,
-    "skipVerifyChangeLog": true,
-    "skipPublishDocGithubIo": false,
-    "name": "spring-cloud-azure-feature-management-web",
     "releaseInBatch": "${{ parameters.release_springcloudazurefeaturemanagementweb }}",
     "triggeringPaths": [
       "/sdk/spring/ci.yml"
     ],
+    "name": "spring-cloud-azure-feature-management-web",
+    "groupId": "com.azure.spring",
+    "skipVerifyChangeLog": true,
+    "skipPublishDocGithubIo": false,
     "safeName": "springcloudazurefeaturemanagementweb",
-    "groupId": "com.azure.spring"
+    "skipPublishDocMs": false
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": null,
+  "ApiHash": "c9166c0e0dc428feebf7ce3e0ae2956432c44a63b41a23086655d5f334147195",
   "Namespaces": [
     "com.azure.spring.cloud.feature.management.web"
   ]
