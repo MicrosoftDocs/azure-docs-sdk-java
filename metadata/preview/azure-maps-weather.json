@@ -1,7 +1,7 @@
 {
   "Name": "azure-maps-weather",
-  "Version": "1.0.0-beta.3",
-  "DevVersion": null,
+  "Version": "1.0.0-alpha.20261231.1",
+  "DevVersion": "1.0.0-alpha.20261231.1",
   "DirectoryPath": "sdk/maps/azure-maps-weather",
   "ServiceDirectory": "maps/azure-maps-weather",
   "ReadMePath": "sdk/maps/azure-maps-weather/README.md",
@@ -10,17 +10,22 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-maps-weather",
-  "ReleaseStatus": "2025-02-19",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "safeName": "azuremapsweather",
+    "triggeringPaths": [
+      "/sdk/maps/azure-maps-weather/ci.yml"
+    ],
     "groupId": "com.azure",
-    "name": "azure-maps-weather"
+    "name": "azure-maps-weather",
+    "safeName": "azuremapsweather"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
+  "SpecProjectPath": null,
+  "ApiHash": "c8a65b79843e8c3eb7a759804517a07aa37f1c5ec8c9ec8f2995cf75ce5fc61f",
   "Namespaces": [
     "com.azure.maps.weather",
     "com.azure.maps.weather.models"
