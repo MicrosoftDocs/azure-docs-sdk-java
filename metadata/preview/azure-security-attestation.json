@@ -1,0 +1,34 @@
+{
+  "Name": "azure-security-attestation",
+  "Version": "1.4.0-alpha.20261231.1",
+  "DevVersion": "1.4.0-alpha.20261231.1",
+  "DirectoryPath": "sdk/attestation/azure-security-attestation",
+  "ServiceDirectory": "attestation",
+  "ReadMePath": "sdk/attestation/azure-security-attestation/README.md",
+  "ChangeLogPath": "sdk/attestation/azure-security-attestation/CHANGELOG.md",
+  "Group": "com.azure",
+  "SdkType": "client",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-security-attestation",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "groupId": "com.azure",
+    "releaseInBatch": "${{ parameters.release_azuresecurityattestation }}",
+    "name": "azure-security-attestation",
+    "safeName": "azuresecurityattestation",
+    "triggeringPaths": [
+      "/sdk/attestation/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "28e77ece46c34a7ec258009e7ab59a724f502843b38e5c2f0067cf24d041749b",
+  "Namespaces": [
+    "com.azure.security.attestation",
+    "com.azure.security.attestation.models"
+  ]
+}
