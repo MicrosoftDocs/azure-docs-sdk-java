@@ -1,0 +1,35 @@
+{
+  "Name": "azure-resourcemanager-maps",
+  "Version": "2.1.0-alpha.20261231.1",
+  "DevVersion": "2.1.0-alpha.20261231.1",
+  "DirectoryPath": "sdk/maps/azure-resourcemanager-maps",
+  "ServiceDirectory": "maps",
+  "ReadMePath": "sdk/maps/azure-resourcemanager-maps/README.md",
+  "ChangeLogPath": "sdk/maps/azure-resourcemanager-maps/CHANGELOG.md",
+  "Group": "com.azure.resourcemanager",
+  "SdkType": "mgmt",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-resourcemanager-maps",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "triggeringPaths": [
+      "/sdk/maps/ci.yml"
+    ],
+    "name": "azure-resourcemanager-maps",
+    "safeName": "azureresourcemanagermaps",
+    "groupId": "com.azure.resourcemanager"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/maps/resource-manager/Microsoft.Maps/Maps",
+  "ApiHash": "07453954dcd0529a5174c05bdd6a381fb7eb98f9532820663d4a403ca1b5079c",
+  "Namespaces": [
+    "com.azure.resourcemanager.maps",
+    "com.azure.resourcemanager.maps.fluent",
+    "com.azure.resourcemanager.maps.fluent.models",
+    "com.azure.resourcemanager.maps.models"
+  ]
+}
