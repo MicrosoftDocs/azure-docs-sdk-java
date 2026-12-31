@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-netapp",
-  "Version": "2.8.0-beta.1",
-  "DevVersion": null,
+  "Version": "2.8.0-alpha.20261231.1",
+  "DevVersion": "2.8.0-alpha.20261231.1",
   "DirectoryPath": "sdk/netapp/azure-resourcemanager-netapp",
   "ServiceDirectory": "netapp",
   "ReadMePath": "sdk/netapp/azure-resourcemanager-netapp/README.md",
@@ -10,14 +10,14 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-netapp",
-  "ReleaseStatus": "2026-12-14",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-resourcemanager-netapp",
     "triggeringPaths": [
       "/sdk/netapp/ci.yml"
     ],
+    "name": "azure-resourcemanager-netapp",
     "groupId": "com.azure.resourcemanager",
     "safeName": "azureresourcemanagernetapp"
   },
@@ -25,7 +25,7 @@
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/netapp/resource-manager/Microsoft.NetApp/NetApp",
-  "ApiHash": "03ad29377095447d029b487ea051d2b4e5da6fc0de44642bb9f871d84cd5fb69",
+  "ApiHash": "c62a23f20e2f1c3044d397ff078847c72922bbc4e36bbb3c7a0fa8c8379095ba",
   "Namespaces": [
     "com.azure.resourcemanager.netapp",
     "com.azure.resourcemanager.netapp.fluent",
