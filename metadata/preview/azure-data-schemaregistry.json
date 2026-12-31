@@ -1,7 +1,7 @@
 {
   "Name": "azure-data-schemaregistry",
-  "Version": "1.4.0-beta.2",
-  "DevVersion": null,
+  "Version": "1.7.0-alpha.20261231.1",
+  "DevVersion": "1.7.0-alpha.20261231.1",
   "DirectoryPath": "sdk/schemaregistry/azure-data-schemaregistry",
   "ServiceDirectory": "schemaregistry",
   "ReadMePath": "sdk/schemaregistry/azure-data-schemaregistry/README.md",
@@ -10,7 +10,23 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "azure-data-schemaregistry",
-  "ReleaseStatus": "2023-02-13",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "releaseInBatch": "${{ parameters.release_azuredataschemaregistry }}",
+    "groupId": "com.azure",
+    "name": "azure-data-schemaregistry",
+    "safeName": "azuredataschemaregistry",
+    "triggeringPaths": [
+      "/sdk/schemaregistry/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "fef7680927a728354816af2f1b8119135033accad8c46688a764322083e7c670",
   "Namespaces": [
     "com.azure.data.schemaregistry",
     "com.azure.data.schemaregistry.models"
