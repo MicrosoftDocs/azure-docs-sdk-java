@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-servicelinker",
-  "Version": "1.0.0-beta.4",
-  "DevVersion": null,
+  "Version": "1.1.0-alpha.20261231.1",
+  "DevVersion": "1.1.0-alpha.20261231.1",
   "DirectoryPath": "sdk/servicelinker/azure-resourcemanager-servicelinker",
   "ServiceDirectory": "servicelinker",
   "ReadMePath": "sdk/servicelinker/azure-resourcemanager-servicelinker/README.md",
@@ -10,9 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-servicelinker",
-  "ReleaseStatus": "2024-10-09",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "name": "azure-resourcemanager-servicelinker",
+    "groupId": "com.azure.resourcemanager",
+    "safeName": "azureresourcemanagerservicelinker",
+    "triggeringPaths": [
+      "/sdk/servicelinker/ci.yml"
+    ]
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": null,
+  "ApiHash": "4d8ab01639226f7c1dd85e485a00cba372b7ec80168f74e0373cd8f779a3c154",
   "Namespaces": [
     "com.azure.resourcemanager.servicelinker",
     "com.azure.resourcemanager.servicelinker.fluent",
