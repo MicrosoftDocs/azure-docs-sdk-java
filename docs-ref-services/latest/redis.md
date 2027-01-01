@@ -1,10 +1,10 @@
 ---
 title: Azure Redis SDK for Java
 description: Reference for Azure Redis SDK for Java
-ms.date: 12/30/2026
+ms.date: 01/01/2027
 ms.topic: reference
 ms.devlang: java
-ms.service: redis
+ms.service: redis-cache
 ---
 # Azure Redis SDK for Java - latest
 ## Packages - latest
