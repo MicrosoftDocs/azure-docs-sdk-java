@@ -1,7 +1,7 @@
 {
   "Name": "azure-resourcemanager-redisenterprise",
-  "Version": "2.3.0-beta.1",
-  "DevVersion": null,
+  "Version": "2.3.0-alpha.20261231.1",
+  "DevVersion": "2.3.0-alpha.20261231.1",
   "DirectoryPath": "sdk/redisenterprise/azure-resourcemanager-redisenterprise",
   "ServiceDirectory": "redisenterprise",
   "ReadMePath": "sdk/redisenterprise/azure-resourcemanager-redisenterprise/README.md",
@@ -10,21 +10,22 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "azure-resourcemanager-redisenterprise",
-  "ReleaseStatus": "2026-11-09",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "name": "azure-resourcemanager-redisenterprise",
+    "safeName": "azureresourcemanagerredisenterprise",
     "triggeringPaths": [
       "/sdk/redisenterprise/ci.yml"
     ],
-    "safeName": "azureresourcemanagerredisenterprise",
-    "groupId": "com.azure.resourcemanager"
+    "groupId": "com.azure.resourcemanager",
+    "name": "azure-resourcemanager-redisenterprise"
   },
   "CIParameters": {
     "CIMatrixConfigs": []
   },
   "SpecProjectPath": "specification/redisenterprise/resource-manager/Microsoft.Cache/RedisEnterprise",
+  "ApiHash": "1963a89c1f1de4cff8c007dcb93a5a55d7ad3a04a64240a93cf7a6becec30522",
   "Namespaces": [
     "com.azure.resourcemanager.redisenterprise",
     "com.azure.resourcemanager.redisenterprise.fluent",
