@@ -1,0 +1,35 @@
+{
+  "Name": "azure-resourcemanager-recoveryservices",
+  "Version": "1.10.0-alpha.20270101.1",
+  "DevVersion": "1.10.0-alpha.20270101.1",
+  "DirectoryPath": "sdk/recoveryservices/azure-resourcemanager-recoveryservices",
+  "ServiceDirectory": "recoveryservices",
+  "ReadMePath": "sdk/recoveryservices/azure-resourcemanager-recoveryservices/README.md",
+  "ChangeLogPath": "sdk/recoveryservices/azure-resourcemanager-recoveryservices/CHANGELOG.md",
+  "Group": "com.azure.resourcemanager",
+  "SdkType": "mgmt",
+  "IsNewSdk": true,
+  "ArtifactName": "azure-resourcemanager-recoveryservices",
+  "ReleaseStatus": "Unreleased",
+  "IncludedForValidation": false,
+  "AdditionalValidationPackages": null,
+  "ArtifactDetails": {
+    "name": "azure-resourcemanager-recoveryservices",
+    "triggeringPaths": [
+      "/sdk/recoveryservices/ci.yml"
+    ],
+    "safeName": "azureresourcemanagerrecoveryservices",
+    "groupId": "com.azure.resourcemanager"
+  },
+  "CIParameters": {
+    "CIMatrixConfigs": []
+  },
+  "SpecProjectPath": "specification/recoveryservices/resource-manager/Microsoft.RecoveryServices/RecoveryServices",
+  "ApiHash": "86a9495e5a6a96114f91cb5b5dea3ac66d11ad095ea7f0ea70d3f8e3e863da5f",
+  "Namespaces": [
+    "com.azure.resourcemanager.recoveryservices",
+    "com.azure.resourcemanager.recoveryservices.fluent",
+    "com.azure.resourcemanager.recoveryservices.fluent.models",
+    "com.azure.resourcemanager.recoveryservices.models"
+  ]
+}
